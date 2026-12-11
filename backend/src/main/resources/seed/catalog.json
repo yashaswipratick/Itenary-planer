@@ -1,0 +1,1674 @@
+{
+  "generatedAt": "2026-12-11T11:36:12.810Z",
+  "destinations": [
+    {
+      "id": "coorg",
+      "name": "Coorg (Kodagu)",
+      "country": "India",
+      "state": "Karnataka",
+      "tagline": "Coffee estates, misty hills, waterfalls and Kodava heritage",
+      "summary": "Kodagu, better known as Coorg, is a hill district in the Western Ghats of Karnataka. It is known for coffee and spice plantations, the source of the Kaveri river at Talakaveri, forest waterfalls, Tibetan settlements around Bylakuppe and the distinct culture of the Kodava people.",
+      "bestTime": "October to March for clear, pleasant weather and sightseeing; June to September for monsoon greenery and full waterfalls, with slippery trails and occasional road disruption.",
+      "heroPhoto": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Namrodoling_Monastery_Bylakuppe2.jpg/960px-Namrodoling_Monastery_Bylakuppe2.jpg",
+        "caption": "Namrodoling Monastery Bylakuppe - Golden Temple at the Tibetan Settlement near Kushalnagar, Karanataka",
+        "credit": "Vinayaraj",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namrodoling_Monastery_Bylakuppe2.jpg",
+        "source": "wikipedia-article"
+      },
+      "historySourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+    },
+    {
+      "id": "kerala-border",
+      "name": "Kerala border escapes (Kannur hills)",
+      "country": "India",
+      "state": "Kerala",
+      "tagline": "Waterfalls and viewpoints just across the Coorg border",
+      "summary": "A small collection of hill viewpoints and waterfalls in the eastern hills of Kannur district, Kerala, that are easy to combine with a southern Coorg trip. They are in Kerala, not part of Coorg itself.",
+      "bestTime": "Post-monsoon (September to January) for flowing waterfalls with safer access; avoid heavy-rain days on hill roads.",
+      "heroPhoto": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Payyavoor_Village%2C_Near_Taliparamba_City_%2827%29.jpg/960px-Payyavoor_Village%2C_Near_Taliparamba_City_%2827%29.jpg",
+        "caption": "Kannur district, Kerala state, India.",
+        "credit": "Prof tpms",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Payyavoor_Village,_Near_Taliparamba_City_(27).jpg",
+        "source": "wikipedia-article"
+      },
+      "historySourceUrl": "https://en.wikipedia.org/wiki/Kannur_district"
+    }
+  ],
+  "places": [
+    {
+      "id": "golden-temple",
+      "destinationId": "coorg",
+      "name": "Namdroling Monastery (Golden Temple)",
+      "area": "Bylakuppe",
+      "circuit": "Kushalnagar & Bylakuppe",
+      "tags": [
+        "Famous",
+        "Culture"
+      ],
+      "crowd": "Popular",
+      "duration": "60–90 min",
+      "overview": "A major Tibetan Buddhist monastery in Bylakuppe, known for its ornate prayer halls and large gilded Buddha statues. The complex offers a cultural contrast to Coorg's coffee estates and forest scenery.",
+      "whyFamous": "Visit for Tibetan Buddhist art, peaceful courtyards and a different cultural perspective on the region.",
+      "bestTime": "Morning or early afternoon; avoid prayer-hall disruption and follow visitor notices.",
+      "history": "The monastery was established by the 11th throneholder of the Palyul lineage, the 3rd Drubwang Padma Norbu Rinpoche in 1963. It was founded after his 1959 escape from Tibet which was prompted by the 1957 arrest of Palyul's then-head Khenpo, the 4th Karma Kuchen; he was tortured to death by China's forces by 1958.\n\nThe Palyul Monastery and it 400 branches is considered one of the Nyingma school's \"Six Mother Monasteries\" in Tibet, before China's forces demolished the monastery and its branches in the late 1950s. Palyul Monastery's reconstruction by Penor Rinpoche began in the late 1970s, and by 1983 Penor Rinpoche was again giving teachings and ordaining sangha members in Tibet.\n\nNamdroling Monastery is considered a seat of Palyul Monastery's lineage in exile. Its full formal name is Thegchog Namdrol Shedrub Dargyeling, or Namdroling for short. Its initial structure was a temple constructed from bamboo, covering an area of approximately 80 square feet (7.4 m2); its founder Penor Rinpoche lived in a tent. Namdroling was constructed on the jungle land that the Indian government granted to Tibetans in exile for their resettlement. The initial challenges included elephants, a lack of roads and of funds, and other tropical dangers. Namdroling has grown into the largest Nyingma school monastery in the world.",
+      "historySourceUrl": "https://en.wikipedia.org/wiki/Namdroling_Monastery",
+      "notes": "Dress respectfully, keep voices low, and confirm visitor access on festival days. Pair it with Nisargadhama or another Kushalnagar-side stop.",
+      "mapQuery": "Namdroling Monastery Golden Temple Bylakuppe",
+      "officialUrl": null,
+      "nearby": [
+        "kaveri-nisargadhama",
+        "dubare-elephant-camp",
+        "harangi-dam"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Namrodoling_Monastery_Bylakuppe2.jpg/960px-Namrodoling_Monastery_Bylakuppe2.jpg",
+          "caption": "Namrodoling Monastery Bylakuppe - Golden Temple at the Tibetan Settlement near Kushalnagar, Karanataka",
+          "credit": "Vinayaraj",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namrodoling_Monastery_Bylakuppe2.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Bylakuppe_-_Namdroling_Monastery_37.JPG/960px-Bylakuppe_-_Namdroling_Monastery_37.JPG",
+          "caption": "Bylakuppe - Namdroling Monastery",
+          "credit": "Vinayaraj",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bylakuppe_-_Namdroling_Monastery_37.JPG",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Gyang_Khang_Tulku_Rinpoche.jpg/960px-Gyang_Khang_Tulku_Rinpoche.jpg",
+          "caption": "Gyang Khang Tulku Rinpoche is the Head Abbot of Palyul Namdroling Monastery India.",
+          "credit": "深季",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyang_Khang_Tulku_Rinpoche.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Nyingma_Institute_gate.jpg/960px-Nyingma_Institute_gate.jpg",
+          "caption": "Gateway to the Nyingma Institute (shedra) at Namdroling Monastery.",
+          "credit": "Christopher J. Fynn",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nyingma_Institute_gate.jpg",
+          "source": "wikipedia-article"
+        }
+      ]
+    },
+    {
+      "id": "dubare-elephant-camp",
+      "destinationId": "coorg",
+      "name": "Dubare Elephant Camp",
+      "area": "Kushalnagar",
+      "circuit": "Kushalnagar & Bylakuppe",
+      "tags": [
+        "Wildlife",
+        "Famous"
+      ],
+      "crowd": "Popular",
+      "duration": "2–3 hours",
+      "overview": "A forest-and-river destination on the Kaveri known for its elephant-care and mahout interpretation experiences. The visit depends on the camp's operating schedule and current access arrangements.",
+      "whyFamous": "Good for families and visitors interested in elephants, conservation interpretation and riverine forest landscapes.",
+      "bestTime": "Book an available morning session where possible.",
+      "history": null,
+      "historySourceUrl": null,
+      "notes": "Check the operator's current rules, session timings and transport arrangements before leaving. Follow staff directions and do not assume animal contact is permitted.",
+      "mapQuery": "Dubare Elephant Camp Kodagu",
+      "officialUrl": null,
+      "nearby": [
+        "kaveri-nisargadhama",
+        "harangi-dam",
+        "harangi-elephant-camp-tree-park",
+        "chiklihole-reservoir"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Dubare_-_Coorg_%28Kudagu%29_6526.JPG/960px-Dubare_-_Coorg_%28Kudagu%29_6526.JPG",
+          "caption": "Dubare is known for its elephant camp, and is a forest camp on the banks of the river Kaveri in the district of Kodagu, Karnataka. It is an important base for the Karnataka Forest Department's elephan",
+          "credit": "Rameshng",
+          "license": "CC BY-SA 2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dubare_-_Coorg_(Kudagu)_6526.JPG",
+          "source": "commons-search"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Dubare_-_Coorg_%28Kudagu%29_6529.JPG/960px-Dubare_-_Coorg_%28Kudagu%29_6529.JPG",
+          "caption": "Dubare is known for its elephant camp, and is a forest camp on the banks of the river Kaveri in the district of Kodagu, Karnataka. It is an important base for the Karnataka Forest Department's elephan",
+          "credit": "Rameshng",
+          "license": "CC BY-SA 2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dubare_-_Coorg_(Kudagu)_6529.JPG",
+          "source": "commons-search"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Dubare_-_Coorg_%28Kudagu%29_6530.JPG/960px-Dubare_-_Coorg_%28Kudagu%29_6530.JPG",
+          "caption": "Dubare is known for its elephant camp, and is a forest camp on the banks of the river Kaveri in the district of Kodagu, Karnataka. It is an important base for the Karnataka Forest Department's elephan",
+          "credit": "Rameshng",
+          "license": "CC BY-SA 2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dubare_-_Coorg_(Kudagu)_6530.JPG",
+          "source": "commons-search"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Dubare_-_Coorg_%28Kudagu%29_Elephant_Safari_6435.JPG/960px-Dubare_-_Coorg_%28Kudagu%29_Elephant_Safari_6435.JPG",
+          "caption": "Dubare is known for its elephant camp, and is a forest camp on the banks of the river Kaveri in the district of Kodagu, Karnataka. It is an important base for the Karnataka Forest Department's elephan",
+          "credit": "Rameshng",
+          "license": "CC BY-SA 2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dubare_-_Coorg_(Kudagu)_Elephant_Safari_6435.JPG",
+          "source": "commons-search"
+        }
+      ]
+    },
+    {
+      "id": "kaveri-nisargadhama",
+      "destinationId": "coorg",
+      "name": "Kaveri Nisargadhama",
+      "area": "Kushalnagar",
+      "circuit": "Kushalnagar & Bylakuppe",
+      "tags": [
+        "Nature",
+        "Popular"
+      ],
+      "crowd": "Popular",
+      "duration": "60–90 min",
+      "overview": "A riverine island-like nature park near Kushalnagar, formed by the Kaveri and known for bamboo groves, wooded paths and a hanging rope bridge.",
+      "whyFamous": "A relaxed stop for a short walk, family-friendly nature time and green, shaded scenery.",
+      "bestTime": "Morning or late afternoon; check local conditions during heavy rain.",
+      "history": "Kaveri Nisargadhama is a delta which is called as island by local people, formed by river Kaveri near Kushalnagar in the district of Kodagu, Karnataka, India.",
+      "historySourceUrl": "https://en.wikipedia.org/wiki/Nisargadhama",
+      "notes": "Facilities and river access can vary by season. Treat it as a developed nature park rather than a remote wilderness stop.",
+      "mapQuery": "Kaveri Nisargadhama Kushalnagar",
+      "officialUrl": null,
+      "nearby": [
+        "golden-temple",
+        "dubare-elephant-camp",
+        "harangi-dam",
+        "chiklihole-reservoir"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Nisargadhama_park_6555.JPG/960px-Nisargadhama_park_6555.JPG",
+          "caption": "Kaveri Nisargadhama is an island formed by river Kaveri and is used as a picnic spot near Kushalnagar in the district of Kodagu in Karnataka. It is approximately 3 km (1.9 mi) from Kushalanagara, off ",
+          "credit": "Rameshng",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nisargadhama_park_6555.JPG",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Nisargadhama_Hanging_Bridge.jpg/960px-Nisargadhama_Hanging_Bridge.jpg",
+          "caption": "Nisargadhama Hanging Bridge.",
+          "credit": "Tinucherian (talk)",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nisargadhama_Hanging_Bridge.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Nisargadhama_Old_Bridge.jpg/960px-Nisargadhama_Old_Bridge.jpg",
+          "caption": "Nisargadhama Old Bridge.",
+          "credit": "Tinucherian (talk)",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nisargadhama_Old_Bridge.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Nisargadhama_2.jpg/960px-Nisargadhama_2.jpg",
+          "caption": "Nisargadhama 2",
+          "credit": "Saisumanth532",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nisargadhama_2.jpg",
+          "source": "wikipedia-article"
+        }
+      ]
+    },
+    {
+      "id": "coorg-hanging-bridge",
+      "destinationId": "coorg",
+      "name": "Coorg Hanging Bridge",
+      "area": "Kushalnagar",
+      "circuit": "Kushalnagar & Bylakuppe",
+      "tags": [
+        "Scenic",
+        "River bridge"
+      ],
+      "crowd": "Crowd varies",
+      "duration": "15–30 min",
+      "overview": "A local hanging bridge across the Cauvery around Basavanahalli, near Kushalnagar. Treat it as a short riverside stop when access is open.",
+      "whyFamous": "A brief stop for river scenery around the Nisargadhama and Kushalnagar area.",
+      "bestTime": "Daylight hours; avoid heavy rain and high-water conditions.",
+      "history": null,
+      "historySourceUrl": null,
+      "notes": "Confirm the precise pin, public access and whether crossing is currently allowed before visiting. Do not assume the bridge is always open or safe to cross.",
+      "mapQuery": "Coorg Hanging Bridge, CWPF+RWR, Basavanahalli, Karnataka 571234",
+      "officialUrl": null,
+      "nearby": [
+        "kaveri-nisargadhama",
+        "coorg-adventure-park",
+        "greenway-coffee-island"
+      ],
+      "photos": []
+    },
+    {
+      "id": "coorg-adventure-park",
+      "destinationId": "coorg",
+      "name": "Coorg Adventure Park",
+      "area": "Kushalnagar",
+      "circuit": "Kushalnagar & Bylakuppe",
+      "tags": [
+        "Adventure",
+        "Family activity"
+      ],
+      "crowd": "Crowd varies",
+      "duration": "60–120 min",
+      "overview": "An adventure-activity stop near the Nisargadhama tourist zone on BM Road at Baichanahalli. Available activities may vary by operator and season.",
+      "whyFamous": "Useful for travellers looking to add an activity-focused stop near Kushalnagar rather than another long-distance sightseeing drive.",
+      "bestTime": "Check opening hours and activity slots before setting out.",
+      "history": null,
+      "historySourceUrl": null,
+      "notes": "Confirm current operating status, prices, age/height restrictions and safety requirements directly with the operator before planning around it.",
+      "mapQuery": "Coorg Adventure Park, BM Road near Nisargadhama, Baichanahalli, Karnataka 571234",
+      "officialUrl": null,
+      "nearby": [
+        "kaveri-nisargadhama",
+        "coorg-hanging-bridge",
+        "greenway-coffee-island"
+      ],
+      "photos": []
+    },
+    {
+      "id": "harangi-dam",
+      "destinationId": "coorg",
+      "name": "Harangi Reservoir, Kodagu",
+      "area": "Kushalnagar",
+      "circuit": "Kushalnagar & Bylakuppe",
+      "tags": [
+        "Scenic",
+        "Reservoir"
+      ],
+      "crowd": "Crowd varies by season",
+      "duration": "45–75 min",
+      "overview": "Harangi Reservoir is formed by the Harangi Dam across the Harangi River, a tributary of the Kaveri, near Hudgur in Kodagu. The reservoir and backwaters sit amid the green landscape east of Madikeri and are commonly visited as a short nature stop near Kushalnagar.",
+      "whyFamous": "Visit for the reservoir scenery and to understand the water landscape around the Kaveri basin. It pairs naturally with the nearby Harangi Elephant Camp & Tree Park.",
+      "bestTime": "Daylight hours. The surrounding views and safe access can change with reservoir operations, rain and water levels.",
+      "history": "The Harangi Hydroelectric Project was set up by Energy Development Company Limited (EDCL) on the Left bank of Harangi Dam, parallel to left bank irrigation canal. The 9 megawatt (2×4.5 MW) project was started in April  1997, and was fully into commercial operation by July 1999. It falls under the \"Small\" category of hydropower projects (3-25 MW).\n\nThe estimated project cost was Rs. 11.06 crores (Rs. 110.6 million) and the actual cost escalated to Rs. 58.00 crores (Rs. 580.0 million).  The reservoir covers an area of 20.03 km2 (7.73 sq mi).\n\nPhase-II of the project is to install a 6 megawatt unit, currently under planning.",
+      "historySourceUrl": "https://en.wikipedia.org/wiki/Harangi_Dam",
+      "notes": "Public access may be limited to designated visitor areas. Do not enter dam structures or restricted areas, and follow all safety notices. The Kodagu district page lists it close to Kushalnagar and roughly 33 km from Madikeri; route distance depends on your start point.",
+      "mapQuery": "Harangi Reservoir, Kodagu",
+      "officialUrl": "https://kodagu.nic.in/en/tourist-place/harangi-dam/",
+      "nearby": [
+        "harangi-elephant-camp-tree-park",
+        "kaveri-nisargadhama",
+        "dubare-elephant-camp",
+        "chiklihole-reservoir"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Harangi_Elephant_Camp_and_Tree_Park.jpg/960px-Harangi_Elephant_Camp_and_Tree_Park.jpg",
+          "caption": "Harangi Reservoir viewed from Harangi Elephant Camp",
+          "credit": "Navi guy",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harangi_Elephant_Camp_and_Tree_Park.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Harangi_Elephant_Camp_and_Tree_Park_Pic_3.jpg/960px-Harangi_Elephant_Camp_and_Tree_Park_Pic_3.jpg",
+          "caption": "Harangi Elephant Camp and Tree Park",
+          "credit": "Navi guy",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harangi_Elephant_Camp_and_Tree_Park_Pic_3.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Harangi_Elephant_Camp_and_Tree_Park_Pic_5.jpg/960px-Harangi_Elephant_Camp_and_Tree_Park_Pic_5.jpg",
+          "caption": "Harangi Elephant Camp and Tree Park",
+          "credit": "Navi guy",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harangi_Elephant_Camp_and_Tree_Park_Pic_5.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flight_Small_Pratincole_Harangi_Coorg_Apr24_D72_26728.jpg/960px-Flight_Small_Pratincole_Harangi_Coorg_Apr24_D72_26728.jpg",
+          "caption": "Small Pratincole (Glareola lactea) in flight, Harangi Reservoir, Kushalnagar taluk, Coorg, Karnataka, India",
+          "credit": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flight_Small_Pratincole_Harangi_Coorg_Apr24_D72_26728.jpg",
+          "source": "wikipedia-article"
+        }
+      ]
+    },
+    {
+      "id": "harangi-elephant-camp-tree-park",
+      "destinationId": "coorg",
+      "name": "Harangi Elephant Camp & Tree Park",
+      "area": "Kushalnagar",
+      "circuit": "Kushalnagar & Bylakuppe",
+      "tags": [
+        "Wildlife",
+        "Nature"
+      ],
+      "crowd": "Crowd varies by season",
+      "duration": "60–120 min",
+      "overview": "A forest-department elephant camp and tree park on the right side of Harangi reservoir's backwater area, adjacent to the tree park. The Kodagu district tourism website says the camp was inaugurated in 2022 and describes a sunset viewpoint and benches beside the backwaters.",
+      "whyFamous": "A useful alternative to the better-known Dubare stop if you are exploring the Harangi reservoir area. The setting combines an elephant-camp visit with views of the backwaters and surrounding greenery.",
+      "bestTime": "Check current visitor hours and activity availability before travelling; morning or late afternoon can work well for an unhurried visit.",
+      "history": "The Harangi Hydroelectric Project was set up by Energy Development Company Limited (EDCL) on the Left bank of Harangi Dam, parallel to left bank irrigation canal. The 9 megawatt (2×4.5 MW) project was started in April  1997, and was fully into commercial operation by July 1999. It falls under the \"Small\" category of hydropower projects (3-25 MW).\n\nThe estimated project cost was Rs. 11.06 crores (Rs. 110.6 million) and the actual cost escalated to Rs. 58.00 crores (Rs. 580.0 million).  The reservoir covers an area of 20.03 km2 (7.73 sq mi).\n\nPhase-II of the project is to install a 6 megawatt unit, currently under planning.",
+      "historySourceUrl": "https://en.wikipedia.org/wiki/Harangi_Dam",
+      "notes": "The official tourism page mentions pedal boats in the backwaters, but availability and visitor rules can change. Confirm activities, any elephant-viewing restrictions, and access locally; do not assume close contact with elephants is allowed.",
+      "mapQuery": "Harangi Tree Park and Elephant Camp Kodagu",
+      "officialUrl": "https://kodagu.nic.in/en/tourist-place/harangi-tree-park-and-elephant-camp/",
+      "nearby": [
+        "harangi-dam",
+        "dubare-elephant-camp",
+        "kaveri-nisargadhama",
+        "chiklihole-reservoir"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Harangi_Elephant_Camp_and_Tree_Park.jpg/960px-Harangi_Elephant_Camp_and_Tree_Park.jpg",
+          "caption": "Harangi Reservoir viewed from Harangi Elephant Camp",
+          "credit": "Navi guy",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harangi_Elephant_Camp_and_Tree_Park.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Harangi_Elephant_Camp_and_Tree_Park_Pic_3.jpg/960px-Harangi_Elephant_Camp_and_Tree_Park_Pic_3.jpg",
+          "caption": "Harangi Elephant Camp and Tree Park",
+          "credit": "Navi guy",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harangi_Elephant_Camp_and_Tree_Park_Pic_3.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Harangi_Elephant_Camp_and_Tree_Park_Pic_5.jpg/960px-Harangi_Elephant_Camp_and_Tree_Park_Pic_5.jpg",
+          "caption": "Harangi Elephant Camp and Tree Park",
+          "credit": "Navi guy",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harangi_Elephant_Camp_and_Tree_Park_Pic_5.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flight_Small_Pratincole_Harangi_Coorg_Apr24_D72_26728.jpg/960px-Flight_Small_Pratincole_Harangi_Coorg_Apr24_D72_26728.jpg",
+          "caption": "Small Pratincole (Glareola lactea) in flight, Harangi Reservoir, Kushalnagar taluk, Coorg, Karnataka, India",
+          "credit": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flight_Small_Pratincole_Harangi_Coorg_Apr24_D72_26728.jpg",
+          "source": "wikipedia-article"
+        }
+      ]
+    },
+    {
+      "id": "chiklihole-reservoir",
+      "destinationId": "coorg",
+      "name": "Chiklihole Reservoir",
+      "area": "Kushalnagar",
+      "circuit": "Kushalnagar & Bylakuppe",
+      "tags": [
+        "OFFBEAT",
+        "Nature"
+      ],
+      "crowd": "Usually quieter",
+      "duration": "45–60 min",
+      "overview": "A small reservoir surrounded by forest and grassland between the Madikeri and Kushalnagar side of Coorg. It is more of a quiet landscape stop than a fully serviced tourist attraction.",
+      "whyFamous": "Choose it for a slower stop, photography and a break from crowded viewpoints.",
+      "bestTime": "Clear daylight hours; avoid approaching the water in heavy rain.",
+      "history": null,
+      "historySourceUrl": null,
+      "notes": "Road surfaces and facilities may be limited. Verify the route locally, carry water and leave before dark.",
+      "mapQuery": "Chiklihole Reservoir Kodagu",
+      "officialUrl": null,
+      "nearby": [
+        "dubare-elephant-camp",
+        "kaveri-nisargadhama",
+        "harangi-dam"
+      ],
+      "photos": []
+    },
+    {
+      "id": "greenway-coffee-island",
+      "destinationId": "coorg",
+      "name": "Greenway Coffee Island Plantation Tour",
+      "area": "Suntikoppa / 7th Hosakote",
+      "circuit": "Suntikoppa & Coffee Country",
+      "tags": [
+        "Coffee",
+        "Plantation walk"
+      ],
+      "crowd": "Popular; confirm booking",
+      "duration": "60–120 min",
+      "overview": "A guided coffee-plantation and nature-walk experience in the 7th Hosakote / Suntikoppa area along the Mysore–Bangalore road. Tours may include an introduction to coffee and the plantation landscape.",
+      "whyFamous": "A good activity stop for learning about Coorg's coffee-growing landscape rather than visiting only viewpoints and waterfalls.",
+      "bestTime": "Book or confirm the tour time in advance; allow extra time for the guided walk.",
+      "history": null,
+      "historySourceUrl": null,
+      "notes": "Confirm availability, start time, tour inclusions and current meeting point directly with Greenway Coffee Island before travelling.",
+      "mapQuery": "Greenway Coffee Island plantation tour, Green way coffee island Nature walk, 7th Hosakote, Mysore Bangalore Road, Karnataka 571237",
+      "officialUrl": null,
+      "nearby": [
+        "coorg-hanging-bridge",
+        "coorg-adventure-park",
+        "kaveri-nisargadhama"
+      ],
+      "photos": []
+    },
+    {
+      "id": "mandalpatti-viewpoint",
+      "destinationId": "coorg",
+      "name": "Mandalpatti Viewpoint",
+      "area": "Madikeri",
+      "circuit": "Madikeri & Central Coorg",
+      "tags": [
+        "Famous",
+        "Viewpoint"
+      ],
+      "crowd": "Popular",
+      "duration": "2.5–3.5 hours incl. transfer",
+      "overview": "A high Western Ghats viewpoint north of Madikeri, sought out for rolling ridgelines, cloud-filled valleys and expansive hill scenery.",
+      "whyFamous": "One of Coorg's best-known mountain-view experiences, particularly when the weather is clear enough to see the ridges.",
+      "bestTime": "Early morning for softer light and a better chance of misty landscapes.",
+      "history": "Pushpagiri Wildlife Sanctuary is one of the 21 Wildlife Sanctuaries in Karnataka, India.\n\nThis sanctuary is located in Somwarpet taluk of the Kodagu district.  It is home to rare and endangered birdlife. The Kadamakkal reserve forest is a part of the sanctuary. Pushpagiri (Kumara Parvatha) is the highest peak in it. The sanctuary adjoins Bisle reserve forest to the north and Kukke Subramanya forest range to the west.\n\nThe Pushpagiri Wildlife Sancutuary has been proposed as one of the World Heritage Site.",
+      "historySourceUrl": "https://en.wikipedia.org/wiki/Pushpagiri_Wildlife_Sanctuary",
+      "notes": "The final stretch commonly uses an authorised local 4×4 jeep. Confirm the day's access, road conditions and booking point; don't assume a regular car can reach the top.",
+      "mapQuery": "Mandalpatti Viewpoint Madikeri",
+      "officialUrl": null,
+      "nearby": [
+        "abbey-falls",
+        "rajas-seat",
+        "mercara-gold-estate"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mandalpatti_Hills.jpg/960px-Mandalpatti_Hills.jpg",
+          "caption": "Mandalpatti in Coorg",
+          "credit": "RN Satyanarayana rao",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mandalpatti_Hills.jpg",
+          "source": "wikipedia-article"
+        }
+      ]
+    },
+    {
+      "id": "abbey-falls",
+      "destinationId": "coorg",
+      "name": "Abbey Falls",
+      "area": "Madikeri",
+      "circuit": "Madikeri & Central Coorg",
+      "tags": [
+        "Famous",
+        "Waterfall"
+      ],
+      "crowd": "Popular",
+      "duration": "45–60 min",
+      "overview": "A waterfall near Madikeri set among coffee and spice plantations and thick greenery. The approach includes a walk to a designated viewing area.",
+      "whyFamous": "A classic Coorg stop for waterfall scenery, forest atmosphere and monsoon-season drama.",
+      "bestTime": "After the monsoon the flow can be impressive; check access and conditions after heavy rain.",
+      "history": "Abbey Falls (also spelled Abbi Falls and Abbe Falls)  is a waterfall in Kodagu, in the Western Ghats of Karnataka, India. It is located 8 km from the Madikeri, 122 km from Mysore, 144 km from Mangalore and 268 km from Bangalore.\n\nThe waterfall is on the early reaches of the river Kaveri, located between private coffee plantations with stocky coffee bushes and spice estates and trees entwined with pepper vines. There is a hanging bridge constructed just opposite the falls. Flow is much higher during the monsoon season.\n\nThe falls was earlier called Jessi Falls, named after a British officer's daughter. However, the place was a thick jungle back then. Years later, the waterfall was discovered by Mr. Neravanda B. Nanaiah who bought the place from the government and converted it into a coffee and spice plantation, which still surrounds the waterfall today.",
+      "historySourceUrl": "https://en.wikipedia.org/wiki/Abbey_Falls",
+      "notes": "Viewing access may be restricted when conditions are unsafe. Stay behind barriers and do not enter the waterfall pool or climb wet rocks.",
+      "mapQuery": "Abbey Falls Madikeri",
+      "officialUrl": null,
+      "nearby": [
+        "mandalpatti-viewpoint",
+        "mercara-gold-estate",
+        "rajas-seat"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/A_hanging_bridge_constructed_to_enjoy_the_view_of_Abbey_Falls%2C_Madikeri_%28Panorama%29.jpg/960px-A_hanging_bridge_constructed_to_enjoy_the_view_of_Abbey_Falls%2C_Madikeri_%28Panorama%29.jpg",
+          "caption": "A hanging bridge constructed to enjoy the view of Abbey Falls, Madikeri (Panorama)",
+          "credit": "Vaishak Kallore (Vaishak Kallore)",
+          "license": "CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_hanging_bridge_constructed_to_enjoy_the_view_of_Abbey_Falls,_Madikeri_(Panorama).jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Abbey_Falls_New.jpg/960px-Abbey_Falls_New.jpg",
+          "caption": "Abbey Falls New",
+          "credit": "Santhoshkumar Sugumar",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abbey_Falls_New.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Abbey_falls_2010.jpg/960px-Abbey_falls_2010.jpg",
+          "caption": "Abbey falls (Oct/2010).",
+          "credit": "User: (WT-shared) Rohithrajjc at wts wikivoyage",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abbey_falls_2010.jpg",
+          "source": "commons-search"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Abbey_Falls_in_Kodagu.jpg/960px-Abbey_Falls_in_Kodagu.jpg",
+          "caption": "Abbey Falls",
+          "credit": "Eeshmishra",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abbey_Falls_in_Kodagu.jpg",
+          "source": "commons-search"
+        }
+      ]
+    },
+    {
+      "id": "rajas-seat",
+      "destinationId": "coorg",
+      "name": "Raja's Seat",
+      "area": "Madikeri",
+      "circuit": "Madikeri & Central Coorg",
+      "tags": [
+        "Famous",
+        "Viewpoint"
+      ],
+      "crowd": "Popular",
+      "duration": "30–60 min",
+      "overview": "A historic garden and pavilion overlooking the western valleys of Madikeri. The site is traditionally associated with the rulers of Kodagu, who are said to have enjoyed the view.",
+      "whyFamous": "An easy town-side stop for sunset light and a broad valley panorama.",
+      "bestTime": "Late afternoon or sunset, weather permitting.",
+      "history": "Raja's Seat (Seat of the King) is a culturally significant site and tourist attraction in Madikeri of Coorg District. It is 270km away from Bangalore, the capital of Karnataka.\n\nRaja's Seat is located in the middle of a garden called as Gandhi Mantap. It is a structure made of brick and mortar and consists of four pillars that are bridged by arches. This place was used by the Kings and the Queens of Kodagu who were the rulers of Karnataka for over 200 years from 1600 to 1834 CE. The garden is known for its scenery, and was a favourite place of recreation for the Rajas, and hence was permanently associated with them. It is built on a high level ground overlooking the cliffs and valleys to the west.\n\nThe Sarvodaya Diwas (also referred to as Martyrs' Day) is celebrated annually on 30 January in Coorg, the day of Gandhiji's assassination in 1948. During this day, a procession is arranged, and an urn containing Mahatma Gandhi's ashes are carried to the Raja's Seat. This procession is followed by reciting verses from the Bhagwad Gita, Koran and the Bible. Bhajans are sung, floral tributes are paid, and a few minutes of silence is observed to pay respects.",
+      "historySourceUrl": "https://en.wikipedia.org/wiki/Raja%27s_Seat",
+      "notes": "Crowds can build around sunset and on weekends. Pair with Madikeri Fort, Omkareshwara Temple and Raja's Tomb in the town area.",
+      "mapQuery": "Raja's Seat Madikeri",
+      "officialUrl": null,
+      "nearby": [
+        "madikeri-fort",
+        "omkareshwara-temple",
+        "rajas-tomb"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Raja%27s_Seat_View_Point.jpg/960px-Raja%27s_Seat_View_Point.jpg",
+          "caption": "Raja's Seat View Point",
+          "credit": "Pawanrao",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raja%27s_Seat_View_Point.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/View_from_Raja%27s_Seat.jpg",
+          "caption": "View from Raja's Seat",
+          "credit": "Devaiahpa",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_Raja%27s_Seat.jpg",
+          "source": "commons-search"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/View_from_Raja%27s_Seat_2.jpg/960px-View_from_Raja%27s_Seat_2.jpg",
+          "caption": "Coorg Landscape view from Raja's Seat",
+          "credit": "Devaiahpa",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_Raja%27s_Seat_2.jpg",
+          "source": "commons-search"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Raja%27s_Seat%2C_Madikeri.jpg/960px-Raja%27s_Seat%2C_Madikeri.jpg",
+          "caption": "Raja's Seat, Madikeri",
+          "credit": "Devaiahpa",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raja%27s_Seat,_Madikeri.jpg",
+          "source": "commons-search"
+        }
+      ]
+    },
+    {
+      "id": "madikeri-fort",
+      "destinationId": "coorg",
+      "name": "Madikeri Fort",
+      "area": "Madikeri",
+      "circuit": "Madikeri & Central Coorg",
+      "tags": [
+        "Heritage",
+        "Famous"
+      ],
+      "crowd": "Moderate",
+      "duration": "30–60 min",
+      "overview": "A historic fort in the heart of Madikeri. Its origins are associated with the Kodagu ruler Mudduraja in the 17th century; it was subsequently altered and rebuilt under later rulers.",
+      "whyFamous": "A compact heritage stop that fits easily into a walking or short-drive circuit around Madikeri.",
+      "bestTime": "Morning or early afternoon; verify current access to individual buildings.",
+      "history": "Madikeri Fort, also called Mercara Fort, is a fort in Madikeri, in the Kodagu district of the Indian state of Karnataka, first built by Mudduraja, a banajigara king of lingayath faith, who was from a family of bedanur royal house, in the second half of the 17th century. Mudduraja also built the palace within the fort. It was rebuilt and restructured in granite by Tipu Sultan, and the site was then renamed Jaffarabad. Madikeri Fort is one of the many forts built or rebuilt by Tipu Sultan during his reign in the second half of the 18th century. In 1790, Dodda Vira Rajendra took control of the fort. The palace underwent renovations by Linga Rajendra II from 1812 to 1814. The British made additions to the fort in 1834. Notable structures in the fort include two stone statues of elephants at the northeast entry and a church in the southeast corner.\n\nToday, the Madikeri Deputy Commissioner's Office is housed in the palace building, while St. Mark's Church houses the Madikeri Fort Museum, managed by the Karnataka State Archaeological Department. The museum has exhibits which display artifacts and weaponry from the time between the fort's construction and British rule. The museum also has a large portrait of Field Marshal K. M. Cariappa. The church was constructed in 1859 by soldiers of the East India Company, with funding from the Madras Presidency. The church was administered by the Madras Diocese of the Church of England, but was closed after Indian independence, and taken over by the Government of Karnataka in 1971.",
+      "historySourceUrl": "https://en.wikipedia.org/wiki/Madikeri_Fort",
+      "notes": "Parts of the complex may have restricted access or be undergoing work. Combine with Omkareshwara Temple and Raja's Tomb rather than crossing town repeatedly.",
+      "mapQuery": "Madikeri Fort Karnataka",
+      "officialUrl": null,
+      "nearby": [
+        "omkareshwara-temple",
+        "rajas-seat",
+        "rajas-tomb"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Masonry_Elephants.jpg/960px-Masonry_Elephants.jpg",
+          "caption": "Masonry Elephants",
+          "credit": "Hitha Nanjappa",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masonry_Elephants.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Stone_turtle_inside_the_palace.jpg/960px-Stone_turtle_inside_the_palace.jpg",
+          "caption": "Stone turtle inside the palace",
+          "credit": "Hitha Nanjappa",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stone_turtle_inside_the_palace.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/View_from_the_fort_wall.jpg/960px-View_from_the_fort_wall.jpg",
+          "caption": "View from the fort wall",
+          "credit": "Hitha Nanjappa",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_the_fort_wall.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Ancient_inscriptions_inside_the_fort.jpg/960px-Ancient_inscriptions_inside_the_fort.jpg",
+          "caption": "Ancient inscriptions inside the fort",
+          "credit": "Hitha Nanjappa",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_inscriptions_inside_the_fort.jpg",
+          "source": "wikipedia-article"
+        }
+      ]
+    },
+    {
+      "id": "omkareshwara-temple",
+      "destinationId": "coorg",
+      "name": "Omkareshwara Temple",
+      "area": "Madikeri",
+      "circuit": "Madikeri & Central Coorg",
+      "tags": [
+        "Heritage",
+        "Spiritual"
+      ],
+      "crowd": "Moderate",
+      "duration": "30–45 min",
+      "overview": "A historic Shiva temple in Madikeri, associated with Linga Rajendra II and noted for an architectural style that blends Indian and Indo-Islamic visual elements.",
+      "whyFamous": "A distinctive architectural and cultural stop close to Madikeri's other central attractions.",
+      "bestTime": "During visitor hours, outside major worship periods if you prefer a quieter visit.",
+      "history": null,
+      "historySourceUrl": null,
+      "notes": "Dress modestly and respect temple practices. Confirm current opening times locally.",
+      "mapQuery": "Omkareshwara Temple Madikeri",
+      "officialUrl": null,
+      "nearby": [
+        "madikeri-fort",
+        "rajas-seat",
+        "rajas-tomb"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Omkareshwara_Temple%2C_Madikeri%2C_Kodagu_%28Coorg%29%2C_Karnataka.jpg/960px-Omkareshwara_Temple%2C_Madikeri%2C_Kodagu_%28Coorg%29%2C_Karnataka.jpg",
+          "caption": "Constructed in the 1820s by King Lingarajendra II, the Omkareshwara Temple boasts an intriguing architecture and is an increasingly popular tourist attraction in Madikeri, Kodagu (Coorg), Karnataka.",
+          "credit": "Craftofolio.media",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omkareshwara_Temple,_Madikeri,_Kodagu_(Coorg),_Karnataka.jpg",
+          "source": "commons-search"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Omkareshwara_Temple%2C_Madikeri_%28Mercara%29%2C_Kodagu%2C_Karnataka%2C_India.jpg/960px-Omkareshwara_Temple%2C_Madikeri_%28Mercara%29%2C_Kodagu%2C_Karnataka%2C_India.jpg",
+          "caption": "The juxtaposition of the architectural gem against the stillness of the pond exemplifies the intricate relationship between constructed environments and natural elements.",
+          "credit": "Craftofolio.media",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omkareshwara_Temple,_Madikeri_(Mercara),_Kodagu,_Karnataka,_India.jpg",
+          "source": "commons-search"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Omkareshwara_Temple%2C_Madikeri%2C_Kodagu_%28Coorg%29%2C_Karnataka%2C_India.jpg/960px-Omkareshwara_Temple%2C_Madikeri%2C_Kodagu_%28Coorg%29%2C_Karnataka%2C_India.jpg",
+          "caption": "A captivating juxtaposition of the architectural gem and water, exemplifies the beauty of thoughtful design in harmony with its surroundings.",
+          "credit": "Craftofolio.media",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omkareshwara_Temple,_Madikeri,_Kodagu_(Coorg),_Karnataka,_India.jpg",
+          "source": "commons-search"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Omkareshwara_Temple%2C_Coorg.jpg",
+          "caption": "Omkareshwara Temple located in Coorg.",
+          "credit": "NICOLE CUNCOLIM",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omkareshwara_Temple,_Coorg.jpg",
+          "source": "commons-search"
+        }
+      ]
+    },
+    {
+      "id": "mercara-gold-estate",
+      "destinationId": "coorg",
+      "name": "Mercara Gold Estate",
+      "area": "Madikeri",
+      "circuit": "Madikeri & Central Coorg",
+      "tags": [
+        "Coffee",
+        "Plantation"
+      ],
+      "crowd": "Usually quieter",
+      "duration": "60–90 min",
+      "overview": "A coffee-and-spice estate experience near Madikeri where visitors may be able to join a guided walk and learn how coffee is cultivated and processed.",
+      "whyFamous": "A strong choice if you want more than a viewpoint: it gives context to Coorg's plantation economy and local coffee culture.",
+      "bestTime": "Book a daytime tour in advance, especially during weekends and holidays.",
+      "history": null,
+      "historySourceUrl": null,
+      "notes": "This is a privately operated experience, not a public park. Confirm tour availability, duration, fees and what is included directly before visiting.",
+      "mapQuery": "Mercara Gold Estate Coffee Plantation Coorg",
+      "officialUrl": null,
+      "nearby": [
+        "abbey-falls",
+        "mandalpatti-viewpoint",
+        "galibeedu-chapandi-kere"
+      ],
+      "photos": []
+    },
+    {
+      "id": "rajas-tomb",
+      "destinationId": "coorg",
+      "name": "Raja's Tomb (Gaddige)",
+      "area": "Madikeri",
+      "circuit": "Madikeri & Central Coorg",
+      "tags": [
+        "Heritage",
+        "Less visited"
+      ],
+      "crowd": "Usually quieter",
+      "duration": "30–45 min",
+      "overview": "A historic tomb complex on the edge of Madikeri associated with Kodagu's former royal family. Its domed structures make it a useful stop for architecture and regional history.",
+      "whyFamous": "Adds a different historical perspective to the more familiar fort and sunset viewpoint.",
+      "bestTime": "Daylight hours; check local access before visiting.",
+      "history": null,
+      "historySourceUrl": null,
+      "notes": "A relatively short visit. Pair with Madikeri Fort and Raja's Seat to keep driving to a minimum.",
+      "mapQuery": "Raja's Tomb Gaddige Madikeri",
+      "officialUrl": null,
+      "nearby": [
+        "madikeri-fort",
+        "rajas-seat",
+        "omkareshwara-temple"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Raja%27s_Tomb%2C_Madikeri%2C_Kodagu_%28Coorg%29%2C_Karnataka%2C_India.jpg/960px-Raja%27s_Tomb%2C_Madikeri%2C_Kodagu_%28Coorg%29%2C_Karnataka%2C_India.jpg",
+          "caption": "Raja’s Tomb, also known as Gaddige, is a popular 19th-century monument located in Mahadevpet near Madikeri. Dedicated to the royal members of the Kodava clan, this complex is a major tourist attractio",
+          "credit": "Craftofolio.media",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raja%27s_Tomb,_Madikeri,_Kodagu_(Coorg),_Karnataka,_India.jpg",
+          "source": "commons-search"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Raja%27s_Tomb%2C_Madikeri%2C_Kodagu%2C_Karnataka%2C_India.jpg/960px-Raja%27s_Tomb%2C_Madikeri%2C_Kodagu%2C_Karnataka%2C_India.jpg",
+          "caption": "Raja’s Tomb, also known as Gaddige, is a popular 19th-century monument located in Mahadevpet near Madikeri. Dedicated to the royal members of the Kodava clan, this complex is a major tourist attractio",
+          "credit": "Craftofolio.media",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raja%27s_Tomb,_Madikeri,_Kodagu,_Karnataka,_India.jpg",
+          "source": "commons-search"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Raja%27s_Tomb%2C_Madikeri_%28Mercara%29%2C_Kodagu%2C_Karnataka%2C_India.jpg/960px-Raja%27s_Tomb%2C_Madikeri_%28Mercara%29%2C_Kodagu%2C_Karnataka%2C_India.jpg",
+          "caption": "Set amidst verdant gardens, the Raja’s Tombs offer a serene spot to spend the day in the lap of nature.",
+          "credit": "Craftofolio.media",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raja%27s_Tomb,_Madikeri_(Mercara),_Kodagu,_Karnataka,_India.jpg",
+          "source": "commons-search"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/RajasTombAtKodagu.jpg/960px-RajasTombAtKodagu.jpg",
+          "caption": "RajasTombAtKodagu",
+          "credit": "Sushant.vale",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:RajasTombAtKodagu.jpg",
+          "source": "commons-search"
+        }
+      ]
+    },
+    {
+      "id": "kote-abbe-falls",
+      "destinationId": "coorg",
+      "name": "Kote Abbe Falls (local waterfall listing)",
+      "area": "Madikeri",
+      "circuit": "Madikeri & Central Coorg",
+      "tags": [
+        "OFFBEAT",
+        "Waterfall"
+      ],
+      "crowd": "Crowd unknown",
+      "duration": "45–60 min plus drive",
+      "overview": "A lesser-documented local waterfall listing around Kodagu. Unlike the better-known Abbey Falls, visitor information and access details are not consistently published.",
+      "whyFamous": "Only consider it if you specifically want to investigate a quieter, less-developed waterfall stop.",
+      "bestTime": "Only after local confirmation of access and safe conditions.",
+      "history": null,
+      "historySourceUrl": null,
+      "notes": "Treat the map pin as a lead, not a guarantee. Ask a local host about the exact approach, avoid private land, and never enter the water or climb wet rocks. Skip it if access is uncertain.",
+      "mapQuery": "Kote Abbe Falls Kodagu",
+      "officialUrl": null,
+      "nearby": [
+        "abbey-falls",
+        "mandalpatti-viewpoint"
+      ],
+      "photos": []
+    },
+    {
+      "id": "galibeedu-chapandi-kere",
+      "destinationId": "coorg",
+      "name": "Galibeedu Chapandi Kere",
+      "area": "Galibeedu",
+      "circuit": "Galibeedu & countryside",
+      "tags": [
+        "OFFBEAT",
+        "Lakeside"
+      ],
+      "crowd": "Crowd unknown",
+      "duration": "20–40 min if accessible",
+      "overview": "A small countryside lake or kere listing near Galibeedu. This is better approached as a rural scenery stop than as a managed attraction with guaranteed visitor facilities.",
+      "whyFamous": "For travellers who enjoy quiet village roads and low-key landscapes rather than a checklist of ticketed sights.",
+      "bestTime": "Daylight only, in suitable weather.",
+      "history": null,
+      "historySourceUrl": null,
+      "notes": "The exact local name and approach can vary in map listings. Confirm the place with a local host, respect private property and do not expect facilities.",
+      "mapQuery": "Galibeedu Chapandi Kere Coorg",
+      "officialUrl": null,
+      "nearby": [
+        "mercara-gold-estate",
+        "rajas-seat"
+      ],
+      "photos": []
+    },
+    {
+      "id": "bhagamandala",
+      "destinationId": "coorg",
+      "name": "Bhagamandala & Triveni Sangama",
+      "area": "Bhagamandala",
+      "circuit": "Bhagamandala & Brahmagiri",
+      "tags": [
+        "Famous",
+        "Spiritual"
+      ],
+      "crowd": "Moderate; festival peaks",
+      "duration": "45–75 min",
+      "overview": "A pilgrimage town in Kodagu known for the Bhagandeshwara Temple and Triveni Sangama, the sacred confluence traditionally associated with the Kaveri and its tributaries.",
+      "whyFamous": "An important cultural stop and a natural pairing with Talakaveri on a western Coorg circuit.",
+      "bestTime": "Morning is comfortable for the temple and riverside visit; expect larger crowds around religious festivals.",
+      "history": "During 1785–1790, the area was occupied by Tipu Sultan. The temple was burnt and destroyed. He renamed Bhagamandala to Afzalabad. In 1790 King Dodda Vira Rajendra took Bhagamandala back into an independent Kodagu kingdom.\n\nBhagamandala is located about 33 km from the district headquarters Madikeri and is connected by paved roads from Madikeri, Virajpet and nearby places in Karnataka and Kerala. Government and private buses are available on all of these routes.",
+      "historySourceUrl": "https://en.wikipedia.org/wiki/Bhagamandala",
+      "notes": "Dress respectfully and follow local rules at the temple and bathing areas. The approach can be slow in rain or during festival traffic.",
+      "mapQuery": "Bhagamandala Triveni Sangama Kodagu",
+      "officialUrl": null,
+      "nearby": [
+        "talakaveri",
+        "nishani-motte"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Kaveri_in_Bhagamandala.jpg/960px-Kaveri_in_Bhagamandala.jpg",
+          "caption": "Kaveri in Bhagamandala",
+          "credit": "PP Yoonus",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaveri_in_Bhagamandala.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Mountains_North_Tala_Kaveri_Coorg_India_Feb24_A7C_09525.jpg/960px-Mountains_North_Tala_Kaveri_Coorg_India_Feb24_A7C_09525.jpg",
+          "caption": "Kopatti peak (1,475 m (4,839 ft)) in the mountain range northeast of Tala Kaveri, Coorg, Karnataka, India",
+          "credit": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mountains_North_Tala_Kaveri_Coorg_India_Feb24_A7C_09525.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Bhagamandala_Birdseye_View_Coorg_Feb24_A7C_09524.jpg/960px-Bhagamandala_Birdseye_View_Coorg_Feb24_A7C_09524.jpg",
+          "caption": "View of Bhagamandala from the road to Tala Kaveri, depicting the temple and new flyover (ca Feb 2024), Coorg, Karnataka, India",
+          "credit": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhagamandala_Birdseye_View_Coorg_Feb24_A7C_09524.jpg",
+          "source": "wikipedia-article"
+        }
+      ]
+    },
+    {
+      "id": "talakaveri",
+      "destinationId": "coorg",
+      "name": "Talakaveri (Talacauvery)",
+      "area": "Bhagamandala",
+      "circuit": "Bhagamandala & Brahmagiri",
+      "tags": [
+        "Famous",
+        "Pilgrimage",
+        "Hills"
+      ],
+      "crowd": "Moderate; festival peaks",
+      "duration": "60–90 min",
+      "overview": "A temple site in the Brahmagiri Hills traditionally regarded as the source of the Kaveri River. It is an important pilgrimage destination with views of the surrounding mountain landscape.",
+      "whyFamous": "Combines cultural significance with a scenic mountain setting and a sense of the Kaveri's importance to southern India.",
+      "bestTime": "Clear mornings for hill views; conditions can change quickly with cloud and rain.",
+      "history": "It is believed that Mayura Varma, and the Kadamba king Narasimman, who ruled vast areas of southern and central India in the 4th Century A.D., brought Brahmins from Ahi Kshetra and put them in charge of various temples in Tulu Nadu.\n\nThe Brahmins who first landed in Shivalli in Tulunadu and then spread across 31 villages came to be known as Shivalli Brahmins or Tulu Brahmins. It is from Shivalli and Tulu Brahmins, that the priests of Talakaveri temple have come from.",
+      "historySourceUrl": "https://en.wikipedia.org/wiki/Talakaveri",
+      "notes": "The drive involves winding hill roads. Check weather, visibility and local access before setting off, especially during heavy rain or festival periods.",
+      "mapQuery": "Talakaveri Temple Kodagu",
+      "officialUrl": null,
+      "nearby": [
+        "bhagamandala",
+        "nishani-motte"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Talacauvery_Temple.jpg/960px-Talacauvery_Temple.jpg",
+          "caption": "Talacauvery Temple as of May 2011, after renovation by State Government completed in 2010.",
+          "credit": "Sibekai",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Talacauvery_Temple.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Thalakkaveri_Temple%2C_Karnataka.jpg/960px-Thalakkaveri_Temple%2C_Karnataka.jpg",
+          "caption": "Thalakkaveri Temple, Brahmagiri, Karnataka",
+          "credit": "Pranchiyettan",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thalakkaveri_Temple,_Karnataka.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Talakaveri_-_Where_river_Kaveri_starts.JPG",
+          "caption": "Talakaveri - Where river Kaveri starts",
+          "credit": "Ashlyak",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Talakaveri_-_Where_river_Kaveri_starts.JPG",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Virajpet_-_Talakaveri_travel_views_39.JPG/960px-Virajpet_-_Talakaveri_travel_views_39.JPG",
+          "caption": "Virajpet - Talakaveri road views",
+          "credit": "Vinayaraj",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virajpet_-_Talakaveri_travel_views_39.JPG",
+          "source": "wikipedia-article"
+        }
+      ]
+    },
+    {
+      "id": "nishani-motte",
+      "destinationId": "coorg",
+      "name": "Nishani Motte Trek",
+      "area": "Bhagamandala",
+      "circuit": "Bhagamandala & Brahmagiri",
+      "tags": [
+        "OFFBEAT",
+        "Trekking"
+      ],
+      "crowd": "Usually quieter; permit limits",
+      "duration": "Full day",
+      "overview": "A guided trekking route through forest and grassland landscapes in the Western Ghats near the Bhagamandala side of Kodagu. Conditions and permissions determine whether the trail can be accessed.",
+      "whyFamous": "A better fit for hikers looking for a full-day outdoor objective rather than a quick roadside viewpoint.",
+      "bestTime": "Use an approved trek date with a reliable forecast and current permission confirmation.",
+      "history": null,
+      "historySourceUrl": null,
+      "notes": "Not a casual sightseeing stop. Arrange required forest permissions and a designated guide, carry adequate water and suitable shoes, and do not attempt the route in poor weather.",
+      "mapQuery": "Nishani Motte Trek Kodagu",
+      "officialUrl": null,
+      "nearby": [
+        "talakaveri",
+        "bhagamandala"
+      ],
+      "photos": []
+    },
+    {
+      "id": "bird-man-of-coorg",
+      "destinationId": "coorg",
+      "name": "Bird Man of Coorg",
+      "area": "Somwarpet",
+      "circuit": "Somwarpet & Pushpagiri",
+      "tags": [
+        "OFFBEAT",
+        "Birding",
+        "Local interest"
+      ],
+      "crowd": "Confirm locally",
+      "duration": "Confirm before visiting",
+      "overview": "A local bird-focused place in Nanjarayapatna village, Somwarpet taluk, known as the Bird Man of Coorg. Public visitor information is limited, so confirm the exact location and access before making a dedicated trip.",
+      "whyFamous": "A distinctive local-interest stop for travellers curious about birds and lesser-known places around Somwarpet.",
+      "bestTime": "Confirm visiting hours and the best time to visit with a local contact before setting out.",
+      "history": null,
+      "historySourceUrl": null,
+      "notes": "Address supplied: Kavery Colony, Nanjarayapatna, Somwarpet Taluk, Karnataka 571234. Verify the exact map pin, public access and whether a prior arrangement is needed. Be respectful of residents and do not enter private property without permission.",
+      "mapQuery": "Bird Man of Coorg, Kavery Colony, Nanjarayapatna, Somwarpet Taluk, Karnataka 571234",
+      "officialUrl": null,
+      "nearby": [
+        "honnamana-kere",
+        "mallalli-falls"
+      ],
+      "photos": []
+    },
+    {
+      "id": "honnamana-kere",
+      "destinationId": "coorg",
+      "name": "Honnamana Kere",
+      "area": "Somwarpet",
+      "circuit": "Somwarpet & Pushpagiri",
+      "tags": [
+        "OFFBEAT",
+        "Lake"
+      ],
+      "crowd": "Usually quieter",
+      "duration": "45–75 min",
+      "overview": "A lake near Somwarpet with a temple and countryside setting. The atmosphere is calmer than the busiest viewpoints, with the lake itself being the main reason to stop.",
+      "whyFamous": "Good for a slower landscape break and a different side of Coorg beyond Madikeri.",
+      "bestTime": "Daylight hours in clear weather.",
+      "history": null,
+      "historySourceUrl": null,
+      "notes": "This is a separate northern circuit and adds driving from central Madikeri. Facilities are limited; be careful near the water's edge.",
+      "mapQuery": "Honnamana Kere Somwarpet",
+      "officialUrl": null,
+      "nearby": [
+        "mallalli-falls"
+      ],
+      "photos": []
+    },
+    {
+      "id": "mallalli-falls",
+      "destinationId": "coorg",
+      "name": "Mallalli Falls",
+      "area": "Somwarpet",
+      "circuit": "Somwarpet & Pushpagiri",
+      "tags": [
+        "Nature",
+        "Waterfall"
+      ],
+      "crowd": "Moderate; seasonal",
+      "duration": "2–3 hours or more",
+      "overview": "A major waterfall near the foothills of Pushpagiri in the Somwarpet region, where water drops into a forested valley. The walk and steps make the visit more physical than a roadside viewpoint.",
+      "whyFamous": "Choose it for a substantial nature outing and a dramatic waterfall landscape.",
+      "bestTime": "After the monsoon the water can be impressive, but access may be restricted or slippery during and after heavy rain.",
+      "history": "Mallalli Falls is situated in the Somwarpet, Coorg in Karnataka state in southern India. The Kumaradhara River is the main watercourse for this waterfall. The Kumaradhara later flows through Kukke Subrahmanya and merges with the Netravati River at Uppinangadi, which then empties into the Arabian Sea at Mangalore.",
+      "historySourceUrl": "https://en.wikipedia.org/wiki/Mallalli_Falls",
+      "notes": "Allow time for the walk and return climb. Wear shoes with grip, keep away from unsafe edges, and verify current access and road conditions.",
+      "mapQuery": "Mallalli Falls Somwarpet Kodagu",
+      "officialUrl": null,
+      "nearby": [
+        "honnamana-kere"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Mallalli_falls_1.jpg/960px-Mallalli_falls_1.jpg",
+          "caption": "Mallalli falls of Kodagu district",
+          "credit": "Shanmugamp7",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mallalli_falls_1.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Mallalli_falls_08.jpg/960px-Mallalli_falls_08.jpg",
+          "caption": ":Mallalli falls, Coorg",
+          "credit": "Shanmugamp7",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mallalli_falls_08.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mallalli_falls.jpg/960px-Mallalli_falls.jpg",
+          "caption": "Mallalli falls of Kodagu district",
+          "credit": "Shanmugamp7",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mallalli_falls.jpg",
+          "source": "commons-search"
+        }
+      ]
+    },
+    {
+      "id": "chelavara-falls",
+      "destinationId": "coorg",
+      "name": "Chelavara Waterfalls",
+      "area": "Kakkabe / Virajpet",
+      "circuit": "Kakkabe & Virajpet",
+      "tags": [
+        "OFFBEAT",
+        "Waterfall"
+      ],
+      "crowd": "Crowd varies",
+      "duration": "45–75 min plus drive",
+      "overview": "A waterfall near Cheyyandane village in Kodagu, surrounded by dense greenery. This entry uses the plus code and address supplied by the user; access can vary with rainfall and local conditions.",
+      "whyFamous": "A worthwhile alternative if you prefer a less urbanised, forest-framed waterfall visit.",
+      "bestTime": "Only when access is open and weather is safe; avoid periods of heavy rain.",
+      "history": "Chelvara Falls is a natural waterfall formed by small stream, a tributary of Kaveri near Cheyyandane village which is on  Virajpet - Talakaveri State Highway (SH 90) around 16 km from Virajpet, in the state of Karnataka, India.\n\nIt is located on the way to Kabbe Holidays Homestay and is near Thadiyandamol, the highest point in Kodagu. The falls is visible after walking 200 meters into the forest from the place available for parking.\n\nOne can easily get into dangerous waters and pulled in. It is approximately 100 feet deep. There are danger signs all over. Locals advise not getting into the water. About 20 people have died here.",
+      "historySourceUrl": "https://en.wikipedia.org/wiki/Chelavara_Falls",
+      "notes": "The rocks and water can be dangerous. Do not swim or bathe, and confirm access with a local source before travelling specifically for the falls.",
+      "mapQuery": "Chelavara Waterfalls, 6M4F+F9X, Cheyyandane village, Chelavara, Karnataka 571212",
+      "officialUrl": null,
+      "nearby": [
+        "nalknad-palace",
+        "kabbe-betta-view",
+        "thadiyandamol-peak"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Chelavara_Water_Falls_and_surroundings_%289%29.jpg/960px-Chelavara_Water_Falls_and_surroundings_%289%29.jpg",
+          "caption": "Coorg photos",
+          "credit": "Vinayaraj",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chelavara_Water_Falls_and_surroundings_(9).jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Chelavara_Water_Falls_1.JPG/960px-Chelavara_Water_Falls_1.JPG",
+          "caption": "Chelavara Water Falls",
+          "credit": "Siddarth.P.Raj",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chelavara_Water_Falls_1.JPG",
+          "source": "commons-search"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Chelavara_Water_Falls_and_surroundings_%281%29.jpg/960px-Chelavara_Water_Falls_and_surroundings_%281%29.jpg",
+          "caption": "Coorg photos",
+          "credit": "Vinayaraj",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chelavara_Water_Falls_and_surroundings_(1).jpg",
+          "source": "commons-search"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Chelavara_Water_Falls_and_surroundings_%2810%29.jpg/960px-Chelavara_Water_Falls_and_surroundings_%2810%29.jpg",
+          "caption": "Coorg photos",
+          "credit": "Vinayaraj",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chelavara_Water_Falls_and_surroundings_(10).jpg",
+          "source": "commons-search"
+        }
+      ]
+    },
+    {
+      "id": "kaapi-nele-adventure-trek",
+      "destinationId": "coorg",
+      "name": "Kaapi Nele - Adventure Trek Coorg",
+      "area": "Ammathi / Bilugunda",
+      "circuit": "Kakkabe & Virajpet",
+      "tags": [
+        "Coffee",
+        "Guided adventure walk"
+      ],
+      "crowd": "Booking-dependent",
+      "duration": "90–180 min",
+      "overview": "A hosted coffee-country experience offering plantation walks, coffee tasting and nature-adventure options in the Ammathi / Bilugunda area of Kodagu.",
+      "whyFamous": "An experience-led stop for walking through the plantation landscape and learning about local coffee and Kodava country.",
+      "bestTime": "Reserve a session and confirm the current meeting point before travelling.",
+      "history": null,
+      "historySourceUrl": null,
+      "notes": "Experiences and trail options depend on the chosen package, weather and host availability. Confirm duration, difficulty, inclusions and safety guidance before booking.",
+      "mapQuery": "Kaapi Nele - Adventure Trek Coorg, Iynanda Mane, Billugunda Village, Ammathi, Bilugunda, Karnataka 571211",
+      "officialUrl": "https://kaapinele.co.in/",
+      "nearby": [
+        "chelavara-falls",
+        "nalknad-palace",
+        "greenway-coffee-island"
+      ],
+      "photos": []
+    },
+    {
+      "id": "nalknad-palace",
+      "destinationId": "coorg",
+      "name": "Nalknad Palace",
+      "area": "Kakkabe / Virajpet",
+      "circuit": "Kakkabe & Virajpet",
+      "tags": [
+        "OFFBEAT",
+        "Heritage"
+      ],
+      "crowd": "Usually quieter",
+      "duration": "30–60 min if open",
+      "overview": "A protected historic palace near Yevakapadi in Kodagu, built between 1792 and 1794 by Haleri ruler Dodda Veerarajendra. Its timber architecture, paintings and carvings connect the site to the region's royal history.",
+      "whyFamous": "A good heritage stop to pair with the Thadiyandamol trek or Kabbe Betta View, rather than a quick add-on to central Madikeri.",
+      "bestTime": "Daylight hours; Karnataka Tourism generally lists daytime access, but confirm current opening and entry arrangements locally.",
+      "history": "After the death of the Kodagu king, Lingaraja I in 1780 AD, Hyder Ali took control of Kodagu under the pretext of being a guardian to Lingaraja's three sons, Dodda Vira Rajendra, Linga Rajendra and Appanna, who were of tender age. The princes were sent to reside in a fort at Gorur in Hassan district, and a garrison was stationed at Mercara (capital of Kodagu). A minister, Amaldar Subbarasaya, who was formerly a Karnika (treasurer) of the Kodagu Raja, was appointed to look after the administration of Kodagu. The people and nobles of Kodagu were greatly alarmed at the takeover of Kodagu by Hyder Ali. They suspected that Hyder Ali had evil intentions with regard to the young princes and the royal family, and that he would treat them the same way as he was treating the Wodeyar royal family of neighbouring Mysore, which also had been taken over in the same way by Hyder Ali, as guardian of an underage prince. Rebellion therefore began to brew against Hyder Ali among the Kodava nobility, and the opportunity came two years later, in 1782. At that time, Hyder Ali was busy fighting against the British, and the Kodava nobility managed to throw the garrison out of Kodagu and proclaim their independence. However, the underage princes could not be rescued from the custody of Hyder Ali and continued to reside under his \"protection\" in Gorur fort.\n\nIn December 1782, within a few months of the Kodava rebellion, Hyder Ali died and was succeeded by his son, Tipu Sultan. Tipu moved the Kodagu princes from Gorur to Periyapatna and placed them under explicit arrest, closely monitoring them. Yet, Prince Dodda Vira rajendra managed to escape in 1786 (after six years' \"protection\") and returned to Kodagu. He was welcomed by the nobles and promptly had himself proclaimed king. The capital of his kingdom, Madikere (Mercara) was under the occupation of Tipu's Army, but large swathes of his former kingdom, controlled by loyal nobles, paid allegiance to him. He started to wage battles against Tipu Sultan's army, which forced Tipu to send a large force to Kodagu to subdue the king. Tipu Sultan's army was able to capture some forts but suffered heavy losses as well.\n\nDodda Veerarajendra managed to recapture most of his forts, except Mercara, the capital. Instead, he made his base in a thickly forested area called Nalknad and launched his operations from there. Here at Nalknad, Dodda Virarajendra built himself the Nalknad Palace, a two-storeyed structure constructed in the style typical to its region. In 1793, he travelled to Cannanore to meet Sir Robert Abercromby and conclude a treaty with the British. After this agreement, Vira Rajendra became a steadfast ally of the British, in opposition to Tipu Sultan.\n\nDodda Veerarajendra had two queens, and his second marriage, to Mahadevammaji, was celebrated in Nalknad Palace in 1796. His queens gave him four surviving daughters but no sons, to his great regret. Meanwhile, his two younger brothers had secured their release from Tipu's clutches and made their way to their brother's base in Nalknad. They were the heirs to the kingdom if Dodda Virarajendra failed to produce a son. Dodda Virarajendra's second wife Mahadevamma died in 1807, and this seems to have had a profound effect on him. When Dodda Veerarajendra died in 1809, his ten-year-old daughter Devammaji was declared as the \"Queen of Kodagu\" and she was married to Mallappa (or Mallappa Gowda). However, in 1811, Linga Rajendra II, the younger brother of the deceased king, proclaimed himself as the king of Kodagu and ruled the region till his death in 1820. Chikka Vira Rajendra, the son of Linga Rajendra, became the king of Kodagu. In 1832, differences began to rise between the king and the British, forcing the king to start a war against the British. The British attacked Kodagu with full force and began to make inroads. Chikka Veerarajendra moved to Nalknad Palace which became his last refuge. In order to prevent major losses, the king had to surrender and the British deposed him to Benares. With this, Kodagu came under the direct rule of the British and Chikka Veerarajendra the last king of Kodagu was sent into exile.",
+      "historySourceUrl": "https://en.wikipedia.org/wiki/Nalknad_Palace",
+      "notes": "The palace is maintained as a protected monument and facilities are limited. Treat it as a short heritage visit; do not assume all rooms are open. The district tourism page says it is about 41 km from Madikeri and near Thadiyandamol.",
+      "mapQuery": "Nalknad Palace Yevakapadi Kodagu",
+      "officialUrl": "https://kodagu.nic.in/en/tourist-place/nalknad-palace/",
+      "nearby": [
+        "thadiyandamol-peak",
+        "kabbe-betta-view",
+        "chelavara-falls"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Nalaknad_%284%29.jpg/960px-Nalaknad_%284%29.jpg",
+          "caption": "Nalaknad (4)",
+          "credit": "Hitha Nanjappa",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nalaknad_(4).jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Nalknad_Palace_by_Shashidhara_Halady.jpg/960px-Nalknad_Palace_by_Shashidhara_Halady.jpg",
+          "caption": "Nalknad Palace, Kodagu, India",
+          "credit": "Shashidhara halady",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nalknad_Palace_by_Shashidhara_Halady.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Nalknad_Palace_02.jpg/960px-Nalknad_Palace_02.jpg",
+          "caption": "Nalknad or Nalnad palace is situated at the foothills of the Tadiyandamol hills. It was constructed by Doddaveerarajendra of the Haleri Kingdom in 1972. Later in 1834 this palace served as hiding plac",
+          "credit": "Deepa Chandran2014",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nalknad_Palace_02.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Nalknad_Palace_%28Kakkabe%29_-_Nalnad_Palace_%28108%29.jpg/960px-Nalknad_Palace_%28Kakkabe%29_-_Nalnad_Palace_%28108%29.jpg",
+          "caption": "Coorg photos",
+          "credit": "Vinayaraj",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nalknad_Palace_(Kakkabe)_-_Nalnad_Palace_(108).jpg",
+          "source": "wikipedia-article"
+        }
+      ]
+    },
+    {
+      "id": "kabbe-betta-view",
+      "destinationId": "coorg",
+      "name": "Kabbe Betta View",
+      "area": "Kakkabe / Virajpet",
+      "circuit": "Kakkabe & Virajpet",
+      "tags": [
+        "OFFBEAT",
+        "Viewpoint",
+        "Hills"
+      ],
+      "crowd": "Usually quieter",
+      "duration": "60–120 min plus approach",
+      "overview": "Kabbe Betta View is a hill-and-ridge viewpoint in the Chelavara/Yevakapadi side of Kodagu. The surrounding Kabbe Hills are known for grassy ridgelines, forested slopes and wide Western Ghats views.",
+      "whyFamous": "A quieter alternative to the busiest Coorg viewpoints, especially for travellers who enjoy open ridges, misty hills and a more rural approach.",
+      "bestTime": "Choose a clear morning or a period when the forecast gives good visibility; mist can hide the views.",
+      "history": null,
+      "historySourceUrl": null,
+      "notes": "Road access and the final approach can be rural and uneven. Confirm the exact pin and whether private-estate access or a local jeep is needed. Visit in daylight, don't cross fences or enter restricted forest areas, and avoid exposed slopes in rain or strong wind.",
+      "mapQuery": "Kabbe Betta View Chelavara Karnataka",
+      "officialUrl": "https://jlrexplore.com/explore/unexplored-areas/the-hills-of-kabbe",
+      "nearby": [
+        "nalknad-palace",
+        "thadiyandamol-peak",
+        "chelavara-falls"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Kabbe_betta.jpg/960px-Kabbe_betta.jpg",
+          "caption": "Kabbe betta",
+          "credit": "Nativeplants garden",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kabbe_betta.jpg",
+          "source": "commons-search"
+        }
+      ]
+    },
+    {
+      "id": "thadiyandamol-peak",
+      "destinationId": "coorg",
+      "name": "Thadiyandamol (Tadiandamol)",
+      "area": "Kakkabe / Virajpet",
+      "circuit": "Kakkabe & Virajpet",
+      "tags": [
+        "OFFBEAT",
+        "Trekking",
+        "Peak"
+      ],
+      "crowd": "Moderate on weekends",
+      "duration": "Half day to full day",
+      "overview": "Thadiyandamol is the highest mountain in Kodagu, rising to about 1,748 metres in the Western Ghats. Its hike passes through forest, shola patches and open grassland slopes, with wide views near the summit.",
+      "whyFamous": "A top pick for a dedicated hiking day if you prefer a mountain trail over roadside viewpoints. Nalknad Palace sits nearby at the foothills and can be paired only if time and access allow.",
+      "bestTime": "The Kodagu district's adventure guidance recommends December to May for trekking; weather and trail conditions still need checking.",
+      "history": "Tadiandamol or Thadiyandamol  is the highest mountain of Madikeri taluk Kodagu district, Karnataka, India. It is the third highest peak in Karnataka, after Mullayyanagiri & Kudremukha. It is located Western Ghats range, and reaches an elevation of 1,748 m.  The mountain has patches of shola forests in the valleys.\n\nThe Nalaknad (also known as Nalnad – meaning 4 villages) palace at the foothills is an important historical landmark.\n\nIt is a place of interest for trekkers and naturalists. The climb to the top and back can be completed as a day hike(within 5hrs) and the entry is closed at 5:00 pm; camping is banned since December 2016.The best time to visit the peak is July-end to September(after monsoon) as greenery is observed well in these months.",
+      "historySourceUrl": "https://en.wikipedia.org/wiki/Tadiandamol",
+      "notes": "Plan this as the main activity for the day. The official eco-tourism portal lists a forest-check-post base camp and a guided/booking process; confirm permits, reporting time and current trail status before travelling. Carry grippy footwear, water and rain protection. Leeches can be common in wet periods; don't attempt the trail near closing time.",
+      "mapQuery": "Thadiyandamol Trek Base Camp Yevakapadi Kodagu",
+      "officialUrl": "https://trek.kodaguecotourism.com/trailDetail/26/Forest%20Check%20Post%20Base%20Camp%20-%20Thadiyandamol",
+      "nearby": [
+        "nalknad-palace",
+        "kabbe-betta-view",
+        "chelavara-falls"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Tadiandamol_Trek_25Aug_Pic_3_View_From_Top.jpg/960px-Tadiandamol_Trek_25Aug_Pic_3_View_From_Top.jpg",
+          "caption": "Greenery observed during Tadiandamol Trekking",
+          "credit": "Navi guy",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tadiandamol_Trek_25Aug_Pic_3_View_From_Top.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Tadiandamol_Trek_25Aug_Pic_2_View_From_Top.jpg/960px-Tadiandamol_Trek_25Aug_Pic_2_View_From_Top.jpg",
+          "caption": "Greenery observed during Tadiandamol Trekking",
+          "credit": "Navi guy",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tadiandamol_Trek_25Aug_Pic_2_View_From_Top.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Tadiandamol_Trek_25Aug_Pic_1_View_From_Top.jpg/960px-Tadiandamol_Trek_25Aug_Pic_1_View_From_Top.jpg",
+          "caption": "Greenery observed during Tadiandamol Trekking",
+          "credit": "Navi guy",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tadiandamol_Trek_25Aug_Pic_1_View_From_Top.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Tadiandamol_Trek_25Aug_Pic_4_View_From_Second_Topmost.jpg/960px-Tadiandamol_Trek_25Aug_Pic_4_View_From_Second_Topmost.jpg",
+          "caption": "Greenery observed during Tadiandamol Trekking",
+          "credit": "Navi guy",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tadiandamol_Trek_25Aug_Pic_4_View_From_Second_Topmost.jpg",
+          "source": "wikipedia-article"
+        }
+      ]
+    },
+    {
+      "id": "kalanki-queen-of-hills",
+      "destinationId": "kerala-border",
+      "name": "Kalanki — The Queen of Hills",
+      "area": "Ullikkal",
+      "circuit": "Kerala Border Hills & Viewpoints",
+      "tags": [
+        "OFFBEAT",
+        "Hill Viewpoint"
+      ],
+      "crowd": "Crowd varies",
+      "duration": "45–90 min",
+      "overview": "Kalanki is a hill viewpoint near Mattara in Ullikkal/Vayathur, Kannur district, Kerala, close to the Kerala–Karnataka boundary. The draw is the hilly landscape, green ridges and views toward the Karnataka countryside.",
+      "whyFamous": "A good border-region extension for a Coorg trip if you want to explore the lesser-known hill country on the Kerala side rather than treat every nearby hill as part of Coorg.",
+      "bestTime": "Clear mornings for long views or late afternoon if local access and weather are favourable.",
+      "history": "Ulikkal is located near the Vayathur village panchayat area and is home to the Bythoor or Baithur (Vayathur) Temple. The Bythoorappa (Vayathoorappan) Vayathur Kaliyar Shiva Kshethra, believed to be over 300 years old, is one of the major temples in the panchayat. It is situated on the banks of the Valapattanam River, about 3 km from the town. The river originates in Kodagu and flows through Parikkalam and Nuchiyad villages.\n\nThe Eshwara (Shiva or Mahadeva) temple at Vayathur, located near the Kodagu border, is an important pilgrimage centre for the Kodavas of Kodagu. The annual temple festival is jointly celebrated by the Kodavas and the Malayalis in keeping with tradition. Historically, the temple priests from Kodagu were Namboothiri Brahmins. Kodagu, which borders Kannur district, lies adjacent to the Ulikkal region.\n\nAccording to local folklore, the deities worshipped in Kodagu are of Kerala origin and are believed to have entered Kodagu from Kerala thousands of years ago through Vayathur (Bythoor), near the present-day border. Historically, Ulikkal was part of the Vayathur region.",
+      "historySourceUrl": "https://en.wikipedia.org/wiki/Ulikkal",
+      "notes": "This is in Kerala, not Kodagu district. The approach may use narrow local roads; verify the exact pin and road condition, go in daylight and don't assume there are public facilities at the viewpoint. Kalanki is also listed by Kerala's Vayathur Village Office.",
+      "mapQuery": "Kalanki The Queen Of Hills Ullikkal Kannur Kerala",
+      "officialUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/contactus.php?nm=10131013Vayathurvillageoffice",
+      "nearby": [
+        "kabbe-betta-view",
+        "thadiyandamol-peak",
+        "alakapuri-waterfalls",
+        "areekamala-viewpoint"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Payyavoor_Village%2C_Near_Taliparamba_City_%2827%29.jpg/960px-Payyavoor_Village%2C_Near_Taliparamba_City_%2827%29.jpg",
+          "caption": "Kannur district, Kerala state, India.",
+          "credit": "Prof tpms",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Payyavoor_Village,_Near_Taliparamba_City_(27).jpg",
+          "source": "wikipedia-article"
+        }
+      ]
+    },
+    {
+      "id": "alakapuri-waterfalls",
+      "destinationId": "kerala-border",
+      "name": "Alakapuri Waterfalls",
+      "area": "Kanjirakolly",
+      "circuit": "Kerala Border Waterfalls",
+      "tags": [
+        "OFFBEAT",
+        "Waterfall"
+      ],
+      "crowd": "Crowd varies by season",
+      "duration": "60–90 min",
+      "overview": "Alakapuri Waterfalls is a multi-stage cascade in the Kanjirakolly area of Kannur district, near the Kerala–Karnataka border. Kerala's District Tourism Promotion Council describes a roughly 200-foot cascade set among Western Ghats hills and valleys, with the waterfall's stream originating in forested Karnataka.",
+      "whyFamous": "A compelling border-side waterfall stop, with nearby hills and the Sasipara viewpoint making it possible to build a fuller nature outing.",
+      "bestTime": "The flow can be strongest during the monsoon, but heavy rain can also make the approach unsafe. Check local conditions before setting out.",
+      "history": null,
+      "historySourceUrl": null,
+      "notes": "The DTPC Kannur page lists a road-and-parking approach followed by about a 10-minute walk, and published visitor hours of 9 AM–5 PM; verify current opening, fee, trail condition and safety rules before visiting. Avoid entering the water or climbing wet rocks.",
+      "mapQuery": "Alakapuri Waterfalls Kanjirakolly Kannur Kerala",
+      "officialUrl": "https://www.dtpckannur.com/destination/alakapuri-waterfalls",
+      "nearby": [
+        "kalanki-queen-of-hills",
+        "areekamala-viewpoint",
+        "ezharakund-waterfalls"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Alakapuri_waterfall.jpg/960px-Alakapuri_waterfall.jpg",
+          "caption": "Alakapuri waterfall located in Kannur district Kerala state",
+          "credit": "Charan Kumar",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alakapuri_waterfall.jpg",
+          "source": "commons-search"
+        }
+      ]
+    },
+    {
+      "id": "areekamala-viewpoint",
+      "destinationId": "kerala-border",
+      "name": "Areekamala Viewpoint (Valiya Areekamala)",
+      "area": "Valiya Areekamala",
+      "circuit": "Kerala Border Hills & Viewpoints",
+      "tags": [
+        "OFFBEAT",
+        "Hill Views"
+      ],
+      "crowd": "Usually quieter",
+      "duration": "45–90 min",
+      "overview": "Valiya Areekamala is a highland area in Eruvessi Panchayat, Kannur district, Kerala. Local listings and the Kerala Tourism location directory identify Areekamala near Kudiyanmala; the viewpoint experience is primarily about the surrounding countryside, ridges and sunset or sunrise views.",
+      "whyFamous": "A slower border-country stop for scenic hill views and a quieter rural atmosphere. It can be paired with other Kannur-side highland locations, but exact access matters.",
+      "bestTime": "Visit in daylight when visibility is good; confirm a safe viewpoint and route with a local host before timing a sunrise or sunset visit.",
+      "history": null,
+      "historySourceUrl": null,
+      "notes": "Reliable public details for a formal, managed viewpoint and its facilities are limited. Do not assume viewpoint signage, parking, toilets or unrestricted land access. Confirm the exact pin locally and respect private property.",
+      "mapQuery": "Areekamala View Point Valiya Areekamala Kannur Kerala",
+      "officialUrl": "https://www.keralatourism.org/routes-locations/areekkamala/id/947",
+      "nearby": [
+        "kalanki-queen-of-hills",
+        "alakapuri-waterfalls",
+        "ezharakund-waterfalls"
+      ],
+      "photos": []
+    },
+    {
+      "id": "ezharakund-waterfalls",
+      "destinationId": "kerala-border",
+      "name": "Ezharakund Waterfalls",
+      "area": "Vellad / Kudianmala",
+      "circuit": "Kerala Border Waterfalls",
+      "tags": [
+        "OFFBEAT",
+        "Waterfall"
+      ],
+      "crowd": "Moderate; seasonal",
+      "duration": "60–120 min",
+      "overview": "Ezharakund (also written Ezharakundu) is a group of seven waterfalls in the Kudianmala area of Kannur district. Kerala Tourism explains that the name refers to 'seven and a half pits' in Malayalam and describes it as a lush, multi-cascade attraction maintained by the District Tourism Promotion Council.",
+      "whyFamous": "An interesting waterfall outing for travellers exploring the rural highlands north of Coorg, especially if they want to combine it with Alakapuri Falls or Areekamala.",
+      "bestTime": "Visit in daylight when access is open. Avoid heavy-rain periods, when water levels and rocks can be dangerous.",
+      "history": null,
+      "historySourceUrl": null,
+      "notes": "Kerala Tourism places Ezharakund in Kudianmala and lists it about 50 km from Kannur town; your supplied pin is around Pottenplave/Vellad. Follow posted rules, stay on approved paths and do not assume swimming is allowed.",
+      "mapQuery": "Ezharakund Waterfalls Pottenplave Vellad Kannur Kerala",
+      "officialUrl": "https://www.keralatourism.org/malabar/video-gallery/ezharakund-waterfalls/1078",
+      "nearby": [
+        "alakapuri-waterfalls",
+        "areekamala-viewpoint",
+        "kalanki-queen-of-hills"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Ezharakund_waterfalls%2C_Paithalmala.jpg/960px-Ezharakund_waterfalls%2C_Paithalmala.jpg",
+          "caption": "Ezharakund waterfalls, Paithalmala",
+          "credit": "Nativeplants garden",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ezharakund_waterfalls,_Paithalmala.jpg",
+          "source": "commons-search"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Ezharakund_waterfalls%2C_Paithalmala_2.jpg/960px-Ezharakund_waterfalls%2C_Paithalmala_2.jpg",
+          "caption": "Ezharakund waterfalls, Paithalmala",
+          "credit": "Nativeplants garden",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ezharakund_waterfalls,_Paithalmala_2.jpg",
+          "source": "commons-search"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Ezharakund_waterfalls%2C_Paithalmala_9.jpg/960px-Ezharakund_waterfalls%2C_Paithalmala_9.jpg",
+          "caption": "Ezharakund waterfalls, Paithalmala",
+          "credit": "Nativeplants garden",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ezharakund_waterfalls,_Paithalmala_9.jpg",
+          "source": "commons-search"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Ezharakund_waterfalls%2C_Paithalmala_25.jpg/960px-Ezharakund_waterfalls%2C_Paithalmala_25.jpg",
+          "caption": "Ezharakund waterfalls, Paithalmala",
+          "credit": "Nativeplants garden",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ezharakund_waterfalls,_Paithalmala_25.jpg",
+          "source": "commons-search"
+        }
+      ]
+    },
+    {
+      "id": "brahmagiri-wildlife-sanctuary",
+      "destinationId": "coorg",
+      "name": "Brahmagiri Wildlife Sanctuary",
+      "area": "Kutta",
+      "circuit": "Kutta & Nagarahole",
+      "tags": [
+        "Wildlife",
+        "Forest"
+      ],
+      "crowd": "Access and permits vary",
+      "duration": "Half day to full day",
+      "overview": "A protected Western Ghats forest landscape associated with the Brahmagiri range near the Kodagu–Kerala border. This listing preserves the location details supplied for the Kappimala–Paithalmala Road pin.",
+      "whyFamous": "A nature-focused option for travellers interested in Western Ghats forest, wildlife and biodiversity.",
+      "bestTime": "Confirm current forest access, permissions and weather before planning; do not assume casual entry into the sanctuary is allowed.",
+      "history": "The Brahmagiri Wildlife Sanctuary is located in Kodagu District, Karnataka State, India, within the Western Ghats and about 250 km from Bengaluru.\n\nThe sanctuary derives its name from the highest peak of the mountain range, Brahmagiri Peak. It was declared a sanctuary in 1974. Brahmagiri Wildlife Sancturay is bordered by Kannur District and Wayanad Districts in Kerala.",
+      "historySourceUrl": "https://en.wikipedia.org/wiki/Brahmagiri_Wildlife_Sanctuary",
+      "notes": "Address supplied: 5JFV+3J4, Kappimala - Paithalmala Road, Vellad, Karnataka 670571. Location warning: India Post lists Vellad / PIN 670571 under Kannur, Kerala, so this address may not be the usual Kodagu-side sanctuary entrance. The Maps button searches for the sanctuary by name instead of sending you to this potentially mismatched address. Verify the exact pin and permitted entry gate with Forest Department/local authorities before driving or booking a trek.",
+      "mapQuery": "Brahmagiri Wildlife Sanctuary, Karnataka",
+      "officialUrl": "https://kodagu.nic.in/en/tourism/adventures/",
+      "nearby": [
+        "iruppu-falls",
+        "nagarahole-national-park",
+        "nishani-motte"
+      ],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Brahmagiri_wildlife_sanctuary.jpg",
+          "caption": "Valley within the Brahmagiri wildlife sanctuary which is part of the western ghats",
+          "credit": "Bopannap",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brahmagiri_wildlife_sanctuary.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Brahmagiri_River_passing_through_Brahmagiri_Wildlife_Sanctuary.jpg/960px-Brahmagiri_River_passing_through_Brahmagiri_Wildlife_Sanctuary.jpg",
+          "caption": "Brahmagiri River passing through Brahmagiri Wildlife Sanctuary",
+          "credit": "Join2manish",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brahmagiri_River_passing_through_Brahmagiri_Wildlife_Sanctuary.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Red_Mushroom_%28Poisonous_in_Nature%29.jpg/960px-Red_Mushroom_%28Poisonous_in_Nature%29.jpg",
+          "caption": "Red Mushroom (Poisonous in Nature) found in Brahmagiri Wildlife Sanctuary",
+          "credit": "Join2manish",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_Mushroom_(Poisonous_in_Nature).jpg",
+          "source": "wikipedia-article"
+        }
+      ]
+    },
+    {
+      "id": "iruppu-falls",
+      "destinationId": "coorg",
+      "name": "Iruppu Falls",
+      "area": "Kutta",
+      "circuit": "Kutta & Nagarahole",
+      "tags": [
+        "Nature",
+        "Waterfall"
+      ],
+      "crowd": "Moderate; seasonal",
+      "duration": "1.5–2.5 hours",
+      "overview": "A forest waterfall near Kutta in southern Kodagu, on the Brahmagiri range. The walk passes through a green forest setting; a temple is also located nearby.",
+      "whyFamous": "A strong option for a waterfall and forest walk if you are already exploring the southern Coorg side.",
+      "bestTime": "Choose a day with safe trail conditions; heavy rain can affect access.",
+      "history": "The Irupu Falls   (also Iruppu Falls)  are located in the Brahmagiri Range in the Kodagu district of Karnataka, India, bordering the Wayanad district of Kerala. It is a fresh water cascade and is situated at a distance of 48 km from Virajpet on the highway to Nagarhole. The falls are also known as the Lakshmana Tirtha Falls, derived from the name of the tributary of Cauvery which starts from these falls, the Lakshmana Tirtha River.\n\nA forest trail leads from the falls to the Brahmagiri Peak in Southern Kodagu. Irupu Falls is a major tourist attraction as well as a pilgrimage spot. A famous Shiva temple, the Rameshwara Temple is situated on the banks of the Lakshmana Tirtha River, en route to the Falls. This temple attracts many pilgrims during the festival of Shivaratri.",
+      "historySourceUrl": "https://en.wikipedia.org/wiki/Irupu_Falls",
+      "notes": "It is a long drive from Madikeri compared with central attractions. Wear grippy footwear and stay on marked paths.",
+      "mapQuery": "Iruppu Falls Kutta Kodagu",
+      "officialUrl": null,
+      "nearby": [
+        "nagarahole-national-park"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/From_top_of_Irupu_Falls.jpg/960px-From_top_of_Irupu_Falls.jpg",
+          "caption": "View of the Irupu falls taken from near the top of the falls. Photo taken on a friend's digital camera.",
+          "credit": "Ajcfreak",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:From_top_of_Irupu_Falls.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Irupu_falls%2C_Coorg_02.jpg/960px-Irupu_falls%2C_Coorg_02.jpg",
+          "caption": "Irupu fallls, Coorg",
+          "credit": "Shanmugamp7",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Irupu_falls,_Coorg_02.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Iruppu_Falls_%2849099719332%29.jpg/960px-Iruppu_Falls_%2849099719332%29.jpg",
+          "caption": "Iruppu Falls",
+          "credit": "Dinesh Valke from Thane, India",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iruppu_Falls_(49099719332).jpg",
+          "source": "wikipedia-article"
+        }
+      ]
+    },
+    {
+      "id": "nagarahole-national-park",
+      "destinationId": "coorg",
+      "name": "Nagarahole National Park",
+      "area": "Kutta",
+      "circuit": "Kutta & Nagarahole",
+      "tags": [
+        "Wildlife",
+        "Safari"
+      ],
+      "crowd": "Booking-dependent",
+      "duration": "Plan around a safari slot",
+      "overview": "A protected forest landscape spanning parts of Kodagu and Mysuru districts, forming part of the wider Nilgiri landscape and known for its wildlife and tiger habitat.",
+      "whyFamous": "Best for travellers whose priority is wildlife rather than a list of viewpoints and waterfalls.",
+      "bestTime": "Book a confirmed safari slot and check the operating gate, season and current rules.",
+      "history": "The park derives its name from nagara, meaning snake and hole, referring to streams. The park was an exclusive hunting reserve of the kings of the Wodeyar dynasty, the former rulers of the Kingdom of Mysore. It was set up in 1955 as a wildlife sanctuary. It was upgraded into a national park in 1983. The park was declared a tiger reserve in 2003 and its area was increased to 643.39 km2 (248.41 sq mi). In 2012, the reserve was expanded to a total area of 847.98 km2 (327.41 sq mi).",
+      "historySourceUrl": "https://en.wikipedia.org/wiki/Nagarhole_National_Park",
+      "notes": "Different gates serve different routes; do not assume a booking at one gate is valid at another. Follow park rules and never leave designated visitor areas.",
+      "mapQuery": "Nagarahole National Park safari Kutta",
+      "officialUrl": null,
+      "nearby": [
+        "iruppu-falls"
+      ],
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bengal_Tiger_Karnataka.jpg/960px-Bengal_Tiger_Karnataka.jpg",
+          "caption": "Bengal Tiger in Karnataka, India",
+          "credit": "Paul Mannix",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bengal_Tiger_Karnataka.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Malabar_Trogan.jpg/960px-Malabar_Trogan.jpg",
+          "caption": "Malabar Trogan, Nagarahole, Mysuru",
+          "credit": "Hkms",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malabar_Trogan.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Female_Indian_Leopard_Head_Nagarhole_Karnataka_Apr22_D72_24071.jpg/960px-Female_Indian_Leopard_Head_Nagarhole_Karnataka_Apr22_D72_24071.jpg",
+          "caption": "Sub-adult female Indian leopard (Panthera pardus fusca), closeup of head from about 10m, Nagarhole Tiger Reserve (Rajiv Gandhi National Park), Karnataka, India",
+          "credit": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_Indian_Leopard_Head_Nagarhole_Karnataka_Apr22_D72_24071.jpg",
+          "source": "wikipedia-article"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Elephant_Herd_Nagarhole_Karnataka_Apr22_D72_23799.jpg/960px-Elephant_Herd_Nagarhole_Karnataka_Apr22_D72_23799.jpg",
+          "caption": "Herd of females and babies, Elephas maximus indicus, Nagarhole Nat'l Park, Karnataka, India",
+          "credit": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_Herd_Nagarhole_Karnataka_Apr22_D72_23799.jpg",
+          "source": "wikipedia-article"
+        }
+      ]
+    }
+  ]
+}
