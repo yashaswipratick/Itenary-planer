@@ -18,7 +18,7 @@ class RootRedirectControllerTest {
 
     @Test
     void rejectsRelativeOrNonHttpUrls() {
-        for (String bad : new String[] {"/app/", "javascript:alert(1)", "ftp://example.com/", "https://"}) {
+        for (String bad : com.roamplan.TestConstants.INVALID_SITE_URLS) {
             assertThatThrownBy(() -> new RootRedirectController(bad))
                     .as(bad).isInstanceOf(IllegalArgumentException.class);
         }

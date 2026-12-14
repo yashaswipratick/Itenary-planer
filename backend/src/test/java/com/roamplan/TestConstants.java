@@ -52,4 +52,7 @@ public final class TestConstants {
     public static final String SITE_URL = "https://site.example.test/app/";
     public static final String SITE_ORIGIN = "https://site.example.test";
     public static final String OTHER_ORIGIN = "https://evil.example.test";
+    /** Values that must be refused as the site URL: relative, script, non-HTTP scheme, no host. */
+    public static final List<String> INVALID_SITE_URLS = List.of(
+            "/app/", "javascript:alert(1)", "ftp://files.example.test/", "https://");
 }
