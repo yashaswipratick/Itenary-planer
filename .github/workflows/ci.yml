@@ -18,8 +18,17 @@ jobs:
           distribution: temurin
           java-version: 21
           cache: maven
-      - name: Unit tests and package
-        run: ./mvnw -B package
+      - name: Unit tests, integration tests (real Cassandra via Testcontainers) and package
+        run: ./mvnw -B verify
+      - name: Keep test reports when something fails
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: backend-test-reports
+          path: |
+            backend/target/surefire-reports/
+            backend/target/failsafe-reports/
+          retention-days: 7
   frontend:
     runs-on: ubuntu-latest
     defaults:

@@ -95,7 +95,7 @@ public class CassandraSchemaConfig {
      * Cassandra has no portable "ADD COLUMN IF NOT EXISTS" (Astra included), so check system_schema first.
      * Returns true when the column was added.
      */
-    private static boolean addColumnIfMissing(CqlSession session, String keyspace, String table, String column, String type) {
+    static boolean addColumnIfMissing(CqlSession session, String keyspace, String table, String column, String type) {
         boolean exists = session.execute(SimpleStatement.newInstance(
                 "SELECT column_name FROM system_schema.columns WHERE keyspace_name = ? AND table_name = ? AND column_name = ?",
                 keyspace, table, column)).one() != null;
