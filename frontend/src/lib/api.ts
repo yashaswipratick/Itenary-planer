@@ -44,7 +44,11 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
   return res.status === 204 ? (undefined as T) : res.json()
 }
 
+/** The signed-in admin, as the API sees them. */
+export interface AdminProfile { email: string; name?: string; picture?: string }
+
 export const api = {
+  adminMe: (idToken: string) => request<AdminProfile>('/api/admin/me', { headers: { Authorization: `Bearer ${idToken}` } }),
   destinations: () => request<Destination[]>('/api/destinations'),
   destination: (id: string) => request<Destination>(`/api/destinations/${encodeURIComponent(id)}`),
   places: (destinationId: string) => request<PlaceSummary[]>(`/api/destinations/${encodeURIComponent(destinationId)}/places`),

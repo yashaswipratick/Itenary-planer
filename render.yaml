@@ -22,6 +22,11 @@ services:
         value: /etc/secrets/astra-token.json
       - key: ROAMPLAN_SITE_URL
         value: https://yashaswipratick.github.io/Itenary-planer/
+      # Admin sign-in (issue #7). Values are entered in the Render dashboard, not stored here.
+      - key: ROAMPLAN_GOOGLE_CLIENT_ID
+        sync: false
+      - key: ROAMPLAN_ADMIN_EMAILS
+        sync: false
       - key: CASSANDRA_KEYSPACE
         value: roamplan
       - key: ROAMPLAN_SEED_MODE

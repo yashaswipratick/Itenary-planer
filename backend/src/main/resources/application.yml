@@ -37,6 +37,11 @@ roamplan:
     # force    = overwrite every seeded row, edits included (local development only)
     # off      = never apply
     mode: ${ROAMPLAN_SEED_MODE:sync}
+  auth:
+    # Admin sign-in with Google. The client id is public (it is in the website too); no client secret is used.
+    # Admin emails are private: set them as an env var / VM option, never in this file.
+    google-client-id: ${ROAMPLAN_GOOGLE_CLIENT_ID:}
+    admin-emails: ${ROAMPLAN_ADMIN_EMAILS:}   # comma-separated
   cors:
     allowed-origins: ${ROAMPLAN_CORS_ORIGINS:http://localhost:5173}
 
