@@ -66,6 +66,7 @@ export TESTCONTAINERS_DOCKER_SOCKET_OVERRIDE=/var/run/docker.sock
 | `ROAMPLAN_GOOGLE_CLIENT_ID`, `ROAMPLAN_ADMIN_EMAILS`, `ROAMPLAN_GOOGLE_JWK_SET_URI`, `ROAMPLAN_GOOGLE_ISSUERS` | empty | Admin sign-in; all four required, otherwise admin is disabled |
 | `VITE_GOOGLE_CLIENT_ID`, `VITE_GOOGLE_GSI_CLIENT_URL` (frontend) | empty | Admin sign-in button on `/admin` |
 | `ROAMPLAN_COMMONS_API_URL`, `ROAMPLAN_COMMONS_USER_AGENT`, `ROAMPLAN_COMMONS_LICENCES` | empty | Photo lookup on Wikimedia Commons: the API endpoint, a user agent naming the app and a contact URL, and accepted licence prefixes (comma-separated); all three required to add photos; `ROAMPLAN_WIKIPEDIA_API_URL` (optional) lets **Find photos** read Wikipedia articles |
+| `ROAMPLAN_PHOTO_FINDER_MAX_SUGGESTIONS`, `ROAMPLAN_PHOTO_FINDER_MAX_CANDIDATES`, `ROAMPLAN_PHOTO_FINDER_SEARCH_LIMIT`, `ROAMPLAN_PHOTO_FINDER_SKIP_FILES`, `ROAMPLAN_PHOTO_FINDER_GENERIC_WORDS` | see `application.yml` | Tuning of **Find photos**: photos shown, files checked, search results read, file names to skip (regular expression) and words too common to identify a place (comma-separated). Invalid values stop startup. |
 | `ROAMPLAN_SITE_URL` | empty | The website; opening the API's root URL redirects here (empty = 404) |
 | `VITE_API_BASE` (frontend) | empty | API base URL when not using the dev proxy |
 

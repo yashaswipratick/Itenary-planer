@@ -1,26 +1,69 @@
 package com.roamplan.photos;
 
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
+import java.io.IOException;
 import java.util.List;
+import java.util.Set;
+import java.util.regex.Pattern;
 import org.junit.jupiter.api.Test;
+import org.springframework.boot.context.properties.bind.Binder;
+import org.springframework.boot.env.YamlPropertySourceLoader;
+import org.springframework.core.env.StandardEnvironment;
+import org.springframework.core.io.ClassPathResource;
 
-/** The matching rules "Find photos" uses to keep search results about the right place. */
+/** The matching rules "Find photos" uses, with the default tuning from application.yml. */
 class PhotoFinderRulesTest {
+
+    private static final PhotoFinderProperties DEFAULTS = defaults();
+    private static final Set<String> GENERIC = DEFAULTS.genericWordSet();
+    private static final Pattern SKIP = DEFAULTS.skipPattern();
+
+    /** Binds roamplan.photos.finder exactly as the application does, from the real application.yml. */
+    private static PhotoFinderProperties defaults() {
+        try {
+            StandardEnvironment env = new StandardEnvironment();
+            new YamlPropertySourceLoader().load("app", new ClassPathResource("application.yml"))
+                    .forEach(env.getPropertySources()::addLast);
+            return Binder.get(env).bind("roamplan.photos.finder", PhotoFinderProperties.class).get();
+        } catch (IOException e) {
+            throw new IllegalStateException(e);
+        }
+    }
+
+    @Test
+    void defaultsAreSensible() {
+        assertThat(DEFAULTS.maxSuggestions()).isPositive();
+        assertThat(DEFAULTS.maxCandidates()).isGreaterThanOrEqualTo(DEFAULTS.maxSuggestions());
+        assertThat(GENERIC).contains("falls", "temple", "india");
+    }
+
+    @Test
+    void invalidTuningStopsStartup() {
+        assertThatThrownBy(() -> new PhotoFinderProperties(0, 40, 30, "", List.of()))
+                .hasMessageContaining("max-suggestions");
+        assertThatThrownBy(() -> new PhotoFinderProperties(12, 40, 30, "logo|(", List.of()))
+                .hasMessageContaining("skip-files");
+        assertThat(new PhotoFinderProperties(12, 40, 30, " ", List.of(" Falls ", "falls")).genericWords())
+                .containsExactly("falls");
+        assertThat(PhotoFinder.skipped("File:Logo.svg", new PhotoFinderProperties(12, 40, 30, "", List.of())
+                .skipPattern())).as("empty pattern skips nothing").isFalse();
+    }
 
     @Test
     void keepsTheDistinctiveWordsOfAName() {
-        assertThat(PhotoFinder.tokens("Abbey Falls (Coorg)")).containsExactly("abbey", "coorg");
-        assertThat(PhotoFinder.tokens("Talakaveri (Talacauvery)")).containsExactly("talakaveri", "talacauvery");
-        assertThat(PhotoFinder.tokens("Iruppu Falls")).containsExactly("iruppu");
+        assertThat(PhotoFinder.tokens("Abbey Falls (Coorg)", GENERIC)).containsExactly("abbey", "coorg");
+        assertThat(PhotoFinder.tokens("Talakaveri (Talacauvery)", GENERIC)).containsExactly("talakaveri", "talacauvery");
+        assertThat(PhotoFinder.tokens("Iruppu Falls", GENERIC)).containsExactly("iruppu");
         // only generic words: keep them rather than match everything
-        assertThat(PhotoFinder.tokens("National Park")).containsExactly("national", "park");
-        assertThat(PhotoFinder.tokens("A B")).isEmpty();
+        assertThat(PhotoFinder.tokens("National Park", GENERIC)).containsExactly("national", "park");
+        assertThat(PhotoFinder.tokens("A B", GENERIC)).isEmpty();
     }
 
     @Test
     void titleMustMentionThePlace() {
-        List<String> tokens = PhotoFinder.tokens("Abbey Falls");
+        List<String> tokens = PhotoFinder.tokens("Abbey Falls", GENERIC);
         assertThat(PhotoFinder.mentions("File:Abbey falls 2010.jpg", tokens)).isTrue();
         assertThat(PhotoFinder.mentions("File:Abbey_Falls_Coorg.jpg", tokens)).isTrue();
         assertThat(PhotoFinder.mentions("File:Iruppu falls.jpg", tokens)).isFalse();
@@ -41,10 +84,10 @@ class PhotoFinderRulesTest {
     void skipsFilesThatAreRarelyPhotosOfThePlace() {
         for (String title : List.of("File:Commons-logo.svg", "File:Kodagu district map.png", "File:India location map.jpg",
                 "File:Flag of Karnataka.jpg", "File:Abbi falls.webm", "File:Karnataka small.jpg")) {
-            assertThat(PhotoFinder.NOT_A_PHOTO.matcher(title).find()).as(title).isTrue();
+            assertThat(PhotoFinder.skipped(title, SKIP)).as(title).isTrue();
         }
         for (String title : List.of("File:Abbey Falls New.jpg", "File:Mapusa market.jpg")) {
-            assertThat(PhotoFinder.NOT_A_PHOTO.matcher(title).find()).as(title).isFalse();
+            assertThat(PhotoFinder.skipped(title, SKIP)).as(title).isFalse();
         }
     }
 }

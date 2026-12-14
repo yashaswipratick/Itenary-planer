@@ -16,6 +16,7 @@ import java.util.Set;
 import java.util.regex.Pattern;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.stereotype.Component;
 import tools.jackson.databind.JsonNode;
 
@@ -25,23 +26,12 @@ import tools.jackson.databind.JsonNode;
  * by name. Every candidate passes the same checks as a pasted link (free licence, a photo, large enough).
  */
 @Component
+@EnableConfigurationProperties(PhotoFinderProperties.class)
 public class PhotoFinder {
 
     public static final String LEAD_IMAGE = "Wikipedia article's main image";
     public static final String ARTICLE = "Wikipedia article";
     public static final String SEARCH = "Commons search";
-    static final int MAX_SUGGESTIONS = 12;
-    static final int MAX_CANDIDATES = 40;
-
-    /** File names that are rarely photos of the place itself. */
-    static final Pattern NOT_A_PHOTO = Pattern.compile("(?i)(\\.(svg|gif|webm|ogv|ogg|pdf|tiff?)$|logo|icon|\\bmaps?\\b"
-            + "|locator|location|flag|seal|emblem|commons-|symbol|ambox|padlock|coat.of.arms|signature|diagram|chart"
-            + "|graph|small\\.)");
-    /** Words too common in place names to show that a file is about this place. */
-    static final Set<String> GENERIC = Set.of("the", "and", "with", "near", "view", "views", "falls", "waterfall",
-            "waterfalls", "hill", "hills", "temple", "lake", "river", "park", "fort", "palace", "peak", "point",
-            "national", "wildlife", "sanctuary", "reservoir", "camp", "trek", "estate", "district", "village", "town",
-            "city", "viewpoint", "beach", "church", "mosque", "museum", "garden", "gardens", "local", "listing", "india");
 
     private static final Logger log = LoggerFactory.getLogger(PhotoFinder.class);
 
@@ -51,11 +41,17 @@ public class PhotoFinder {
     private final CommonsClient commons;
     private final MediaWiki wiki;
     private final CommonsProperties props;
+    private final PhotoFinderProperties tuning;
+    private final Pattern skip;
+    private final Set<String> generic;
 
-    public PhotoFinder(CommonsClient commons, MediaWiki wiki, CommonsProperties props) {
+    public PhotoFinder(CommonsClient commons, MediaWiki wiki, CommonsProperties props, PhotoFinderProperties tuning) {
         this.commons = commons;
         this.wiki = wiki;
         this.props = props;
+        this.tuning = tuning;
+        this.skip = tuning.skipPattern();
+        this.generic = tuning.genericWordSet();
     }
 
     /**
@@ -65,7 +61,7 @@ public class PhotoFinder {
      * @param have       source URLs of photos it already has; these are not suggested again
      */
     public List<Suggestion> find(String name, String context, String articleUrl, Collection<String> have) {
-        List<String> tokens = tokens(name);
+        List<String> tokens = tokens(name, generic);
         Map<String, String> candidates = new LinkedHashMap<>(); // file title -> where it was found
         if (!props.wikipediaApiUrl().isEmpty()) {
             try {
@@ -89,12 +85,12 @@ public class PhotoFinder {
             }
         }
         List<String> titles = candidates.keySet().stream().filter(t -> !owned.contains(normalise(t)))
-                .limit(MAX_CANDIDATES).toList();
+                .limit(tuning.maxCandidates()).toList();
         List<Suggestion> out = new ArrayList<>();
         Set<String> seen = new HashSet<>();
         for (Map.Entry<String, Photo> e : commons.photos(titles).entrySet()) {
             Photo photo = e.getValue();
-            if (out.size() < MAX_SUGGESTIONS && seen.add(photo.sourceUrl())
+            if (out.size() < tuning.maxSuggestions() && seen.add(photo.sourceUrl())
                     && have.stream().noneMatch(h -> CommonsLinks.sameFile(h, photo.sourceUrl()))) {
                 out.add(new Suggestion(photo, candidates.get(e.getKey())));
             }
@@ -106,8 +102,8 @@ public class PhotoFinder {
         if (text.isBlank()) {
             return;
         }
-        for (String title : commons.search(text, 30)) {
-            if (mentions(title, tokens) && !NOT_A_PHOTO.matcher(title).find()) {
+        for (String title : commons.search(text, tuning.searchLimit())) {
+            if (mentions(title, tokens) && !skipped(title, skip)) {
                 candidates.putIfAbsent(normalise(title), SEARCH);
             }
         }
@@ -139,17 +135,22 @@ public class PhotoFinder {
         }
         for (JsonNode image : page.path("images")) {
             String title = image.path("title").asString("");
-            if (!title.isEmpty() && !NOT_A_PHOTO.matcher(title).find()) {
+            if (!title.isEmpty() && !skipped(title, skip)) {
                 candidates.putIfAbsent(normalise(title), ARTICLE);
             }
         }
     }
 
+    /** Is this file name one that is rarely a photo of the place (a map, a logo...)? */
+    static boolean skipped(String title, Pattern skip) {
+        return skip != null && skip.matcher(title).find();
+    }
+
     /** "Abbey Falls (Coorg)" -> [abbey, coorg]: distinctive words of a name; every word if none is distinctive. */
-    static List<String> tokens(String name) {
+    static List<String> tokens(String name, Set<String> generic) {
         List<String> all = Arrays.stream((name == null ? "" : name).toLowerCase(Locale.ROOT).split("[^\\p{L}\\p{N}]+"))
                 .filter(w -> w.length() >= 4).distinct().toList();
-        List<String> distinctive = all.stream().filter(w -> !GENERIC.contains(w)).toList();
+        List<String> distinctive = all.stream().filter(w -> !generic.contains(w)).toList();
         return distinctive.isEmpty() ? all : distinctive;
     }
 
