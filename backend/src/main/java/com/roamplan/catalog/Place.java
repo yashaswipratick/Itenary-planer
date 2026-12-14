@@ -1,5 +1,7 @@
 package com.roamplan.catalog;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
+import java.time.Instant;
 import java.util.List;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.cassandra.core.mapping.Column;
@@ -25,11 +27,19 @@ public record Place(
         @Column("map_query") String mapQuery,
         @Column("official_url") String officialUrl,
         List<String> nearby,
-        List<Photo> photos) {
+        List<Photo> photos,
+        @Column("updated_at") Instant updatedAt,
+        /** "seed" for catalogue imports, otherwise the editor's identity - never sent to clients. */
+        @JsonIgnore @Column("updated_by") String updatedBy) {
 
     public Place {
         tags = tags == null ? List.of() : tags;
         nearby = nearby == null ? List.of() : nearby;
         photos = photos == null ? List.of() : photos;
+    }
+
+    Place stamped(Instant at, String by) {
+        return new Place(id, destinationId, name, area, circuit, tags, crowd, duration, overview, whyFamous, bestTime,
+                history, historySourceUrl, notes, mapQuery, officialUrl, nearby, photos, at, by);
     }
 }

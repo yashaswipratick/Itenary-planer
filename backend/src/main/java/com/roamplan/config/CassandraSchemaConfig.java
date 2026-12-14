@@ -5,6 +5,7 @@ import com.datastax.oss.driver.api.core.CqlSession;
 import com.datastax.oss.driver.api.core.CqlSessionBuilder;
 import com.datastax.oss.driver.api.core.config.DefaultDriverOption;
 import com.datastax.oss.driver.api.core.config.DriverConfigLoader;
+import com.datastax.oss.driver.api.core.cql.SimpleStatement;
 import java.io.IOException;
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
@@ -13,6 +14,7 @@ import java.time.Duration;
 import java.util.Arrays;
 import java.util.List;
 import java.util.function.Supplier;
+import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -31,6 +33,8 @@ public class CassandraSchemaConfig {
 
     private static final Logger log = LoggerFactory.getLogger(CassandraSchemaConfig.class);
     private static final Pattern KEYSPACE_NAME = Pattern.compile("[a-zA-Z][a-zA-Z0-9_]{0,47}");
+    private static final Pattern ADD_COLUMN =
+            Pattern.compile("(?is)^ALTER TABLE ([a-z][a-z0-9_]*) ADD ([a-z][a-z0-9_]*) ([a-z<>, ]+)$");
 
     @Bean
     public CqlSession cassandraSession(
@@ -57,11 +61,18 @@ public class CassandraSchemaConfig {
             } else {
                 bootstrap.execute("CREATE KEYSPACE IF NOT EXISTS " + keyspace + " WITH replication = " + replication);
             }
+            int added = 0;
             for (String cql : statements) {
-                bootstrap.execute(cql.replaceFirst(
-                        "(?i)^(CREATE (TYPE|TABLE) IF NOT EXISTS )", "$1" + keyspace + "."));
+                Matcher alter = ADD_COLUMN.matcher(cql);
+                if (alter.matches()) {
+                    added += addColumnIfMissing(bootstrap, keyspace, alter.group(1), alter.group(2), alter.group(3)) ? 1 : 0;
+                } else {
+                    bootstrap.execute(cql.replaceFirst(
+                            "(?i)^(CREATE (TYPE|TABLE) IF NOT EXISTS )", "$1" + keyspace + "."));
+                }
             }
-            log.info("Cassandra schema ready in keyspace '{}' ({} statements)", keyspace, statements.size());
+            log.info("Cassandra schema ready in keyspace '{}' ({} statements, {} columns added)",
+                    keyspace, statements.size(), added);
         }
         return builder.get().withKeyspace(keyspace).build();
     }
@@ -78,6 +89,22 @@ public class CassandraSchemaConfig {
                 .withCloudSecureConnectBundle(path)
                 .withAuthCredentials("token", token)
                 .withConfigLoader(config);
+    }
+
+    /**
+     * Cassandra has no portable "ADD COLUMN IF NOT EXISTS" (Astra included), so check system_schema first.
+     * Returns true when the column was added.
+     */
+    private static boolean addColumnIfMissing(CqlSession session, String keyspace, String table, String column, String type) {
+        boolean exists = session.execute(SimpleStatement.newInstance(
+                "SELECT column_name FROM system_schema.columns WHERE keyspace_name = ? AND table_name = ? AND column_name = ?",
+                keyspace, table, column)).one() != null;
+        if (exists) {
+            return false;
+        }
+        session.execute("ALTER TABLE " + keyspace + "." + table + " ADD " + column + " " + type);
+        log.info("Added column {}.{} ({})", table, column, type);
+        return true;
     }
 
     private static List<String> loadSchema() throws IOException {
