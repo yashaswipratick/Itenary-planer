@@ -1,7 +1,7 @@
 # Render Blueprint: https://render.com/docs/blueprint-spec
 # Creates the RoamPlan API as a free Docker web service.
-# No secret values live here: in the Render dashboard (Environment -> Secret Files) upload
-#   astra-bundle.zip  - the Astra secure connect bundle
+# No secret values live here. In the Render dashboard (Environment -> Secret Files) add, as text:
+#   astra-bundle.b64  - the Astra secure connect bundle zip, base64-encoded (Secret Files are text-only)
 #   astra-token.json  - the token JSON downloaded from Astra (or a text file holding only the token)
 # Render mounts them read-only at /etc/secrets/<name>; the variables below only point at those paths.
 services:
@@ -17,7 +17,7 @@ services:
     branch: dev
     envVars:
       - key: ASTRA_SECURE_BUNDLE
-        value: /etc/secrets/astra-bundle.zip
+        value: /etc/secrets/astra-bundle.b64
       - key: ASTRA_TOKEN_FILE
         value: /etc/secrets/astra-token.json
       - key: CASSANDRA_KEYSPACE
