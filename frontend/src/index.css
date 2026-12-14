@@ -281,3 +281,11 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, .btn:focus-vi
 .field-error { color: var(--danger); font-size: 0.85rem; margin: 0.4rem 0 0; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 @media (max-width: 520px) { .photo-list li { grid-template-columns: 84px 1fr; } .photo-thumb, .photo-list .placeholder { width: 84px; height: 60px; } }
+
+.photo-find { display: flex; gap: 0.5rem; margin-top: 0.75rem; flex-wrap: wrap; }
+.photo-suggestions { list-style: none; padding: 0; margin: 0.75rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0.75rem; }
+.photo-suggestions li { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: grid; grid-template-rows: auto 1fr; }
+.suggestion-img, .photo-suggestions .placeholder { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: grid; place-items: center; background: var(--line); }
+.suggestion-meta { display: grid; gap: 0.25rem; padding: 0.5rem 0.6rem 0.6rem; align-content: start; }
+.suggestion-meta .btn { justify-self: start; margin-top: 0.2rem; }
+.suggestion-caption { font-size: 0.85rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }

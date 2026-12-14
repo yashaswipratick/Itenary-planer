@@ -48,6 +48,17 @@ roamplan:
     api-url: ${ROAMPLAN_COMMONS_API_URL:}
     user-agent: ${ROAMPLAN_COMMONS_USER_AGENT:}       # app name and a contact URL (Wikimedia's API policy)
     allowed-licences: ${ROAMPLAN_COMMONS_LICENCES:}   # comma-separated prefixes of accepted licence names
+    wikipedia-api-url: ${ROAMPLAN_WIKIPEDIA_API_URL:}  # optional: "Find photos" also reads the Wikipedia article
+  photos:
+    finder:
+      # Tuning of "Find photos" in the admin editors. Override any value with its environment variable.
+      max-suggestions: ${ROAMPLAN_PHOTO_FINDER_MAX_SUGGESTIONS:12}   # photos shown
+      max-candidates: ${ROAMPLAN_PHOTO_FINDER_MAX_CANDIDATES:40}     # files checked on Commons per search
+      search-limit: ${ROAMPLAN_PHOTO_FINDER_SEARCH_LIMIT:30}         # Commons search results read per query
+      # File names that are rarely photos of the place (case-insensitive regular expression).
+      skip-files: ${ROAMPLAN_PHOTO_FINDER_SKIP_FILES:\.(svg|gif|webm|ogv|ogg|pdf|tiff?)$|logo|icon|\bmaps?\b|locator|location|flag|seal|emblem|commons-|symbol|ambox|padlock|coat.of.arms|signature|diagram|chart|graph|small\.}
+      # Words too common in place names to show that a file is about the place (comma-separated).
+      generic-words: ${ROAMPLAN_PHOTO_FINDER_GENERIC_WORDS:the,and,with,near,view,views,viewpoint,falls,waterfall,waterfalls,hill,hills,temple,lake,river,park,fort,palace,peak,point,national,wildlife,sanctuary,reservoir,camp,trek,estate,district,village,town,city,beach,church,mosque,museum,garden,gardens,local,listing,india}
   cors:
     allowed-origins: ${ROAMPLAN_CORS_ORIGINS:}   # comma-separated; empty = same-origin only
 

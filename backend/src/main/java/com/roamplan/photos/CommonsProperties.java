@@ -14,13 +14,17 @@ import org.springframework.boot.context.properties.ConfigurationProperties;
  *                        ({@code ROAMPLAN_COMMONS_USER_AGENT})
  * @param allowedLicences accepted licences, matched case-insensitively as prefixes of the file's short licence
  *                        name, e.g. "CC BY-SA" accepts "CC BY-SA 4.0" ({@code ROAMPLAN_COMMONS_LICENCES})
+ * @param wikipediaApiUrl optional: the Wikipedia action API, used by "Find photos" to read a place's article
+ *                        ({@code ROAMPLAN_WIKIPEDIA_API_URL}); without it, suggestions come from Commons search only
  */
 @ConfigurationProperties("roamplan.commons")
-public record CommonsProperties(String apiUrl, String userAgent, List<String> allowedLicences) {
+public record CommonsProperties(String apiUrl, String userAgent, List<String> allowedLicences,
+                                String wikipediaApiUrl) {
 
     public CommonsProperties {
         apiUrl = apiUrl == null ? "" : apiUrl.trim();
         userAgent = userAgent == null ? "" : userAgent.trim();
+        wikipediaApiUrl = wikipediaApiUrl == null ? "" : wikipediaApiUrl.trim();
         allowedLicences = allowedLicences == null ? List.of()
                 : allowedLicences.stream().filter(Objects::nonNull).map(String::trim).filter(s -> !s.isEmpty()).toList();
     }

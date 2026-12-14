@@ -89,6 +89,7 @@ function DestinationEditor() {
             onChange={(historySourceUrl) => set({ historySourceUrl })} />
         </div>
         <AdminPhotos max={1} onChange={(list) => setHeroDraft(list[0] ?? null)}
+          suggest={isNew || !id ? undefined : () => adminApi.destinationPhotoSuggestions(id)}
           photos={(heroDraft === undefined ? loaded.data?.heroPhoto : heroDraft) ? [(heroDraft === undefined ? loaded.data?.heroPhoto : heroDraft)!] : []} />
         {error && <ErrorBox message={error} onRetry={error.includes('changed by someone else') ? () => { setDraft(null); setHeroDraft(undefined); setError(null); loaded.reload() } : undefined} />}
         <div className="row-actions">

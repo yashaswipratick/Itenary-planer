@@ -3,22 +3,19 @@ package com.roamplan.photos;
 import com.roamplan.catalog.Photo;
 import com.roamplan.common.UnavailableException;
 import com.roamplan.common.UpstreamException;
-import java.net.URI;
-import java.net.http.HttpClient;
-import java.net.http.HttpRequest;
-import java.net.http.HttpResponse;
-import java.time.Duration;
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
 import java.util.Set;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.stereotype.Component;
-import org.springframework.web.util.UriComponentsBuilder;
 import tools.jackson.databind.JsonNode;
-import tools.jackson.databind.json.JsonMapper;
 
 /**
- * Looks a file up on Wikimedia Commons and turns it into a {@link Photo} with its author and licence.
+ * Looks files up on Wikimedia Commons and turns them into {@link Photo}s with their author and licence.
  * Only freely licensed photos (see {@link CommonsProperties#allowedLicences()}) of a usable size are accepted.
  */
 @Component
@@ -27,16 +24,17 @@ public class CommonsClient {
 
     static final int THUMB_WIDTH = 960;
     static final int MIN_WIDTH = 600;
+    /** Most titles per imageinfo request (the API's limit for ordinary clients is 50). */
+    static final int BATCH = 50;
     private static final Set<String> MIME_TYPES = Set.of("image/jpeg", "image/png", "image/webp");
     private static final Logger log = LoggerFactory.getLogger(CommonsClient.class);
 
     private final CommonsProperties props;
-    private final HttpClient http = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(5))
-            .followRedirects(HttpClient.Redirect.NORMAL).build();
-    private final JsonMapper json = JsonMapper.builder().build();
+    private final MediaWiki wiki;
 
-    public CommonsClient(CommonsProperties props) {
+    public CommonsClient(CommonsProperties props, MediaWiki wiki) {
         this.props = props;
+        this.wiki = wiki;
         if (props.enabled()) {
             log.info("Photo lookup on Wikimedia Commons enabled ({} accepted licences)", props.allowedLicences().size());
         } else {
@@ -46,11 +44,76 @@ public class CommonsClient {
 
     /** The photo a link points to. Bad links, missing files and refused licences are 400s; outages are 502s. */
     public Photo lookup(String link) {
+        requireEnabled();
+        String title = CommonsLinks.fileTitle(link);
+        JsonNode page = imageInfo(List.of(title)).path("query").path("pages").path(0);
+        return toPhoto(page, title);
+    }
+
+    /** The acceptable photos among these file titles, by title, in the order given; anything refused is left out. */
+    public Map<String, Photo> photos(List<String> titles) {
+        requireEnabled();
+        Map<String, Photo> found = new LinkedHashMap<>();
+        for (int i = 0; i < titles.size(); i += BATCH) {
+            List<String> batch = titles.subList(i, Math.min(titles.size(), i + BATCH));
+            JsonNode query = imageInfo(batch).path("query");
+            Map<String, String> renamed = new LinkedHashMap<>(); // normalized and redirected titles
+            for (String key : List.of("normalized", "redirects")) {
+                for (JsonNode n : query.path(key)) {
+                    renamed.put(n.path("from").asString(""), n.path("to").asString(""));
+                }
+            }
+            Map<String, JsonNode> pages = new LinkedHashMap<>();
+            for (JsonNode page : query.path("pages")) {
+                pages.put(page.path("title").asString(""), page);
+            }
+            for (String title : batch) {
+                String t = title;
+                while (renamed.containsKey(t) && !renamed.get(t).equals(t)) {
+                    t = renamed.get(t);
+                }
+                JsonNode page = pages.get(t);
+                if (page == null) {
+                    continue;
+                }
+                try {
+                    found.putIfAbsent(title, toPhoto(page, title));
+                } catch (IllegalArgumentException refused) {
+                    // not free, not a photo, too small or missing: not a candidate
+                }
+            }
+        }
+        return found;
+    }
+
+    /** Commons file titles found by a full-text search of file pages. */
+    public List<String> search(String text, int limit) {
+        requireEnabled();
+        JsonNode res = wiki.query(props.apiUrl(), Map.of("list", "search", "srnamespace", "6",
+                "srlimit", String.valueOf(limit), "srsearch", text));
+        List<String> titles = new ArrayList<>();
+        res.path("query").path("search").forEach(s -> titles.add(s.path("title").asString("")));
+        return titles;
+    }
+
+    public boolean enabled() {
+        return props.enabled();
+    }
+
+    private void requireEnabled() {
         if (!props.enabled()) {
             throw new UnavailableException("Adding photos is not configured on this server");
         }
-        String title = CommonsLinks.fileTitle(link);
-        JsonNode page = query(title).path("query").path("pages").path(0);
+    }
+
+    private JsonNode imageInfo(List<String> titles) {
+        return wiki.query(props.apiUrl(), Map.of("redirects", "1", "prop", "imageinfo",
+                "iiprop", "url|extmetadata|size|mime", "iiurlwidth", String.valueOf(THUMB_WIDTH),
+                "iiextmetadatafilter", "LicenseShortName|Artist|ImageDescription|NonFree",
+                "iiextmetadatalanguage", "en", "titles", String.join("|", titles)));
+    }
+
+    private Photo toPhoto(JsonNode page, String title) {
         JsonNode info = page.path("imageinfo").path(0);
         if (page.isMissingNode() || page.path("missing").asBoolean(false) || page.path("invalid").asBoolean(false)
                 || info.isMissingNode()) {
@@ -81,32 +144,5 @@ public class CommonsClient {
         }
         return new Photo(url, caption, CommonsLinks.credit(meta.path("Artist").path("value").asString("")), licence,
                 sourceUrl);
-    }
-
-    private JsonNode query(String title) {
-        URI uri = UriComponentsBuilder.fromUriString(props.apiUrl())
-                .queryParam("action", "query").queryParam("format", "json").queryParam("formatversion", "2")
-                .queryParam("redirects", "1").queryParam("prop", "imageinfo")
-                .queryParam("iiprop", "url|extmetadata|size|mime").queryParam("iiurlwidth", THUMB_WIDTH)
-                .queryParam("iiextmetadatafilter", "LicenseShortName|Artist|ImageDescription|NonFree")
-                .queryParam("iiextmetadatalanguage", "en").queryParam("titles", title)
-                .encode().build().toUri();
-        HttpRequest request = HttpRequest.newBuilder(uri).timeout(Duration.ofSeconds(10))
-                .header("User-Agent", props.userAgent()).header("Api-User-Agent", props.userAgent()).GET().build();
-        try {
-            HttpResponse<String> res = http.send(request, HttpResponse.BodyHandlers.ofString());
-            if (res.statusCode() != 200) {
-                throw new UpstreamException("Wikimedia Commons answered " + res.statusCode() + "; try again shortly");
-            }
-            return json.readTree(res.body());
-        } catch (InterruptedException e) {
-            Thread.currentThread().interrupt();
-            throw new UpstreamException("Interrupted while asking Wikimedia Commons");
-        } catch (UpstreamException e) {
-            throw e;
-        } catch (Exception e) {
-            log.warn("Commons lookup failed: {}", e.toString());
-            throw new UpstreamException("Could not reach Wikimedia Commons; try again shortly");
-        }
     }
 }

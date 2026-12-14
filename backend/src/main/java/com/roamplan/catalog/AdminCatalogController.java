@@ -6,6 +6,7 @@ import com.roamplan.catalog.AdminCatalogDtos.PhotoLookupInput;
 import com.roamplan.catalog.AdminCatalogDtos.PhotosInput;
 import com.roamplan.catalog.AdminCatalogDtos.PlaceInput;
 import com.roamplan.catalog.AdminCatalogDtos.VisibilityInput;
+import com.roamplan.photos.PhotoFinder.Suggestion;
 import jakarta.validation.Valid;
 import java.util.List;
 import java.util.Locale;
@@ -95,5 +96,16 @@ public class AdminCatalogController {
     public Destination setHeroPhoto(@PathVariable String id, @Valid @RequestBody HeroPhotoInput in,
                                     @AuthenticationPrincipal Jwt jwt) {
         return admin.setHeroPhoto(id, in.photo(), in.expectedUpdatedAt(), editor(jwt));
+    }
+
+    /** "Find photos": free photos from Wikipedia and Commons that the place does not have yet. Saves nothing. */
+    @GetMapping("/places/{id}/photo-suggestions")
+    public List<Suggestion> placePhotoSuggestions(@PathVariable String id) {
+        return admin.suggestPlacePhotos(id);
+    }
+
+    @GetMapping("/destinations/{id}/photo-suggestions")
+    public List<Suggestion> destinationPhotoSuggestions(@PathVariable String id) {
+        return admin.suggestDestinationPhotos(id);
     }
 }

@@ -1,6 +1,11 @@
 package com.roamplan.catalog;
 
 import static com.roamplan.TestConstants.ADMIN_EMAIL;
+import static com.roamplan.TestConstants.ARTICLE_PHOTO;
+import static com.roamplan.TestConstants.FINDABLE_PLACE_NAME;
+import static com.roamplan.TestConstants.LEAD_PHOTO;
+import static com.roamplan.TestConstants.SEARCH_PHOTO;
+import static com.roamplan.TestConstants.TEST_ID_PREFIX;
 import static com.roamplan.TestConstants.COMMONS_FILE_PAGES;
 import static com.roamplan.TestConstants.COMMONS_IMAGES;
 import static com.roamplan.TestConstants.COMMONS_USER_AGENT;
@@ -45,8 +50,17 @@ class AdminPhotosIT extends IntegrationTest {
     private final List<Place> placesToRestore = new ArrayList<>();
     private final List<Destination> destinationsToRestore = new ArrayList<>();
 
+    private final List<String> createdPlaces = new ArrayList<>();
+
     @AfterEach
     void restore() {
+        for (String id : createdPlaces) {
+            places.findById(id).ifPresent(p -> {
+                summaries.deleteAll(summaries.findByDestinationId(p.destinationId()).stream()
+                        .filter(s -> id.equals(s.id())).toList());
+                places.delete(p);
+            });
+        }
         for (Place original : placesToRestore) {
             summaries.deleteAll(summaries.findByDestinationId(original.destinationId()).stream()
                     .filter(s -> original.id().equals(s.id())).toList());
@@ -192,5 +206,45 @@ class AdminPhotosIT extends IntegrationTest {
             }
         }
         throw new AssertionError("no card for " + placeId);
+    }
+
+    @Test
+    void findPhotosSuggestsFreePhotosAboutThePlaceBestFirst() {
+        String id = TEST_ID_PREFIX + "zorbo-" + java.util.UUID.randomUUID().toString().substring(0, 6);
+        createdPlaces.add(id);
+        Map<String, Object> body = new HashMap<>();
+        body.put("id", id);
+        body.put("destinationId", SEEDED_DESTINATION_ID);
+        body.put("name", FINDABLE_PLACE_NAME);
+        body.put("circuit", "Test circuit");
+        Response created = post("/api/admin/places", body, "Authorization", ADMIN);
+        assertThat(created.status()).isEqualTo(201);
+        String path = "/api/admin/places/" + id + "/photo-suggestions";
+
+        assertThat(get(path).status()).isEqualTo(401);
+        Response r = get(path, "Authorization", ADMIN);
+        assertThat(r.status()).isEqualTo(200);
+        // lead image, then the article's other photo, then the search hit; logo, map, non-free and
+        // unrelated files are left out
+        assertThat(r.body().findValuesAsString("sourceUrl"))
+                .containsExactly(page(LEAD_PHOTO), page(ARTICLE_PHOTO), page(SEARCH_PHOTO));
+        assertThat(r.body().get(0).path("foundIn").asString()).contains("main image");
+        assertThat(r.body().get(0).path("photo").path("license").asString()).isEqualTo("CC BY 4.0");
+
+        // once the lead photo is added it is no longer suggested
+        Response saved = put("/api/admin/places/" + id + "/photos", Map.of("photos", List.of(item(LEAD_PHOTO, null)),
+                "expectedUpdatedAt", created.body().path("updatedAt").asString()), "Authorization", ADMIN);
+        assertThat(saved.status()).isEqualTo(200);
+        assertThat(get(path, "Authorization", ADMIN).body().findValuesAsString("sourceUrl"))
+                .containsExactly(page(ARTICLE_PHOTO), page(SEARCH_PHOTO));
+    }
+
+    @Test
+    void findPhotosForADestinationWithNothingFoundIsEmpty() {
+        Response r = get("/api/admin/destinations/" + SEEDED_DESTINATION_ID + "/photo-suggestions",
+                "Authorization", ADMIN);
+        assertThat(r.status()).isEqualTo(200);
+        assertThat(r.body().isArray()).isTrue();
+        assertThat(r.body()).isEmpty();
     }
 }
