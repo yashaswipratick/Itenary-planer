@@ -10,17 +10,23 @@ class RootRedirectControllerTest {
 
     @Test
     void redirectsRootToTheWebsite() {
-        var response = new RootRedirectController(" https://example.github.io/Itenary-planer/ ").root();
+        var response = new RootRedirectController(" " + com.roamplan.TestConstants.SITE_URL + " ").root();
 
         assertThat(response.getStatusCode()).isEqualTo(HttpStatus.FOUND);
-        assertThat(response.getHeaders().getLocation()).hasToString("https://example.github.io/Itenary-planer/");
+        assertThat(response.getHeaders().getLocation()).hasToString(com.roamplan.TestConstants.SITE_URL);
     }
 
     @Test
-    void rejectsMissingOrRelativeOrNonHttpUrls() {
-        for (String bad : new String[] {"", "/Itenary-planer/", "javascript:alert(1)", "ftp://example.com/", "https://"}) {
+    void rejectsRelativeOrNonHttpUrls() {
+        for (String bad : new String[] {"/app/", "javascript:alert(1)", "ftp://example.com/", "https://"}) {
             assertThatThrownBy(() -> new RootRedirectController(bad))
                     .as(bad).isInstanceOf(IllegalArgumentException.class);
         }
+    }
+
+    @Test
+    void notConfiguredMeansNoRedirect() {
+        assertThat(new RootRedirectController("").root().getStatusCode()).isEqualTo(HttpStatus.NOT_FOUND);
+        assertThat(new RootRedirectController(null).root().getStatusCode()).isEqualTo(HttpStatus.NOT_FOUND);
     }
 }

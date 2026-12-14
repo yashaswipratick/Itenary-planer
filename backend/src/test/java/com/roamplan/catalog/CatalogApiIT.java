@@ -89,7 +89,7 @@ class CatalogApiIT extends IntegrationTest {
         Response r = get("/");
 
         assertThat(r.status()).isEqualTo(302);
-        assertThat(r.headers().get("location")).containsExactly("https://example.test/app/");
+        assertThat(r.headers().get("location")).containsExactly(com.roamplan.TestConstants.SITE_URL);
     }
 
     @Test

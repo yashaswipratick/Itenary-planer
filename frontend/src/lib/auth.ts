@@ -5,9 +5,13 @@
  */
 
 export const GOOGLE_CLIENT_ID = (import.meta.env.VITE_GOOGLE_CLIENT_ID ?? '').trim()
+/** URL of Google's sign-in script, from configuration like the client id. */
+const GSI_SRC = (import.meta.env.VITE_GOOGLE_GSI_CLIENT_URL ?? '').trim()
+
+/** Admin sign-in is shown only when both settings are present. */
+export const ADMIN_SIGN_IN_CONFIGURED = GOOGLE_CLIENT_ID !== '' && GSI_SRC !== ''
 
 const TOKEN_KEY = 'roamplan.adminIdToken'
-const GSI_SRC = 'https://accounts.google.com/gsi/client'
 
 interface CredentialResponse { credential: string }
 interface GoogleId {

@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ErrorBox, Loading } from '../components/Status'
 import { api, ApiError, type AdminProfile } from '../lib/api'
-import { GOOGLE_CLIENT_ID, loadGoogle, readProfile, signOut, storedToken, storeToken } from '../lib/auth'
+import { ADMIN_SIGN_IN_CONFIGURED, GOOGLE_CLIENT_ID, loadGoogle, readProfile, signOut, storedToken, storeToken } from '../lib/auth'
 import { useDocumentTitle } from '../lib/hooks'
 
 type State =
@@ -46,7 +46,7 @@ export default function AdminPage() {
   // Show Google's button whenever signed out.
   const signedOut = state.kind !== 'admin' && state.kind !== 'checking'
   useEffect(() => {
-    if (!signedOut || !GOOGLE_CLIENT_ID) return
+    if (!signedOut || !ADMIN_SIGN_IN_CONFIGURED) return
     let cancelled = false
     loadGoogle().then(google => {
       if (cancelled || !buttonRef.current) return
@@ -64,11 +64,11 @@ export default function AdminPage() {
 
   const leave = () => { signOut(); setState({ kind: 'signed-out' }) }
 
-  if (!GOOGLE_CLIENT_ID) {
+  if (!ADMIN_SIGN_IN_CONFIGURED) {
     return (
       <div className="panel admin">
         <h1>Admin</h1>
-        <p className="muted">Admin sign-in is not configured for this site (missing Google client id).</p>
+        <p className="muted">Admin sign-in is not configured for this site (missing sign-in settings).</p>
       </div>
     )
   }

@@ -13,6 +13,7 @@ import org.springframework.security.authorization.AuthorizationDecision;
 import org.springframework.security.authorization.AuthorizationManager;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.http.SessionCreationPolicy;
+import org.springframework.security.oauth2.jwt.BadJwtException;
 import org.springframework.security.oauth2.jwt.Jwt;
 import org.springframework.security.oauth2.jwt.JwtDecoder;
 import org.springframework.security.oauth2.jwt.NimbusJwtDecoder;
@@ -36,7 +37,7 @@ public class SecurityConfig {
     @Bean
     SecurityFilterChain api(HttpSecurity http, AuthProperties auth) throws Exception {
         if (!auth.adminEnabled()) {
-            log.warn("Admin sign-in is disabled: set roamplan.auth.google-client-id and roamplan.auth.admin-emails");
+            log.warn("Admin sign-in is disabled; missing settings: {}", String.join(", ", auth.missingSettings()));
         } else {
             log.info("Admin sign-in enabled for {} account(s)", auth.adminEmailSet().size());
         }
@@ -56,8 +57,13 @@ public class SecurityConfig {
 
     @Bean
     JwtDecoder googleIdTokenDecoder(AuthProperties auth) {
+        if (!auth.adminEnabled()) {
+            return token -> {
+                throw new BadJwtException("Admin sign-in is not configured");
+            };
+        }
         NimbusJwtDecoder decoder = NimbusJwtDecoder.withJwkSetUri(auth.googleJwkSetUri()).build();
-        decoder.setJwtValidator(GoogleIdTokens.validator(auth.googleClientId()));
+        decoder.setJwtValidator(GoogleIdTokens.validator(auth.googleClientId(), auth.issuerSet()));
         return decoder;
     }
 
@@ -77,9 +83,10 @@ public class SecurityConfig {
 
     /** CORS for the website on another host (GitHub Pages). Applied by Spring Security, before authentication. */
     @Bean
-    CorsConfigurationSource corsConfigurationSource(@Value("${roamplan.cors.allowed-origins}") List<String> origins) {
+    CorsConfigurationSource corsConfigurationSource(@Value("${roamplan.cors.allowed-origins:}") List<String> origins) {
         CorsConfiguration config = new CorsConfiguration();
-        config.setAllowedOrigins(origins);
+        // Empty = no cross-origin access (local development reaches the API through Vite's same-origin proxy).
+        config.setAllowedOrigins(origins.stream().map(String::trim).filter(o -> !o.isEmpty()).toList());
         config.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "OPTIONS"));
         config.setAllowedHeaders(List.of("Content-Type", "X-Client-Id", "Authorization"));
         config.setMaxAge(3600L);

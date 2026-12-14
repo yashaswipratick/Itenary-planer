@@ -20,10 +20,12 @@ import tools.jackson.databind.json.JsonMapper;
  * created and the catalogue seeded once per run. Tests that change shared data must restore it.
  */
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT,
-        properties = {"roamplan.seed.mode=sync", "roamplan.site-url=https://example.test/app/",
-                "roamplan.cors.allowed-origins=https://site.example.test",
-                "roamplan.auth.google-client-id=" + TestGoogleTokens.CLIENT_ID,
-                "roamplan.auth.admin-emails= Admin@Example.test , second-admin@example.test"})
+        properties = {"roamplan.seed.mode=sync", "roamplan.site-url=" + TestConstants.SITE_URL,
+                "roamplan.cors.allowed-origins=" + TestConstants.SITE_ORIGIN,
+                "roamplan.auth.google-client-id=" + TestConstants.CLIENT_ID,
+                "roamplan.auth.admin-emails=" + TestConstants.ADMIN_EMAILS_SETTING,
+                "roamplan.auth.google-jwk-set-uri=" + TestConstants.JWK_SET_URI,
+                "roamplan.auth.google-issuers=" + TestConstants.ISSUER + "," + TestConstants.SHORT_ISSUER})
 @Import(TestGoogleTokens.Config.class)
 public abstract class IntegrationTest {
 

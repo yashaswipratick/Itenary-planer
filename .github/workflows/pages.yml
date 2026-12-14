@@ -43,6 +43,7 @@ jobs:
           VITE_API_BASE: ${{ env.API_BASE_URL }}
           VITE_BASE_PATH: ${{ steps.pages.outputs.base_path }}/
           VITE_GOOGLE_CLIENT_ID: ${{ vars.GOOGLE_CLIENT_ID }}
+          VITE_GOOGLE_GSI_CLIENT_URL: ${{ vars.GOOGLE_GSI_CLIENT_URL }}
         run: |
           npm ci
           npm run build

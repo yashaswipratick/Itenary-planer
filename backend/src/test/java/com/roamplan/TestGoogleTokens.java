@@ -20,12 +20,12 @@ import org.springframework.security.oauth2.jwt.JwtDecoder;
 import org.springframework.security.oauth2.jwt.NimbusJwtDecoder;
 
 /**
- * Stands in for Google in tests: signs ID tokens with a key generated per run, and gives the application a decoder
- * that trusts that key while applying exactly the production rules ({@link GoogleIdTokens#validator}).
+ * Stands in for the identity provider in tests (values from {@link TestConstants}): signs ID tokens with a key
+ * generated per run, and gives the application a decoder that trusts that key while applying exactly the production
+ * rules ({@link GoogleIdTokens#validator}).
  */
 public final class TestGoogleTokens {
 
-    public static final String CLIENT_ID = "it-client.apps.googleusercontent.com";
     public static final RSAKey KEY = generate();
     public static final RSAKey OTHER_KEY = generate();
 
@@ -38,12 +38,12 @@ public final class TestGoogleTokens {
         @Primary
         JwtDecoder testGoogleIdTokenDecoder() throws JOSEException {
             NimbusJwtDecoder decoder = NimbusJwtDecoder.withPublicKey(KEY.toRSAPublicKey()).build();
-            decoder.setJwtValidator(GoogleIdTokens.validator(CLIENT_ID));
+            decoder.setJwtValidator(GoogleIdTokens.validator(TestConstants.CLIENT_ID, TestConstants.ISSUER_SET));
             return decoder;
         }
     }
 
-    /** A token as Google would issue it for this email; adjust claims to make it invalid. */
+    /** A valid ID token for this email; adjust claims to make it invalid. */
     public static String token(String email, UnaryOperator<JWTClaimsSet.Builder> adjust) {
         return sign(KEY, adjust.apply(claims(email)).build());
     }
@@ -59,13 +59,13 @@ public final class TestGoogleTokens {
     private static JWTClaimsSet.Builder claims(String email) {
         Instant now = Instant.now();
         return new JWTClaimsSet.Builder()
-                .issuer("https://accounts.google.com")
-                .audience(CLIENT_ID)
-                .subject("1234567890")
+                .issuer(TestConstants.ISSUER)
+                .audience(TestConstants.CLIENT_ID)
+                .subject(TestConstants.SUBJECT)
                 .claim("email", email)
                 .claim("email_verified", true)
-                .claim("name", "Test Person")
-                .claim("picture", "https://example.test/p.png")
+                .claim("name", TestConstants.PERSON_NAME)
+                .claim("picture", TestConstants.PICTURE_URL)
                 .issueTime(Date.from(now))
                 .expirationTime(Date.from(now.plus(Duration.ofHours(1))));
     }

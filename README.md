@@ -61,12 +61,11 @@ export TESTCONTAINERS_DOCKER_SOCKET_OVERRIDE=/var/run/docker.sock
 | `SPRING_CASSANDRA_USERNAME` / `SPRING_CASSANDRA_PASSWORD` | — | Credentials for a secured cluster |
 | `ASTRA_SECURE_BUNDLE` + `ASTRA_TOKEN_FILE` | — | Use DataStax Astra DB: path to the secure connect bundle + path to the token file. `ASTRA_TOKEN` (the value) also works but is not recommended. |
 | `ROAMPLAN_SEED_MODE` | `sync` | `sync`: apply the seed when `catalog.json` changed, never overwriting rows edited in the database. `if-empty`, `force` (overwrite edits; local only) or `off`. The old value `upsert` means `sync`. |
-| `ROAMPLAN_CORS_ORIGINS` | `http://localhost:5173` | Allowed browser origins when the web app is on another host |
+| `ROAMPLAN_CORS_ORIGINS` | empty | Allowed browser origins when the web app is on another host (empty = same-origin only) |
 | `PORT` | `8080` | API port |
-| `ROAMPLAN_GOOGLE_CLIENT_ID` | empty | Google OAuth client id for admin sign-in (public). Empty = admin disabled |
-| `ROAMPLAN_ADMIN_EMAILS` | empty | Comma-separated Google accounts allowed into `/api/admin/**`. Keep it out of the repo |
-| `VITE_GOOGLE_CLIENT_ID` (frontend) | empty | The same client id, for the sign-in button on `/admin` |
-| `ROAMPLAN_SITE_URL` | `http://localhost:5173/` | The website; opening the API's root URL redirects here |
+| `ROAMPLAN_GOOGLE_CLIENT_ID`, `ROAMPLAN_ADMIN_EMAILS`, `ROAMPLAN_GOOGLE_JWK_SET_URI`, `ROAMPLAN_GOOGLE_ISSUERS` | empty | Admin sign-in; all four required, otherwise admin is disabled |
+| `VITE_GOOGLE_CLIENT_ID`, `VITE_GOOGLE_GSI_CLIENT_URL` (frontend) | empty | Admin sign-in button on `/admin` |
+| `ROAMPLAN_SITE_URL` | empty | The website; opening the API's root URL redirects here (empty = 404) |
 | `VITE_API_BASE` (frontend) | empty | API base URL when not using the dev proxy |
 
 ## Data model (Cassandra)
@@ -114,20 +113,6 @@ node scripts/build-seed.mjs     # reads legacy-static/destinations-data.js, then
 * Currently 24 of 36 places have photos (20 of them have 3–4) and 18 have sourced history. Places without free photos (mostly small private estates, adventure operators and very local spots) show a placeholder.
 
 Restart the API after regenerating. In the default `sync` mode a changed file is applied to new places and to places still as the seed wrote them; places edited in the database (`updated_by` is not `seed`) keep their edits, and places removed from the file are not deleted. Use `ROAMPLAN_SEED_MODE=force` locally to reset everything to the file.
-
-## Admin sign-in
-
-`/admin` on the website uses **Sign in with Google**. Google returns a signed ID token; the API verifies it on every
-`/api/admin/**` request: the signature against Google's published keys, the issuer, the audience (our client id),
-expiry and a verified email. It then checks the email against `ROAMPLAN_ADMIN_EMAILS`. Missing or invalid token: 401;
-valid but not on the list: 403. No passwords, client secrets, sessions or cookies. Google's script loads only on `/admin`.
-
-Setup (once): in [Google Cloud Console](https://console.cloud.google.com/apis/credentials) create an
-**OAuth client ID** of type **Web application** with these **Authorized JavaScript origins**:
-`http://localhost:5173` and `https://yashaswipratick.github.io`. Then set the client id in
-`frontend/.env.local` (`VITE_GOOGLE_CLIENT_ID`), as a GitHub **repository variable** `GOOGLE_CLIENT_ID`, and on the API
-(`ROAMPLAN_GOOGLE_CLIENT_ID`, or IntelliJ VM option `-Droamplan.auth.google-client-id=...`), plus the admin email(s)
-(`ROAMPLAN_ADMIN_EMAILS` / `-Droamplan.auth.admin-emails=...`).
 
 ## Deploy (free tiers)
 
