@@ -96,12 +96,24 @@ Photos are a `photo` user-defined type (URL, caption, author, licence, source); 
 | `POST /api/itineraries` | Create |
 | `GET /api/itineraries/{id}` | View (anyone with the id — share links) |
 | `PUT /api/itineraries/{id}` · `DELETE /api/itineraries/{id}` | Owner only |
+| `GET /api/admin/me` | Admin: who is signed in |
+| `GET /api/admin/destinations/{id}/places` · `GET /api/admin/places/{id}` | Admin: places including hidden ones |
+| `POST /api/admin/destinations` · `PUT /api/admin/destinations/{id}` | Admin: create / edit a destination |
+| `POST /api/admin/places` · `PUT /api/admin/places/{id}` | Admin: create / edit a place (photos unchanged) |
+| `PUT /api/admin/places/{id}/visibility` | Admin: hide or show a place |
+
+**Admin endpoints** need `Authorization: Bearer <ID token>` from an allow-listed account (401 without, 403 if not
+allowed). Edits send the `updatedAt` they started from as `expectedUpdatedAt`; if someone saved in between, the API
+answers 409 instead of overwriting. Every write records the editor and time, so the seed never overwrites it.
+Hidden places stay in the database but are left out of every public endpoint and cannot be planned.
 
 **Ownership (no accounts yet):** the browser generates a random id, stored in `localStorage` and sent as `X-Client-Id`. It owns the trips created in that browser. Anyone with a trip link can view it, but only the owner can change it. This is not authentication: it's a stand-in until user accounts are added.
 
 ## Catalogue content
 
-`backend/src/main/resources/seed/catalog.json` is generated — do not edit it by hand:
+Content is edited on the site's **Admin** pages and stored in Cassandra, the source of truth. Production runs with
+`ROAMPLAN_SEED_MODE=off`. `backend/src/main/resources/seed/catalog.json` is only starter data for an empty local or
+test database; it is generated, so do not edit it by hand:
 
 ```bash
 node scripts/build-seed.mjs     # reads legacy-static/destinations-data.js, then queries Wikipedia & Wikimedia Commons

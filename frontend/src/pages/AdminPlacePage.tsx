@@ -1,0 +1,137 @@
+import { useState } from 'react'
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import { AdminGate, Field } from '../components/AdminForm'
+import { slugify } from '../lib/slug'
+import { ErrorBox, Loading } from '../components/Status'
+import { adminApi, api } from '../lib/api'
+import { useAsync, useDocumentTitle } from '../lib/hooks'
+import type { Place, PlaceInput } from '../lib/types'
+
+const EMPTY: PlaceInput = {
+  id: '', name: '', area: '', circuit: '', tags: [], crowd: '', duration: '', overview: '', whyFamous: '',
+  bestTime: '', history: '', historySourceUrl: '', notes: '', mapQuery: '', officialUrl: '', nearby: [], hidden: false,
+}
+
+function toInput(p: Place): PlaceInput {
+  return {
+    name: p.name ?? '', area: p.area ?? '', circuit: p.circuit ?? '', tags: p.tags ?? [], crowd: p.crowd ?? '',
+    duration: p.duration ?? '', overview: p.overview ?? '', whyFamous: p.whyFamous ?? '', bestTime: p.bestTime ?? '',
+    history: p.history ?? '', historySourceUrl: p.historySourceUrl ?? '', notes: p.notes ?? '',
+    mapQuery: p.mapQuery ?? '', officialUrl: p.officialUrl ?? '', nearby: p.nearby ?? [], hidden: !!p.hidden,
+    expectedUpdatedAt: p.updatedAt,
+  }
+}
+
+export default function AdminPlacePage() {
+  return <AdminGate><PlaceEditor /></AdminGate>
+}
+
+function PlaceEditor() {
+  const { id } = useParams()
+  const isNew = !id
+  const [search] = useSearchParams()
+  const navigate = useNavigate()
+  const loaded = useAsync(() => (id ? adminApi.place(id) : Promise.resolve(null)), [id])
+  const destinationId = loaded.data?.destinationId ?? search.get('destination') ?? ''
+  const destination = useAsync(() => (destinationId ? api.destination(destinationId) : Promise.resolve(null)), [destinationId])
+  const siblings = useAsync(() => (destinationId ? adminApi.places(destinationId) : Promise.resolve([])), [destinationId])
+  const [draft, setDraft] = useState<PlaceInput | null>(null)
+  const [tagsText, setTagsText] = useState<string | null>(null)
+  const [idTouched, setIdTouched] = useState(false)
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState<string | null>(null)
+  useDocumentTitle(isNew ? 'New place' : loaded.data ? `Edit ${loaded.data.name}` : 'Admin')
+
+  if (loaded.error) return <ErrorBox message={loaded.error} onRetry={loaded.reload} />
+  if (loaded.loading) return <Loading />
+  if (!destinationId) return <ErrorBox message="Open “New place” from a destination's admin page." />
+
+  const value = draft ?? (loaded.data ? toInput(loaded.data) : EMPTY)
+  const set = (patch: Partial<PlaceInput>) => setDraft({ ...value, ...patch })
+  const circuits = [...new Set((siblings.data ?? []).map((s) => s.circuit))].sort()
+  const others = (siblings.data ?? []).filter((s) => s.id !== id)
+  const toggleNearby = (other: string) =>
+    set({ nearby: value.nearby.includes(other) ? value.nearby.filter((n) => n !== other) : [...value.nearby, other] })
+
+  const save = async (e: React.FormEvent) => {
+    e.preventDefault()
+    setBusy(true)
+    setError(null)
+    try {
+      if (isNew) await adminApi.createPlace({ ...value, destinationId })
+      else await adminApi.updatePlace(id, value)
+      navigate(`/admin/destinations/${destinationId}`, { state: { notice: isNew ? `“${value.name}” created.` : `“${value.name}” saved.` } })
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Save failed')
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  return (
+    <>
+      <p className="crumbs">
+        <Link to="/admin">Admin</Link> › <Link to={`/admin/destinations/${destinationId}`}>{destination.data?.name ?? destinationId}</Link> › {isNew ? 'New place' : loaded.data?.name}
+      </p>
+      <form className="panel admin" onSubmit={save}>
+        <h1>{isNew ? 'New place' : `Edit ${loaded.data?.name}`}</h1>
+        {!isNew && <p className="muted">Photos: {loaded.data?.photos.length ?? 0}. Managing photos comes in the next update.</p>}
+        <div className="form-grid">
+          <Field label="Name" required max={120} value={value.name}
+            onChange={(name) => set({ name, ...(isNew && !idTouched ? { id: slugify(name) } : {}) })} />
+          {isNew && (
+            <Field label="Id (in the address)" required max={80} value={value.id ?? ''}
+              hint="Lower-case words and hyphens. Cannot be changed later."
+              onChange={(v) => { setIdTouched(true); set({ id: v }) }} />
+          )}
+          <label>
+            <span>Circuit<span className="req" aria-hidden> *</span></span>
+            <input list="circuits" required maxLength={120} value={value.circuit} onChange={(e) => set({ circuit: e.target.value })} />
+            <datalist id="circuits">{circuits.map((c) => <option key={c} value={c} />)}</datalist>
+            <small className="muted">Groups places on the destination page. Pick one or type a new one.</small>
+          </label>
+          <Field label="Area" max={120} value={value.area} onChange={(area) => set({ area })} />
+          <Field label="Typical visit" max={120} value={value.duration} placeholder="e.g. 1–2 hours" onChange={(duration) => set({ duration })} />
+          <Field label="Crowds" max={200} value={value.crowd} placeholder="e.g. Busy on weekends" onChange={(crowd) => set({ crowd })} />
+          <label className="wide">
+            <span>Tags</span>
+            <input maxLength={600} value={tagsText ?? value.tags.join(', ')} placeholder="Nature, Waterfall, Family"
+              onChange={(e) => { setTagsText(e.target.value); set({ tags: e.target.value.split(',').map((t) => t.trim()).filter(Boolean) }) }} />
+            <small className="muted">Separate with commas.</small>
+          </label>
+          <Field label="Overview" rows={3} max={2000} value={value.overview} onChange={(overview) => set({ overview })} />
+          <Field label="Why it is famous" rows={3} max={4000} value={value.whyFamous} onChange={(whyFamous) => set({ whyFamous })} />
+          <Field label="Best time to visit" rows={2} max={1000} value={value.bestTime} onChange={(bestTime) => set({ bestTime })} />
+          <Field label="History" rows={5} max={8000} value={value.history} onChange={(history) => set({ history })} />
+          <Field label="History source (URL)" type="url" max={500} value={value.historySourceUrl} onChange={(historySourceUrl) => set({ historySourceUrl })} />
+          <Field label="Official website (URL)" type="url" max={500} value={value.officialUrl} onChange={(officialUrl) => set({ officialUrl })} />
+          <Field label="Practical notes" rows={2} max={2000} value={value.notes} onChange={(notes) => set({ notes })} />
+          <Field label="Maps search text" wide max={200} value={value.mapQuery} hint="What to search on the map. Empty = the place's name."
+            onChange={(mapQuery) => set({ mapQuery })} />
+        </div>
+        <fieldset className="nearby-picker">
+          <legend>Nearby places</legend>
+          {siblings.loading && <Loading />}
+          {others.length === 0 && !siblings.loading && <p className="muted">No other places in this destination yet.</p>}
+          <div className="nearby-options">
+            {others.map((o) => (
+              <label key={o.id} className="check">
+                <input type="checkbox" checked={value.nearby.includes(o.id)} onChange={() => toggleNearby(o.id)} /> {o.name}
+              </label>
+            ))}
+          </div>
+        </fieldset>
+        <label className="check">
+          <input type="checkbox" checked={value.hidden} onChange={(e) => set({ hidden: e.target.checked })} />
+          Hidden: keep it, but don't show it on the public site
+        </label>
+        {error && <ErrorBox message={error} onRetry={error.includes('changed by someone else') ? () => { setDraft(null); setTagsText(null); setError(null); loaded.reload() } : undefined} />}
+        <div className="row-actions">
+          <button className="btn primary" disabled={busy}>{busy ? 'Saving…' : isNew ? 'Create place' : 'Save changes'}</button>
+          <Link className="btn ghost" to={`/admin/destinations/${destinationId}`}>Cancel</Link>
+          {!isNew && !value.hidden && <Link className="btn ghost" to={`/places/${id}`}>View on site ↗</Link>}
+        </div>
+      </form>
+    </>
+  )
+}

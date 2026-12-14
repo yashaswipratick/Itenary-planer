@@ -33,7 +33,8 @@ services:
         sync: false
       - key: CASSANDRA_KEYSPACE
         value: roamplan
+      # Content is edited in the app (Cassandra is the source of truth); the seed file never touches production.
       - key: ROAMPLAN_SEED_MODE
-        value: sync
+        value: "off"
       - key: ROAMPLAN_CORS_ORIGINS
         sync: false

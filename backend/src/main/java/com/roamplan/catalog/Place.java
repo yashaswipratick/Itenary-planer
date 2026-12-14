@@ -28,6 +28,8 @@ public record Place(
         @Column("official_url") String officialUrl,
         List<String> nearby,
         List<Photo> photos,
+        /** True = kept but not shown publicly. Null (seeded rows) = visible. */
+        Boolean hidden,
         @Column("updated_at") Instant updatedAt,
         /** "seed" for catalogue imports, otherwise the editor's identity - never sent to clients. */
         @JsonIgnore @Column("updated_by") String updatedBy) {
@@ -40,6 +42,11 @@ public record Place(
 
     Place stamped(Instant at, String by) {
         return new Place(id, destinationId, name, area, circuit, tags, crowd, duration, overview, whyFamous, bestTime,
-                history, historySourceUrl, notes, mapQuery, officialUrl, nearby, photos, at, by);
+                history, historySourceUrl, notes, mapQuery, officialUrl, nearby, photos, hidden, at, by);
+    }
+
+    /** Whether the public site may show this place. (Not named isX/getX, so it is not serialised.) */
+    public boolean publiclyVisible() {
+        return !Boolean.TRUE.equals(hidden);
     }
 }

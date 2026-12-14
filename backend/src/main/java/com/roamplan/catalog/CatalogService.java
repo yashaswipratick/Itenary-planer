@@ -28,22 +28,26 @@ public class CatalogService {
         return destinations.findById(id).orElseThrow(() -> new NotFoundException("Unknown destination: " + id));
     }
 
-    /** Places of a destination, ordered by circuit then name; optional circuit filter and text search. */
+    /** Public places of a destination, ordered by circuit then name; optional circuit filter and text search. */
     public List<PlaceSummary> listPlaces(String destinationId, String circuit, String query) {
         getDestination(destinationId);
         String q = query == null ? "" : query.strip().toLowerCase(Locale.ROOT);
         return summaries.findByDestinationId(destinationId).stream()
+                .filter(p -> !Boolean.TRUE.equals(p.hidden()))
                 .filter(p -> circuit == null || circuit.isBlank() || circuit.equals(p.circuit()))
                 .filter(p -> q.isEmpty() || matches(p, q))
                 .toList();
     }
 
+    /** A publicly visible place; hidden places answer 404 like unknown ones. */
     public Place getPlace(String id) {
-        return places.findById(id).orElseThrow(() -> new NotFoundException("Unknown place: " + id));
+        return places.findById(id).filter(Place::publiclyVisible)
+                .orElseThrow(() -> new NotFoundException("Unknown place: " + id));
     }
 
+    /** Publicly visible places among the ids (unknown and hidden ids are left out). */
     public List<Place> getPlaces(Collection<String> ids) {
-        return places.findAllById(ids);
+        return places.findAllById(ids).stream().filter(Place::publiclyVisible).toList();
     }
 
     private static boolean matches(PlaceSummary p, String q) {

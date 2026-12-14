@@ -75,7 +75,7 @@ class SeedAndSchemaIT extends IntegrationTest {
                     original.circuit(), original.tags(), original.crowd(), original.duration(), original.overview(),
                     original.whyFamous(), original.bestTime(), original.history(), original.historySourceUrl(),
                     original.notes(), original.mapQuery(), original.officialUrl(), original.nearby(),
-                    original.photos(), Instant.now(), "editor@example.test"));
+                    original.photos(), original.hidden(), Instant.now(), com.roamplan.TestConstants.ADMIN_EMAIL));
             Place seededSibling = places.findById("abbey-falls").orElseThrow();
 
             // A new seed file arrives with the original content for both places.

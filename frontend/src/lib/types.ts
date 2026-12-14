@@ -16,6 +16,7 @@ export interface Destination {
   bestTime: string
   historySourceUrl: string | null
   heroPhoto: Photo | null
+  updatedAt?: string | null
 }
 
 export interface PlaceSummary {
@@ -31,6 +32,7 @@ export interface PlaceSummary {
   bestTime: string
   photoCount: number | null
   coverPhoto: Photo | null
+  hidden?: boolean | null
 }
 
 export interface Place {
@@ -52,6 +54,44 @@ export interface Place {
   officialUrl: string | null
   nearby: string[]
   photos: Photo[]
+  hidden?: boolean | null
+  updatedAt?: string | null
+}
+
+/** Admin: create (id required) or edit a destination. */
+export interface DestinationInput {
+  id?: string
+  name: string
+  country: string
+  state: string
+  tagline: string
+  summary: string
+  bestTime: string
+  historySourceUrl: string
+  expectedUpdatedAt?: string | null
+}
+
+/** Admin: create (id and destinationId required) or edit a place. Photos are managed separately. */
+export interface PlaceInput {
+  id?: string
+  destinationId?: string
+  name: string
+  area: string
+  circuit: string
+  tags: string[]
+  crowd: string
+  duration: string
+  overview: string
+  whyFamous: string
+  bestTime: string
+  history: string
+  historySourceUrl: string
+  notes: string
+  mapQuery: string
+  officialUrl: string
+  nearby: string[]
+  hidden: boolean
+  expectedUpdatedAt?: string | null
 }
 
 export interface PlaceDetail {

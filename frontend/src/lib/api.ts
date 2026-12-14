@@ -1,5 +1,7 @@
+import { signOut, storedToken } from './auth'
 import type {
-  Destination, Itinerary, ItineraryInput, ItineraryListItem, PlaceDetail, PlaceSummary, PlanRequest, PlanResponse,
+  Destination, DestinationInput, Itinerary, ItineraryInput, ItineraryListItem, Place, PlaceDetail, PlaceInput,
+  PlaceSummary, PlanRequest, PlanResponse,
 } from './types'
 
 const BASE = (import.meta.env.VITE_API_BASE ?? '').replace(/\/$/, '')
@@ -60,6 +62,37 @@ export const api = {
   updateItinerary: (id: string, body: ItineraryInput) =>
     request<Itinerary>(`/api/itineraries/${encodeURIComponent(id)}`, { method: 'PUT', body: JSON.stringify(body) }),
   deleteItinerary: (id: string) => request<void>(`/api/itineraries/${encodeURIComponent(id)}`, { method: 'DELETE' }),
+}
+
+/** Admin calls carry the stored sign-in token. An expired or missing sign-in ends the session. */
+async function adminRequest<T>(path: string, init: RequestInit = {}): Promise<T> {
+  const token = storedToken()
+  if (!token) throw new ApiError(401, 'Your admin sign-in has expired. Sign in again on the Admin page.')
+  try {
+    return await request<T>(path, { ...init, headers: { Authorization: `Bearer ${token}`, ...init.headers } })
+  } catch (e) {
+    if (e instanceof ApiError && e.status === 401) {
+      signOut()
+      throw new ApiError(401, 'Your admin sign-in has expired. Sign in again on the Admin page.')
+    }
+    throw e
+  }
+}
+
+const json = (method: string, body: unknown): RequestInit => ({ method, body: JSON.stringify(body) })
+
+export const adminApi = {
+  places: (destinationId: string) =>
+    adminRequest<PlaceSummary[]>(`/api/admin/destinations/${encodeURIComponent(destinationId)}/places`),
+  place: (id: string) => adminRequest<Place>(`/api/admin/places/${encodeURIComponent(id)}`),
+  createDestination: (body: DestinationInput) => adminRequest<Destination>('/api/admin/destinations', json('POST', body)),
+  updateDestination: (id: string, body: DestinationInput) =>
+    adminRequest<Destination>(`/api/admin/destinations/${encodeURIComponent(id)}`, json('PUT', body)),
+  createPlace: (body: PlaceInput) => adminRequest<Place>('/api/admin/places', json('POST', body)),
+  updatePlace: (id: string, body: PlaceInput) =>
+    adminRequest<Place>(`/api/admin/places/${encodeURIComponent(id)}`, json('PUT', body)),
+  setHidden: (id: string, hidden: boolean, expectedUpdatedAt: string | null | undefined) =>
+    adminRequest<Place>(`/api/admin/places/${encodeURIComponent(id)}/visibility`, json('PUT', { hidden, expectedUpdatedAt })),
 }
 
 export function mapsSearchUrl(query: string): string {

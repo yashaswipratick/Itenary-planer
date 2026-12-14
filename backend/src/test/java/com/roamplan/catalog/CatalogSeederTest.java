@@ -48,7 +48,7 @@ class CatalogSeederTest {
 
     private static Place place(String id, String destination, String circuit, String name, String updatedBy) {
         return new Place(id, destination, name, "area", circuit, List.of(), null, "1 hour", "overview", null, null,
-                null, null, null, name, null, List.of(), List.of(), updatedBy == null ? null : EARLIER, updatedBy);
+                null, null, null, name, null, List.of(), List.of(), null, updatedBy == null ? null : EARLIER, updatedBy);
     }
 
     private static CatalogSeeder.Catalog catalog(Place... ps) {

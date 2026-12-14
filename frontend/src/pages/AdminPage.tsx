@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ErrorBox, Loading } from '../components/Status'
 import { api, ApiError, type AdminProfile } from '../lib/api'
+import { useAsync } from '../lib/hooks'
 import { ADMIN_SIGN_IN_CONFIGURED, GOOGLE_CLIENT_ID, loadGoogle, readProfile, signOut, storedToken, storeToken } from '../lib/auth'
 import { useDocumentTitle } from '../lib/hooks'
 
@@ -87,8 +88,8 @@ export default function AdminPage() {
               <div className="muted">{state.profile.email} · admin</div>
             </div>
           </div>
-          <p className="notice">You are signed in as an admin. Editing destinations, places and photos is coming next.</p>
-          <button className="btn" onClick={leave}>Sign out</button>
+          <button className="btn small ghost" onClick={leave}>Sign out</button>
+          <AdminDestinations />
         </>
       )}
 
@@ -106,5 +107,27 @@ export default function AdminPage() {
         </>
       )}
     </div>
+  )
+}
+
+function AdminDestinations() {
+  const list = useAsync(() => api.destinations(), [])
+  return (
+    <section className="admin-section">
+      <div className="admin-head">
+        <h2>Destinations</h2>
+        <Link className="btn primary small" to="/admin/destinations/new">+ New destination</Link>
+      </div>
+      {list.error && <ErrorBox message={list.error} onRetry={list.reload} />}
+      {list.loading && <Loading />}
+      <ul className="admin-list">
+        {list.data?.map((d) => (
+          <li key={d.id}>
+            <Link to={`/admin/destinations/${d.id}`}><b>{d.name}</b></Link>
+            <span className="muted"> · {d.state ? `${d.state}, ` : ''}{d.country}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
   )
 }

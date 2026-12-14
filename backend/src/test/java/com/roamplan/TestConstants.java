@@ -48,6 +48,14 @@ public final class TestConstants {
         return "Basic " + Base64.getEncoder().encodeToString(pair.getBytes(StandardCharsets.UTF_8));
     }
 
+    // --- catalogue editing (ids created by tests are removed again) ---
+    public static final String TEST_ID_PREFIX = "it-";
+    /** A seeded place the admin tests edit and then restore. */
+    public static final String SEEDED_PLACE_ID = "abbey-falls";
+    public static final String SEEDED_DESTINATION_ID = "coorg";
+    public static final String OTHER_SEEDED_DESTINATION_ID = "kerala-border";
+    public static final String SOURCE_URL = "https://source.example.test/article";
+
     // --- website ---
     public static final String SITE_URL = "https://site.example.test/app/";
     public static final String SITE_ORIGIN = "https://site.example.test";

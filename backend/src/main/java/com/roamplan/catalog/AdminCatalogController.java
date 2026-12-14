@@ -1,0 +1,77 @@
+package com.roamplan.catalog;
+
+import com.roamplan.catalog.AdminCatalogDtos.DestinationInput;
+import com.roamplan.catalog.AdminCatalogDtos.PlaceInput;
+import com.roamplan.catalog.AdminCatalogDtos.VisibilityInput;
+import jakarta.validation.Valid;
+import java.util.List;
+import java.util.Locale;
+import org.springframework.http.HttpStatus;
+import org.springframework.security.core.annotation.AuthenticationPrincipal;
+import org.springframework.security.oauth2.jwt.Jwt;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.PutMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.ResponseStatus;
+import org.springframework.web.bind.annotation.RestController;
+
+/** Catalogue editing. Under /api/admin/**, so only allow-listed admins reach it (see SecurityConfig). */
+@RestController
+@RequestMapping("/api/admin")
+public class AdminCatalogController {
+
+    private final CatalogAdminService admin;
+
+    public AdminCatalogController(CatalogAdminService admin) {
+        this.admin = admin;
+    }
+
+    private static String editor(Jwt jwt) {
+        return jwt.getClaimAsString("email").trim().toLowerCase(Locale.ROOT);
+    }
+
+    /** All places of a destination, hidden ones included. */
+    @GetMapping("/destinations/{id}/places")
+    public List<PlaceSummary> places(@PathVariable String id) {
+        return admin.listPlaces(id);
+    }
+
+    /** A place with all fields, even when hidden. */
+    @GetMapping("/places/{id}")
+    public Place place(@PathVariable String id) {
+        return admin.getPlace(id);
+    }
+
+    @PostMapping("/destinations")
+    @ResponseStatus(HttpStatus.CREATED)
+    public Destination createDestination(@Valid @RequestBody DestinationInput in, @AuthenticationPrincipal Jwt jwt) {
+        return admin.createDestination(in, editor(jwt));
+    }
+
+    @PutMapping("/destinations/{id}")
+    public Destination updateDestination(@PathVariable String id, @Valid @RequestBody DestinationInput in,
+                                         @AuthenticationPrincipal Jwt jwt) {
+        return admin.updateDestination(id, in, editor(jwt));
+    }
+
+    @PostMapping("/places")
+    @ResponseStatus(HttpStatus.CREATED)
+    public Place createPlace(@Valid @RequestBody PlaceInput in, @AuthenticationPrincipal Jwt jwt) {
+        return admin.createPlace(in, editor(jwt));
+    }
+
+    @PutMapping("/places/{id}")
+    public Place updatePlace(@PathVariable String id, @Valid @RequestBody PlaceInput in,
+                             @AuthenticationPrincipal Jwt jwt) {
+        return admin.updatePlace(id, in, editor(jwt));
+    }
+
+    @PutMapping("/places/{id}/visibility")
+    public Place setVisibility(@PathVariable String id, @RequestBody VisibilityInput in,
+                               @AuthenticationPrincipal Jwt jwt) {
+        return admin.setHidden(id, in.hidden(), in.expectedUpdatedAt(), editor(jwt));
+    }
+}
