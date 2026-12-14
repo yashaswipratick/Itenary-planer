@@ -50,6 +50,7 @@ Run the backend unit tests with `cd backend && ./mvnw test`; type-check and buil
 | `ROAMPLAN_SEED_MODE` | `upsert` | `upsert` (load seed every start), `if-empty`, or `off` |
 | `ROAMPLAN_CORS_ORIGINS` | `http://localhost:5173` | Allowed browser origins when the web app is on another host |
 | `PORT` | `8080` | API port |
+| `ROAMPLAN_SITE_URL` | `http://localhost:5173/` | The website; opening the API's root URL redirects here |
 | `VITE_API_BASE` (frontend) | empty | API base URL when not using the dev proxy |
 
 ## Data model (Cassandra)

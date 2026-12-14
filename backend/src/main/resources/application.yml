@@ -17,6 +17,8 @@ spring:
     schema-action: none   # schema is applied from schema.cql by CassandraSchemaConfig
 
 roamplan:
+  # The website. Opening the API's root URL (/) redirects here.
+  site-url: ${ROAMPLAN_SITE_URL:http://localhost:5173/}
   astra:
     # To use DataStax Astra DB, give the secure connect bundle and the application token.
     # Prefer token-file (a path) over token (the value) so the secret never sits in config:
