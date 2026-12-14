@@ -1,13 +1,18 @@
 package com.roamplan.catalog;
 
 import com.roamplan.catalog.AdminCatalogDtos.DestinationInput;
+import com.roamplan.catalog.AdminCatalogDtos.PhotoItem;
 import com.roamplan.catalog.AdminCatalogDtos.PlaceInput;
 import com.roamplan.common.ConflictException;
 import com.roamplan.common.NotFoundException;
+import com.roamplan.photos.CommonsClient;
+import com.roamplan.photos.CommonsLinks;
 import java.net.URI;
 import java.time.Clock;
 import java.time.Instant;
 import java.time.temporal.ChronoUnit;
+import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
@@ -19,7 +24,8 @@ import org.springframework.stereotype.Service;
 
 /**
  * Admin edits of the catalogue. Every write is stamped with the editor and time (so the seeder never overwrites it)
- * and keeps the denormalised places_by_destination cards in step with the places table. Photos are not changed here.
+ * and keeps the denormalised places_by_destination cards in step with the places table. Photos are links to
+ * Wikimedia Commons, looked up on the server so only freely licensed files with their attribution are stored.
  */
 @Service
 public class CatalogAdminService {
@@ -27,19 +33,21 @@ public class CatalogAdminService {
     private final DestinationRepository destinations;
     private final PlaceRepository places;
     private final PlaceSummaryRepository summaries;
+    private final CommonsClient commons;
     private final Clock clock;
 
     @Autowired
     public CatalogAdminService(DestinationRepository destinations, PlaceRepository places,
-                               PlaceSummaryRepository summaries) {
-        this(destinations, places, summaries, Clock.systemUTC());
+                               PlaceSummaryRepository summaries, CommonsClient commons) {
+        this(destinations, places, summaries, commons, Clock.systemUTC());
     }
 
     CatalogAdminService(DestinationRepository destinations, PlaceRepository places, PlaceSummaryRepository summaries,
-                        Clock clock) {
+                        CommonsClient commons, Clock clock) {
         this.destinations = destinations;
         this.places = places;
         this.summaries = summaries;
+        this.commons = commons;
         this.clock = clock;
     }
 
@@ -102,12 +110,61 @@ public class CatalogAdminService {
     public Place setHidden(String id, boolean hidden, Instant expectedUpdatedAt, String editor) {
         Place current = getPlace(id);
         checkNotStale(current.updatedAt(), expectedUpdatedAt, "place");
-        Place updated = new Place(current.id(), current.destinationId(), current.name(), current.area(),
+        return replace(current, copy(current, current.photos(), hidden, editor));
+    }
+
+    private Place copy(Place current, List<Photo> photos, boolean hidden, String editor) {
+        return new Place(current.id(), current.destinationId(), current.name(), current.area(),
                 current.circuit(), current.tags(), current.crowd(), current.duration(), current.overview(),
                 current.whyFamous(), current.bestTime(), current.history(), current.historySourceUrl(),
-                current.notes(), current.mapQuery(), current.officialUrl(), current.nearby(), current.photos(),
+                current.notes(), current.mapQuery(), current.officialUrl(), current.nearby(), photos,
                 hidden, now(), editor);
-        return replace(current, updated);
+    }
+
+    // ---------------------------------------------------------------- photos
+
+    /** A preview of the photo a link points to; nothing is saved. */
+    public Photo lookupPhoto(String link) {
+        return commons.lookup(link);
+    }
+
+    /** Replace a place's photos with the list given, in that order (the first is the cover). */
+    public Place setPhotos(String id, List<PhotoItem> items, Instant expectedUpdatedAt, String editor) {
+        Place current = getPlace(id);
+        checkNotStale(current.updatedAt(), expectedUpdatedAt, "place");
+        List<Photo> photos = resolve(items, current.photos());
+        return replace(current, copy(current, photos, !current.publiclyVisible(), editor));
+    }
+
+    /** Set or (item null) remove a destination's hero photo. */
+    public Destination setHeroPhoto(String id, PhotoItem item, Instant expectedUpdatedAt, String editor) {
+        Destination d = requireDestination(id);
+        checkNotStale(d.updatedAt(), expectedUpdatedAt, "destination");
+        List<Photo> existing = d.heroPhoto() == null ? List.of() : List.of(d.heroPhoto());
+        Photo hero = item == null ? null : resolve(List.of(item), existing).getFirst();
+        return destinations.save(new Destination(d.id(), d.name(), d.country(), d.state(), d.tagline(), d.summary(),
+                d.bestTime(), d.historySourceUrl(), hero, now(), editor));
+    }
+
+    /**
+     * Photos already stored (same Commons file) are kept as they are; any other link is looked up on Commons, so
+     * the image, author and licence always come from Commons and never from the request. A caption may be edited.
+     */
+    private List<Photo> resolve(List<PhotoItem> items, List<Photo> existing) {
+        List<Photo> out = new ArrayList<>();
+        Set<String> seen = new HashSet<>();
+        for (PhotoItem item : items == null ? List.<PhotoItem>of() : items) {
+            if (!seen.add(CommonsLinks.fileTitle(item.sourceUrl()))) {
+                throw new IllegalArgumentException("The same photo is in the list twice: " + item.sourceUrl());
+            }
+            Photo base = (existing == null ? List.<Photo>of() : existing).stream()
+                    .filter(p -> CommonsLinks.sameFile(p.sourceUrl(), item.sourceUrl())).findFirst()
+                    .orElseGet(() -> commons.lookup(item.sourceUrl()));
+            String caption = text(item.caption());
+            out.add(caption == null ? base
+                    : new Photo(base.url(), caption, base.credit(), base.license(), base.sourceUrl()));
+        }
+        return out;
     }
 
     private Place place(String id, String destinationId, PlaceInput in, List<Photo> photos, boolean hidden,

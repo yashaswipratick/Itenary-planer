@@ -36,5 +36,12 @@ services:
       # Content is edited in the app (Cassandra is the source of truth); the seed file never touches production.
       - key: ROAMPLAN_SEED_MODE
         value: "off"
+      # Photos are Wikimedia Commons links looked up by the API; values are set in the dashboard.
+      - key: ROAMPLAN_COMMONS_API_URL
+        sync: false
+      - key: ROAMPLAN_COMMONS_USER_AGENT
+        sync: false
+      - key: ROAMPLAN_COMMONS_LICENCES
+        sync: false
       - key: ROAMPLAN_CORS_ORIGINS
         sync: false

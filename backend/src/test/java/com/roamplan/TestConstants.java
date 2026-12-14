@@ -63,4 +63,24 @@ public final class TestConstants {
     /** Values that must be refused as the site URL: relative, script, non-HTTP scheme, no host. */
     public static final List<String> INVALID_SITE_URLS = List.of(
             "/app/", "javascript:alert(1)", "ftp://files.example.test/", "https://");
+
+    // ---------------------------------------------------------------- Wikimedia Commons (served by StubCommons)
+
+    public static final String COMMONS_USER_AGENT = "RoamPlan-IT/0 (https://site.example.test/contact)";
+    public static final String COMMONS_LICENCES_SETTING = "CC0, CC BY, Public domain";
+    public static final List<String> COMMONS_LICENCES = List.of("CC0", "CC BY", "Public domain");
+    public static final String COMMONS_FILE_PAGES = "https://commons.example.test/wiki/";
+    public static final String COMMONS_IMAGES = "https://images.example.test/thumb/";
+    /** Files the stub knows. The names say what each one tests. */
+    public static final String FREE_PHOTO = "File:It free photo.jpg";
+    public static final String SECOND_FREE_PHOTO = "File:It second photo.png";
+    public static final String NON_FREE_PHOTO = "File:It non free.jpg";
+    public static final String TINY_PHOTO = "File:It tiny.jpg";
+    public static final String DRAWING = "File:It drawing.svg";
+    public static final String FAILING_FILE = "File:It commons down.jpg";
+    public static final String MISSING_FILE = "File:It does not exist.jpg";
+    public static final String PHOTO_AUTHOR = "Test Photographer";
+    public static final String PHOTO_DESCRIPTION = "A waterfall in the test hills";
+    public static final String FREE_LICENCE = "CC BY-SA 4.0";
+    public static final String NON_FREE_LICENCE = "Fair use";
 }
