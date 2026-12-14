@@ -25,6 +25,6 @@ services:
       - key: CASSANDRA_KEYSPACE
         value: roamplan
       - key: ROAMPLAN_SEED_MODE
-        value: upsert
+        value: sync
       - key: ROAMPLAN_CORS_ORIGINS
         value: https://yashaswipratick.github.io

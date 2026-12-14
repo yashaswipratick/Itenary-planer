@@ -47,7 +47,7 @@ Run the backend unit tests with `cd backend && ./mvnw test`; type-check and buil
 | `CASSANDRA_KEYSPACE` | `roamplan` | Keyspace (auto-created) |
 | `SPRING_CASSANDRA_USERNAME` / `SPRING_CASSANDRA_PASSWORD` | — | Credentials for a secured cluster |
 | `ASTRA_SECURE_BUNDLE` + `ASTRA_TOKEN_FILE` | — | Use DataStax Astra DB: path to the secure connect bundle + path to the token file. `ASTRA_TOKEN` (the value) also works but is not recommended. |
-| `ROAMPLAN_SEED_MODE` | `upsert` | `upsert` (load seed every start), `if-empty`, or `off` |
+| `ROAMPLAN_SEED_MODE` | `sync` | `sync`: apply the seed when `catalog.json` changed, never overwriting rows edited in the database. `if-empty`, `force` (overwrite edits; local only) or `off`. The old value `upsert` means `sync`. |
 | `ROAMPLAN_CORS_ORIGINS` | `http://localhost:5173` | Allowed browser origins when the web app is on another host |
 | `PORT` | `8080` | API port |
 | `ROAMPLAN_SITE_URL` | `http://localhost:5173/` | The website; opening the API's root URL redirects here |
@@ -97,7 +97,7 @@ node scripts/build-seed.mjs     # reads legacy-static/destinations-data.js, then
 * Photos are up to 4 freely licensed Wikimedia Commons images per place, each displayed with its author and licence. Search-sourced images are filtered to files whose names mention the place.
 * Currently 24 of 36 places have photos (20 of them have 3–4) and 18 have sourced history. Places without free photos (mostly small private estates, adventure operators and very local spots) show a placeholder.
 
-Restart the API after regenerating; in the default `upsert` mode it reloads the seed.
+Restart the API after regenerating. In the default `sync` mode a changed file is applied to new places and to places still as the seed wrote them; places edited in the database (`updated_by` is not `seed`) keep their edits, and places removed from the file are not deleted. Use `ROAMPLAN_SEED_MODE=force` locally to reset everything to the file.
 
 ## Deploy (free tiers)
 

@@ -12,7 +12,7 @@ class DayPlannerTest {
 
     private static Place place(String id, String circuit, String duration) {
         return new Place(id, "coorg", id, "area", circuit, List.of(), null, duration, null, null, null,
-                null, null, null, id + " query", null, List.of(), List.of());
+                null, null, null, id + " query", null, List.of(), List.of(), null, null);
     }
 
     private static final LocalTime NINE = LocalTime.of(9, 0);

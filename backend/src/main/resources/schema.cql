@@ -103,3 +103,22 @@ CREATE TABLE IF NOT EXISTS itineraries_by_owner (
     updated_at     timestamp,
     PRIMARY KEY ((owner_id), id)
 );
+
+-- ---------------------------------------------------------------------------------------------
+-- Migrations. "ALTER TABLE <t> ADD <column> <type>" is applied only when the column is missing,
+-- so these are safe on every start and on databases created before the column existed.
+-- ---------------------------------------------------------------------------------------------
+
+-- Who last changed a row and when: "seed" for catalogue imports, an admin's email for edits.
+-- Lets the seeder update seeded rows while never overwriting edited ones (issue #4).
+ALTER TABLE destinations ADD updated_at timestamp;
+ALTER TABLE destinations ADD updated_by text;
+ALTER TABLE places ADD updated_at timestamp;
+ALTER TABLE places ADD updated_by text;
+
+-- Q: which version of seed/catalog.json was last applied
+CREATE TABLE IF NOT EXISTS seed_state (
+    name       text PRIMARY KEY,
+    version    text,
+    applied_at timestamp
+);
