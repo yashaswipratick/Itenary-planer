@@ -26,6 +26,8 @@ export default function AdminPage() {
       signOut()
       if (e instanceof ApiError && e.status === 403) {
         setState({ kind: 'not-admin', email: readProfile(token)?.email ?? 'This account' })
+      } else if (e instanceof ApiError && e.status === 404) {
+        setState({ kind: 'error', message: 'The API does not support admin sign-in yet. It is probably running an older version: restart or redeploy it.' })
       } else if (e instanceof ApiError && e.status === 401) {
         setState({ kind: 'error', message: 'Google sign-in could not be verified. Please sign in again.' })
       } else {
