@@ -123,7 +123,11 @@ The token file can be the JSON downloaded from Astra or a text file containing o
 
 **2. API — Render**
 1. Sign in at <https://render.com> with GitHub, then choose **New → Blueprint** and select this repository. `render.yaml` defines a free Docker web service, `roamplan-api`.
-2. In the service's **Environment → Secret Files**, upload the bundle as `astra-bundle.zip` and the token JSON as `astra-token.json`. Render stores them encrypted and mounts them at `/etc/secrets/`; `render.yaml` only points at those paths.
+2. In the service's **Environment → Secret Files**, add two files. Secret Files accept text only, so the zip bundle goes in base64-encoded:
+   - `astra-bundle.b64`: run `base64 -i /path/to/secure-connect-roamplan.zip | pbcopy` (macOS) and paste.
+   - `astra-token.json`: run `pbcopy < /path/to/generated-token.json` and paste.
+
+   Render stores them encrypted and mounts them at `/etc/secrets/`; `render.yaml` only points at those paths. The API decodes the base64 bundle at startup (a plain zip also works, e.g. locally).
 3. Deploy, then check `https://<service>.onrender.com/actuator/health` returns `{"status":"UP"}`.
 
 Free Render services sleep after about 15 minutes idle; the first request after that takes about a minute while the API wakes.

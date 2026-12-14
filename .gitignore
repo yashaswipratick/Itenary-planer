@@ -18,6 +18,10 @@ secure-connect*.zip
 .env
 .env.*
 !.env.example
+*.b64
+
+# local screenshots (may show dashboards or settings): never commit
+screenshots/
 
 # editors / OS
 .idea/

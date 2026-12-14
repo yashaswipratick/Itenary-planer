@@ -8,7 +8,6 @@ import com.datastax.oss.driver.api.core.config.DriverConfigLoader;
 import java.io.IOException;
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
-import java.nio.file.Files;
 import java.nio.file.Path;
 import java.time.Duration;
 import java.util.Arrays;
@@ -47,7 +46,8 @@ public class CassandraSchemaConfig {
         }
         boolean astra = !astraBundle.isBlank();
         String token = astra ? AstraToken.resolve(astraToken, astraTokenFile) : null;
-        Supplier<CqlSessionBuilder> builder = astra ? () -> astraBuilder(astraBundle, token) : builders::getObject;
+        Path bundlePath = astra ? AstraBundle.resolve(astraBundle) : null;
+        Supplier<CqlSessionBuilder> builder = astra ? () -> astraBuilder(bundlePath, token) : builders::getObject;
         List<String> statements = loadSchema();
 
         try (CqlSession bootstrap = builder.get().withKeyspace((CqlIdentifier) null).build()) {
@@ -67,11 +67,7 @@ public class CassandraSchemaConfig {
     }
 
     /** DataStax Astra DB: secure connect bundle + application token (client id is the literal "token"). */
-    private static CqlSessionBuilder astraBuilder(String bundle, String token) {
-        Path path = Path.of(bundle);
-        if (!Files.isReadable(path)) {
-            throw new IllegalStateException("Astra secure connect bundle not readable: " + path);
-        }
+    private static CqlSessionBuilder astraBuilder(Path path, String token) {
         DriverConfigLoader config = DriverConfigLoader.programmaticBuilder()
                 .withDuration(DefaultDriverOption.REQUEST_TIMEOUT, Duration.ofSeconds(15))
                 .withDuration(DefaultDriverOption.CONNECTION_INIT_QUERY_TIMEOUT, Duration.ofSeconds(15))
