@@ -39,13 +39,15 @@ public class CassandraSchemaConfig {
             @Value("${spring.cassandra.keyspace-name}") String keyspace,
             @Value("${roamplan.cassandra.keyspace-replication}") String replication,
             @Value("${roamplan.astra.secure-bundle:}") String astraBundle,
-            @Value("${roamplan.astra.token:}") String astraToken) throws IOException {
+            @Value("${roamplan.astra.token:}") String astraToken,
+            @Value("${roamplan.astra.token-file:}") String astraTokenFile) throws IOException {
 
         if (!KEYSPACE_NAME.matcher(keyspace).matches()) {
             throw new IllegalArgumentException("Invalid keyspace name: " + keyspace);
         }
         boolean astra = !astraBundle.isBlank();
-        Supplier<CqlSessionBuilder> builder = astra ? () -> astraBuilder(astraBundle, astraToken) : builders::getObject;
+        String token = astra ? AstraToken.resolve(astraToken, astraTokenFile) : null;
+        Supplier<CqlSessionBuilder> builder = astra ? () -> astraBuilder(astraBundle, token) : builders::getObject;
         List<String> statements = loadSchema();
 
         try (CqlSession bootstrap = builder.get().withKeyspace((CqlIdentifier) null).build()) {
@@ -66,9 +68,6 @@ public class CassandraSchemaConfig {
 
     /** DataStax Astra DB: secure connect bundle + application token (client id is the literal "token"). */
     private static CqlSessionBuilder astraBuilder(String bundle, String token) {
-        if (token.isBlank()) {
-            throw new IllegalStateException("ASTRA_TOKEN must be set when ASTRA_SECURE_BUNDLE is used");
-        }
         Path path = Path.of(bundle);
         if (!Files.isReadable(path)) {
             throw new IllegalStateException("Astra secure connect bundle not readable: " + path);

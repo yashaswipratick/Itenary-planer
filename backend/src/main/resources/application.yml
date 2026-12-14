@@ -18,9 +18,13 @@ spring:
 
 roamplan:
   astra:
-    # Set both to use DataStax Astra DB instead of contact points (production / free hosting).
-    secure-bundle: ${ASTRA_SECURE_BUNDLE:}   # path to secure-connect-<db>.zip
-    token: ${ASTRA_TOKEN:}                   # AstraCS:... application token
+    # To use DataStax Astra DB, give the secure connect bundle and the application token.
+    # Prefer token-file (a path) over token (the value) so the secret never sits in config:
+    #   IntelliJ VM options: -Droamplan.astra.secure-bundle=/path/bundle.zip -Droamplan.astra.token-file=/path/token.json
+    #   Render: upload both as Secret Files and point ASTRA_SECURE_BUNDLE / ASTRA_TOKEN_FILE at /etc/secrets/...
+    secure-bundle: ${ASTRA_SECURE_BUNDLE:}
+    token-file: ${ASTRA_TOKEN_FILE:}   # Astra's downloaded token JSON, or a text file holding only the token
+    token: ${ASTRA_TOKEN:}             # alternative: the token value itself (e.g. a secret env var)
   cassandra:
     # Applied only when the keyspace does not exist yet. Use NetworkTopologyStrategy in production.
     keyspace-replication: "{'class': 'SimpleStrategy', 'replication_factor': 1}"
