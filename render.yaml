@@ -6,6 +6,7 @@ services:
     name: roamplan-api
     runtime: docker
     plan: free
+    region: ohio            # same AWS area as the Astra DB (us-east-2)
     rootDir: backend
     dockerfilePath: ./Dockerfile
     healthCheckPath: /actuator/health
