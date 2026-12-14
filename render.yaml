@@ -47,3 +47,15 @@ services:
         sync: false
       - key: ROAMPLAN_CORS_ORIGINS
         sync: false
+      # "Find photos" tuning (defaults also in application.yml). Applied on every deploy from this file;
+      # change them here rather than in the dashboard, or the next Blueprint sync puts these values back.
+      - key: ROAMPLAN_PHOTO_FINDER_MAX_SUGGESTIONS
+        value: "12"
+      - key: ROAMPLAN_PHOTO_FINDER_MAX_CANDIDATES
+        value: "40"
+      - key: ROAMPLAN_PHOTO_FINDER_SEARCH_LIMIT
+        value: "30"
+      - key: ROAMPLAN_PHOTO_FINDER_SKIP_FILES
+        value: '\.(svg|gif|webm|ogv|ogg|pdf|tiff?)$|logo|icon|\bmaps?\b|locator|location|flag|seal|emblem|commons-|symbol|ambox|padlock|coat.of.arms|signature|diagram|chart|graph|small\.'
+      - key: ROAMPLAN_PHOTO_FINDER_GENERIC_WORDS
+        value: the,and,with,near,view,views,viewpoint,falls,waterfall,waterfalls,hill,hills,temple,lake,river,park,fort,palace,peak,point,national,wildlife,sanctuary,reservoir,camp,trek,estate,district,village,town,city,beach,church,mosque,museum,garden,gardens,local,listing,india

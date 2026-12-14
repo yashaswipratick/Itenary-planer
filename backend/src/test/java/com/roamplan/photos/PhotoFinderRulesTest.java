@@ -4,6 +4,11 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 import java.io.IOException;
+import java.io.Reader;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.HashMap;
+import java.util.Map;
 import java.util.List;
 import java.util.Set;
 import java.util.regex.Pattern;
@@ -12,6 +17,8 @@ import org.springframework.boot.context.properties.bind.Binder;
 import org.springframework.boot.env.YamlPropertySourceLoader;
 import org.springframework.core.env.StandardEnvironment;
 import org.springframework.core.io.ClassPathResource;
+import org.springframework.core.env.MapPropertySource;
+import org.yaml.snakeyaml.Yaml;
 
 /** The matching rules "Find photos" uses, with the default tuning from application.yml. */
 class PhotoFinderRulesTest {
@@ -37,6 +44,34 @@ class PhotoFinderRulesTest {
         assertThat(DEFAULTS.maxSuggestions()).isPositive();
         assertThat(DEFAULTS.maxCandidates()).isGreaterThanOrEqualTo(DEFAULTS.maxSuggestions());
         assertThat(GENERIC).contains("falls", "temple", "india");
+    }
+
+    /**
+     * render.yaml sets the same tuning on Render at every deploy. Its values must be valid (or the API would not
+     * start in production) and match application.yml, so local runs and tests behave like production.
+     */
+    @Test
+    @SuppressWarnings("unchecked")
+    void renderBlueprintSetsTheSameValidTuning() throws IOException {
+        Map<String, Object> env = new HashMap<>();
+        try (Reader in = Files.newBufferedReader(Path.of("..", "render.yaml"))) {
+            Map<String, Object> blueprint = new Yaml().load(in);
+            for (Map<String, Object> service : (List<Map<String, Object>>) blueprint.get("services")) {
+                for (Map<String, Object> v : (List<Map<String, Object>>) service.get("envVars")) {
+                    if (String.valueOf(v.get("key")).startsWith("ROAMPLAN_PHOTO_FINDER_")) {
+                        env.put(String.valueOf(v.get("key")), String.valueOf(v.get("value")));
+                    }
+                }
+            }
+        }
+        assertThat(env).hasSize(5);
+        StandardEnvironment environment = new StandardEnvironment();
+        environment.getPropertySources().addFirst(new MapPropertySource("render", env));
+        new YamlPropertySourceLoader().load("app", new ClassPathResource("application.yml"))
+                .forEach(environment.getPropertySources()::addLast);
+        PhotoFinderProperties onRender = Binder.get(environment)
+                .bind("roamplan.photos.finder", PhotoFinderProperties.class).get();
+        assertThat(onRender).isEqualTo(DEFAULTS);
     }
 
     @Test
