@@ -1,0 +1,35 @@
+server:
+  port: ${PORT:8080}
+
+spring:
+  application:
+    name: roamplan-api
+  cassandra:
+    contact-points: ${CASSANDRA_CONTACT_POINTS:127.0.0.1:9042}
+    local-datacenter: ${CASSANDRA_DC:datacenter1}
+    keyspace-name: ${CASSANDRA_KEYSPACE:roamplan}
+    # For a secured cluster set SPRING_CASSANDRA_USERNAME / SPRING_CASSANDRA_PASSWORD in the environment.
+    request:
+      timeout: 10s
+    connection:
+      connect-timeout: 10s
+      init-query-timeout: 10s
+    schema-action: none   # schema is applied from schema.cql by CassandraSchemaConfig
+
+roamplan:
+  cassandra:
+    # Applied only when the keyspace does not exist yet. Use NetworkTopologyStrategy in production.
+    keyspace-replication: "{'class': 'SimpleStrategy', 'replication_factor': 1}"
+  seed:
+    # upsert   = load seed/catalog.json on every start (edits in the JSON flow into Cassandra)
+    # if-empty = load only when the destinations table is empty
+    # off      = never load
+    mode: ${ROAMPLAN_SEED_MODE:upsert}
+  cors:
+    allowed-origins: ${ROAMPLAN_CORS_ORIGINS:http://localhost:5173}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

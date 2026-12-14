@@ -1,0 +1,23 @@
+# Optional: run Cassandra in Docker instead of a local install.
+#   docker compose up -d cassandra      (first start takes ~1 minute)
+# The API connects to 127.0.0.1:9042, datacenter "datacenter1", and creates the "roamplan" keyspace itself.
+# Note: stop any locally installed Cassandra first (brew services stop cassandra) - both use port 9042.
+services:
+  cassandra:
+    image: cassandra:5.0
+    ports:
+      - "9042:9042"
+    environment:
+      CASSANDRA_CLUSTER_NAME: roamplan
+      CASSANDRA_DC: datacenter1
+      MAX_HEAP_SIZE: 512M
+      HEAP_NEWSIZE: 128M
+    volumes:
+      - cassandra-data:/var/lib/cassandra
+    healthcheck:
+      test: ["CMD", "cqlsh", "-e", "describe keyspaces"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+volumes:
+  cassandra-data:

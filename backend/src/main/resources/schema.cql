@@ -1,0 +1,105 @@
+-- RoamPlan schema. Every statement is idempotent; it is applied at application start-up.
+-- Statements are separated by semicolons at line ends. Tables are modelled per query (Cassandra style).
+
+CREATE TYPE IF NOT EXISTS photo (
+    url        text,
+    caption    text,
+    credit     text,
+    license    text,
+    source_url text
+);
+
+-- Q: list destinations / get one destination
+CREATE TABLE IF NOT EXISTS destinations (
+    id                 text PRIMARY KEY,
+    name               text,
+    country            text,
+    state              text,
+    tagline            text,
+    summary            text,
+    best_time          text,
+    history_source_url text,
+    hero_photo         frozen<photo>
+);
+
+-- Q: get full details of one place (detail page, itinerary planning)
+CREATE TABLE IF NOT EXISTS places (
+    id                 text PRIMARY KEY,
+    destination_id     text,
+    name               text,
+    area               text,
+    circuit            text,
+    tags               list<text>,
+    crowd              text,
+    duration           text,
+    overview           text,
+    why_famous         text,
+    best_time          text,
+    history            text,
+    history_source_url text,
+    notes              text,
+    map_query          text,
+    official_url       text,
+    nearby             list<text>,
+    photos             list<frozen<photo>>
+);
+
+-- Q: list the places of a destination, grouped by circuit (browse page) - one partition per destination
+CREATE TABLE IF NOT EXISTS places_by_destination (
+    destination_id text,
+    circuit        text,
+    name           text,
+    id             text,
+    area           text,
+    tags           list<text>,
+    crowd          text,
+    duration       text,
+    overview       text,
+    best_time      text,
+    photo_count    int,
+    cover_photo    frozen<photo>,
+    PRIMARY KEY ((destination_id), circuit, name, id)
+) WITH CLUSTERING ORDER BY (circuit ASC, name ASC, id ASC);
+
+CREATE TYPE IF NOT EXISTS itinerary_stop (
+    place_id         text,
+    name             text,
+    start_time       text,
+    duration_minutes int,
+    notes            text,
+    map_query        text,
+    visited          boolean
+);
+
+CREATE TYPE IF NOT EXISTS itinerary_day (
+    day_number int,
+    title      text,
+    stops      list<frozen<itinerary_stop>>
+);
+
+-- Q: get / update / delete one itinerary (also used for share links)
+CREATE TABLE IF NOT EXISTS itineraries (
+    id             uuid PRIMARY KEY,
+    owner_id       text,
+    destination_id text,
+    title          text,
+    start_date     date,
+    travellers     int,
+    notes          text,
+    days           list<frozen<itinerary_day>>,
+    created_at     timestamp,
+    updated_at     timestamp
+);
+
+-- Q: list the itineraries of one (anonymous, browser-generated) owner
+CREATE TABLE IF NOT EXISTS itineraries_by_owner (
+    owner_id       text,
+    id             uuid,
+    title          text,
+    destination_id text,
+    start_date     date,
+    day_count      int,
+    stop_count     int,
+    updated_at     timestamp,
+    PRIMARY KEY ((owner_id), id)
+);

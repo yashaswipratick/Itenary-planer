@@ -25,17 +25,17 @@ jobs:
           node-version: 20
       - name: Validate JavaScript syntax
         run: |
-          node --check app.js
-          node --check destinations-data.js
-          node --check destinations.js
-          node --check place.js
-          node --check theme.js
+          node --check legacy-static/app.js
+          node --check legacy-static/destinations-data.js
+          node --check legacy-static/destinations.js
+          node --check legacy-static/place.js
+          node --check legacy-static/theme.js
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v4
         with:
-          path: .
+          path: legacy-static
       - name: Deploy site
         id: deployment
         uses: actions/deploy-pages@v4

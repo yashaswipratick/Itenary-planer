@@ -1,0 +1,17 @@
+# seed builder cache (Wikipedia/Commons API responses)
+scripts/.seed-cache/
+
+# backend
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# frontend (see also frontend/.gitignore)
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# editors / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f5ef" />
+    <meta name="description" content="RoamPlan: explore places with photos, history and the best time to visit, then build a day-by-day itinerary." />
+    <title>RoamPlan — Explore & plan</title>
+    <script>
+      // apply the saved theme before first paint (no flash)
+      try { if (localStorage.getItem('roamplan.theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
