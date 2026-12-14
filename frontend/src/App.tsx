@@ -16,7 +16,7 @@ function NotFound() {
 export default function App() {
   return (
     <SelectionProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>
         <Routes>
           <Route element={<Layout />}>
             <Route index element={<HomePage />} />

@@ -1,0 +1,24 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+# Creates the RoamPlan API as a free Docker web service. Secrets are entered in the Render dashboard
+# (sync: false) and the Astra secure connect bundle is uploaded as a Secret File named astra-bundle.zip.
+services:
+  - type: web
+    name: roamplan-api
+    runtime: docker
+    plan: free
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /actuator/health
+    autoDeploy: true
+    branch: dev
+    envVars:
+      - key: ASTRA_SECURE_BUNDLE
+        value: /etc/secrets/astra-bundle.zip
+      - key: ASTRA_TOKEN
+        sync: false
+      - key: CASSANDRA_KEYSPACE
+        value: roamplan
+      - key: ROAMPLAN_SEED_MODE
+        value: upsert
+      - key: ROAMPLAN_CORS_ORIGINS
+        value: https://yashaswipratick.github.io

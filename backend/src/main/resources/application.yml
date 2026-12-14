@@ -17,6 +17,10 @@ spring:
     schema-action: none   # schema is applied from schema.cql by CassandraSchemaConfig
 
 roamplan:
+  astra:
+    # Set both to use DataStax Astra DB instead of contact points (production / free hosting).
+    secure-bundle: ${ASTRA_SECURE_BUNDLE:}   # path to secure-connect-<db>.zip
+    token: ${ASTRA_TOKEN:}                   # AstraCS:... application token
   cassandra:
     # Applied only when the keyspace does not exist yet. Use NetworkTopologyStrategy in production.
     keyspace-replication: "{'class': 'SimpleStrategy', 'replication_factor': 1}"

@@ -46,6 +46,7 @@ Run the backend unit tests with `cd backend && ./mvnw test`; type-check and buil
 | `CASSANDRA_DC` | `datacenter1` | Local datacenter name |
 | `CASSANDRA_KEYSPACE` | `roamplan` | Keyspace (auto-created) |
 | `SPRING_CASSANDRA_USERNAME` / `SPRING_CASSANDRA_PASSWORD` | — | Credentials for a secured cluster |
+| `ASTRA_SECURE_BUNDLE` / `ASTRA_TOKEN` | — | Use DataStax Astra DB (bundle path + `AstraCS:` token) instead of contact points |
 | `ROAMPLAN_SEED_MODE` | `upsert` | `upsert` (load seed every start), `if-empty`, or `off` |
 | `ROAMPLAN_CORS_ORIGINS` | `http://localhost:5173` | Allowed browser origins when the web app is on another host |
 | `PORT` | `8080` | API port |
@@ -97,9 +98,38 @@ node scripts/build-seed.mjs     # reads legacy-static/destinations-data.js, then
 
 Restart the API after regenerating; in the default `upsert` mode it reloads the seed.
 
+## Deploy (free tiers)
+
+```
+GitHub Pages (React app)  ──HTTPS──▶  Render (Docker: Spring Boot API)  ──▶  DataStax Astra DB (Cassandra)
+```
+
+**1. Database — DataStax Astra DB**
+1. Create a free account at <https://astra.datastax.com> and a **Serverless** database; name the keyspace `roamplan`.
+2. In the database's *Connect* tab, download the **Secure Connect Bundle** (`secure-connect-<db>.zip`).
+3. Generate an **application token** with the *Database Administrator* role. Copy the token (`AstraCS:…`); it is shown once.
+
+The API creates its tables on first start. Astra does not allow creating keyspaces over CQL, which is why step 1 names it.
+
+**2. API — Render**
+1. Sign in at <https://render.com> with GitHub, then choose **New → Blueprint** and select this repository. `render.yaml` defines a free Docker web service, `roamplan-api`.
+2. When asked, paste the token into `ASTRA_TOKEN`.
+3. In the service's **Environment → Secret Files**, upload the bundle with the file name `astra-bundle.zip`.
+4. Deploy, then check `https://<service>.onrender.com/actuator/health` returns `{"status":"UP"}`.
+
+Free Render services sleep after about 15 minutes idle; the first request after that takes about a minute while the API wakes.
+
+**3. Web app — GitHub Pages**
+1. In the repository, go to **Settings → Pages** and set *Source* to **GitHub Actions** (this is already done).
+2. In **Settings → Secrets and variables → Actions → Variables**, add `API_BASE_URL` = `https://<service>.onrender.com`.
+3. Re-run *Deploy RoamPlan to GitHub Pages*, or push to `dev`.
+
+With `API_BASE_URL` set, the workflow publishes the React app at <https://yashaswipratick.github.io/Itenary-planer/> and keeps the old site at `/legacy/`. Without it, the workflow keeps publishing the legacy site. If you host the web app elsewhere, add its origin to `ROAMPLAN_CORS_ORIGINS` on Render (comma-separated).
+
+To test the production container locally: `docker build -t roamplan-api backend && docker run -p 8081:8080 -e CASSANDRA_CONTACT_POINTS=host.docker.internal:9042 roamplan-api`.
+
 ## Roadmap
 
-- Deploy: the API as a container (e.g. Render / Fly.io / Railway free tiers) with a hosted Cassandra-compatible database (DataStax Astra DB free tier), and the frontend on GitHub Pages / Netlify / Vercel with `VITE_API_BASE` set.
 - User accounts in place of the anonymous client id.
 - An admin screen to add destinations, places and photos without regenerating the seed.
 - More destinations.
