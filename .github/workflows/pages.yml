@@ -1,4 +1,7 @@
 name: Deploy RoamPlan to GitHub Pages
+# Publishes the React app when the repository variable API_BASE_URL is set
+# (Settings -> Secrets and variables -> Actions -> Variables), otherwise the legacy static site.
+# The legacy site is also kept at /legacy/ alongside the React app.
 on:
   push:
     branches: [dev]
@@ -16,26 +19,43 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
+    env:
+      API_BASE_URL: ${{ vars.API_BASE_URL }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
-      - name: Validate JavaScript syntax
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Validate legacy JavaScript syntax
         run: |
-          node --check legacy-static/app.js
-          node --check legacy-static/destinations-data.js
-          node --check legacy-static/destinations.js
-          node --check legacy-static/place.js
-          node --check legacy-static/theme.js
+          for f in app.js destinations-data.js destinations.js place.js theme.js; do node --check "legacy-static/$f"; done
       - name: Configure Pages
+        id: pages
         uses: actions/configure-pages@v5
+      - name: Build React app
+        if: env.API_BASE_URL != ''
+        working-directory: frontend
+        env:
+          VITE_API_BASE: ${{ env.API_BASE_URL }}
+          VITE_BASE_PATH: ${{ steps.pages.outputs.base_path }}/
+        run: |
+          npm ci
+          npm run build
+          # SPA fallback: GitHub Pages serves 404.html for unknown paths such as /trips/<id>
+          cp dist/index.html dist/404.html
+          cp -r ../legacy-static dist/legacy
+      - name: Choose site to publish
+        id: site
+        run: |
+          if [ -n "$API_BASE_URL" ]; then echo "path=frontend/dist" >> "$GITHUB_OUTPUT"; else echo "path=legacy-static" >> "$GITHUB_OUTPUT"; fi
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v4
         with:
-          path: legacy-static
+          path: ${{ steps.site.outputs.path }}
       - name: Deploy site
         id: deployment
         uses: actions/deploy-pages@v4

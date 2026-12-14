@@ -3,11 +3,17 @@ package com.roamplan.config;
 import com.datastax.oss.driver.api.core.CqlIdentifier;
 import com.datastax.oss.driver.api.core.CqlSession;
 import com.datastax.oss.driver.api.core.CqlSessionBuilder;
+import com.datastax.oss.driver.api.core.config.DefaultDriverOption;
+import com.datastax.oss.driver.api.core.config.DriverConfigLoader;
 import java.io.IOException;
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.time.Duration;
 import java.util.Arrays;
 import java.util.List;
+import java.util.function.Supplier;
 import java.util.regex.Pattern;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -31,22 +37,51 @@ public class CassandraSchemaConfig {
     public CqlSession cassandraSession(
             ObjectProvider<CqlSessionBuilder> builders,
             @Value("${spring.cassandra.keyspace-name}") String keyspace,
-            @Value("${roamplan.cassandra.keyspace-replication}") String replication) throws IOException {
+            @Value("${roamplan.cassandra.keyspace-replication}") String replication,
+            @Value("${roamplan.astra.secure-bundle:}") String astraBundle,
+            @Value("${roamplan.astra.token:}") String astraToken,
+            @Value("${roamplan.astra.token-file:}") String astraTokenFile) throws IOException {
 
         if (!KEYSPACE_NAME.matcher(keyspace).matches()) {
             throw new IllegalArgumentException("Invalid keyspace name: " + keyspace);
         }
+        boolean astra = !astraBundle.isBlank();
+        String token = astra ? AstraToken.resolve(astraToken, astraTokenFile) : null;
+        Supplier<CqlSessionBuilder> builder = astra ? () -> astraBuilder(astraBundle, token) : builders::getObject;
         List<String> statements = loadSchema();
 
-        try (CqlSession bootstrap = builders.getObject().withKeyspace((CqlIdentifier) null).build()) {
-            bootstrap.execute("CREATE KEYSPACE IF NOT EXISTS " + keyspace + " WITH replication = " + replication);
+        try (CqlSession bootstrap = builder.get().withKeyspace((CqlIdentifier) null).build()) {
+            if (astra) {
+                // Astra does not allow CREATE KEYSPACE over CQL: create it in the Astra console.
+                log.info("Connected to Astra DB; expecting keyspace '{}' to exist", keyspace);
+            } else {
+                bootstrap.execute("CREATE KEYSPACE IF NOT EXISTS " + keyspace + " WITH replication = " + replication);
+            }
             for (String cql : statements) {
                 bootstrap.execute(cql.replaceFirst(
                         "(?i)^(CREATE (TYPE|TABLE) IF NOT EXISTS )", "$1" + keyspace + "."));
             }
             log.info("Cassandra schema ready in keyspace '{}' ({} statements)", keyspace, statements.size());
         }
-        return builders.getObject().withKeyspace(keyspace).build();
+        return builder.get().withKeyspace(keyspace).build();
+    }
+
+    /** DataStax Astra DB: secure connect bundle + application token (client id is the literal "token"). */
+    private static CqlSessionBuilder astraBuilder(String bundle, String token) {
+        Path path = Path.of(bundle);
+        if (!Files.isReadable(path)) {
+            throw new IllegalStateException("Astra secure connect bundle not readable: " + path);
+        }
+        DriverConfigLoader config = DriverConfigLoader.programmaticBuilder()
+                .withDuration(DefaultDriverOption.REQUEST_TIMEOUT, Duration.ofSeconds(15))
+                .withDuration(DefaultDriverOption.CONNECTION_INIT_QUERY_TIMEOUT, Duration.ofSeconds(15))
+                .withDuration(DefaultDriverOption.CONTROL_CONNECTION_TIMEOUT, Duration.ofSeconds(15))
+                .withDuration(DefaultDriverOption.METADATA_SCHEMA_REQUEST_TIMEOUT, Duration.ofSeconds(30))
+                .build();
+        return CqlSession.builder()
+                .withCloudSecureConnectBundle(path)
+                .withAuthCredentials("token", token)
+                .withConfigLoader(config);
     }
 
     private static List<String> loadSchema() throws IOException {
