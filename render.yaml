@@ -20,6 +20,8 @@ services:
         value: /etc/secrets/astra-bundle.b64
       - key: ASTRA_TOKEN_FILE
         value: /etc/secrets/astra-token.json
+      - key: ROAMPLAN_SITE_URL
+        value: https://yashaswipratick.github.io/Itenary-planer/
       - key: CASSANDRA_KEYSPACE
         value: roamplan
       - key: ROAMPLAN_SEED_MODE
