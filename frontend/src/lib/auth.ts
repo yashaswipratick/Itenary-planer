@@ -1,7 +1,8 @@
 /**
  * Google sign-in for the admin area, using Google Identity Services (GIS).
  * Google returns a signed ID token (a JWT); the API verifies it and checks the admin allow-list.
- * The token is kept in sessionStorage (this tab only) until it expires (about 1 hour). No passwords, no cookies.
+ * The token is kept in localStorage (shared by this site's tabs) until it expires (about 1 hour) or you sign out.
+ * No passwords, no cookies.
  */
 
 export const GOOGLE_CLIENT_ID = (import.meta.env.VITE_GOOGLE_CLIENT_ID ?? '').trim()
@@ -46,20 +47,20 @@ export function readProfile(token: string): TokenProfile | null {
 /** The stored token if it is still valid for at least another minute. */
 export function storedToken(): string | null {
   try {
-    const token = sessionStorage.getItem(TOKEN_KEY)
+    const token = localStorage.getItem(TOKEN_KEY)
     const profile = token ? readProfile(token) : null
     if (token && profile && profile.exp * 1000 > Date.now() + 60_000) return token
-    sessionStorage.removeItem(TOKEN_KEY)
+    localStorage.removeItem(TOKEN_KEY)
   } catch { /* storage disabled */ }
   return null
 }
 
 export function storeToken(token: string) {
-  try { sessionStorage.setItem(TOKEN_KEY, token) } catch { /* storage disabled: works for this page view */ }
+  try { localStorage.setItem(TOKEN_KEY, token) } catch { /* storage disabled: works for this page view */ }
 }
 
 export function signOut() {
-  try { sessionStorage.removeItem(TOKEN_KEY) } catch { /* ignore */ }
+  try { localStorage.removeItem(TOKEN_KEY) } catch { /* ignore */ }
   window.google?.accounts.id.disableAutoSelect()
 }
 

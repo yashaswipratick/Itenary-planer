@@ -20,7 +20,8 @@ public record PlaceSummary(
         String overview,
         @Column("best_time") String bestTime,
         @Column("photo_count") Integer photoCount,
-        @Column("cover_photo") Photo coverPhoto) {
+        @Column("cover_photo") Photo coverPhoto,
+        Boolean hidden) {
 
     public PlaceSummary {
         tags = tags == null ? List.of() : tags;
@@ -29,6 +30,6 @@ public record PlaceSummary(
     static PlaceSummary of(Place p) {
         return new PlaceSummary(p.destinationId(), p.circuit(), p.name(), p.id(), p.area(), p.tags(),
                 p.crowd(), p.duration(), p.overview(), p.bestTime(), p.photos().size(),
-                p.photos().isEmpty() ? null : p.photos().getFirst());
+                p.photos().isEmpty() ? null : p.photos().getFirst(), p.hidden());
     }
 }

@@ -122,3 +122,7 @@ CREATE TABLE IF NOT EXISTS seed_state (
     version    text,
     applied_at timestamp
 );
+
+-- Hidden places are kept but not shown publicly (issue #8). Null = visible (seeded rows).
+ALTER TABLE places ADD hidden boolean;
+ALTER TABLE places_by_destination ADD hidden boolean;
