@@ -1,6 +1,6 @@
 import { signOut, storedToken } from './auth'
 import type {
-  Destination, DestinationInput, Itinerary, ItineraryInput, ItineraryListItem, Place, PlaceDetail, PlaceInput,
+  Destination, DestinationInput, Itinerary, Photo, ItineraryInput, ItineraryListItem, Place, PlaceDetail, PlaceInput,
   PlaceSummary, PlanRequest, PlanResponse,
 } from './types'
 
@@ -91,6 +91,11 @@ export const adminApi = {
   createPlace: (body: PlaceInput) => adminRequest<Place>('/api/admin/places', json('POST', body)),
   updatePlace: (id: string, body: PlaceInput) =>
     adminRequest<Place>(`/api/admin/places/${encodeURIComponent(id)}`, json('PUT', body)),
+  lookupPhoto: (link: string) => adminRequest<Photo>('/api/admin/photos/lookup', json('POST', { link })),
+  setPhotos: (id: string, photos: { sourceUrl: string; caption: string }[], expectedUpdatedAt: string | null | undefined) =>
+    adminRequest<Place>(`/api/admin/places/${encodeURIComponent(id)}/photos`, json('PUT', { photos, expectedUpdatedAt })),
+  setHeroPhoto: (id: string, photo: { sourceUrl: string; caption: string } | null, expectedUpdatedAt: string | null | undefined) =>
+    adminRequest<Destination>(`/api/admin/destinations/${encodeURIComponent(id)}/hero-photo`, json('PUT', { photo, expectedUpdatedAt })),
   setHidden: (id: string, hidden: boolean, expectedUpdatedAt: string | null | undefined) =>
     adminRequest<Place>(`/api/admin/places/${encodeURIComponent(id)}/visibility`, json('PUT', { hidden, expectedUpdatedAt })),
 }

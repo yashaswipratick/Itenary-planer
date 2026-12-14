@@ -10,6 +10,8 @@ import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.test.web.server.LocalServerPort;
 import org.springframework.boot.testcontainers.service.connection.ServiceConnection;
 import org.springframework.context.annotation.Import;
+import org.springframework.test.context.DynamicPropertyRegistry;
+import org.springframework.test.context.DynamicPropertySource;
 import org.testcontainers.cassandra.CassandraContainer;
 import tools.jackson.databind.JsonNode;
 import tools.jackson.databind.json.JsonMapper;
@@ -34,6 +36,14 @@ public abstract class IntegrationTest {
             // Keep the test node small: CI runners have ~7 GB and the default heap is sized for a server.
             .withEnv("MAX_HEAP_SIZE", "512M")
             .withEnv("HEAP_NEWSIZE", "128M");
+
+    /** A stand-in for the Wikimedia Commons API, so tests never call the real one. */
+    @DynamicPropertySource
+    static void commons(DynamicPropertyRegistry registry) {
+        registry.add("roamplan.commons.api-url", StubCommons::apiUrl);
+        registry.add("roamplan.commons.user-agent", () -> TestConstants.COMMONS_USER_AGENT);
+        registry.add("roamplan.commons.allowed-licences", () -> TestConstants.COMMONS_LICENCES_SETTING);
+    }
 
     protected static final JsonMapper JSON = JsonMapper.builder().build();
     private static final HttpClient HTTP = HttpClient.newBuilder()

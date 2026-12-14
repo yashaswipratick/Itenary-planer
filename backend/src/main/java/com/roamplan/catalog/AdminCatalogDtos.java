@@ -1,12 +1,14 @@
 package com.roamplan.catalog;
 
+import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Size;
 import java.time.Instant;
 import java.util.List;
 
-/** Request bodies of the admin catalogue API. Photos are managed separately (issue #9). */
+/** Request bodies of the admin catalogue API. Photos have their own requests (links to Wikimedia Commons). */
 public final class AdminCatalogDtos {
 
     /** Lower-case words joined by single hyphens, e.g. "abbey-falls". Ids cannot change after creation. */
@@ -61,5 +63,25 @@ public final class AdminCatalogDtos {
 
     /** Show or hide a place without changing anything else. */
     public record VisibilityInput(boolean hidden, Instant expectedUpdatedAt) {
+    }
+
+    /** Look up what a pasted Commons link points to, without saving anything. */
+    public record PhotoLookupInput(@NotBlank @Size(max = 1000) String link) {
+    }
+
+    /**
+     * One photo in an ordered list: the Commons link it came from, and optionally a caption of the admin's own.
+     * Photos the place already has are kept as stored; new ones are looked up on Commons again when saved.
+     */
+    public record PhotoItem(@NotBlank @Size(max = 1000) String sourceUrl, @Size(max = 200) String caption) {
+    }
+
+    /** Replace a place's photos: the order given is the order shown, and the first one is the cover. */
+    public record PhotosInput(@NotNull @Size(max = 20) List<@Valid @NotNull PhotoItem> photos,
+                              Instant expectedUpdatedAt) {
+    }
+
+    /** Set (photo given) or remove (photo null) a destination's hero photo. */
+    public record HeroPhotoInput(@Valid PhotoItem photo, Instant expectedUpdatedAt) {
     }
 }

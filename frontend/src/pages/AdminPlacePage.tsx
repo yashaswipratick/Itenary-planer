@@ -1,11 +1,13 @@
 import { useState } from 'react'
-import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import AdminPhotos from '../components/AdminPhotos'
+import { photoItems } from '../lib/images'
 import { AdminGate, Field } from '../components/AdminForm'
 import { slugify } from '../lib/slug'
 import { ErrorBox, Loading } from '../components/Status'
 import { adminApi, api } from '../lib/api'
 import { useAsync, useDocumentTitle } from '../lib/hooks'
-import type { Place, PlaceInput } from '../lib/types'
+import type { Photo, Place, PlaceInput } from '../lib/types'
 
 const EMPTY: PlaceInput = {
   id: '', name: '', area: '', circuit: '', tags: [], crowd: '', duration: '', overview: '', whyFamous: '',
@@ -36,6 +38,8 @@ function PlaceEditor() {
   const destination = useAsync(() => (destinationId ? api.destination(destinationId) : Promise.resolve(null)), [destinationId])
   const siblings = useAsync(() => (destinationId ? adminApi.places(destinationId) : Promise.resolve([])), [destinationId])
   const [draft, setDraft] = useState<PlaceInput | null>(null)
+  const [photosDraft, setPhotosDraft] = useState<Photo[] | null>(null)
+  const notice = (useLocation().state as { notice?: string } | null)?.notice
   const [tagsText, setTagsText] = useState<string | null>(null)
   const [idTouched, setIdTouched] = useState(false)
   const [busy, setBusy] = useState(false)
@@ -58,8 +62,25 @@ function PlaceEditor() {
     setBusy(true)
     setError(null)
     try {
-      if (isNew) await adminApi.createPlace({ ...value, destinationId })
-      else await adminApi.updatePlace(id, value)
+      // the form and the photos are separate writes; the second starts from the version the first returned
+      let placeId = id
+      let version = loaded.data?.updatedAt
+      if (isNew) {
+        const created = await adminApi.createPlace({ ...value, destinationId })
+        placeId = created.id
+        version = created.updatedAt
+      } else if (draft) {
+        version = (await adminApi.updatePlace(placeId!, value)).updatedAt
+      }
+      if (photosDraft) {
+        try {
+          await adminApi.setPhotos(placeId!, photoItems(photosDraft), version)
+        } catch (err) {
+          if (!isNew) throw err
+          navigate(`/admin/places/${placeId}`, { state: { notice: `“${value.name}” was created, but its photos were not saved: ${(err as Error).message}` } })
+          return
+        }
+      }
       navigate(`/admin/destinations/${destinationId}`, { state: { notice: isNew ? `“${value.name}” created.` : `“${value.name}” saved.` } })
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Save failed')
@@ -75,7 +96,7 @@ function PlaceEditor() {
       </p>
       <form className="panel admin" onSubmit={save}>
         <h1>{isNew ? 'New place' : `Edit ${loaded.data?.name}`}</h1>
-        {!isNew && <p className="muted">Photos: {loaded.data?.photos.length ?? 0}. Managing photos comes in the next update.</p>}
+        {notice && !draft && !photosDraft && <p className="notice" role="status">{notice}</p>}
         <div className="form-grid">
           <Field label="Name" required max={120} value={value.name}
             onChange={(name) => set({ name, ...(isNew && !idTouched ? { id: slugify(name) } : {}) })} />
@@ -121,11 +142,12 @@ function PlaceEditor() {
             ))}
           </div>
         </fieldset>
+        <AdminPhotos max={20} photos={photosDraft ?? loaded.data?.photos ?? []} onChange={setPhotosDraft} />
         <label className="check">
           <input type="checkbox" checked={value.hidden} onChange={(e) => set({ hidden: e.target.checked })} />
           Hidden: keep it, but don't show it on the public site
         </label>
-        {error && <ErrorBox message={error} onRetry={error.includes('changed by someone else') ? () => { setDraft(null); setTagsText(null); setError(null); loaded.reload() } : undefined} />}
+        {error && <ErrorBox message={error} onRetry={error.includes('changed by someone else') ? () => { setDraft(null); setPhotosDraft(null); setTagsText(null); setError(null); loaded.reload() } : undefined} />}
         <div className="row-actions">
           <button className="btn primary" disabled={busy}>{busy ? 'Saving…' : isNew ? 'Create place' : 'Save changes'}</button>
           <Link className="btn ghost" to={`/admin/destinations/${destinationId}`}>Cancel</Link>

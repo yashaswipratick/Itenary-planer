@@ -43,6 +43,11 @@ roamplan:
     admin-emails: ${ROAMPLAN_ADMIN_EMAILS:}             # comma-separated
     google-jwk-set-uri: ${ROAMPLAN_GOOGLE_JWK_SET_URI:}
     google-issuers: ${ROAMPLAN_GOOGLE_ISSUERS:}         # comma-separated
+  commons:
+    # Photos are links to Wikimedia Commons, looked up on the server. If any value is missing, adding photos is off.
+    api-url: ${ROAMPLAN_COMMONS_API_URL:}
+    user-agent: ${ROAMPLAN_COMMONS_USER_AGENT:}       # app name and a contact URL (Wikimedia's API policy)
+    allowed-licences: ${ROAMPLAN_COMMONS_LICENCES:}   # comma-separated prefixes of accepted licence names
   cors:
     allowed-origins: ${ROAMPLAN_CORS_ORIGINS:}   # comma-separated; empty = same-origin only
 

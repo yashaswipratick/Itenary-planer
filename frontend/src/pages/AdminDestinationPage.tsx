@@ -1,11 +1,13 @@
 import { useState } from 'react'
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
 import { AdminGate, Field } from '../components/AdminForm'
+import AdminPhotos from '../components/AdminPhotos'
+import { photoItems } from '../lib/images'
 import { slugify } from '../lib/slug'
 import { ErrorBox, Loading } from '../components/Status'
 import { adminApi, api, ApiError } from '../lib/api'
 import { useAsync, useDocumentTitle } from '../lib/hooks'
-import type { Destination, DestinationInput, PlaceSummary } from '../lib/types'
+import type { Destination, DestinationInput, Photo, PlaceSummary } from '../lib/types'
 
 const EMPTY: DestinationInput = {
   id: '', name: '', country: 'India', state: '', tagline: '', summary: '', bestTime: '', historySourceUrl: '',
@@ -30,6 +32,8 @@ function DestinationEditor() {
   const notice = (useLocation().state as { notice?: string } | null)?.notice
   const loaded = useAsync(() => (id ? api.destination(id) : Promise.resolve(null)), [id])
   const [draft, setDraft] = useState<DestinationInput | null>(null)
+  /** undefined = unchanged; null = removed */
+  const [heroDraft, setHeroDraft] = useState<Photo | null | undefined>(undefined)
   const [idTouched, setIdTouched] = useState(false)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
@@ -45,8 +49,13 @@ function DestinationEditor() {
     setBusy(true)
     setError(null)
     try {
-      const saved = isNew ? await adminApi.createDestination(value) : await adminApi.updateDestination(id, value)
+      let saved = isNew ? await adminApi.createDestination(value)
+        : draft ? await adminApi.updateDestination(id, value) : loaded.data!
+      if (heroDraft !== undefined) {
+        saved = await adminApi.setHeroPhoto(saved.id, heroDraft && photoItems([heroDraft])[0], saved.updatedAt)
+      }
       setDraft(null)
+      setHeroDraft(undefined)
       if (isNew) navigate(`/admin/destinations/${saved.id}`, { state: { notice: 'Destination created.' } })
       else { loaded.reload(); navigate('.', { replace: true, state: { notice: 'Saved.' } }) }
     } catch (err) {
@@ -62,7 +71,7 @@ function DestinationEditor() {
       <p className="crumbs"><Link to="/admin">Admin</Link> › {isNew ? 'New destination' : loaded.data?.name}</p>
       <form className="panel admin" onSubmit={save}>
         <h1>{isNew ? 'New destination' : `Edit ${loaded.data?.name}`}</h1>
-        {notice && !draft && <p className="notice" role="status">{notice}</p>}
+        {notice && !draft && heroDraft === undefined && <p className="notice" role="status">{notice}</p>}
         <div className="form-grid">
           <Field label="Name" required max={120} value={value.name}
             onChange={(name) => set({ name, ...(isNew && !idTouched ? { id: slugify(name) } : {}) })} />
@@ -79,10 +88,12 @@ function DestinationEditor() {
           <Field label="History source (URL)" type="url" wide max={500} value={value.historySourceUrl}
             onChange={(historySourceUrl) => set({ historySourceUrl })} />
         </div>
-        {error && <ErrorBox message={error} onRetry={error.includes('changed by someone else') ? () => { setDraft(null); setError(null); loaded.reload() } : undefined} />}
+        <AdminPhotos max={1} onChange={(list) => setHeroDraft(list[0] ?? null)}
+          photos={(heroDraft === undefined ? loaded.data?.heroPhoto : heroDraft) ? [(heroDraft === undefined ? loaded.data?.heroPhoto : heroDraft)!] : []} />
+        {error && <ErrorBox message={error} onRetry={error.includes('changed by someone else') ? () => { setDraft(null); setHeroDraft(undefined); setError(null); loaded.reload() } : undefined} />}
         <div className="row-actions">
           <button className="btn primary" disabled={busy}>{busy ? 'Saving…' : isNew ? 'Create destination' : 'Save changes'}</button>
-          {draft && !isNew && <button type="button" className="btn ghost" onClick={() => setDraft(null)}>Discard changes</button>}
+          {(draft || heroDraft !== undefined) && !isNew && <button type="button" className="btn ghost" onClick={() => { setDraft(null); setHeroDraft(undefined) }}>Discard changes</button>}
           {!isNew && <Link className="btn ghost" to={`/destinations/${id}`}>View on site ↗</Link>}
         </div>
       </form>

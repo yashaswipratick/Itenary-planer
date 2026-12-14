@@ -1,6 +1,9 @@
 package com.roamplan.catalog;
 
 import com.roamplan.catalog.AdminCatalogDtos.DestinationInput;
+import com.roamplan.catalog.AdminCatalogDtos.HeroPhotoInput;
+import com.roamplan.catalog.AdminCatalogDtos.PhotoLookupInput;
+import com.roamplan.catalog.AdminCatalogDtos.PhotosInput;
 import com.roamplan.catalog.AdminCatalogDtos.PlaceInput;
 import com.roamplan.catalog.AdminCatalogDtos.VisibilityInput;
 import jakarta.validation.Valid;
@@ -73,5 +76,24 @@ public class AdminCatalogController {
     public Place setVisibility(@PathVariable String id, @RequestBody VisibilityInput in,
                                @AuthenticationPrincipal Jwt jwt) {
         return admin.setHidden(id, in.hidden(), in.expectedUpdatedAt(), editor(jwt));
+    }
+
+    /** What a pasted Commons link points to (image, caption, author, licence); nothing is saved. */
+    @PostMapping("/photos/lookup")
+    public Photo lookupPhoto(@Valid @RequestBody PhotoLookupInput in) {
+        return admin.lookupPhoto(in.link());
+    }
+
+    /** Replace a place's photos; the order given is kept and the first is the cover. */
+    @PutMapping("/places/{id}/photos")
+    public Place setPhotos(@PathVariable String id, @Valid @RequestBody PhotosInput in,
+                           @AuthenticationPrincipal Jwt jwt) {
+        return admin.setPhotos(id, in.photos(), in.expectedUpdatedAt(), editor(jwt));
+    }
+
+    @PutMapping("/destinations/{id}/hero-photo")
+    public Destination setHeroPhoto(@PathVariable String id, @Valid @RequestBody HeroPhotoInput in,
+                                    @AuthenticationPrincipal Jwt jwt) {
+        return admin.setHeroPhoto(id, in.photo(), in.expectedUpdatedAt(), editor(jwt));
     }
 }
