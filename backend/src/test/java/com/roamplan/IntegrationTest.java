@@ -43,6 +43,7 @@ public abstract class IntegrationTest {
         registry.add("roamplan.commons.api-url", StubCommons::apiUrl);
         registry.add("roamplan.commons.user-agent", () -> TestConstants.COMMONS_USER_AGENT);
         registry.add("roamplan.commons.allowed-licences", () -> TestConstants.COMMONS_LICENCES_SETTING);
+        registry.add("roamplan.commons.wikipedia-api-url", StubCommons::wikipediaApiUrl);
     }
 
     protected static final JsonMapper JSON = JsonMapper.builder().build();

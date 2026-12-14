@@ -154,3 +154,9 @@ export interface PlanResponse {
   days: Day[]
   warnings: string[]
 }
+
+/** A candidate photo from "Find photos", and where it was found. */
+export interface PhotoSuggestion {
+  photo: Photo
+  foundIn: string
+}

@@ -7,6 +7,8 @@ import com.roamplan.common.ConflictException;
 import com.roamplan.common.NotFoundException;
 import com.roamplan.photos.CommonsClient;
 import com.roamplan.photos.CommonsLinks;
+import com.roamplan.photos.PhotoFinder;
+import com.roamplan.photos.PhotoFinder.Suggestion;
 import java.net.URI;
 import java.time.Clock;
 import java.time.Instant;
@@ -34,20 +36,22 @@ public class CatalogAdminService {
     private final PlaceRepository places;
     private final PlaceSummaryRepository summaries;
     private final CommonsClient commons;
+    private final PhotoFinder finder;
     private final Clock clock;
 
     @Autowired
     public CatalogAdminService(DestinationRepository destinations, PlaceRepository places,
-                               PlaceSummaryRepository summaries, CommonsClient commons) {
-        this(destinations, places, summaries, commons, Clock.systemUTC());
+                               PlaceSummaryRepository summaries, CommonsClient commons, PhotoFinder finder) {
+        this(destinations, places, summaries, commons, finder, Clock.systemUTC());
     }
 
     CatalogAdminService(DestinationRepository destinations, PlaceRepository places, PlaceSummaryRepository summaries,
-                        CommonsClient commons, Clock clock) {
+                        CommonsClient commons, PhotoFinder finder, Clock clock) {
         this.destinations = destinations;
         this.places = places;
         this.summaries = summaries;
         this.commons = commons;
+        this.finder = finder;
         this.clock = clock;
     }
 
@@ -126,6 +130,21 @@ public class CatalogAdminService {
     /** A preview of the photo a link points to; nothing is saved. */
     public Photo lookupPhoto(String link) {
         return commons.lookup(link);
+    }
+
+    /** Candidate photos for a place that it does not have yet. */
+    public List<Suggestion> suggestPlacePhotos(String id) {
+        Place p = getPlace(id);
+        Destination d = requireDestination(p.destinationId());
+        return finder.find(p.name(), d.name(), p.historySourceUrl(),
+                p.photos() == null ? List.of() : p.photos().stream().map(Photo::sourceUrl).toList());
+    }
+
+    /** Candidate hero photos for a destination, other than its current one. */
+    public List<Suggestion> suggestDestinationPhotos(String id) {
+        Destination d = requireDestination(id);
+        return finder.find(d.name(), d.state(), d.historySourceUrl(),
+                d.heroPhoto() == null ? List.of() : List.of(d.heroPhoto().sourceUrl()));
     }
 
     /** Replace a place's photos with the list given, in that order (the first is the cover). */

@@ -65,7 +65,7 @@ export TESTCONTAINERS_DOCKER_SOCKET_OVERRIDE=/var/run/docker.sock
 | `PORT` | `8080` | API port |
 | `ROAMPLAN_GOOGLE_CLIENT_ID`, `ROAMPLAN_ADMIN_EMAILS`, `ROAMPLAN_GOOGLE_JWK_SET_URI`, `ROAMPLAN_GOOGLE_ISSUERS` | empty | Admin sign-in; all four required, otherwise admin is disabled |
 | `VITE_GOOGLE_CLIENT_ID`, `VITE_GOOGLE_GSI_CLIENT_URL` (frontend) | empty | Admin sign-in button on `/admin` |
-| `ROAMPLAN_COMMONS_API_URL`, `ROAMPLAN_COMMONS_USER_AGENT`, `ROAMPLAN_COMMONS_LICENCES` | empty | Photo lookup on Wikimedia Commons: the API endpoint, a user agent naming the app and a contact URL, and accepted licence prefixes (comma-separated); all three required to add photos |
+| `ROAMPLAN_COMMONS_API_URL`, `ROAMPLAN_COMMONS_USER_AGENT`, `ROAMPLAN_COMMONS_LICENCES` | empty | Photo lookup on Wikimedia Commons: the API endpoint, a user agent naming the app and a contact URL, and accepted licence prefixes (comma-separated); all three required to add photos; `ROAMPLAN_WIKIPEDIA_API_URL` (optional) lets **Find photos** read Wikipedia articles |
 | `ROAMPLAN_SITE_URL` | empty | The website; opening the API's root URL redirects here (empty = 404) |
 | `VITE_API_BASE` (frontend) | empty | API base URL when not using the dev proxy |
 
@@ -105,6 +105,7 @@ Photos are a `photo` user-defined type (URL, caption, author, licence, source); 
 | `POST /api/admin/photos/lookup` | Admin: what a Wikimedia Commons link points to (image, author, licence); saves nothing |
 | `PUT /api/admin/places/{id}/photos` | Admin: a place's photos in order; the first is the cover |
 | `PUT /api/admin/destinations/{id}/hero-photo` | Admin: set or remove a destination's hero photo |
+| `GET /api/admin/places/{id}/photo-suggestions` · `GET /api/admin/destinations/{id}/photo-suggestions` | Admin: "Find photos": free photos from the Wikipedia article and a Commons search that it does not have yet; saves nothing |
 
 **Admin endpoints** need `Authorization: Bearer <ID token>` from an allow-listed account (401 without, 403 if not
 allowed). Edits send the `updatedAt` they started from as `expectedUpdatedAt`; if someone saved in between, the API
@@ -114,7 +115,9 @@ Hidden places stay in the database but are left out of every public endpoint and
 **Photos** are links to Wikimedia Commons, never uploads. The API looks each new link up on Commons and stores the
 image, author and licence that Commons reports; files that are not freely licensed, not photos, or too small are
 refused. Photo lookup needs `ROAMPLAN_COMMONS_API_URL`, `ROAMPLAN_COMMONS_USER_AGENT` and `ROAMPLAN_COMMONS_LICENCES`;
-without them, existing photos can still be reordered and removed.
+without them, existing photos can still be reordered and removed. **Find photos** suggests candidates (the Wikipedia
+article's main image and other photos, then a Commons search by name) for an admin to pick from; nothing is added
+without that choice. With `ROAMPLAN_WIKIPEDIA_API_URL` unset it uses Commons search only.
 
 **Ownership (no accounts yet):** the browser generates a random id, stored in `localStorage` and sent as `X-Client-Id`. It owns the trips created in that browser. Anyone with a trip link can view it, but only the owner can change it. This is not authentication: it's a stand-in until user accounts are added.
 

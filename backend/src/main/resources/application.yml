@@ -48,6 +48,7 @@ roamplan:
     api-url: ${ROAMPLAN_COMMONS_API_URL:}
     user-agent: ${ROAMPLAN_COMMONS_USER_AGENT:}       # app name and a contact URL (Wikimedia's API policy)
     allowed-licences: ${ROAMPLAN_COMMONS_LICENCES:}   # comma-separated prefixes of accepted licence names
+    wikipedia-api-url: ${ROAMPLAN_WIKIPEDIA_API_URL:}  # optional: "Find photos" also reads the Wikipedia article
   cors:
     allowed-origins: ${ROAMPLAN_CORS_ORIGINS:}   # comma-separated; empty = same-origin only
 

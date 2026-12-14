@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { adminApi } from '../lib/api'
-import type { Photo } from '../lib/types'
+import type { Photo, PhotoSuggestion } from '../lib/types'
 import Img from './Img'
 
 interface Props {
@@ -8,17 +8,37 @@ interface Props {
   onChange: (photos: Photo[]) => void
   /** 1 = a single photo (a destination's hero photo); otherwise a list whose first photo is the cover. */
   max: number
+  /** "Find photos": candidates from Wikipedia and Commons. Absent for entries not saved yet. */
+  suggest?: () => Promise<PhotoSuggestion[]>
 }
 
 /**
  * Photos are links to Wikimedia Commons. Pasting a link asks the API to look the file up, so what is shown here
  * (image, author, licence) is what Commons says, and non-free files are refused before anything is saved.
  */
-export default function AdminPhotos({ photos, onChange, max }: Props) {
+export default function AdminPhotos({ photos, onChange, max, suggest }: Props) {
   const [link, setLink] = useState('')
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const single = max === 1
+  const [found, setFound] = useState<PhotoSuggestion[] | null>(null)
+  const [finding, setFinding] = useState(false)
+
+  const find = async () => {
+    if (!suggest) return
+    setFinding(true)
+    setError(null)
+    try {
+      setFound(await suggest())
+    } catch (e) {
+      setError(e instanceof Error ? e.message : 'Could not find photos')
+    } finally {
+      setFinding(false)
+    }
+  }
+  const pick = (photo: Photo) => onChange(single ? [photo] : [...photos, photo])
+  const fresh = (found ?? []).filter((s) => !photos.some((p) => p.sourceUrl === s.photo.sourceUrl))
+  const full = !single && photos.length >= max
 
   const add = async () => {
     if (!link.trim()) return
@@ -86,7 +106,38 @@ export default function AdminPhotos({ photos, onChange, max }: Props) {
           </button>
         </div>
       )}
+      {suggest && (
+        <div className="photo-find">
+          <button type="button" className="btn small" disabled={finding} onClick={() => void find()}>
+            {finding ? 'Searching Wikipedia and Commons…' : found ? 'Search again' : 'Find photos'}
+          </button>
+          {found && !finding && <button type="button" className="btn small ghost" onClick={() => setFound(null)}>Hide suggestions</button>}
+        </div>
+      )}
       {error && <p className="field-error" role="alert">{error}</p>}
+      {found && !finding && (
+        fresh.length === 0
+          ? <p className="muted small">No more freely licensed photos found. Paste a Commons link instead.</p>
+          : (
+            <ul className="photo-suggestions" aria-label="Suggested photos">
+              {fresh.map((s) => (
+                <li key={s.photo.sourceUrl}>
+                  <Img src={s.photo.url} width={330} alt={s.photo.caption} className="suggestion-img" loading="lazy" />
+                  <div className="suggestion-meta">
+                    <span className="suggestion-caption">{s.photo.caption}</span>
+                    <span className="muted small">
+                      <a href={s.photo.sourceUrl} target="_blank" rel="noreferrer">{s.photo.credit}</a> · {s.photo.license}
+                    </span>
+                    <span className="muted small">{s.foundIn}</span>
+                    <button type="button" className="btn small" disabled={full} onClick={() => pick(s.photo)}>
+                      {single ? 'Use this photo' : 'Add'}
+                    </button>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          )
+      )}
     </fieldset>
   )
 }

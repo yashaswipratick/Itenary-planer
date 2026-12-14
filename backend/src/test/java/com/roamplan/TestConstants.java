@@ -83,4 +83,17 @@ public final class TestConstants {
     public static final String PHOTO_DESCRIPTION = "A waterfall in the test hills";
     public static final String FREE_LICENCE = "CC BY-SA 4.0";
     public static final String NON_FREE_LICENCE = "Fair use";
+
+    // ---------------------------------------------------------------- "Find photos" (served by StubCommons)
+
+    /** A place name the stub's Wikipedia and Commons search know about. */
+    public static final String FINDABLE_PLACE_NAME = "Zorbo Falls";
+    public static final String FINDABLE_ARTICLE = "Zorbo Falls";
+    public static final String LEAD_PHOTO = "File:Zorbo lead.jpg";
+    public static final String ARTICLE_PHOTO = "File:Zorbo article photo.jpg";
+    public static final String ARTICLE_LOGO = "File:Zorbo logo.svg";
+    public static final String ARTICLE_MAP = "File:Zorbo district map.png";
+    public static final String SEARCH_PHOTO = "File:Zorbo falls from above.jpg";
+    public static final String SEARCH_NON_FREE = "File:Zorbo falls nonfree.jpg";
+    public static final String SEARCH_UNRELATED = "File:Unrelated waterfall.jpg";
 }

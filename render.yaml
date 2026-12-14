@@ -43,5 +43,7 @@ services:
         sync: false
       - key: ROAMPLAN_COMMONS_LICENCES
         sync: false
+      - key: ROAMPLAN_WIKIPEDIA_API_URL
+        sync: false
       - key: ROAMPLAN_CORS_ORIGINS
         sync: false

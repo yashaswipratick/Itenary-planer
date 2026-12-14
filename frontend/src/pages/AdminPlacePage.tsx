@@ -142,7 +142,8 @@ function PlaceEditor() {
             ))}
           </div>
         </fieldset>
-        <AdminPhotos max={20} photos={photosDraft ?? loaded.data?.photos ?? []} onChange={setPhotosDraft} />
+        <AdminPhotos max={20} photos={photosDraft ?? loaded.data?.photos ?? []} onChange={setPhotosDraft}
+          suggest={isNew ? undefined : () => adminApi.placePhotoSuggestions(id)} />
         <label className="check">
           <input type="checkbox" checked={value.hidden} onChange={(e) => set({ hidden: e.target.checked })} />
           Hidden: keep it, but don't show it on the public site
