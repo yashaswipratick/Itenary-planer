@@ -10,6 +10,15 @@ frontend/node_modules/
 frontend/dist/
 frontend/.env.local
 
+# secrets: never commit credentials (Astra token / secure connect bundle, keys, env files)
+*token*.json
+secure-connect*.zip
+*.pem
+*.jks
+.env
+.env.*
+!.env.example
+
 # editors / OS
 .idea/
 .vscode/
