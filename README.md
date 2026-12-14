@@ -36,7 +36,20 @@ cd frontend && npm install && npm run dev
 # open http://localhost:5173
 ```
 
-Run the backend unit tests with `cd backend && ./mvnw test`; type-check and build the frontend with `cd frontend && npm run build`.
+Type-check and build the frontend with `cd frontend && npm run build`. Backend tests:
+
+```bash
+cd backend
+./mvnw test     # unit tests only (seconds, no Docker)
+./mvnw verify   # + integration tests (*IT.java): the whole API against a real Cassandra 5 in Docker (~40 s)
+```
+
+The integration tests start Cassandra with [Testcontainers](https://testcontainers.com), so they need a running Docker. CI runs `./mvnw verify` on every push and pull request. With **Colima** instead of Docker Desktop, point Testcontainers at Colima's socket first:
+
+```bash
+export DOCKER_HOST="unix://$HOME/.colima/default/docker.sock"
+export TESTCONTAINERS_DOCKER_SOCKET_OVERRIDE=/var/run/docker.sock
+```
 
 ### Configuration (environment variables)
 

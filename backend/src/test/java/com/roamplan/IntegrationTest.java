@@ -1,0 +1,78 @@
+package com.roamplan;
+
+import java.io.IOException;
+import java.net.URI;
+import java.net.http.HttpClient;
+import java.net.http.HttpRequest;
+import java.net.http.HttpResponse;
+import java.util.Map;
+import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.boot.test.web.server.LocalServerPort;
+import org.springframework.boot.testcontainers.service.connection.ServiceConnection;
+import org.testcontainers.cassandra.CassandraContainer;
+import tools.jackson.databind.JsonNode;
+import tools.jackson.databind.json.JsonMapper;
+
+/**
+ * Base for integration tests (*IT): the whole application on a random port, against a real Cassandra in Docker.
+ * One container and one Spring context are shared by every IT class (same configuration), so the schema is
+ * created and the catalogue seeded once per run. Tests that change shared data must restore it.
+ */
+@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT,
+        properties = {"roamplan.seed.mode=sync", "roamplan.site-url=https://example.test/app/"})
+public abstract class IntegrationTest {
+
+    @ServiceConnection
+    static final CassandraContainer CASSANDRA = new CassandraContainer("cassandra:5.0")
+            // Keep the test node small: CI runners have ~7 GB and the default heap is sized for a server.
+            .withEnv("MAX_HEAP_SIZE", "512M")
+            .withEnv("HEAP_NEWSIZE", "128M");
+
+    protected static final JsonMapper JSON = JsonMapper.builder().build();
+    private static final HttpClient HTTP = HttpClient.newBuilder()
+            .followRedirects(HttpClient.Redirect.NEVER).build();
+
+    @LocalServerPort
+    protected int port;
+
+    protected record Response(int status, JsonNode body, Map<String, java.util.List<String>> headers) {
+    }
+
+    protected Response get(String path, String... headers) {
+        return send("GET", path, null, headers);
+    }
+
+    protected Response post(String path, Object body, String... headers) {
+        return send("POST", path, body, headers);
+    }
+
+    protected Response put(String path, Object body, String... headers) {
+        return send("PUT", path, body, headers);
+    }
+
+    protected Response delete(String path, String... headers) {
+        return send("DELETE", path, null, headers);
+    }
+
+    private Response send(String method, String path, Object body, String... headers) {
+        HttpRequest.Builder request = HttpRequest.newBuilder(URI.create("http://localhost:" + port + path))
+                .method(method, body == null ? HttpRequest.BodyPublishers.noBody()
+                        : HttpRequest.BodyPublishers.ofString(JSON.writeValueAsString(body)));
+        if (body != null) {
+            request.header("Content-Type", "application/json");
+        }
+        for (int i = 0; i + 1 < headers.length; i += 2) {
+            request.header(headers[i], headers[i + 1]);
+        }
+        try {
+            HttpResponse<String> response = HTTP.send(request.build(), HttpResponse.BodyHandlers.ofString());
+            JsonNode json = response.body().isBlank() ? null : JSON.readTree(response.body());
+            return new Response(response.statusCode(), json, response.headers().map());
+        } catch (IOException e) {
+            throw new IllegalStateException(method + " " + path + " failed", e);
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+            throw new IllegalStateException(e);
+        }
+    }
+}
