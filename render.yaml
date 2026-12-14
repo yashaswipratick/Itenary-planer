@@ -20,11 +20,20 @@ services:
         value: /etc/secrets/astra-bundle.b64
       - key: ASTRA_TOKEN_FILE
         value: /etc/secrets/astra-token.json
+      # URLs and sign-in settings: values are entered in the Render dashboard, not stored here.
       - key: ROAMPLAN_SITE_URL
-        value: https://yashaswipratick.github.io/Itenary-planer/
+        sync: false
+      - key: ROAMPLAN_GOOGLE_CLIENT_ID
+        sync: false
+      - key: ROAMPLAN_ADMIN_EMAILS
+        sync: false
+      - key: ROAMPLAN_GOOGLE_JWK_SET_URI
+        sync: false
+      - key: ROAMPLAN_GOOGLE_ISSUERS
+        sync: false
       - key: CASSANDRA_KEYSPACE
         value: roamplan
       - key: ROAMPLAN_SEED_MODE
         value: sync
       - key: ROAMPLAN_CORS_ORIGINS
-        value: https://yashaswipratick.github.io
+        sync: false

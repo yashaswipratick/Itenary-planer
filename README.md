@@ -61,9 +61,11 @@ export TESTCONTAINERS_DOCKER_SOCKET_OVERRIDE=/var/run/docker.sock
 | `SPRING_CASSANDRA_USERNAME` / `SPRING_CASSANDRA_PASSWORD` | — | Credentials for a secured cluster |
 | `ASTRA_SECURE_BUNDLE` + `ASTRA_TOKEN_FILE` | — | Use DataStax Astra DB: path to the secure connect bundle + path to the token file. `ASTRA_TOKEN` (the value) also works but is not recommended. |
 | `ROAMPLAN_SEED_MODE` | `sync` | `sync`: apply the seed when `catalog.json` changed, never overwriting rows edited in the database. `if-empty`, `force` (overwrite edits; local only) or `off`. The old value `upsert` means `sync`. |
-| `ROAMPLAN_CORS_ORIGINS` | `http://localhost:5173` | Allowed browser origins when the web app is on another host |
+| `ROAMPLAN_CORS_ORIGINS` | empty | Allowed browser origins when the web app is on another host (empty = same-origin only) |
 | `PORT` | `8080` | API port |
-| `ROAMPLAN_SITE_URL` | `http://localhost:5173/` | The website; opening the API's root URL redirects here |
+| `ROAMPLAN_GOOGLE_CLIENT_ID`, `ROAMPLAN_ADMIN_EMAILS`, `ROAMPLAN_GOOGLE_JWK_SET_URI`, `ROAMPLAN_GOOGLE_ISSUERS` | empty | Admin sign-in; all four required, otherwise admin is disabled |
+| `VITE_GOOGLE_CLIENT_ID`, `VITE_GOOGLE_GSI_CLIENT_URL` (frontend) | empty | Admin sign-in button on `/admin` |
+| `ROAMPLAN_SITE_URL` | empty | The website; opening the API's root URL redirects here (empty = 404) |
 | `VITE_API_BASE` (frontend) | empty | API base URL when not using the dev proxy |
 
 ## Data model (Cassandra)

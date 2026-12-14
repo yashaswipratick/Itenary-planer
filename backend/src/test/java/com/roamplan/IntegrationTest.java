@@ -9,6 +9,7 @@ import java.util.Map;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.test.web.server.LocalServerPort;
 import org.springframework.boot.testcontainers.service.connection.ServiceConnection;
+import org.springframework.context.annotation.Import;
 import org.testcontainers.cassandra.CassandraContainer;
 import tools.jackson.databind.JsonNode;
 import tools.jackson.databind.json.JsonMapper;
@@ -19,7 +20,13 @@ import tools.jackson.databind.json.JsonMapper;
  * created and the catalogue seeded once per run. Tests that change shared data must restore it.
  */
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT,
-        properties = {"roamplan.seed.mode=sync", "roamplan.site-url=https://example.test/app/"})
+        properties = {"roamplan.seed.mode=sync", "roamplan.site-url=" + TestConstants.SITE_URL,
+                "roamplan.cors.allowed-origins=" + TestConstants.SITE_ORIGIN,
+                "roamplan.auth.google-client-id=" + TestConstants.CLIENT_ID,
+                "roamplan.auth.admin-emails=" + TestConstants.ADMIN_EMAILS_SETTING,
+                "roamplan.auth.google-jwk-set-uri=" + TestConstants.JWK_SET_URI,
+                "roamplan.auth.google-issuers=" + TestConstants.ISSUER + "," + TestConstants.SHORT_ISSUER})
+@Import(TestGoogleTokens.Config.class)
 public abstract class IntegrationTest {
 
     @ServiceConnection
@@ -54,6 +61,15 @@ public abstract class IntegrationTest {
         return send("DELETE", path, null, headers);
     }
 
+    protected Response options(String path, String... headers) {
+        return send("OPTIONS", path, null, headers);
+    }
+
+    private static boolean isJson(HttpResponse<String> response) {
+        return !response.body().isBlank() && response.headers().firstValue("content-type")
+                .map(t -> t.contains("json")).orElse(false);
+    }
+
     private Response send(String method, String path, Object body, String... headers) {
         HttpRequest.Builder request = HttpRequest.newBuilder(URI.create("http://localhost:" + port + path))
                 .method(method, body == null ? HttpRequest.BodyPublishers.noBody()
@@ -66,7 +82,7 @@ public abstract class IntegrationTest {
         }
         try {
             HttpResponse<String> response = HTTP.send(request.build(), HttpResponse.BodyHandlers.ofString());
-            JsonNode json = response.body().isBlank() ? null : JSON.readTree(response.body());
+            JsonNode json = isJson(response) ? JSON.readTree(response.body()) : null;
             return new Response(response.statusCode(), json, response.headers().map());
         } catch (IOException e) {
             throw new IllegalStateException(method + " " + path + " failed", e);

@@ -38,6 +38,7 @@ export default function Layout() {
       <footer className="footer">
         Photos from Wikimedia Commons and history excerpts from Wikipedia are shown with their authors and licences.
         Guidance is editorial — check opening hours, access and weather locally before you travel.
+        {' '}<Link to="/admin" className="footer-admin">Admin</Link>
       </footer>
     </>
   )

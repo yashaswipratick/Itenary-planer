@@ -1,5 +1,6 @@
 import { BrowserRouter, Link, Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout'
+import AdminPage from './pages/AdminPage'
 import { SelectionProvider } from './lib/selection'
 import DestinationPage from './pages/DestinationPage'
 import EditTripPage from './pages/EditTripPage'
@@ -26,6 +27,7 @@ export default function App() {
             <Route path="trips" element={<TripsPage />} />
             <Route path="trips/:id" element={<TripPage />} />
             <Route path="trips/:id/edit" element={<EditTripPage />} />
+            <Route path="admin" element={<AdminPage />} />
             <Route path="*" element={<NotFound />} />
           </Route>
         </Routes>

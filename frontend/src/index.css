@@ -235,3 +235,11 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, .btn:focus-vi
   .tray { width: calc(100% - 1.5rem); justify-content: space-between; border-radius: 16px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* admin */
+.admin h1 { margin-top: 0; }
+.admin-who { display: flex; align-items: center; gap: 0.75rem; margin: 0.5rem 0 1rem; }
+.admin-who img { border-radius: 50%; }
+.admin .notice { margin: 0 0 1rem; }
+.google-button { margin-top: 0.75rem; min-height: 44px; }
+.footer-admin { color: inherit; opacity: 0.7; }

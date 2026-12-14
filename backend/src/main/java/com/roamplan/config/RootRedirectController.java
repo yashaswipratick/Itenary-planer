@@ -10,19 +10,23 @@ import org.springframework.web.bind.annotation.RestController;
 
 /**
  * The API has no page of its own: send people who open its root URL to the website instead of a 404.
- * A temporary (302) redirect, so browsers don't cache it if the site moves.
+ * A temporary (302) redirect, so browsers don't cache it if the site moves. Not configured = 404.
  */
 @RestController
 public class RootRedirectController {
 
+    /** Null when roamplan.site-url is not configured: then "/" is a plain 404. */
     private final URI siteUrl;
 
-    public RootRedirectController(@Value("${roamplan.site-url}") String siteUrl) {
-        this.siteUrl = parse(siteUrl);
+    public RootRedirectController(@Value("${roamplan.site-url:}") String siteUrl) {
+        this.siteUrl = siteUrl == null || siteUrl.isBlank() ? null : parse(siteUrl);
     }
 
     @GetMapping("/")
     public ResponseEntity<Void> root() {
+        if (siteUrl == null) {
+            return ResponseEntity.notFound().build();
+        }
         return ResponseEntity.status(HttpStatus.FOUND).header(HttpHeaders.LOCATION, siteUrl.toString()).build();
     }
 

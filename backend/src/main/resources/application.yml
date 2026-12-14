@@ -17,8 +17,8 @@ spring:
     schema-action: none   # schema is applied from schema.cql by CassandraSchemaConfig
 
 roamplan:
-  # The website. Opening the API's root URL (/) redirects here.
-  site-url: ${ROAMPLAN_SITE_URL:http://localhost:5173/}
+  # The website. Opening the API's root URL (/) redirects here; empty = no redirect (404).
+  site-url: ${ROAMPLAN_SITE_URL:}
   astra:
     # To use DataStax Astra DB, give the secure connect bundle and the application token.
     # Prefer token-file (a path) over token (the value) so the secret never sits in config:
@@ -37,8 +37,14 @@ roamplan:
     # force    = overwrite every seeded row, edits included (local development only)
     # off      = never apply
     mode: ${ROAMPLAN_SEED_MODE:sync}
+  auth:
+    # Admin sign-in. All values come from the environment; if any is missing, admin sign-in is disabled.
+    google-client-id: ${ROAMPLAN_GOOGLE_CLIENT_ID:}
+    admin-emails: ${ROAMPLAN_ADMIN_EMAILS:}             # comma-separated
+    google-jwk-set-uri: ${ROAMPLAN_GOOGLE_JWK_SET_URI:}
+    google-issuers: ${ROAMPLAN_GOOGLE_ISSUERS:}         # comma-separated
   cors:
-    allowed-origins: ${ROAMPLAN_CORS_ORIGINS:http://localhost:5173}
+    allowed-origins: ${ROAMPLAN_CORS_ORIGINS:}   # comma-separated; empty = same-origin only
 
 management:
   endpoints:
