@@ -14,10 +14,9 @@ concurrency:
   group: pages
   cancel-in-progress: true
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  # Build and deploy are separate jobs (GitHub's recommended layout). In one job, deploy-pages sometimes asks for the
+  # artifact before it can be found and fails with "No artifacts named github-pages" (actions/deploy-pages#458).
+  build:
     runs-on: ubuntu-latest
     env:
       API_BASE_URL: ${{ vars.API_BASE_URL }}
@@ -55,9 +54,16 @@ jobs:
         run: |
           if [ -n "$API_BASE_URL" ]; then echo "path=frontend/dist" >> "$GITHUB_OUTPUT"; else echo "path=legacy-static" >> "$GITHUB_OUTPUT"; fi
       - name: Upload site artifact
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5
         with:
           path: ${{ steps.site.outputs.path }}
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy site
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
