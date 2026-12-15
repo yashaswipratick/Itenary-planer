@@ -3,6 +3,7 @@ import Layout from './components/Layout'
 import AdminDestinationPage from './pages/AdminDestinationPage'
 import AdminPage from './pages/AdminPage'
 import AdminPlacePage from './pages/AdminPlacePage'
+import AdminImportPage from './pages/AdminImportPage'
 import { SelectionProvider } from './lib/selection'
 import DestinationPage from './pages/DestinationPage'
 import EditTripPage from './pages/EditTripPage'
@@ -34,6 +35,7 @@ export default function App() {
             <Route path="admin/destinations/:id" element={<AdminDestinationPage />} />
             <Route path="admin/places/new" element={<AdminPlacePage />} />
             <Route path="admin/places/:id" element={<AdminPlacePage />} />
+            <Route path="admin/import" element={<AdminImportPage />} />
             <Route path="*" element={<NotFound />} />
           </Route>
         </Routes>

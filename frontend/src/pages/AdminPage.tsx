@@ -93,7 +93,7 @@ export default function AdminPage() {
           <button className="btn small ghost" onClick={leave}>Sign out</button>
           <AdminDestinations />
           <section className="admin-section">
-            <div className="admin-head"><h2>Content gaps</h2></div>
+            <div className="admin-head"><h2>Content gaps</h2><Link className="btn" to="/admin/import">Import content</Link></div>
             <ContentGaps />
           </section>
           <section className="admin-section">
