@@ -1,0 +1,1025 @@
+{
+ "destinations": [
+  {
+   "id": "hampi",
+   "fields": {
+    "name": "Hampi",
+    "country": "India",
+    "state": "Karnataka",
+    "tagline": "Ruins of the Vijayanagara capital among giant boulders",
+    "summary": "Hampi, on the Tungabhadra river, was the capital of the Vijayanagara Empire from 1336 until its sack in 1565, and by 1500 one of the largest cities in the world. Its ruins, the Group of Monuments at Hampi, a UNESCO World Heritage Site, spread over 4,100 hectares of boulder hills: temples, royal palaces, markets, water tanks and gateways, with the living Virupaksha Temple at their heart.",
+    "bestTime": "October to February, when days are warm and dry; mornings and late afternoons are best for exploring. March to May is very hot. The monsoon (June to September) brings little rain but green fields; the river runs high, and the crossing to Anegundi may stop.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stone_Chariot_Vittala_Temple.jpg",
+    "caption": "The stone chariot of the Vittala Temple, the symbol of Hampi"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "virupaksha-temple-hampi",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Virupaksha Temple",
+    "area": "Hampi Bazaar",
+    "circuit": "Sacred Centre & Hampi Bazaar",
+    "tags": [
+     "Famous",
+     "Spiritual",
+     "Pilgrimage",
+     "Heritage"
+    ],
+    "crowd": "Very popular; festival peaks",
+    "duration": "60–90 min",
+    "overview": "Hampi's living temple, dedicated to Shiva as Virupaksha, with a towering gateway gopuram, pillared halls and courtyards at the head of Hampi Bazaar.",
+    "whyFamous": "The oldest shrine in Hampi and still in worship: it kept its pilgrims after the city fell in 1565 and remains the heart of the village.",
+    "bestTime": "October to February, when days are warm but bearable; start at sunrise, as the rocks and ruins heat up quickly. The spring chariot festival and Maha Shivaratri draw big crowds.",
+    "history": "A shrine to Shiva and the river goddess Pampa stood here long before Vijayanagara; inscriptions referring to Shiva go back to the 9th and 10th centuries. Under the Vijayanagara kings it grew into a large complex, much of it built by Lakkana Dandesha, a chieftain of King Deva Raya II.\n\nThe main gopura, about 50 m high, leads to a court with a smaller gopura dated 1510 and a hall of a hundred carved pillars. Unlike most of Hampi, worship here never stopped after the city's destruction in 1565.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Virupaksha_Temple,_Hampi",
+    "notes": "A working temple: dress modestly, leave footwear at the stand and follow photography rules inside the sanctum. Opening hours have a midday break.",
+    "mapQuery": "Virupaksha Temple, Hampi",
+    "nearby": [
+     "hampi-bazaar",
+     "hemakuta-hill",
+     "hampi-ganesha-monoliths"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Complex_of_Virupaksha_Temple,_Hampi_(04).jpg",
+     "caption": "The Virupaksha Temple complex and its tall gopura"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virupaksha_-_Gopuram_-_Hampi_Bazaar_Street.jpg",
+     "caption": "The Virupaksha gopura seen down Hampi Bazaar street"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Festival_at_Virupaksha_temple,_Hampi_02.jpg",
+     "caption": "Lamps lit for a festival at the Virupaksha Temple"
+    }
+   ]
+  },
+  {
+   "id": "hampi-bazaar",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Hampi Bazaar",
+    "area": "Hampi village",
+    "circuit": "Sacred Centre & Hampi Bazaar",
+    "tags": [
+     "Heritage",
+     "Market",
+     "Culture"
+    ],
+    "crowd": "Busy",
+    "duration": "30–45 min",
+    "overview": "The long colonnaded street of ruined stone shops running east from the Virupaksha Temple, ending at a monolithic Nandi shrine and the climb to Matanga Hill.",
+    "whyFamous": "Once one of the empire's great markets; walking it gives a sense of the scale of the old city.",
+    "bestTime": "Early morning or late afternoon.",
+    "history": "The ruined stone market in front of the Virupaksha Temple runs for about 750 metres, part of the temple complex since Vijayanagara times. A monolithic Nandi shrine stands at its eastern end. The temple's annual chariot festival in spring still fills the street.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hampi",
+    "notes": "The old pavilions are protected monuments: don't climb on them.",
+    "mapQuery": "Hampi Bazaar",
+    "nearby": [
+     "virupaksha-temple-hampi",
+     "matanga-hill",
+     "achyutaraya-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi_Bazaar.jpg",
+     "caption": "The long colonnade of old stone shops on Hampi Bazaar"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi_old_bazaar.jpg",
+     "caption": "Ruined pavilions of the old bazaar"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi,_India,_View_of_Hampi_Bazaar_from_Matanga_Hill.jpg",
+     "caption": "Hampi Bazaar and the village seen from Matanga Hill"
+    }
+   ]
+  },
+  {
+   "id": "hemakuta-hill",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Hemakuta Hill",
+    "area": "Above Hampi Bazaar",
+    "circuit": "Sacred Centre & Hampi Bazaar",
+    "tags": [
+     "Heritage",
+     "Viewpoint",
+     "Hills"
+    ],
+    "crowd": "Popular at sunset",
+    "duration": "45–60 min",
+    "overview": "A low granite hill beside the Virupaksha Temple, scattered with more than thirty small early temples, gateways and pavilions, and a favourite sunset viewpoint.",
+    "whyFamous": "Some of the oldest temples in Hampi and an easy walk with views over the Virupaksha gopura and the boulder landscape.",
+    "bestTime": "October to February, for sunrise or sunset.",
+    "history": "According to local legend, Parvati, as Pampa, performed her penance on this hill to win Shiva, which is how Hampi got its name. The hill has more than thirty small and medium temples, many of them from before or the very start of the Vijayanagara period, along with water cisterns and gateways; the latest date to the early 14th century. Several important inscriptions are found here.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hampi",
+    "notes": "Smooth rock can be slippery; wear shoes with grip. Come down before dark.",
+    "mapQuery": "Hemakuta Hill, Hampi",
+    "nearby": [
+     "virupaksha-temple-hampi",
+     "hampi-ganesha-monoliths",
+     "krishna-temple-hampi"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi_-_Hemakuta_Hill_-_Shrine_-_2.jpg",
+     "caption": "A small early shrine on Hemakuta Hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virupaksha_-_Hemakuta_Hill_-_5.jpg",
+     "caption": "The Virupaksha gopura seen from Hemakuta Hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_ancient_Mandapa_on_Hemakuta_hill_complex.jpg",
+     "caption": "An old pillared mandapa on the Hemakuta Hill rocks"
+    }
+   ]
+  },
+  {
+   "id": "hampi-ganesha-monoliths",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Kadalekalu & Sasivekalu Ganesha",
+    "area": "Hemakuta Hill",
+    "circuit": "Sacred Centre & Hampi Bazaar",
+    "tags": [
+     "Heritage",
+     "Art"
+    ],
+    "crowd": "Moderate",
+    "duration": "20–30 min",
+    "overview": "Two giant images of Ganesha carved from the living rock on the slopes of Hemakuta Hill, each in its own pillared hall.",
+    "whyFamous": "Kadalekalu Ganesha is more than 4.5 m tall; Sasivekalu is smaller and shows Ganesha seated on his mother's lap.",
+    "bestTime": "October to February, when days are warm but bearable; start at sunrise, as the rocks and ruins heat up quickly.",
+    "history": "Both statues were carved in place from the bedrock. Kadalekalu ('gram seed') Ganesha, named for the shape of his belly, is more than 4.5 m high and stands in a sanctum reached through an open pillared hall. Sasivekalu ('mustard seed') Ganesha is about 2.4 m high; he sits on the lap of his mother Parvati, who can be seen only from behind the statue. Both have been damaged; Kadalekalu's left hand holding a sweet has survived.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hampi",
+    "notes": "Footwear off inside the Kadalekalu shrine.",
+    "mapQuery": "Kadalekalu Ganesha, Hampi",
+    "nearby": [
+     "hemakuta-hill",
+     "krishna-temple-hampi",
+     "virupaksha-temple-hampi"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kadalekalu_Ganesha_of_Hampi_-_Rupesh_Sarkar_-_1.jpg",
+     "caption": "The giant Kadalekalu Ganesha inside its sanctum"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kadalekalu_Ganesha_Temple_of_Hampi_-_Entrance_-_Rupesh_Sarkar_-_3.jpg",
+     "caption": "The pillared hall in front of the Kadalekalu Ganesha shrine"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sasivekalu_Ganesha_-_Rupesh_Sarkar_-_2.jpg",
+     "caption": "Sasivekalu Ganesha, carved from a single boulder"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sasivekalu_Ganesha_-_Rupesh_Sarkar_-_1.jpg",
+     "caption": "The open pavilion that shelters Sasivekalu Ganesha"
+    }
+   ]
+  },
+  {
+   "id": "krishna-temple-hampi",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Krishna Temple & Krishna Bazaar",
+    "area": "South of Hemakuta Hill",
+    "circuit": "Sacred Centre & Hampi Bazaar",
+    "tags": [
+     "Heritage",
+     "Architecture"
+    ],
+    "crowd": "Usually quieter",
+    "duration": "45 min",
+    "overview": "A large ruined temple complex with carved gateways, facing a long market street with a stepped water tank in the middle.",
+    "whyFamous": "Its gateway is carved with all ten avatars of Vishnu, and the broad market street in front still shows how the city traded.",
+    "bestTime": "October to February, when days are warm but bearable; start at sunrise, as the rocks and ruins heat up quickly.",
+    "history": "The Krishna, or Balakrishna, temple is dated to 1515; inscriptions call this part of the city Krishnapura. The original image of the infant Krishna is now in a museum in Chennai. In front runs a broad market street lined with colonnaded shops, wide enough for chariots, with a large stepped tank (pushkarani) and a public hall beside it.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hampi",
+    "notes": "A main road passes between the temple and the bazaar: take care crossing.",
+    "mapQuery": "Krishna Temple, Hampi",
+    "nearby": [
+     "hampi-narasimha-monolith",
+     "badavilinga",
+     "hampi-ganesha-monoliths"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:KRISHNA_TEMPLE-Dr._Murali_Mohan_Gurram_(1).jpg",
+     "caption": "The east gateway of the Krishna Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krishna_Temple_-_Hampi.jpg",
+     "caption": "The Krishna Temple and its stepped tank"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalyani_near_Balakrishna_temple,_Hampi_01.jpg",
+     "caption": "The stepped tank near the Krishna Temple, seen through a mandapa"
+    }
+   ]
+  },
+  {
+   "id": "hampi-narasimha-monolith",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Lakshmi Narasimha Statue",
+    "area": "South of Hemakuta Hill",
+    "circuit": "Sacred Centre & Hampi Bazaar",
+    "tags": [
+     "Famous",
+     "Heritage",
+     "Art"
+    ],
+    "crowd": "Popular",
+    "duration": "15–20 min",
+    "overview": "A 6.7-metre seated statue of Narasimha, the man-lion form of Vishnu, carved from a single boulder, with a great hood of serpents above him.",
+    "whyFamous": "Hampi's largest monolithic image of Narasimha, and one of its most photographed sights.",
+    "bestTime": "October to February, when days are warm but bearable; start at sunrise, as the rocks and ruins heat up quickly.",
+    "history": "Narasimha is shown seated in a yoga posture. The statue originally had the goddess Lakshmi beside him, but it was badly damaged, and scorch marks on the floor show an attempt to burn the shrine. The image has since been cleaned and parts restored; the damaged Lakshmi figure is in the archaeological museum at Kamalapura.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hampi",
+    "notes": "Viewed from outside its enclosure; it is right next to the Badavilinga shrine.",
+    "mapQuery": "Lakshmi Narasimha Temple, Hampi",
+    "nearby": [
+     "badavilinga",
+     "krishna-temple-hampi"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yoga-Narasimha_-_Rupesh_Sarkar_-1.jpg",
+     "caption": "The 6.7-metre Lakshmi Narasimha monolith"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yoga-Narasimha_-_Rupesh_Sarkar_-2.jpg",
+     "caption": "Narasimha under a canopy of serpent hoods"
+    }
+   ]
+  },
+  {
+   "id": "badavilinga",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Badavilinga",
+    "area": "South of Hemakuta Hill",
+    "circuit": "Sacred Centre & Hampi Bazaar",
+    "tags": [
+     "Heritage",
+     "Spiritual"
+    ],
+    "crowd": "Moderate",
+    "duration": "10–15 min",
+    "overview": "A huge monolithic Shiva linga standing in water inside a small stone chamber next to the Narasimha statue.",
+    "whyFamous": "The largest monolithic linga in Hampi, still worshipped, with its base always in flowing water.",
+    "bestTime": "October to February, when days are warm but bearable; start at sunrise, as the rocks and ruins heat up quickly.",
+    "history": "The linga is about 3 m tall and stands in water in a cubical chamber; three eyes are drawn on its top. It sits beside the shrine of the giant Narasimha monolith, south of the Krishna temple.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hampi",
+    "notes": "Remove footwear if you step up to the shrine door.",
+    "mapQuery": "Badavilinga Temple, Hampi",
+    "nearby": [
+     "hampi-narasimha-monolith",
+     "krishna-temple-hampi"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Badavilinga_Temple_-_Hampi_-_Karnataka_-_001.jpg",
+     "caption": "The Badavilinga standing in water in its chamber"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Badavilinga_Temple_at_hampi.jpg",
+     "caption": "The small shrine that houses the Badavilinga"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Badavilinga_Temple_Hampi_01.jpg",
+     "caption": "A priest offering flowers to the Badavilinga"
+    }
+   ]
+  },
+  {
+   "id": "matanga-hill",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Matanga Hill",
+    "area": "East end of Hampi Bazaar",
+    "circuit": "Sacred Centre & Hampi Bazaar",
+    "tags": [
+     "Viewpoint",
+     "Trekking",
+     "Hills"
+    ],
+    "crowd": "Popular at sunrise",
+    "duration": "1.5–2 hours",
+    "overview": "The highest hill in central Hampi, climbed by rough rock-cut steps to a small temple on top with views over the whole site.",
+    "whyFamous": "The classic Hampi sunrise: the ruins, river and boulder fields spread out below.",
+    "bestTime": "October to February, for sunrise.",
+    "history": "In Hindu tradition this is Rishyamukha, the hill of the sage Matanga from the Ramayana. The Matanga range formed a natural wall for Vijayanagara, one reason the city's founders chose the site. Hampi's monuments, including those on the hill, became a UNESCO World Heritage Site in 1986.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Matanga_Hill",
+    "notes": "The climb is steep with uneven steps and some scrambling; go in a group, start in the dark only with a torch, and avoid the hill after sunset.",
+    "mapQuery": "Matanga Hill, Hampi",
+    "nearby": [
+     "hampi-bazaar",
+     "achyutaraya-temple",
+     "virupaksha-temple-hampi"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matunga_hill_from_Kondandarama_Temple.jpg",
+     "caption": "Matanga Hill rising above the ruins"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virupaksha_Temple_as_seen_from_Matanga_Hill.jpg",
+     "caption": "The Virupaksha Temple seen from Matanga Hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tungabhadra_river_as_seen_from_Matanga_Hill.jpg",
+     "caption": "The Tungabhadra river seen from Matanga Hill"
+    }
+   ]
+  },
+  {
+   "id": "achyutaraya-temple",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Achyutaraya Temple",
+    "area": "Below Matanga Hill",
+    "circuit": "Riverside & Vittala",
+    "tags": [
+     "Heritage",
+     "Architecture",
+     "Less visited"
+    ],
+    "crowd": "Usually quieter",
+    "duration": "45–60 min",
+    "overview": "A large, quiet temple complex in a valley below Matanga Hill, with two walled courtyards, carved pillars and a long ruined market street in front.",
+    "whyFamous": "One of the four largest temple complexes in Hampi, and unusual because it faces north.",
+    "bestTime": "October to February, when days are warm but bearable; start at sunrise, as the rocks and ruins heat up quickly. Late afternoon light from Matanga Hill shows it best.",
+    "history": "The temple was built in 1534 by Hiriya Tirumala, brother-in-law of King Achyutaraya, and dedicated to Tiruvengalanatha, the form of Vishnu worshipped at Tirumala. Inscriptions call this quarter Achyutapura. Its style shows strong Tamil influence, typical of temples of this period. It is no longer in worship.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Tiruvengalanatha_Temple,_Hampi",
+    "notes": "Reached on foot from Hampi Bazaar (about 1 km) or from the riverside path to Vittala. There is little shade between the ruins: carry water and a hat, and avoid the midday sun.",
+    "mapQuery": "Achyutaraya Temple, Hampi",
+    "nearby": [
+     "matanga-hill",
+     "kodandarama-temple-hampi",
+     "vittala-temple-hampi"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Achyutaraya_Temple_-_Inner_Court.jpg",
+     "caption": "The inner courtyard and gateway of the Achyutaraya Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ACHYUTARAYA_TEMPLE_COMPLEX.jpg",
+     "caption": "The Achyutaraya Temple complex from above"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Achyutaraya's_Temple_and_Courtesan's_street_from_Kodandarama_temple.jpg",
+     "caption": "The Achyutaraya Temple and its market street, seen from the Kodandarama Temple"
+    }
+   ]
+  },
+  {
+   "id": "kodandarama-temple-hampi",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Kodandarama Temple & Chakratirtha",
+    "area": "Riverside, Hampi",
+    "circuit": "Riverside & Vittala",
+    "tags": [
+     "Spiritual",
+     "Riverside",
+     "Scenic"
+    ],
+    "crowd": "Moderate",
+    "duration": "30–45 min",
+    "overview": "A riverside temple and bathing ghat where the Tungabhadra bends north, with the Yantrodharaka Hanuman shrine on the rocks above.",
+    "whyFamous": "A sacred bend of the river linked with the Ramayana, and the start of the scenic riverside walk to Vittala.",
+    "bestTime": "October to February, when days are warm but bearable; start at sunrise, as the rocks and ruins heat up quickly.",
+    "history": "The Kodandarama temple overlooks Chakratirtha, where the Tungabhadra turns towards the north; the banks here have a Vijayanagara-era ghat and halls for bathing. Its sanctum holds images of Rama, Sita, Lakshmana and Hanuman. On the hill above, the Yantrodharaka Hanuman shrine has an image of Hanuman seated inside a six-pointed yantra ringed by twelve monkeys, installed by the Madhva saint Vyasatirtha (Vyasaraja).",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Yantrodharaka_Hanuman_Temple,_Hampi",
+    "notes": "The river is fast and deep: don't swim. Coracle rides offered here run despite a long-standing High Court ban.",
+    "mapQuery": "Kodandarama Temple, Hampi",
+    "nearby": [
+     "achyutaraya-temple",
+     "vittala-temple-hampi",
+     "hampi-bazaar"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruins_of_Kodandarama_Temple,_Hampi.jpg",
+     "caption": "The Kodandarama Temple by the river"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galigopuram_ruins_of_Kodandarama_Temple,_Hampi.jpg",
+     "caption": "The ruined gateway of the Kodandarama Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Yantrodharaka_Hanuman_Temple,_Hampi.jpg",
+     "caption": "The Yantrodharaka Hanuman shrine above the river"
+    }
+   ]
+  },
+  {
+   "id": "vittala-temple-hampi",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Vittala Temple & Stone Chariot",
+    "area": "Vittalapura, by the river",
+    "circuit": "Riverside & Vittala",
+    "tags": [
+     "Famous",
+     "Heritage",
+     "Architecture"
+    ],
+    "crowd": "Very popular",
+    "duration": "1.5–2 hours",
+    "overview": "Hampi's most celebrated temple: a walled courtyard of finely carved halls around the famous stone chariot, with the 'musical pillars' of the main hall.",
+    "whyFamous": "The stone chariot is the symbol of Hampi, and the temple's halls are the finest examples of Vijayanagara carving.",
+    "bestTime": "October to February; arrive at opening time to see the chariot before the crowds.",
+    "history": "Most scholars date the temple to the early-to-mid 16th century; some accounts say work began under Devaraya II and continued under Krishnadevaraya and Achyutaraya until the city fell in 1565. It is dedicated to Vitthala, a form of Krishna.\n\nThe stone chariot in the courtyard is a shrine for Garuda; a tower once stood on top of it and was removed in the 1940s. The main hall's carved stone beams give musical notes when struck, and by local tradition the hall was used for music and dance. A colonnaded market street almost a kilometre long, now in ruins, ran east-south-east from the temple.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hampi",
+    "notes": "One ASI ticket covers the Vittala Temple and the Zenana Enclosure (Lotus Mahal and Elephant Stables) on the same day; buy it at the counters near the Vittala or Zenana gates and keep it for the day. Private vehicles stop at a parking area short of the temple; battery vehicles (when running) or a walk cover the rest. Don't strike the musical pillars.",
+    "mapQuery": "Vittala Temple, Hampi",
+    "nearby": [
+     "kings-balance-hampi",
+     "kodandarama-temple-hampi",
+     "achyutaraya-temple"
+    ],
+    "officialUrl": "https://www.incredibleindia.gov.in/en/karnataka/hampi/vitthala-temple-complex"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vittala_Temple_-_Garuda_Stone_Chariot_-_Rupesh_Sarkar_-_24.jpg",
+     "caption": "The stone chariot, a shrine to Garuda, in the Vittala Temple courtyard"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi_-_Vittala_Temple_-_Entrance_Gopuram.jpg",
+     "caption": "The entrance gopura of the Vittala Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi_-_Vittala_Temple_-_Prayer_Hall.jpg",
+     "caption": "A carved pillared hall of the Vittala Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi,_Vittala_Temple,_chariot_(9881832023).jpg",
+     "caption": "The stone chariot with the temple halls behind it"
+    }
+   ]
+  },
+  {
+   "id": "kings-balance-hampi",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "King's Balance (Tula Bhara)",
+    "area": "Near Vittala Temple",
+    "circuit": "Riverside & Vittala",
+    "tags": [
+     "Heritage",
+     "Less visited"
+    ],
+    "crowd": "Usually quieter",
+    "duration": "10–15 min",
+    "overview": "A tall stone archway near the Vittala Temple from which, by tradition, the king was weighed against gold, grain or jewels.",
+    "whyFamous": "A striking monument to the custom of giving away one's weight in treasure.",
+    "bestTime": "October to February, when days are warm but bearable; start at sunrise, as the rocks and ruins heat up quickly.",
+    "history": "The structure resembles the frames used at South Indian temples for the tula-purusha-dana or thulabharam ceremony, in which a person gives a gift equal to, or greater than, their own weight. It stands near the riverbank between the Vittala Temple and the sacred centre.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hampi",
+    "notes": "A short walk from the Vittala Temple along the old road.",
+    "mapQuery": "King's Balance, Hampi",
+    "nearby": [
+     "vittala-temple-hampi",
+     "kodandarama-temple-hampi"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:King's_Balance_of_Hampi_-_Rupesh_Sarkar_-_1.jpg",
+     "caption": "The King's Balance stone archway"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kings_Balance_Hampi.jpg",
+     "caption": "The King's Balance with ruined pavilions behind"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi_King's_Balance_Vitthala_temple_street_entrance_near_river_1856_photo.jpg",
+     "caption": "The King's Balance in an 1856 photograph"
+    }
+   ]
+  },
+  {
+   "id": "hazara-rama-temple",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Hazara Rama Temple",
+    "area": "Royal Centre",
+    "circuit": "Royal Centre & Kamalapura",
+    "tags": [
+     "Heritage",
+     "Architecture",
+     "Art"
+    ],
+    "crowd": "Moderate",
+    "duration": "30–45 min",
+    "overview": "The royal family's own temple in the middle of the Royal Centre, its outer walls covered in bands of carved processions.",
+    "whyFamous": "Its friezes of elephants, horses, soldiers and dancers are a stone record of the Mahanavami and Holi festivals described by visiting travellers.",
+    "bestTime": "October to February, when days are warm but bearable; start at sunrise, as the rocks and ruins heat up quickly.",
+    "history": "Called the Ramachandra temple in inscriptions, it was dedicated to Rama and served as the ceremonial temple of the royal household. It dates to the early 15th century and is attributed to Devaraya I. The outer walls show the Mahanavami (Dasara) and spring Holi processions in parallel bands: marching elephants at the bottom, then horses, soldiers, dancers and musicians, and the public at the top.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hampi",
+    "notes": "Combine with the Zenana Enclosure and Mahanavami Dibba nearby.",
+    "mapQuery": "Hazara Rama Temple, Hampi",
+    "nearby": [
+     "mahanavami-dibba",
+     "lotus-mahal-hampi",
+     "hampi-stepped-tank"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi_-_Hazara_Rama_Temple_-_Mandapa_-_Outside_Reliefs_-_1.jpg",
+     "caption": "Bands of carved processions on the outer wall of the Hazara Rama Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi_-_Hazara_Rama_Temple_-_Wall_Reliefs.jpg",
+     "caption": "Friezes of horses, soldiers and dancers"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi_-_King's_Palalce_-_Hazara_Rama_Temple_View_-_2.jpg",
+     "caption": "The Hazara Rama Temple seen across the Royal Centre"
+    }
+   ]
+  },
+  {
+   "id": "mahanavami-dibba",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Mahanavami Dibba (Royal Enclosure)",
+    "area": "Royal Centre",
+    "circuit": "Royal Centre & Kamalapura",
+    "tags": [
+     "Heritage",
+     "History"
+    ],
+    "crowd": "Moderate",
+    "duration": "45–60 min",
+    "overview": "A great stepped stone platform inside the walled Royal Enclosure, carved with processions, hunts and dancers, from which the kings watched the Mahanavami festival.",
+    "whyFamous": "The ceremonial heart of the empire, described by foreign visitors as the 'House of Victory'.",
+    "bestTime": "October to February, when days are warm but bearable; start at sunrise, as the rocks and ruins heat up quickly. Late afternoon light suits the carvings.",
+    "history": "The platform stands at one of the highest points of the Royal Centre, in an enclosure of about 7.5 hectares. Foreign visitors to Vijayanagara described it, some calling it the 'House of Victory'. The enclosure also holds the excavated stepped tank, water channels and the bases of royal buildings.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hampi",
+    "notes": "Steep steps to the top of the platform. There is little shade between the ruins: carry water and a hat, and avoid the midday sun.",
+    "mapQuery": "Mahanavami Dibba, Hampi",
+    "nearby": [
+     "hampi-stepped-tank",
+     "hazara-rama-temple",
+     "queens-bath-hampi"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Throne_Platform(Mahanavami_Dibba)_of_Humpi_by_Shagil_Kannur_(1).jpg",
+     "caption": "The Mahanavami Dibba platform"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahanavami_platform_-_Rupesh_Sarkar_-_3.jpg",
+     "caption": "Carved bands on the side of the platform"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahanavami_platform_-_Rupesh_Sarkar_-_11.jpg",
+     "caption": "An elephant carving on the platform"
+    }
+   ]
+  },
+  {
+   "id": "hampi-stepped-tank",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Stepped Tank (Royal Enclosure)",
+    "area": "Royal Centre",
+    "circuit": "Royal Centre & Kamalapura",
+    "tags": [
+     "Heritage",
+     "Architecture"
+    ],
+    "crowd": "Moderate",
+    "duration": "15–20 min",
+    "overview": "A perfectly symmetrical square tank of finely cut granite steps, fed by a stone aqueduct, inside the Royal Enclosure.",
+    "whyFamous": "One of the most photogenic structures in Hampi, uncovered by archaeologists only in the 1980s.",
+    "bestTime": "October to February, when days are warm but bearable; start at sunrise, as the rocks and ruins heat up quickly.",
+    "history": "Excavations near the Mahanavami platform in the 1980s revealed this large, symmetrical stepped tank built of granite and fed by an aqueduct. Tanks like it were public utilities, and this one may also have been used for royal ceremonies.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hampi",
+    "notes": "Visitors are not allowed down into the tank. Part of the Royal Enclosure walk.",
+    "mapQuery": "Stepped Tank, Royal Enclosure, Hampi",
+    "nearby": [
+     "mahanavami-dibba",
+     "queens-bath-hampi",
+     "hazara-rama-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stepped_tank_at_royal_enclosure_hampi.jpg",
+     "caption": "The stepped tank in the Royal Enclosure"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stepped_tanks_from_Vijayanagar_Empire.JPG",
+     "caption": "The geometric granite steps of the tank"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:071017_Hale_Kalyani_Pushkarini,_Mahanavami_Dibba_and_other_Hindu_monument_ruins_aerial_view,_Hampi_Karnataka.jpg",
+     "caption": "The Royal Enclosure from the air, with the tank and Mahanavami platform"
+    }
+   ]
+  },
+  {
+   "id": "lotus-mahal-hampi",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Lotus Mahal & Zenana Enclosure",
+    "area": "Royal Centre",
+    "circuit": "Royal Centre & Kamalapura",
+    "tags": [
+     "Famous",
+     "Heritage",
+     "Architecture",
+     "Palace"
+    ],
+    "crowd": "Popular",
+    "duration": "45–60 min",
+    "overview": "A graceful two-storey pavilion of arches and tiered towers inside the walled Zenana Enclosure, with watchtowers and the queen's palace base nearby.",
+    "whyFamous": "Its blend of Hindu towers and Indo-Islamic arches makes it one of the most elegant buildings in Hampi.",
+    "bestTime": "October to February, when days are warm but bearable; start at sunrise, as the rocks and ruins heat up quickly.",
+    "history": "The Lotus Mahal (Chitrangini Mahal) stands in the Zenana Enclosure, the walled compound of the royal women, which also held palaces, guard quarters, watchtowers and a deep water tank. Built of rubble masonry and fine plaster, it is symmetrical on all four sides, with arched openings, nine pyramidal towers and 24 pillars; its domes suggest an opening lotus bud.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Lotus_Mahal",
+    "notes": "Covered by the ASI ticket that also includes the Vittala Temple and the Zenana Enclosure; buy it at the counters near the Vittala or Zenana gates and keep it for the day.",
+    "mapQuery": "Lotus Mahal, Hampi",
+    "nearby": [
+     "hampi-elephant-stables",
+     "hazara-rama-temple",
+     "queens-bath-hampi"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lotus_Mahal_-_Rupesh_Sarkar_-3.jpg",
+     "caption": "The Lotus Mahal in the Zenana Enclosure"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lotus_Mahal_-_Rupesh_Sarkar_-7.jpg",
+     "caption": "Plaster-worked arches of the Lotus Mahal"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi,_Zenana_Enclosure,_Lotus_Mahal_(9842087763).jpg",
+     "caption": "The Lotus Mahal inside the Zenana Enclosure walls"
+    }
+   ]
+  },
+  {
+   "id": "hampi-elephant-stables",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Elephant Stables",
+    "area": "Royal Centre",
+    "circuit": "Royal Centre & Kamalapura",
+    "tags": [
+     "Famous",
+     "Heritage",
+     "Architecture"
+    ],
+    "crowd": "Popular",
+    "duration": "20–30 min",
+    "overview": "A long building of eleven arched, domed chambers next to the Zenana Enclosure, where the royal elephants were kept.",
+    "whyFamous": "One of the most striking buildings in Hampi, its varied domes showing the city's mix of Hindu and Indo-Islamic styles.",
+    "bestTime": "October to February, when days are warm but bearable; start at sunrise, as the rocks and ruins heat up quickly.",
+    "history": "Known as the Gajashala, the stables stand in the east of the Royal Centre: eleven square chambers in a north-south row with arched openings, ten of them topped by alternating fluted and plain domes, and stairs in the middle leading to the roof. Like the Queen's Bath, they were built in an Indo-Islamic style, which UNESCO sees as a sign of the city's highly evolved multi-religious and multi-ethnic society.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hampi",
+    "notes": "Covered by the ASI ticket that also includes the Vittala Temple and the Zenana Enclosure; buy it at the counters near the Vittala or Zenana gates and keep it for the day.",
+    "mapQuery": "Elephant Stables, Hampi",
+    "nearby": [
+     "lotus-mahal-hampi",
+     "hazara-rama-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_stables_hampi_2022.jpg",
+     "caption": "The Elephant Stables and their row of domes"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Closeup_of_Elephant_Stables,_Hampi.jpg",
+     "caption": "The central pavilion of the Elephant Stables"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi,_Elephant_Stables_(9842126643).jpg",
+     "caption": "The full length of the Elephant Stables"
+    }
+   ]
+  },
+  {
+   "id": "queens-bath-hampi",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Queen's Bath",
+    "area": "Royal Centre",
+    "circuit": "Royal Centre & Kamalapura",
+    "tags": [
+     "Heritage",
+     "Architecture"
+    ],
+    "crowd": "Moderate",
+    "duration": "20 min",
+    "overview": "A plain square building that hides an ornate interior: arched balconies and vaulted corridors around a large open bathing pool.",
+    "whyFamous": "Its carved arches and balconies are some of the finest Indo-Islamic work in Hampi.",
+    "bestTime": "October to February, when days are warm but bearable; start at sunrise, as the rocks and ruins heat up quickly.",
+    "history": "Officially the Square Water Pavilion, it stands in the south-east of the Royal Centre, with ruins of the aqueduct that supplied it nearby. The pool is surrounded by an ornate pillared and vaulted gallery, with channels bringing fresh water in and draining it away. Despite its modern name, it was probably a bath for men and visitors, not the queens.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hampi",
+    "notes": "The pool is dry; stay on the walkway.",
+    "mapQuery": "Queen's Bath, Hampi",
+    "nearby": [
+     "mahanavami-dibba",
+     "hampi-stepped-tank",
+     "lotus-mahal-hampi"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Queen's_Bath_in_Hampi_-_Rupesh_Sarkar_-1.jpg",
+     "caption": "Arched balconies around the pool of the Queen's Bath"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi_Queen's_Bath_-_hamvrvb102k22_(1).jpg",
+     "caption": "The plain outer walls of the Queen's Bath"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi_Queen's_Bath_-_hamvrvb102k22_(29).jpg",
+     "caption": "The vaulted gallery of the Queen's Bath"
+    }
+   ]
+  },
+  {
+   "id": "pattabhirama-temple-hampi",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Pattabhirama Temple",
+    "area": "Near Kamalapura",
+    "circuit": "Royal Centre & Kamalapura",
+    "tags": [
+     "Heritage",
+     "Architecture",
+     "Less visited"
+    ],
+    "crowd": "Usually quieter",
+    "duration": "30 min",
+    "overview": "A large, rarely visited temple complex with a tall gateway and a vast hall of 64 pillars, a short walk from the Kamalapura museum.",
+    "whyFamous": "A peaceful place to see Vijayanagara temple architecture without the crowds.",
+    "bestTime": "October to February, when days are warm but bearable; start at sunrise, as the rocks and ruins heat up quickly.",
+    "history": "The temple was the centre of a suburb known as Varadevi Ammana Pattana, south of the royal core. It was probably built in the early 16th century and dedicated to Rama, with a main shrine, a colonnaded courtyard and a hall of 64 pillars in front of the sanctum.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hampi",
+    "notes": "About 500 m from the ASI Archaeological Museum at Kamalapura (closed on Fridays; usually about 10 am to 5 pm), which has a scale model of the old city. There is little shade between the ruins: carry water and a hat, and avoid the midday sun.",
+    "mapQuery": "Pattabhirama Temple, Hampi",
+    "nearby": [
+     "queens-bath-hampi",
+     "hampi-narasimha-monolith"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pattabhirama_Temple_Gopuram.JPG",
+     "caption": "The gopura of the Pattabhirama Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pattabhirama_temple_in_Hampi.JPG",
+     "caption": "The Pattabhirama Temple and its colonnaded courtyard"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Open_mantapa_(hall)_in_Pattabhirama_temple_in_Hampi.JPG",
+     "caption": "Inside the pillared hall of the Pattabhirama Temple"
+    }
+   ]
+  },
+  {
+   "id": "anjanadri-hill",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Anjanadri Hill",
+    "area": "Hanumanahalli, across the river",
+    "circuit": "Anegundi (across the river)",
+    "tags": [
+     "Spiritual",
+     "Pilgrimage",
+     "Viewpoint",
+     "Trekking"
+    ],
+    "crowd": "Popular; very busy at Hanuman Jayanti",
+    "duration": "1.5–2 hours",
+    "overview": "A white-painted Hanuman temple on top of a boulder hill across the Tungabhadra, reached by about 575 steps, with sweeping views of rice fields and boulders.",
+    "whyFamous": "Believed to be the birthplace of Hanuman, and one of the best sunset views around Hampi.",
+    "bestTime": "October to February; climb in the early morning or for sunset.",
+    "history": "Local tradition holds that this hill is where Hanuman was born to Anjana, giving it the name Anjanadri ('Anjana's hill'); the region is identified with Kishkindha of the Ramayana. The temple at the top has a rock-carved image of Hanuman, with shrines of Rama and Sita and a temple of Anjana nearby.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Anjeyanadri_Hill",
+    "notes": "Free entry. Many monkeys on the steps: keep food and bags closed. Reached by road on the north bank, or by ferry across the river from Hampi when it runs; check the last crossing back before you go.",
+    "mapQuery": "Anjanadri Hill, Hanumanahalli",
+    "nearby": [
+     "anegundi",
+     "sanapur-lake"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hanuman_temple_on_Anjanadri_(02).jpg",
+     "caption": "The Hanuman temple on top of Anjanadri Hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi_-_Tungabhadra_River_-_Anjaneya_Hill_-_1.jpg",
+     "caption": "Anjanadri Hill seen across the Tungabhadra"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anegundi_-_Anjaneya_Hill.jpg",
+     "caption": "The entrance at the foot of the Anjanadri steps"
+    }
+   ]
+  },
+  {
+   "id": "anegundi",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Anegundi",
+    "area": "North bank of the Tungabhadra",
+    "circuit": "Anegundi (across the river)",
+    "tags": [
+     "Heritage",
+     "Culture",
+     "Offbeat"
+    ],
+    "crowd": "Usually quieter",
+    "duration": "2–3 hours",
+    "overview": "A quiet village on the north bank, older than Hampi, with old gateways, temples, a fort wall and traditional houses among the boulders.",
+    "whyFamous": "Identified with Kishkindha, the monkey kingdom of the Ramayana, and a calm base away from Hampi's crowds.",
+    "bestTime": "October to February, when days are warm but bearable; start at sunrise, as the rocks and ruins heat up quickly.",
+    "history": "Anegundi is older than Hampi and is traditionally identified with Kishkindha, the kingdom of Sugriva. It is also described as a historic seat linked with the Vijayanagara kings. Traces of prehistoric settlement, including Neolithic dwellings with paintings, have been found in the area.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Anegundi",
+    "notes": "Best explored by bicycle or on foot. Respect village homes: ask before photographing people.",
+    "mapQuery": "Anegundi, Karnataka",
+    "nearby": [
+     "anjanadri-hill",
+     "sanapur-lake"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anegundi.jpg",
+     "caption": "An old building in Anegundi village"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shri_Durgamma_Devi_Ammanavara_Temple_on_Anegundi_fort.jpg",
+     "caption": "The Durgamma temple on the Anegundi fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pampa_Sarovar,_Anegundi.jpg",
+     "caption": "Pampa Sarovar, a sacred tank near Anegundi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anegundi_-_Rice_Farmers_-_1.jpg",
+     "caption": "Rice fields around Anegundi"
+    }
+   ]
+  },
+  {
+   "id": "sanapur-lake",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Sanapur Lake",
+    "area": "Sanapur, across the river",
+    "circuit": "Anegundi (across the river)",
+    "tags": [
+     "Lake",
+     "Scenic",
+     "Nature"
+    ],
+    "crowd": "Moderate",
+    "duration": "45–60 min",
+    "overview": "A reservoir ringed by giant granite boulders on the north side of the river, popular for sunsets and quiet picnics.",
+    "whyFamous": "Some of the most dramatic boulder scenery around Hampi.",
+    "bestTime": "October to February; late afternoon for sunset.",
+    "history": "The lake at Sanapur village is fed by a canal from the Tungabhadra Dam. It lies about 4 km from Hampi and 3 km from Virupapur Gaddi.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sanapur",
+    "notes": "Swimming is dangerous: the water is deep and cold, with no lifeguards. Coracle rides offered here are not permitted. Visit in daylight and in company.",
+    "mapQuery": "Sanapur Lake",
+    "nearby": [
+     "anjanadri-hill",
+     "anegundi"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sanapur_lake,_Hampi.jpg",
+     "caption": "Granite boulders on the shore of Sanapur Lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sanapur_Lake.jpg",
+     "caption": "Sanapur Lake framed by palms and rocks"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:HBPA_S_03131301_Sanapur_lake_reservoir_1.jpg",
+     "caption": "The Sanapur reservoir and its hills"
+    }
+   ]
+  },
+  {
+   "id": "tungabhadra-dam",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Tungabhadra Dam",
+    "area": "Hosapete",
+    "circuit": "Hosapete & around",
+    "tags": [
+     "Reservoir",
+     "Scenic",
+     "Heritage"
+    ],
+    "crowd": "Moderate; busy when gates open",
+    "duration": "45–60 min",
+    "overview": "A long masonry dam across the Tungabhadra near Hosapete, with gardens below and wide views over the reservoir.",
+    "whyFamous": "India's largest stone masonry dam, built without cement.",
+    "bestTime": "August to November, when the reservoir is full and the gates may be open.",
+    "history": "Also called Pampa Sagar, the dam was planned jointly by Hyderabad State and the Madras Presidency; construction began in 1949 and was completed in 1953. It is built of surki mortar, a mix of mud and lime, rather than cement.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Tungabhadra_Dam",
+    "notes": "Access to the top of the dam is controlled. One crest gate was washed away in August 2024 and all 33 gates were being replaced through 2026, so check locally whether the dam top and viewpoints are open. Gardens below have separate hours.",
+    "mapQuery": "Tungabhadra Dam, Hosapete",
+    "nearby": [
+     "daroji-bear-sanctuary"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Tungabhadra_Dam_01.jpg",
+     "caption": "The Tungabhadra Dam spillway"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tungabhadra_Dam_(19574223634).jpg",
+     "caption": "The reservoir behind the dam at dusk"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tungabadhra_Dam.jpg",
+     "caption": "The long dam wall across the reservoir"
+    }
+   ]
+  },
+  {
+   "id": "daroji-bear-sanctuary",
+   "destinationId": "hampi",
+   "fields": {
+    "name": "Daroji Sloth Bear Sanctuary",
+    "area": "Daroji, near Kamalapura",
+    "circuit": "Hosapete & around",
+    "tags": [
+     "Wildlife",
+     "Nature",
+     "Birding"
+    ],
+    "crowd": "Moderate",
+    "duration": "2–3 hours (afternoon)",
+    "overview": "Rocky scrub hills where sloth bears come down to feed in the evening, watched from a viewing tower.",
+    "whyFamous": "Asia's first sanctuary created for sloth bears, about 15 km from Hampi.",
+    "bestTime": "October to April; arrive mid-afternoon to be at the tower for the evening.",
+    "history": "The Government of Karnataka declared the sanctuary in October 1994 on 5,587 hectares of the Bilikallu reserve forest, and in October 2009 added the Bukkasagara reserve, bringing it to about 82.7 square kilometres. Local tradition links it with Jambavan, the wise bear of the Ramayana. Once barren, the hills have been restored to dry scrub forest.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Daroji_Sloth_Bear_Sanctuary",
+    "notes": "The watchtower is opposite Karadikallu hill; visiting hours are in the afternoon and evening (about 2 to 6 pm). Bring binoculars and stay quiet; sightings are not guaranteed.",
+    "mapQuery": "Daroji Sloth Bear Sanctuary",
+    "nearby": [
+     "tungabhadra-dam",
+     "pattabhirama-temple-hampi"
+    ],
+    "officialUrl": "https://karnatakatourism.org/tour-item/daroji-sloth-bear-sanctuary/"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Twin_Bears.jpg",
+     "caption": "Sloth bears among the boulders at Daroji"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sloth_Bear-3302.jpg",
+     "caption": "A sloth bear resting at Daroji"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:MelursusUrsinusTrio.jpg",
+     "caption": "Three sloth bears on the rocks at Daroji"
+    }
+   ]
+  }
+ ]
+}
