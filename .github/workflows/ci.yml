@@ -18,6 +18,15 @@ jobs:
           distribution: temurin
           java-version: 21
           cache: maven
+      # The Maven wrapper downloads Maven itself from Maven Central; keep it between runs, and retry once on a
+      # network hiccup, so a brief outage can't fail a merge.
+      - name: Cache the Maven distribution
+        uses: actions/cache@v4
+        with:
+          path: ~/.m2/wrapper
+          key: maven-wrapper-${{ hashFiles('backend/.mvn/wrapper/maven-wrapper.properties') }}
+      - name: Download Maven (retried once)
+        run: ./mvnw -B -q --version || (sleep 20 && ./mvnw -B -q --version)
       - name: Unit tests, integration tests (real Cassandra via Testcontainers) and package
         run: ./mvnw -B verify
       - name: Keep test reports when something fails
