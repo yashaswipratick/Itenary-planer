@@ -35,7 +35,8 @@ public final class AdminCatalogDtos {
     }
 
     /**
-     * Create (id and destinationId required) or edit (both ignored: they cannot change) a place.
+     * Create (id and destinationId required) or edit a place. On edit the id is ignored; a destinationId other than
+     * the current one moves the place there (null keeps it where it is).
      *
      * @param nearby ids of other places in the same destination
      */

@@ -48,6 +48,7 @@ public final class Changes {
             return s;
         }
         put(s, "name", p.name());
+        put(s, "destination", p.destinationId());
         put(s, "area", p.area());
         put(s, "circuit", p.circuit());
         put(s, "tags", join(p.tags()));

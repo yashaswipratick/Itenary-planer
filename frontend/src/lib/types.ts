@@ -169,7 +169,7 @@ export interface Change {
   entityId: string
   entityName: string | null
   destinationId: string | null
-  action: 'CREATED' | 'EDITED' | 'HIDDEN' | 'SHOWN' | 'PHOTOS' | 'HERO_PHOTO' | 'GAPS'
+  action: 'CREATED' | 'EDITED' | 'HIDDEN' | 'SHOWN' | 'PHOTOS' | 'HERO_PHOTO' | 'GAPS' | 'MOVED'
   editor: string
   changes: { field: string; before: string | null; after: string | null }[]
 }

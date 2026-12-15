@@ -128,11 +128,16 @@ existing ones in the listed fields only (text fields, extra Commons photos, “n
 every change (before and after, photo licences looked up) and applies nothing until you click *Apply*, under your
 own sign-in, so it is recorded in the edit history. Re-applying the same pack changes nothing.
 
+**Moving a place** to another destination keeps its id (so its page link and saved trips still work), photos and
+edit history. In the place editor pick another *Destination*; in a content pack give an existing place a different
+`destinationId`. Places it leaves behind stop listing it as nearby (each such edit is in the history), and its own
+nearby places are then chosen from the new destination. Trips that already include it keep it.
+
 ```json
 { "destinations": [ { "id": "…", "fields": { "name": "…", "country": "…", "state": "…", "tagline": "…",
       "summary": "…", "bestTime": "…", "historySourceUrl": "…" },
     "heroPhoto": { "sourceUrl": "https://commons.wikimedia.org/wiki/File:…", "caption": "…" } } ],
-  "places": [ { "id": "…", "destinationId": "… (new places only)",
+  "places": [ { "id": "…", "destinationId": "… (new places; or another one to move a place)",
       "fields": { "name": "…", "circuit": "…", "area": "…", "tags": ["…"], "overview": "…", "nearby": ["place-id"] },
       "addPhotos": [ { "sourceUrl": "https://commons.wikimedia.org/wiki/File:…", "caption": "…" } ],
       "markNoFreeSource": ["PHOTOS", "HISTORY"] } ] }

@@ -4,7 +4,7 @@ import { AdminGate } from '../components/AdminForm'
 import { ErrorBox } from '../components/Status'
 import { adminApi, api, ApiError } from '../lib/api'
 import {
-  cannotCreateDestination, cannotCreatePlace, destinationInput, fieldChanges, newPhotos, parsePack, placeInput, sameFile,
+  cannotCreateDestination, cannotCreatePlace, destinationInput, isMove, fieldChanges, newPhotos, parsePack, placeInput, sameFile,
   type ContentPack, type PackDestination, type PackPlace,
 } from '../lib/contentPack'
 import { FIELD_LABELS } from '../lib/fieldLabels'
@@ -124,7 +124,8 @@ function Importer() {
         }
         const isNew = !current
         let problem: string | null = null
-        if (isNew && entry.destinationId && !known.has(entry.destinationId)) {
+        const moving = isMove(current, entry)
+        if ((isNew || moving) && entry.destinationId && !known.has(entry.destinationId)) {
           try {
             await api.destination(entry.destinationId)
             known.add(entry.destinationId)
@@ -133,12 +134,14 @@ function Importer() {
           }
         }
         if (isNew) problem = cannotCreatePlace(entry, !!entry.destinationId && known.has(entry.destinationId))
+        else if (moving && !known.has(entry.destinationId!)) problem = `Move: destination "${entry.destinationId}" doesn't exist and isn't in this pack.`
         const photos: LookedUp[] = []
         for (const p of newPhotos(current, entry)) photos.push(await lookUp(p))
         const { nearby, ...fields } = entry.fields
         const changes = fieldChanges(current, isNew ? entry.fields : fields)
         const nearbyChange = !!nearby && fieldChanges(current, { nearby }).length > 0
         if (!isNew && nearbyChange) changes.push(...fieldChanges(current, { nearby }))
+        if (moving) changes.unshift(['destination', current!.destinationId, entry.destinationId!])
         // marks only make sense for gaps that stay open
         const gap = gaps.find((g) => g.entityType === 'place' && g.id === entry.id)
         const willHavePhotos = (current?.photos.length ?? 0) > 0 || photos.some((x) => x.photo)
@@ -180,6 +183,8 @@ function Importer() {
       }
     }
     const linkLater: [number, PlacePreview][] = []
+    // moving a place unlinks it from the places it leaves behind, which changes their version: those are re-read
+    const unlinkedByThisApply = new Set<string>()
     for (const [i, p] of previews.entries()) {
       if (p.kind !== 'place' || !hasWork(p)) continue
       if (p.isNew && p.entry.destinationId && failed.has(p.entry.destinationId)) {
@@ -189,8 +194,16 @@ function Importer() {
       update(i, { status: 'applying' })
       try {
         let place = p.current
+        if (!p.isNew && unlinkedByThisApply.has(p.entry.id)) place = await adminApi.place(p.entry.id)
         if (p.isNew) place = await adminApi.createPlace(placeInput(undefined, p.entry, false))
         else if (p.changes.some(([f]) => f !== 'nearby')) place = await adminApi.updatePlace(p.entry.id, placeInput(place, p.entry, false))
+        if (p.current && isMove(p.current, p.entry)) {
+          for (const q of previews) {
+            if (q.kind === 'place' && q.current?.destinationId === p.current.destinationId && q.current.nearby.includes(p.entry.id)) {
+              unlinkedByThisApply.add(q.entry.id)
+            }
+          }
+        }
         const good = p.photos.filter((x) => x.photo)
         if (good.length && place) {
           place = await adminApi.setPhotos(place.id, [...photoItems(place.photos),

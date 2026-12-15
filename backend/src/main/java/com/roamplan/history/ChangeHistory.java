@@ -31,7 +31,7 @@ public class ChangeHistory {
     public static final String PLACE = "place";
 
     /** What kind of edit it was. */
-    public enum Action { CREATED, EDITED, HIDDEN, SHOWN, PHOTOS, HERO_PHOTO, GAPS }
+    public enum Action { CREATED, EDITED, HIDDEN, SHOWN, PHOTOS, HERO_PHOTO, GAPS, MOVED }
 
     public record Change(UUID id, Instant at, String entityType, String entityId, String entityName,
                          String destinationId, Action action, String editor, List<FieldChange> changes) {

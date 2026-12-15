@@ -17,7 +17,7 @@ export interface PackDestination {
 
 export interface PackPlace {
   id: string
-  /** Needed only to create a place. */
+  /** Needed to create a place. For an existing place, a different destination moves it there. */
   destinationId: string | null
   fields: Partial<Record<TextField, string>> & { tags?: string[]; nearby?: string[] }
   addPhotos: { sourceUrl: string; caption: string }[]
@@ -137,9 +137,18 @@ export function cannotCreateDestination(entry: PackDestination): string | null {
   return entry.fields.name?.trim() && entry.fields.country?.trim() ? null : 'New destination: needs "name" and "country".'
 }
 
-/** The place as an edit form would send it, with the pack's fields applied. Nearby is set in a second pass. */
+/** Whether the pack moves this existing place to another destination. */
+export function isMove(place: Place | undefined, entry: PackPlace): boolean {
+  return !!place && !!entry.destinationId && entry.destinationId !== place.destinationId
+}
+
+/**
+ * The place as an edit form would send it, with the pack's fields applied. Nearby is set in a second pass; a place
+ * that moves drops its old nearby links in the first (they belong to the destination it leaves).
+ */
 export function placeInput(place: Place | undefined, entry: PackPlace, withNearby: boolean): PlaceInput {
   const { nearby, ...fields } = entry.fields
+  const moving = isMove(place, entry)
   const base: PlaceInput = {
     name: place?.name ?? '', area: place?.area ?? '', circuit: place?.circuit ?? '', tags: place?.tags ?? [],
     crowd: place?.crowd ?? '', duration: place?.duration ?? '', overview: place?.overview ?? '', whyFamous: place?.whyFamous ?? '',
@@ -149,8 +158,9 @@ export function placeInput(place: Place | undefined, entry: PackPlace, withNearb
   }
   return {
     ...base, ...fields,
-    nearby: withNearby && nearby ? nearby : base.nearby,
-    ...(place ? { expectedUpdatedAt: place.updatedAt } : { id: entry.id, destinationId: entry.destinationId ?? '' }),
+    nearby: withNearby && nearby ? nearby : moving ? [] : base.nearby,
+    ...(place ? { expectedUpdatedAt: place.updatedAt, ...(moving ? { destinationId: entry.destinationId! } : {}) }
+      : { id: entry.id, destinationId: entry.destinationId ?? '' }),
   }
 }
 

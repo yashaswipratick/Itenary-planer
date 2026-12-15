@@ -35,10 +35,14 @@ function PlaceEditor() {
   const [search] = useSearchParams()
   const navigate = useNavigate()
   const loaded = useAsync(() => (id ? adminApi.place(id) : Promise.resolve(null)), [id])
-  const destinationId = loaded.data?.destinationId ?? search.get('destination') ?? ''
-  const destination = useAsync(() => (destinationId ? api.destination(destinationId) : Promise.resolve(null)), [destinationId])
-  const siblings = useAsync(() => (destinationId ? adminApi.places(destinationId) : Promise.resolve([])), [destinationId])
+  const homeId = loaded.data?.destinationId ?? search.get('destination') ?? ''
   const [draft, setDraft] = useState<PlaceInput | null>(null)
+  // an existing place can move: the form then works in the destination picked (circuits, nearby places)
+  const destinationId = draft?.destinationId || homeId
+  const moving = !isNew && destinationId !== homeId
+  const destination = useAsync(() => (homeId ? api.destination(homeId) : Promise.resolve(null)), [homeId])
+  const allDestinations = useAsync(() => (isNew ? Promise.resolve([]) : api.destinations()), [isNew])
+  const siblings = useAsync(() => (destinationId ? adminApi.places(destinationId) : Promise.resolve([])), [destinationId])
   const [photosDraft, setPhotosDraft] = useState<Photo[] | null>(null)
   const notice = (useLocation().state as { notice?: string } | null)?.notice
   const [tagsText, setTagsText] = useState<string | null>(null)
@@ -82,7 +86,8 @@ function PlaceEditor() {
           return
         }
       }
-      navigate(`/admin/destinations/${destinationId}`, { state: { notice: isNew ? `“${value.name}” created.` : `“${value.name}” saved.` } })
+      const where = moving ? (allDestinations.data ?? []).find((d) => d.id === destinationId)?.name ?? destinationId : null
+      navigate(`/admin/destinations/${destinationId}`, { state: { notice: isNew ? `“${value.name}” created.` : where ? `“${value.name}” moved to ${where}.` : `“${value.name}” saved.` } })
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Save failed')
     } finally {
@@ -93,7 +98,7 @@ function PlaceEditor() {
   return (
     <>
       <p className="crumbs">
-        <Link to="/admin">Admin</Link> › <Link to={`/admin/destinations/${destinationId}`}>{destination.data?.name ?? destinationId}</Link> › {isNew ? 'New place' : loaded.data?.name}
+        <Link to="/admin">Admin</Link> › <Link to={`/admin/destinations/${homeId}`}>{destination.data?.name ?? homeId}</Link> › {isNew ? 'New place' : loaded.data?.name}
       </p>
       <form className="panel admin" onSubmit={save}>
         <h1>{isNew ? 'New place' : `Edit ${loaded.data?.name}`}</h1>
@@ -105,6 +110,21 @@ function PlaceEditor() {
             <Field label="Id (in the address)" required max={80} value={value.id ?? ''}
               hint="Lower-case words and hyphens. Cannot be changed later."
               onChange={(v) => { setIdTouched(true); set({ id: v }) }} />
+          )}
+          {!isNew && (
+            <label>
+              <span>Destination</span>
+              <select value={destinationId}
+                onChange={(e) => set({ destinationId: e.target.value === homeId ? undefined : e.target.value, nearby: e.target.value === homeId ? (loaded.data?.nearby ?? []) : [] })}>
+                {(allDestinations.data ?? []).map((d) => <option key={d.id} value={d.id}>{d.name}</option>)}
+                {!allDestinations.data && <option value={homeId}>{destination.data?.name ?? homeId}</option>}
+              </select>
+              <small className="muted">
+                {moving
+                  ? 'Saving moves the place, with its photos and history. Places it leaves behind stop listing it as nearby; pick a circuit and nearby places in the new destination.'
+                  : 'To move the place to another destination, pick it here.'}
+              </small>
+            </label>
           )}
           <label>
             <span>Circuit<span className="req" aria-hidden> *</span></span>
@@ -151,8 +171,8 @@ function PlaceEditor() {
         </label>
         {error && <ErrorBox message={error} onRetry={error.includes('changed by someone else') ? () => { setDraft(null); setPhotosDraft(null); setTagsText(null); setError(null); loaded.reload() } : undefined} />}
         <div className="row-actions">
-          <button className="btn primary" disabled={busy}>{busy ? 'Saving…' : isNew ? 'Create place' : 'Save changes'}</button>
-          <Link className="btn ghost" to={`/admin/destinations/${destinationId}`}>Cancel</Link>
+          <button className="btn primary" disabled={busy}>{busy ? 'Saving…' : isNew ? 'Create place' : moving ? 'Move and save' : 'Save changes'}</button>
+          <Link className="btn ghost" to={`/admin/destinations/${homeId}`}>Cancel</Link>
           {!isNew && !value.hidden && <Link className="btn ghost" to={`/places/${id}`}>View on site ↗</Link>}
         </div>
       </form>
