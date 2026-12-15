@@ -59,6 +59,9 @@ roamplan:
       skip-files: ${ROAMPLAN_PHOTO_FINDER_SKIP_FILES:\.(svg|gif|webm|ogv|ogg|pdf|tiff?)$|logo|icon|\bmaps?\b|locator|location|flag|seal|emblem|commons-|symbol|ambox|padlock|coat.of.arms|signature|diagram|chart|graph|small\.}
       # Words too common in place names to show that a file is about the place (comma-separated).
       generic-words: ${ROAMPLAN_PHOTO_FINDER_GENERIC_WORDS:the,and,with,near,view,views,viewpoint,falls,waterfall,waterfalls,hill,hills,temple,lake,river,park,fort,palace,peak,point,national,wildlife,sanctuary,reservoir,camp,trek,estate,district,village,town,city,beach,church,mosque,museum,garden,gardens,local,listing,india}
+  history:
+    # Edit history of the catalogue: days a change is kept before Cassandra deletes it (0 = keep forever).
+    retention-days: ${ROAMPLAN_HISTORY_RETENTION_DAYS:365}
   cors:
     allowed-origins: ${ROAMPLAN_CORS_ORIGINS:}   # comma-separated; empty = same-origin only
 

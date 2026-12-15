@@ -1,6 +1,6 @@
 import { signOut, storedToken } from './auth'
 import type {
-  Destination, DestinationInput, Itinerary, Photo, PhotoSuggestion, ItineraryInput, ItineraryListItem, Place, PlaceDetail, PlaceInput,
+  Change, Destination, DestinationInput, Itinerary, Photo, PhotoSuggestion, ItineraryInput, ItineraryListItem, Place, PlaceDetail, PlaceInput,
   PlaceSummary, PlanRequest, PlanResponse,
 } from './types'
 
@@ -91,6 +91,11 @@ export const adminApi = {
   createPlace: (body: PlaceInput) => adminRequest<Place>('/api/admin/places', json('POST', body)),
   updatePlace: (id: string, body: PlaceInput) =>
     adminRequest<Place>(`/api/admin/places/${encodeURIComponent(id)}`, json('PUT', body)),
+  recentChanges: (limit = 20) => adminRequest<Change[]>(`/api/admin/changes?limit=${limit}`),
+  placeChanges: (id: string, limit = 20) =>
+    adminRequest<Change[]>(`/api/admin/places/${encodeURIComponent(id)}/changes?limit=${limit}`),
+  destinationChanges: (id: string, limit = 20) =>
+    adminRequest<Change[]>(`/api/admin/destinations/${encodeURIComponent(id)}/changes?limit=${limit}`),
   placePhotoSuggestions: (id: string) =>
     adminRequest<PhotoSuggestion[]>(`/api/admin/places/${encodeURIComponent(id)}/photo-suggestions`),
   destinationPhotoSuggestions: (id: string) =>

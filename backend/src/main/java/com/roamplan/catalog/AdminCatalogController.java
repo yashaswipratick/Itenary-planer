@@ -6,6 +6,7 @@ import com.roamplan.catalog.AdminCatalogDtos.PhotoLookupInput;
 import com.roamplan.catalog.AdminCatalogDtos.PhotosInput;
 import com.roamplan.catalog.AdminCatalogDtos.PlaceInput;
 import com.roamplan.catalog.AdminCatalogDtos.VisibilityInput;
+import com.roamplan.history.ChangeHistory.Change;
 import com.roamplan.photos.PhotoFinder.Suggestion;
 import jakarta.validation.Valid;
 import java.util.List;
@@ -19,6 +20,7 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
 
@@ -107,5 +109,31 @@ public class AdminCatalogController {
     @GetMapping("/destinations/{id}/photo-suggestions")
     public List<Suggestion> destinationPhotoSuggestions(@PathVariable String id) {
         return admin.suggestDestinationPhotos(id);
+    }
+
+    /** Most changes returned by one history request. */
+    static final int MAX_CHANGES = 200;
+
+    private static int limit(int requested) {
+        if (requested < 1 || requested > MAX_CHANGES) {
+            throw new IllegalArgumentException("limit must be between 1 and " + MAX_CHANGES);
+        }
+        return requested;
+    }
+
+    /** The newest edits across the catalogue: who changed what and when. */
+    @GetMapping("/changes")
+    public List<Change> recentChanges(@RequestParam(defaultValue = "50") int limit) {
+        return admin.recentChanges(limit(limit));
+    }
+
+    @GetMapping("/destinations/{id}/changes")
+    public List<Change> destinationChanges(@PathVariable String id, @RequestParam(defaultValue = "50") int limit) {
+        return admin.destinationHistory(id, limit(limit));
+    }
+
+    @GetMapping("/places/{id}/changes")
+    public List<Change> placeChanges(@PathVariable String id, @RequestParam(defaultValue = "50") int limit) {
+        return admin.placeHistory(id, limit(limit));
     }
 }

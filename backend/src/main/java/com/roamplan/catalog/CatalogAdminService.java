@@ -5,6 +5,9 @@ import com.roamplan.catalog.AdminCatalogDtos.PhotoItem;
 import com.roamplan.catalog.AdminCatalogDtos.PlaceInput;
 import com.roamplan.common.ConflictException;
 import com.roamplan.common.NotFoundException;
+import com.roamplan.history.ChangeHistory;
+import com.roamplan.history.ChangeHistory.Action;
+import com.roamplan.history.Changes;
 import com.roamplan.photos.CommonsClient;
 import com.roamplan.photos.CommonsLinks;
 import com.roamplan.photos.PhotoFinder;
@@ -37,21 +40,24 @@ public class CatalogAdminService {
     private final PlaceSummaryRepository summaries;
     private final CommonsClient commons;
     private final PhotoFinder finder;
+    private final ChangeHistory history;
     private final Clock clock;
 
     @Autowired
     public CatalogAdminService(DestinationRepository destinations, PlaceRepository places,
-                               PlaceSummaryRepository summaries, CommonsClient commons, PhotoFinder finder) {
-        this(destinations, places, summaries, commons, finder, Clock.systemUTC());
+                               PlaceSummaryRepository summaries, CommonsClient commons, PhotoFinder finder,
+                               ChangeHistory history) {
+        this(destinations, places, summaries, commons, finder, history, Clock.systemUTC());
     }
 
     CatalogAdminService(DestinationRepository destinations, PlaceRepository places, PlaceSummaryRepository summaries,
-                        CommonsClient commons, PhotoFinder finder, Clock clock) {
+                        CommonsClient commons, PhotoFinder finder, ChangeHistory history, Clock clock) {
         this.destinations = destinations;
         this.places = places;
         this.summaries = summaries;
         this.commons = commons;
         this.finder = finder;
+        this.history = history;
         this.clock = clock;
     }
 
@@ -73,13 +79,17 @@ public class CatalogAdminService {
         if (destinations.existsById(id)) {
             throw new ConflictException("A destination with id '" + id + "' already exists");
         }
-        return destinations.save(destination(id, in, null, editor));
+        Destination saved = destinations.save(destination(id, in, null, editor));
+        log(null, saved, Action.CREATED);
+        return saved;
     }
 
     public Destination updateDestination(String id, DestinationInput in, String editor) {
         Destination current = requireDestination(id);
         checkNotStale(current.updatedAt(), in.expectedUpdatedAt(), "destination");
-        return destinations.save(destination(id, in, current.heroPhoto(), editor));
+        Destination saved = destinations.save(destination(id, in, current.heroPhoto(), editor));
+        log(current, saved, Action.EDITED);
+        return saved;
     }
 
     private Destination destination(String id, DestinationInput in, Photo heroPhoto, String editor) {
@@ -100,6 +110,7 @@ public class CatalogAdminService {
         Place place = place(id, destinationId, in, List.of(), Boolean.TRUE.equals(in.hidden()), editor);
         places.save(place);
         summaries.save(PlaceSummary.of(place));
+        log(null, place, Action.CREATED);
         return place;
     }
 
@@ -108,13 +119,14 @@ public class CatalogAdminService {
         checkNotStale(current.updatedAt(), in.expectedUpdatedAt(), "place");
         boolean hidden = in.hidden() == null ? !current.publiclyVisible() : in.hidden();
         Place updated = place(id, current.destinationId(), in, current.photos(), hidden, editor);
-        return replace(current, updated);
+        return log(current, replace(current, updated), Action.EDITED);
     }
 
     public Place setHidden(String id, boolean hidden, Instant expectedUpdatedAt, String editor) {
         Place current = getPlace(id);
         checkNotStale(current.updatedAt(), expectedUpdatedAt, "place");
-        return replace(current, copy(current, current.photos(), hidden, editor));
+        return log(current, replace(current, copy(current, current.photos(), hidden, editor)),
+                hidden ? Action.HIDDEN : Action.SHOWN);
     }
 
     private Place copy(Place current, List<Photo> photos, boolean hidden, String editor) {
@@ -152,7 +164,7 @@ public class CatalogAdminService {
         Place current = getPlace(id);
         checkNotStale(current.updatedAt(), expectedUpdatedAt, "place");
         List<Photo> photos = resolve(items, current.photos());
-        return replace(current, copy(current, photos, !current.publiclyVisible(), editor));
+        return log(current, replace(current, copy(current, photos, !current.publiclyVisible(), editor)), Action.PHOTOS);
     }
 
     /** Set or (item null) remove a destination's hero photo. */
@@ -161,8 +173,39 @@ public class CatalogAdminService {
         checkNotStale(d.updatedAt(), expectedUpdatedAt, "destination");
         List<Photo> existing = d.heroPhoto() == null ? List.of() : List.of(d.heroPhoto());
         Photo hero = item == null ? null : resolve(List.of(item), existing).getFirst();
-        return destinations.save(new Destination(d.id(), d.name(), d.country(), d.state(), d.tagline(), d.summary(),
-                d.bestTime(), d.historySourceUrl(), hero, now(), editor));
+        Destination saved = destinations.save(new Destination(d.id(), d.name(), d.country(), d.state(), d.tagline(),
+                d.summary(), d.bestTime(), d.historySourceUrl(), hero, now(), editor));
+        log(d, saved, Action.HERO_PHOTO);
+        return saved;
+    }
+
+    // ---------------------------------------------------------------- history
+
+    /** Who changed what in this destination; newest first. */
+    public List<ChangeHistory.Change> destinationHistory(String id, int limit) {
+        requireDestination(id);
+        return history.of(ChangeHistory.DESTINATION, id, limit);
+    }
+
+    /** Who changed what in this place; newest first. */
+    public List<ChangeHistory.Change> placeHistory(String id, int limit) {
+        getPlace(id);
+        return history.of(ChangeHistory.PLACE, id, limit);
+    }
+
+    public List<ChangeHistory.Change> recentChanges(int limit) {
+        return history.recent(limit);
+    }
+
+    private void log(Destination before, Destination after, Action action) {
+        history.record(ChangeHistory.DESTINATION, after.id(), after.name(), after.id(), action, after.updatedBy(),
+                after.updatedAt(), Changes.snapshot(before), Changes.snapshot(after));
+    }
+
+    private Place log(Place before, Place after, Action action) {
+        history.record(ChangeHistory.PLACE, after.id(), after.name(), after.destinationId(), action,
+                after.updatedBy(), after.updatedAt(), Changes.snapshot(before), Changes.snapshot(after));
+        return after;
     }
 
     /**

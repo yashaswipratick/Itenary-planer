@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
 import { AdminGate, Field } from '../components/AdminForm'
+import { HistoryPanel } from '../components/AdminHistory'
 import AdminPhotos from '../components/AdminPhotos'
 import { photoItems } from '../lib/images'
 import { slugify } from '../lib/slug'
@@ -40,7 +41,7 @@ function DestinationEditor() {
   useDocumentTitle(isNew ? 'New destination' : loaded.data ? `Edit ${loaded.data.name}` : 'Admin')
 
   if (loaded.error) return <ErrorBox message={loaded.error} onRetry={loaded.reload} />
-  if (loaded.loading) return <Loading />
+  if (loaded.loading && !loaded.data) return <Loading /> // a reload keeps the page (and open panels) on screen
   const value = draft ?? (loaded.data ? toInput(loaded.data) : EMPTY)
   const set = (patch: Partial<DestinationInput>) => setDraft({ ...value, ...patch })
 
@@ -99,6 +100,7 @@ function DestinationEditor() {
         </div>
       </form>
       {!isNew && id && <PlacesTable destinationId={id} />}
+      {!isNew && id && <HistoryPanel load={(limit) => adminApi.destinationChanges(id, limit)} version={loaded.data?.updatedAt} />}
     </>
   )
 }

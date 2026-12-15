@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import { HistoryPanel } from '../components/AdminHistory'
 import AdminPhotos from '../components/AdminPhotos'
 import { photoItems } from '../lib/images'
 import { AdminGate, Field } from '../components/AdminForm'
@@ -47,7 +48,7 @@ function PlaceEditor() {
   useDocumentTitle(isNew ? 'New place' : loaded.data ? `Edit ${loaded.data.name}` : 'Admin')
 
   if (loaded.error) return <ErrorBox message={loaded.error} onRetry={loaded.reload} />
-  if (loaded.loading) return <Loading />
+  if (loaded.loading && !loaded.data) return <Loading /> // a reload keeps the page (and open panels) on screen
   if (!destinationId) return <ErrorBox message="Open “New place” from a destination's admin page." />
 
   const value = draft ?? (loaded.data ? toInput(loaded.data) : EMPTY)
@@ -155,6 +156,7 @@ function PlaceEditor() {
           {!isNew && !value.hidden && <Link className="btn ghost" to={`/places/${id}`}>View on site ↗</Link>}
         </div>
       </form>
+      {!isNew && id && <HistoryPanel load={(limit) => adminApi.placeChanges(id, limit)} version={loaded.data?.updatedAt} />}
     </>
   )
 }

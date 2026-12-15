@@ -160,3 +160,16 @@ export interface PhotoSuggestion {
   photo: Photo
   foundIn: string
 }
+
+/** One admin edit: who, when, what kind, and each changed field before and after (null = empty). */
+export interface Change {
+  id: string
+  at: string
+  entityType: 'destination' | 'place'
+  entityId: string
+  entityName: string | null
+  destinationId: string | null
+  action: 'CREATED' | 'EDITED' | 'HIDDEN' | 'SHOWN' | 'PHOTOS' | 'HERO_PHOTO'
+  editor: string
+  changes: { field: string; before: string | null; after: string | null }[]
+}
