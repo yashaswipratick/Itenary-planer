@@ -13,8 +13,15 @@ services:
     rootDir: backend
     dockerfilePath: ./Dockerfile
     healthCheckPath: /actuator/health
-    autoDeploy: true
     branch: dev
+    # Deploy every commit on dev (each merged PR), but only after all its GitHub checks pass (CI and the Pages deploy).
+    # Dashboard equivalent: Settings → Build & Deploy → Auto-Deploy → "After CI Checks Pass".
+    autoDeployTrigger: checksPass
+    # rootDir alone would only deploy when backend/ changes; this filter (paths are from the repo root) makes any
+    # change, website-only ones included, deploy too, so Render always runs the latest dev commit.
+    buildFilter:
+      paths:
+        - "**"
     envVars:
       - key: ASTRA_SECURE_BUNDLE
         value: /etc/secrets/astra-bundle.b64
