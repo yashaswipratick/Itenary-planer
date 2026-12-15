@@ -119,7 +119,8 @@ Hidden places stay in the database but are left out of every public endpoint and
 
 **Content gaps:** the Admin page lists every destination and place missing photos or sourced history, linked to
 its editor. A gap with no freely licensed source anywhere can be marked “no free source” so the list shows only what
-can still be filled. Public pages leave out sections that have no content instead of showing them empty.
+can still be filled. Public pages leave out sections that have no content instead of showing them empty; a place without
+photos shows a “See photos on Google Maps” tile instead, which opens the place on Google Maps in a new tab.
 
 **Edit history:** every admin write records who, when, what kind of edit and each changed field before and after
 (saves that change nothing are not recorded). It is shown on the Admin page and in each editor, is admin-only, and

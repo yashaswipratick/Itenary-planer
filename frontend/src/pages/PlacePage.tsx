@@ -1,4 +1,5 @@
 import { Link, useParams } from 'react-router-dom'
+import MapsPhotoLink from '../components/MapsPhotoLink'
 import PhotoGallery from '../components/PhotoGallery'
 import SelectionTray from '../components/SelectionTray'
 import { ErrorBox, Loading } from '../components/Status'
@@ -53,7 +54,9 @@ export default function PlacePage() {
       <div className="place-layout">
         <div>
           {/* sections without content are left out rather than shown empty */}
-          {p.photos.length > 0 && <PhotoGallery photos={p.photos} name={p.name} />}
+          {p.photos.length > 0
+            ? <PhotoGallery photos={p.photos} name={p.name} />
+            : <MapsPhotoLink query={p.mapQuery || p.name} name={p.name} big className="place-maps-photo" />}
           <section className="prose">
             {p.overview && <><h2>Overview</h2><p>{p.overview}</p></>}
             {p.whyFamous && <><h2>Why it's famous</h2><p>{p.whyFamous}</p></>}
