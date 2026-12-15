@@ -104,6 +104,8 @@ Photos are a `photo` user-defined type (URL, caption, author, licence, source); 
 | `POST /api/admin/destinations` · `PUT /api/admin/destinations/{id}` | Admin: create / edit a destination |
 | `POST /api/admin/places` · `PUT /api/admin/places/{id}` | Admin: create / edit a place (photos unchanged) |
 | `PUT /api/admin/places/{id}/visibility` | Admin: hide or show a place |
+| `GET /api/admin/content-gaps` | Admin: destinations and places missing photos or sourced history |
+| `PUT`/`DELETE /api/admin/{destinations,places}/{id}/accepted-gaps/{photos,history}` | Admin: mark a gap “no free source”, or reopen it |
 | `GET /api/admin/changes?limit=` · `GET /api/admin/destinations/{id}/changes` · `GET /api/admin/places/{id}/changes` | Admin: edit history, newest first (limit 1–200, default 50) |
 | `POST /api/admin/photos/lookup` | Admin: what a Wikimedia Commons link points to (image, author, licence); saves nothing |
 | `PUT /api/admin/places/{id}/photos` | Admin: a place's photos in order; the first is the cover |
@@ -114,6 +116,10 @@ Photos are a `photo` user-defined type (URL, caption, author, licence, source); 
 allowed). Edits send the `updatedAt` they started from as `expectedUpdatedAt`; if someone saved in between, the API
 answers 409 instead of overwriting. Every write records the editor and time, so the seed never overwrites it.
 Hidden places stay in the database but are left out of every public endpoint and cannot be planned.
+
+**Content gaps:** the Admin page lists every destination and place missing photos or sourced history, linked to
+its editor. A gap with no freely licensed source anywhere can be marked “no free source” so the list shows only what
+can still be filled. Public pages leave out sections that have no content instead of showing them empty.
 
 **Edit history:** every admin write records who, when, what kind of edit and each changed field before and after
 (saves that change nothing are not recorded). It is shown on the Admin page and in each editor, is admin-only, and

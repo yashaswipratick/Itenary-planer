@@ -6,6 +6,7 @@ import com.roamplan.catalog.AdminCatalogDtos.PhotoLookupInput;
 import com.roamplan.catalog.AdminCatalogDtos.PhotosInput;
 import com.roamplan.catalog.AdminCatalogDtos.PlaceInput;
 import com.roamplan.catalog.AdminCatalogDtos.VisibilityInput;
+import com.roamplan.history.ChangeHistory;
 import com.roamplan.history.ChangeHistory.Change;
 import com.roamplan.photos.PhotoFinder.Suggestion;
 import jakarta.validation.Valid;
@@ -14,6 +15,7 @@ import java.util.Locale;
 import org.springframework.http.HttpStatus;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.security.oauth2.jwt.Jwt;
+import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -30,9 +32,11 @@ import org.springframework.web.bind.annotation.RestController;
 public class AdminCatalogController {
 
     private final CatalogAdminService admin;
+    private final ContentGaps gaps;
 
-    public AdminCatalogController(CatalogAdminService admin) {
+    public AdminCatalogController(CatalogAdminService admin, ContentGaps gaps) {
         this.admin = admin;
+        this.gaps = gaps;
     }
 
     private static String editor(Jwt jwt) {
@@ -135,5 +139,35 @@ public class AdminCatalogController {
     @GetMapping("/places/{id}/changes")
     public List<Change> placeChanges(@PathVariable String id, @RequestParam(defaultValue = "50") int limit) {
         return admin.placeHistory(id, limit(limit));
+    }
+
+    /** Destinations and places with missing photos or sourced history, and which gaps are marked "no free source". */
+    @GetMapping("/content-gaps")
+    public List<ContentGaps.Item> contentGaps() {
+        return gaps.list();
+    }
+
+    @PutMapping("/destinations/{id}/accepted-gaps/{gap}")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    public void acceptDestinationGap(@PathVariable String id, @PathVariable String gap, @AuthenticationPrincipal Jwt jwt) {
+        gaps.setAccepted(ChangeHistory.DESTINATION, id, gap, true, editor(jwt));
+    }
+
+    @DeleteMapping("/destinations/{id}/accepted-gaps/{gap}")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    public void reopenDestinationGap(@PathVariable String id, @PathVariable String gap, @AuthenticationPrincipal Jwt jwt) {
+        gaps.setAccepted(ChangeHistory.DESTINATION, id, gap, false, editor(jwt));
+    }
+
+    @PutMapping("/places/{id}/accepted-gaps/{gap}")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    public void acceptPlaceGap(@PathVariable String id, @PathVariable String gap, @AuthenticationPrincipal Jwt jwt) {
+        gaps.setAccepted(ChangeHistory.PLACE, id, gap, true, editor(jwt));
+    }
+
+    @DeleteMapping("/places/{id}/accepted-gaps/{gap}")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    public void reopenPlaceGap(@PathVariable String id, @PathVariable String gap, @AuthenticationPrincipal Jwt jwt) {
+        gaps.setAccepted(ChangeHistory.PLACE, id, gap, false, editor(jwt));
     }
 }

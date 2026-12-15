@@ -169,7 +169,21 @@ export interface Change {
   entityId: string
   entityName: string | null
   destinationId: string | null
-  action: 'CREATED' | 'EDITED' | 'HIDDEN' | 'SHOWN' | 'PHOTOS' | 'HERO_PHOTO'
+  action: 'CREATED' | 'EDITED' | 'HIDDEN' | 'SHOWN' | 'PHOTOS' | 'HERO_PHOTO' | 'GAPS'
   editor: string
   changes: { field: string; before: string | null; after: string | null }[]
+}
+
+export type GapKind = 'PHOTOS' | 'HISTORY'
+
+/** A destination or place with missing content; accepted = gaps marked "no free source". */
+export interface ContentGapItem {
+  entityType: 'destination' | 'place'
+  id: string
+  name: string
+  destinationId: string
+  destinationName: string | null
+  hidden: boolean
+  missing: { gap: GapKind; detail: string }[]
+  accepted: GapKind[]
 }
