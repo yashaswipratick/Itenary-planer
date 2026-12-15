@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { ChangeFeed } from '../components/AdminHistory'
 import { ErrorBox, Loading } from '../components/Status'
-import { api, ApiError, type AdminProfile } from '../lib/api'
+import { adminApi, api, ApiError, type AdminProfile } from '../lib/api'
 import { useAsync } from '../lib/hooks'
 import { ADMIN_SIGN_IN_CONFIGURED, GOOGLE_CLIENT_ID, loadGoogle, readProfile, signOut, storedToken, storeToken } from '../lib/auth'
 import { useDocumentTitle } from '../lib/hooks'
@@ -90,6 +91,10 @@ export default function AdminPage() {
           </div>
           <button className="btn small ghost" onClick={leave}>Sign out</button>
           <AdminDestinations />
+          <section className="admin-section">
+            <div className="admin-head"><h2>Recent changes</h2></div>
+            <ChangeFeed load={adminApi.recentChanges} showEntity />
+          </section>
         </>
       )}
 

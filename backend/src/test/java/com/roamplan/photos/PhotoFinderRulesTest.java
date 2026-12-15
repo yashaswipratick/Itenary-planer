@@ -3,22 +3,12 @@ package com.roamplan.photos;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
-import java.io.IOException;
-import java.io.Reader;
-import java.nio.file.Files;
-import java.nio.file.Path;
-import java.util.HashMap;
 import java.util.Map;
 import java.util.List;
 import java.util.Set;
 import java.util.regex.Pattern;
+import com.roamplan.RenderBlueprint;
 import org.junit.jupiter.api.Test;
-import org.springframework.boot.context.properties.bind.Binder;
-import org.springframework.boot.env.YamlPropertySourceLoader;
-import org.springframework.core.env.StandardEnvironment;
-import org.springframework.core.io.ClassPathResource;
-import org.springframework.core.env.MapPropertySource;
-import org.yaml.snakeyaml.Yaml;
 
 /** The matching rules "Find photos" uses, with the default tuning from application.yml. */
 class PhotoFinderRulesTest {
@@ -27,16 +17,8 @@ class PhotoFinderRulesTest {
     private static final Set<String> GENERIC = DEFAULTS.genericWordSet();
     private static final Pattern SKIP = DEFAULTS.skipPattern();
 
-    /** Binds roamplan.photos.finder exactly as the application does, from the real application.yml. */
     private static PhotoFinderProperties defaults() {
-        try {
-            StandardEnvironment env = new StandardEnvironment();
-            new YamlPropertySourceLoader().load("app", new ClassPathResource("application.yml"))
-                    .forEach(env.getPropertySources()::addLast);
-            return Binder.get(env).bind("roamplan.photos.finder", PhotoFinderProperties.class).get();
-        } catch (IOException e) {
-            throw new IllegalStateException(e);
-        }
+        return RenderBlueprint.bind("roamplan.photos.finder", PhotoFinderProperties.class, null);
     }
 
     @Test
@@ -51,27 +33,11 @@ class PhotoFinderRulesTest {
      * start in production) and match application.yml, so local runs and tests behave like production.
      */
     @Test
-    @SuppressWarnings("unchecked")
-    void renderBlueprintSetsTheSameValidTuning() throws IOException {
-        Map<String, Object> env = new HashMap<>();
-        try (Reader in = Files.newBufferedReader(Path.of("..", "render.yaml"))) {
-            Map<String, Object> blueprint = new Yaml().load(in);
-            for (Map<String, Object> service : (List<Map<String, Object>>) blueprint.get("services")) {
-                for (Map<String, Object> v : (List<Map<String, Object>>) service.get("envVars")) {
-                    if (String.valueOf(v.get("key")).startsWith("ROAMPLAN_PHOTO_FINDER_")) {
-                        env.put(String.valueOf(v.get("key")), String.valueOf(v.get("value")));
-                    }
-                }
-            }
-        }
+    void renderBlueprintSetsTheSameValidTuning() {
+        Map<String, Object> env = RenderBlueprint.values("ROAMPLAN_PHOTO_FINDER_");
         assertThat(env).hasSize(5);
-        StandardEnvironment environment = new StandardEnvironment();
-        environment.getPropertySources().addFirst(new MapPropertySource("render", env));
-        new YamlPropertySourceLoader().load("app", new ClassPathResource("application.yml"))
-                .forEach(environment.getPropertySources()::addLast);
-        PhotoFinderProperties onRender = Binder.get(environment)
-                .bind("roamplan.photos.finder", PhotoFinderProperties.class).get();
-        assertThat(onRender).isEqualTo(DEFAULTS);
+        assertThat(RenderBlueprint.bind("roamplan.photos.finder", PhotoFinderProperties.class, env))
+                .isEqualTo(DEFAULTS);
     }
 
     @Test

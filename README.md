@@ -67,6 +67,7 @@ export TESTCONTAINERS_DOCKER_SOCKET_OVERRIDE=/var/run/docker.sock
 | `VITE_GOOGLE_CLIENT_ID`, `VITE_GOOGLE_GSI_CLIENT_URL` (frontend) | empty | Admin sign-in button on `/admin` |
 | `ROAMPLAN_COMMONS_API_URL`, `ROAMPLAN_COMMONS_USER_AGENT`, `ROAMPLAN_COMMONS_LICENCES` | empty | Photo lookup on Wikimedia Commons: the API endpoint, a user agent naming the app and a contact URL, and accepted licence prefixes (comma-separated); all three required to add photos; `ROAMPLAN_WIKIPEDIA_API_URL` (optional) lets **Find photos** read Wikipedia articles |
 | `ROAMPLAN_PHOTO_FINDER_MAX_SUGGESTIONS`, `ROAMPLAN_PHOTO_FINDER_MAX_CANDIDATES`, `ROAMPLAN_PHOTO_FINDER_SEARCH_LIMIT`, `ROAMPLAN_PHOTO_FINDER_SKIP_FILES`, `ROAMPLAN_PHOTO_FINDER_GENERIC_WORDS` | see `application.yml` | Tuning of **Find photos**: photos shown, files checked, search results read, file names to skip (regular expression) and words too common to identify a place (comma-separated). Invalid values stop startup. Production values are set in `render.yaml` on every deploy (a test keeps them equal to `application.yml`). |
+| `ROAMPLAN_HISTORY_RETENTION_DAYS` | `365` | Days an edit-history entry is kept (0 = forever); also set in `render.yaml` |
 | `ROAMPLAN_SITE_URL` | empty | The website; opening the API's root URL redirects here (empty = 404) |
 | `VITE_API_BASE` (frontend) | empty | API base URL when not using the dev proxy |
 
@@ -103,6 +104,7 @@ Photos are a `photo` user-defined type (URL, caption, author, licence, source); 
 | `POST /api/admin/destinations` · `PUT /api/admin/destinations/{id}` | Admin: create / edit a destination |
 | `POST /api/admin/places` · `PUT /api/admin/places/{id}` | Admin: create / edit a place (photos unchanged) |
 | `PUT /api/admin/places/{id}/visibility` | Admin: hide or show a place |
+| `GET /api/admin/changes?limit=` · `GET /api/admin/destinations/{id}/changes` · `GET /api/admin/places/{id}/changes` | Admin: edit history, newest first (limit 1–200, default 50) |
 | `POST /api/admin/photos/lookup` | Admin: what a Wikimedia Commons link points to (image, author, licence); saves nothing |
 | `PUT /api/admin/places/{id}/photos` | Admin: a place's photos in order; the first is the cover |
 | `PUT /api/admin/destinations/{id}/hero-photo` | Admin: set or remove a destination's hero photo |
@@ -112,6 +114,10 @@ Photos are a `photo` user-defined type (URL, caption, author, licence, source); 
 allowed). Edits send the `updatedAt` they started from as `expectedUpdatedAt`; if someone saved in between, the API
 answers 409 instead of overwriting. Every write records the editor and time, so the seed never overwrites it.
 Hidden places stay in the database but are left out of every public endpoint and cannot be planned.
+
+**Edit history:** every admin write records who, when, what kind of edit and each changed field before and after
+(saves that change nothing are not recorded). It is shown on the Admin page and in each editor, is admin-only, and
+expires after `ROAMPLAN_HISTORY_RETENTION_DAYS` (default 365; 0 = keep forever).
 
 **Photos** are links to Wikimedia Commons, never uploads. The API looks each new link up on Commons and stores the
 image, author and licence that Commons reports; files that are not freely licensed, not photos, or too small are

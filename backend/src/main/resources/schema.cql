@@ -126,3 +126,37 @@ CREATE TABLE IF NOT EXISTS seed_state (
 -- Hidden places are kept but not shown publicly (issue #8). Null = visible (seeded rows).
 ALTER TABLE places ADD hidden boolean;
 ALTER TABLE places_by_destination ADD hidden boolean;
+
+-- Edit history of the catalogue (issue #10). Rows expire after roamplan.history.retention-days.
+-- Q: recent changes across the catalogue, newest first; one partition per month (yyyy-MM, UTC) keeps partitions small
+CREATE TABLE IF NOT EXISTS catalog_changes (
+    month          text,
+    id             timeuuid,
+    changed_at     timestamp,
+    entity_type    text,
+    entity_id      text,
+    entity_name    text,
+    destination_id text,
+    action         text,
+    editor         text,
+    fields         list<text>,
+    before         map<text, text>,
+    after          map<text, text>,
+    PRIMARY KEY ((month), id)
+) WITH CLUSTERING ORDER BY (id DESC);
+
+-- Q: the history of one destination or place, newest first
+CREATE TABLE IF NOT EXISTS catalog_changes_by_entity (
+    entity_type    text,
+    entity_id      text,
+    id             timeuuid,
+    changed_at     timestamp,
+    entity_name    text,
+    destination_id text,
+    action         text,
+    editor         text,
+    fields         list<text>,
+    before         map<text, text>,
+    after          map<text, text>,
+    PRIMARY KEY ((entity_type, entity_id), id)
+) WITH CLUSTERING ORDER BY (id DESC);

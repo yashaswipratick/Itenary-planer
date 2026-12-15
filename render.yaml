@@ -47,6 +47,9 @@ services:
         sync: false
       - key: ROAMPLAN_CORS_ORIGINS
         sync: false
+      # Edit history: days a change is kept before Cassandra deletes it (0 = forever). Same default as application.yml.
+      - key: ROAMPLAN_HISTORY_RETENTION_DAYS
+        value: "365"
       # "Find photos" tuning (defaults also in application.yml). Applied on every deploy from this file;
       # change them here rather than in the dashboard, or the next Blueprint sync puts these values back.
       - key: ROAMPLAN_PHOTO_FINDER_MAX_SUGGESTIONS
