@@ -1,0 +1,768 @@
+{
+ "destinations": [
+  {
+   "id": "wayanad",
+   "fields": {
+    "name": "Wayanad",
+    "country": "India",
+    "state": "Kerala",
+    "tagline": "Misty hills, waterfalls, Stone Age caves and wild forests",
+    "summary": "Wayanad is Kerala's high plateau in the Western Ghats, bordering Karnataka and Tamil Nadu: tea and coffee estates, forested hills, waterfalls, the prehistoric carvings of Edakkal Caves and wildlife sanctuaries that join Nagarhole, Bandipur and Mudumalai. Its towns, Kalpetta, Sultan Bathery and Mananthavady, are a few hours' drive from Mysuru, Coorg and Kozhikode.",
+    "bestTime": "October to February for cool, clear weather and trekking; March to May is warmer but good for wildlife. The June–September monsoon brings very heavy rain: waterfalls are at their best, but treks and eco-tourism sites close during alerts. Since the July 2024 landslides near Meppadi, check current access before planning.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Wayanad_district"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chembra.jpg",
+    "caption": "Chembra Peak above the Wayanad plateau"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "lakkidi-viewpoint",
+   "destinationId": "wayanad",
+   "fields": {
+    "name": "Lakkidi Viewpoint & Chain Tree",
+    "area": "Lakkidi, near Vythiri",
+    "circuit": "Vythiri & Lakkidi",
+    "tags": [
+     "Viewpoint",
+     "Scenic",
+     "Hills",
+     "Culture"
+    ],
+    "crowd": "Popular; weekends busy",
+    "duration": "20–40 min",
+    "overview": "The gateway to Wayanad at the top of the Thamarassery ghat road, with views down its hairpin bends to the plains, and the legendary Chain Tree a short drive away.",
+    "whyFamous": "One of the wettest places in Wayanad and the first big view of Wayanad when arriving from Kozhikode; the Chain Tree carries one of the region's best-known legends.",
+    "bestTime": "October to February for clear views; mornings before the mist rises. In the monsoon the views are often lost in cloud.",
+    "history": "In the early 18th century the British looked for a shorter route to carry spices from Wayanad down to the coast. According to local tradition, a Paniya tribal chief, Karinthandan, guided them up the ghat now known as the Thamarassery Churam, and is believed to have been shot dead afterwards. Travellers later spoke of his restless spirit, which a sorcerer is said to have bound to a tree with a chain; the 'Chain Tree' still stands beside the highway at Lakkidi.\n\nThe ghat road climbs about 14 km with nine hairpin bends to the viewpoint, around 700 m above sea level.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Thamarassery_Churam",
+    "notes": "Parking along the highway is limited and traffic is heavy at weekends; stop only in marked areas. Monkeys are bold at the viewpoint.",
+    "mapQuery": "Lakkidi View Point, Wayanad",
+    "nearby": [
+     "pookode-lake",
+     "chembra-peak"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakkidi_view_point_-_vinnila2k24_(1).jpg",
+     "caption": "Hairpin bends of the Thamarassery ghat from Lakkidi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poojanm.jpg",
+     "caption": "Dawn over the ghat from the viewpoint"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakkidi_view_point_-_vinnila2k24_(19).jpg",
+     "caption": "Forested slopes below Lakkidi"
+    }
+   ]
+  },
+  {
+   "id": "pookode-lake",
+   "destinationId": "wayanad",
+   "fields": {
+    "name": "Pookode Lake",
+    "area": "Near Vythiri",
+    "circuit": "Vythiri & Lakkidi",
+    "tags": [
+     "Lake",
+     "Lakeside",
+     "Nature",
+     "Family activity"
+    ],
+    "crowd": "Popular; weekends busy",
+    "duration": "45–75 min",
+    "overview": "A small natural freshwater lake in evergreen forest, with pedal and rowing boats, a shaded walking path around the shore and blue water lilies.",
+    "whyFamous": "Kerala's smallest and highest natural freshwater lake, said to be shaped like a map of India from above, and the source of a stream that feeds the Kabini.",
+    "bestTime": "October to February, when the weather is cool and clear. Weekday mornings are quietest.",
+    "history": "Pookode is a natural lake of about 8.5 hectares, up to 6.5 m deep, lying around 770 m above sea level about 3 km south of Vythiri. The Panamaram rivulet, which joins the Kabini, rises here, and a small fish, Pethia pookodensis, is known only from this lake. It is managed by the South Wayanad forest division with the District Tourism Promotion Council.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Pookode_Lake",
+    "notes": "Boating has fixed hours and ends in the late afternoon. Keep to the shore path; the forest around holds wildlife.",
+    "mapQuery": "Pookode Lake, Wayanad",
+    "nearby": [
+     "lakkidi-viewpoint",
+     "chembra-peak",
+     "banasura-sagar-dam"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boating_in_Pookode_Lake_feelwayanad.jpg",
+     "caption": "Pedal boats on Pookode Lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pookode_lake_(49104561303).jpg",
+     "caption": "The lake ringed by evergreen forest"
+    }
+   ]
+  },
+  {
+   "id": "banasura-sagar-dam",
+   "destinationId": "wayanad",
+   "fields": {
+    "name": "Banasura Sagar Dam",
+    "area": "Padinjarathara",
+    "circuit": "Banasura & Padinjarathara",
+    "tags": [
+     "Reservoir",
+     "Scenic",
+     "Family activity",
+     "Popular"
+    ],
+    "crowd": "Popular; weekends busy",
+    "duration": "1–2 hours",
+    "overview": "A huge earth dam holding back a reservoir dotted with small islands, with the Banasura hills behind; boat rides run on the reservoir.",
+    "whyFamous": "The largest earth dam in India, and the site of the country's first operating floating solar power plant.",
+    "bestTime": "September to February, when the reservoir is full and the hills are green; early morning for mist over the islands.",
+    "history": "The dam was built under the Banasurasagar project, begun in 1979 and completed in 2004, to support the Kakkayam hydroelectric scheme and supply water for irrigation and drinking. It dams the Karamanathodu, a tributary of the Kabini; its main wall is about 38.5 m high and 776 m long, made of packed earth and boulders. Rising water turned hilltops into the islands seen today.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Banasura_Sagar_Dam",
+    "notes": "Boating has its own ticket and can stop in bad weather. The walk along the dam is long and exposed: carry water and a hat.",
+    "mapQuery": "Banasura Sagar Dam, Padinjarathara",
+    "nearby": [
+     "karlad-lake",
+     "pookode-lake"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scenic_Banasura_Sagar_Dam.jpg",
+     "caption": "The grass-covered earth dam"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banasura_Sagar_Park.jpg",
+     "caption": "Walkway along the dam with the Banasura hills"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banasura_Sagar_Dam_(49110376797).jpg",
+     "caption": "Reservoir and hills from the dam"
+    }
+   ]
+  },
+  {
+   "id": "karlad-lake",
+   "destinationId": "wayanad",
+   "fields": {
+    "name": "Karlad Lake",
+    "area": "Thariode, near Banasura",
+    "circuit": "Banasura & Padinjarathara",
+    "tags": [
+     "Lake",
+     "Adventure",
+     "Family activity"
+    ],
+    "crowd": "Moderate",
+    "duration": "1–2 hours",
+    "overview": "A forest-fringed lake near Banasura Sagar with an adventure camp: kayaking, boating, a zipline over the water and rock climbing.",
+    "whyFamous": "Wayanad's best-known spot for easy outdoor activities, quieter than the big dam next door.",
+    "bestTime": "October to February, when the weather is cool and clear.",
+    "history": "Karlad is the second-largest lake in Wayanad after Pookode, about 3 km from Banasura Sagar Dam. The Wayanad Adventure Camp on its shore is run by the District Tourism Promotion Council, with boating, kayaking, zip-lining and rock climbing, plus tents and cottages for overnight stays.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Karalad_Lake",
+    "notes": "Each activity has its own ticket and safety rules; some need minimum ages or weights. Activities may pause in heavy rain.",
+    "mapQuery": "Karlad Lake, Wayanad",
+    "nearby": [
+     "banasura-sagar-dam"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karlad_lake.jpg",
+     "caption": "Boats on Karlad Lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wayanad_Adventure_Camp_Karalad_Lake.jpg",
+     "caption": "The lake at sunset"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karalad_Lake.jpg",
+     "caption": "Karlad Lake through the trees"
+    }
+   ]
+  },
+  {
+   "id": "chembra-peak",
+   "destinationId": "wayanad",
+   "fields": {
+    "name": "Chembra Peak",
+    "area": "Meppadi",
+    "circuit": "Meppadi & Chembra",
+    "tags": [
+     "Trekking",
+     "Peak",
+     "Hills",
+     "Nature"
+    ],
+    "crowd": "Access limited; permits required",
+    "duration": "Half day (when open)",
+    "overview": "Wayanad's highest peak, a grassy ridge above the Meppadi tea estates; the trek passes a small heart-shaped lake halfway up.",
+    "whyFamous": "The famous heart-shaped lake and sweeping views over Wayanad from one of the highest points in the Western Ghats.",
+    "bestTime": "October to February, starting early in the morning. Check whether the trail is open before planning around it.",
+    "history": "Chembra rises to about 2,100 m, the highest point of the Wayanad hills, on the border of Wayanad and Malappuram districts near Kalpetta. Treks start from Meppadi and are run by a local forest committee under the South Wayanad forest development agency, which provides guides.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chembra_Peak",
+    "notes": "Access is controlled by the Forest Department and has been restricted since the 2024 Wayanad landslides: the summit is closed, and treks, when allowed, go only to the heart-shaped lake with a forest guide and permit from Meppadi. Confirm with the Meppadi forest office before going. Like other Wayanad sites, it can close at short notice when the district issues heavy-rain alerts.",
+    "mapQuery": "Chembra Peak trek starting point, Meppadi",
+    "nearby": [
+     "soochipara-falls",
+     "kanthanpara-falls",
+     "pookode-lake"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chembarapeak.jpg",
+     "caption": "Grassy slopes of Chembra Peak"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chembra.jpg",
+     "caption": "Chembra's summit ridge from the air"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chembra_Peak,_Tea_Feild_-_panoramio_(1).jpg",
+     "caption": "Tea estates on the lower slopes"
+    }
+   ]
+  },
+  {
+   "id": "soochipara-falls",
+   "destinationId": "wayanad",
+   "fields": {
+    "name": "Soochipara Falls (Sentinel Rock)",
+    "area": "Near Meppadi",
+    "circuit": "Meppadi & Chembra",
+    "tags": [
+     "Waterfall",
+     "Nature",
+     "Famous"
+    ],
+    "crowd": "Popular; daily visitor cap",
+    "duration": "1.5–2 hours",
+    "overview": "A three-tiered waterfall dropping down a sheer rock face into a pool, reached by a forest path from the road through tea estates.",
+    "whyFamous": "Wayanad's best-known waterfall; its name means 'needle rock'.",
+    "bestTime": "September to January, when the flow is strong after the monsoon. Arrive early: entry is capped each day.",
+    "history": "The falls lie on the slopes of Vellarimala, in mixed evergreen and deciduous forest. Locally called Soochipara, from 'soochi' (needle) and 'para' (rock), they drop about 200 m in three tiers, and the water flows on to join the Chaliyar river.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Soochipara_Falls",
+    "notes": "About 1.2 km walk each way on steps and uneven paths. Plastic is checked at the gate. Entry is limited to a set number of visitors a day, and the falls close during red alerts. Like other Wayanad sites, it can close at short notice when the district issues heavy-rain alerts.",
+    "mapQuery": "Soochipara Waterfalls, Meppadi",
+    "nearby": [
+     "kanthanpara-falls",
+     "chembra-peak"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kerala_-_Sentinel_Falls_(15784346247).jpg",
+     "caption": "Soochipara (Sentinel Rock) Falls and its pool"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soochipara_Falls_in_Wayand,_Kerala.jpg",
+     "caption": "The falls over the rock face"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soochipara_Falls,_Wayanad_Kerala,_2013_(Landscape).jpeg",
+     "caption": "Soochipara Falls in full flow"
+    }
+   ]
+  },
+  {
+   "id": "kanthanpara-falls",
+   "destinationId": "wayanad",
+   "fields": {
+    "name": "Kanthanpara Falls",
+    "area": "Near Meppadi",
+    "circuit": "Meppadi & Chembra",
+    "tags": [
+     "Waterfall",
+     "Less visited",
+     "Nature"
+    ],
+    "crowd": "Usually quieter",
+    "duration": "30–45 min",
+    "overview": "A small, pretty waterfall tumbling over granite ledges into a shallow pool, close to the road.",
+    "whyFamous": "An easy, quiet alternative to the busier Soochipara Falls nearby.",
+    "bestTime": "August to January, after the monsoon.",
+    "history": "Kanthanpara is a waterfall about 30 m high, around 8 km east of Meppadi and 22 km from Kalpetta. Seen from Soochipara Falls, it looks like a thin silver thread across the valley.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kanthanpara_Waterfalls",
+    "notes": "The rocks are slippery; do not climb the falls. Like other Wayanad sites, it can close at short notice when the district issues heavy-rain alerts.",
+    "mapQuery": "Kanthanpara Waterfalls, Wayanad",
+    "nearby": [
+     "soochipara-falls",
+     "chembra-peak"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wayanad_-_Kanthanpara_Waterfalls_-_2.jpg",
+     "caption": "Kanthanpara Falls over granite ledges"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanthanpara_waterfalls.JPG",
+     "caption": "The lower cascade"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wayanad_-_Kanthanpara_Waterfalls_-_3.jpg",
+     "caption": "The pool below the falls"
+    }
+   ]
+  },
+  {
+   "id": "edakkal-caves",
+   "destinationId": "wayanad",
+   "fields": {
+    "name": "Edakkal Caves",
+    "area": "Ambukutty hill, near Ambalavayal",
+    "circuit": "Sultan Bathery & Ambalavayal",
+    "tags": [
+     "Famous",
+     "Heritage",
+     "Trekking",
+     "Viewpoint"
+    ],
+    "crowd": "Very popular; daily visitor cap",
+    "duration": "2–3 hours",
+    "overview": "A steep climb up Ambukutty hill to a natural rock cleft whose walls are covered in Stone Age carvings of people, animals and symbols.",
+    "whyFamous": "Some of the oldest rock art in south India, possibly 6,000 years old or more, with sweeping views over Wayanad from the hilltop.",
+    "bestTime": "October to February, starting at opening time before the climb gets hot and the daily cap fills.",
+    "history": "The 'caves' are two rock shelters formed when a huge boulder split from the hill and lodged across a cleft, about 1,200 m up Ambukutty Mala, beside an ancient trade route between the Mysore plateau and the Malabar coast. Their walls are carved with human and animal figures, tools and symbols in at least three phases, from the Neolithic as early as 6,000 BCE to about 1,000 BCE.\n\nFred Fawcett, a police officer of the Malabar district, came across them in 1890 and published the first account, drawing the attention of scholars.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Edakkal_caves",
+    "notes": "Closed on Mondays. Entry is roughly 8:30 am to 4 pm, capped at 1,920 visitors a day, so arrive early. The final climb is about 1 km of steep steps and ladders: wear good shoes and carry water.",
+    "mapQuery": "Edakkal Caves, Wayanad",
+    "nearby": [
+     "phantom-rock",
+     "wayanad-heritage-museum",
+     "karapuzha-dam"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edakal_prehistoric_cave_site.jpg",
+     "caption": "Stone Age carvings on the cave wall"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edakkalcave.jpg",
+     "caption": "Inside the rock cleft of the upper cave"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kerala_-_Eddekal_Caves_(15944292016).jpg",
+     "caption": "View over Wayanad from the Ambukutty hill"
+    }
+   ]
+  },
+  {
+   "id": "phantom-rock",
+   "destinationId": "wayanad",
+   "fields": {
+    "name": "Phantom Rock",
+    "area": "Near Ambalavayal",
+    "circuit": "Sultan Bathery & Ambalavayal",
+    "tags": [
+     "Viewpoint",
+     "Trekking",
+     "Less visited"
+    ],
+    "crowd": "Usually quieter",
+    "duration": "45–60 min",
+    "overview": "A natural granite boulder on a hilltop that looks like a human skull, reached by a short hike.",
+    "whyFamous": "A quirky landmark and viewpoint on the way to Edakkal Caves.",
+    "bestTime": "October to February, when the weather is cool and clear.",
+    "history": "Phantom Rock is a natural rock formation near Cheengeri hill at Ambalavayal, about 17 km from Kalpetta and 2,600 feet above sea level. Its shape, like a skull, gave it its name.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Phantom_Rock",
+    "notes": "The rock is best seen from the road or a short walk; climbing it is unsafe.",
+    "mapQuery": "Phantom Rock, Ambalavayal",
+    "nearby": [
+     "edakkal-caves",
+     "wayanad-heritage-museum"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phantom_Rock4.jpg",
+     "caption": "Phantom Rock, the skull-shaped boulder"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wayanad_Man_rock.JPG",
+     "caption": "The rock above the forest"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phantom_Rock_Aerial_shot.jpg",
+     "caption": "Phantom Rock and the slopes around it from above"
+    }
+   ]
+  },
+  {
+   "id": "wayanad-heritage-museum",
+   "destinationId": "wayanad",
+   "fields": {
+    "name": "Wayanad Heritage Museum",
+    "area": "Ambalavayal",
+    "circuit": "Sultan Bathery & Ambalavayal",
+    "tags": [
+     "Museum",
+     "Heritage",
+     "Culture",
+     "Less visited"
+    ],
+    "crowd": "Usually quieter",
+    "duration": "45–60 min",
+    "overview": "A district museum of Wayanad's past: hero stones, carved sculptures, terracotta figures, weapons and tools of the region's tribal communities.",
+    "whyFamous": "One of Kerala's largest collections of historical objects, explaining the people and history behind Edakkal and the hills around it.",
+    "bestTime": "Any time of year; a good stop when it rains.",
+    "history": "The museum at Ambalavayal is run by the District Tourism Promotion Council. Its four galleries, Veerasmruthi, Gothrasmruthi, Devasmruthi and Jeevanasmruthi, cover objects from the Neolithic age to the 17th century, including decorated memorial stones for fallen heroes, terracotta figures and everyday objects of tribal life.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Wayanad_Heritage_Museum",
+    "notes": "Small entry fee. Combine with Edakkal Caves and Phantom Rock nearby.",
+    "mapQuery": "Wayanad Heritage Museum, Ambalavayal",
+    "nearby": [
+     "edakkal-caves",
+     "phantom-rock",
+     "karapuzha-dam"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artifacts_of_Wayanad_Heritage_Museum,_Ambalavayal_(102).jpg",
+     "caption": "Carved stone panel in the museum"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artifacts_of_Wayanad_Heritage_Museum,_Ambalavayal_(129).jpg",
+     "caption": "Ancient stone sculpture"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artifacts_of_Wayanad_Heritage_Museum,_Ambalavayal_(10).jpg",
+     "caption": "Tribal fishing and farming tools"
+    }
+   ]
+  },
+  {
+   "id": "sultan-bathery-jain-temple",
+   "destinationId": "wayanad",
+   "fields": {
+    "name": "Jain Temple, Sultan Bathery",
+    "area": "Sultan Bathery",
+    "circuit": "Sultan Bathery & Ambalavayal",
+    "tags": [
+     "Heritage",
+     "Architecture",
+     "Spiritual"
+    ],
+    "crowd": "Usually quieter",
+    "duration": "30 min",
+    "overview": "The granite remains of a medieval Jain temple in the middle of Sultan Bathery town, with carved pillars and a stone-slab roof.",
+    "whyFamous": "It gave the town its name: Tipu Sultan's army stored ammunition here, making it 'Sultan's Battery'.",
+    "bestTime": "Any time of year; mornings are pleasant.",
+    "history": "The temple was built in the 13th century by Jains who had settled in the area from Tamil Nadu and Karnataka, and was an important Jain centre for centuries. In the 18th century Tipu Sultan's forces used it as a battery, a store for ammunition, and the town became known as Sultan's Battery, now Sultan Bathery. It is a protected monument of the Archaeological Survey of India.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Jain_Temple,_Kidanganad",
+    "notes": "A protected monument: no climbing on the structure. Footwear may need to be removed.",
+    "mapQuery": "Jain Temple, Sultan Bathery",
+    "nearby": [
+     "edakkal-caves",
+     "muthanga-wildlife-sanctuary"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:13th_to_14th_century_Jain_temple_ruins_at_Sulthan_Bathery_(Tipu_Sultan_Battery,_previously_Ganapathi_Vattam)_Kerala_India.jpg",
+     "caption": "The 13th-century Jain temple at Sultan Bathery"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jain_temple_at_Sultan_Bathery_Kerala_India_02.jpg",
+     "caption": "Carved granite pillars and porch"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jain_Temple,_Kitanganad,_Sulthan_Bathery_(17).jpg",
+     "caption": "The temple in its walled grounds"
+    }
+   ]
+  },
+  {
+   "id": "karapuzha-dam",
+   "destinationId": "wayanad",
+   "fields": {
+    "name": "Karapuzha Dam",
+    "area": "Near Ambalavayal",
+    "circuit": "Sultan Bathery & Ambalavayal",
+    "tags": [
+     "Reservoir",
+     "Scenic",
+     "Family activity"
+    ],
+    "crowd": "Moderate",
+    "duration": "45–60 min",
+    "overview": "An irrigation dam with a reservoir framed by low hills, landscaped grounds near Ambalavayal.",
+    "whyFamous": "A relaxed stop near Edakkal with wide water views and sunset over the hills.",
+    "bestTime": "September to February, when the reservoir is full; late afternoon.",
+    "history": "Karapuzha Dam stands on the Karapuzha river, a tributary of the Kabini. Building began in 1977 and the dam was completed in 2004 to irrigate farmland in the district.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Karapuzha_Dam",
+    "notes": "Gardens and rides have separate tickets and set hours.",
+    "mapQuery": "Karapuzha Dam, Wayanad",
+    "nearby": [
+     "edakkal-caves",
+     "wayanad-heritage-museum"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karappuzha_dam_catchment_water_-_waynad.jpg",
+     "caption": "Karapuzha reservoir and hills"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karappuzha_Dam.JPG",
+     "caption": "The spillway gates"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karapuzha_Dam,_wayanad_dist.JPG",
+     "caption": "The dam and reservoir"
+    }
+   ]
+  },
+  {
+   "id": "muthanga-wildlife-sanctuary",
+   "destinationId": "wayanad",
+   "fields": {
+    "name": "Muthanga Wildlife Sanctuary",
+    "area": "Muthanga, near Sultan Bathery",
+    "circuit": "Sultan Bathery & Ambalavayal",
+    "tags": [
+     "Wildlife",
+     "Safari",
+     "Forest"
+    ],
+    "crowd": "Popular; limited safari permits",
+    "duration": "2–3 hours",
+    "overview": "The southern range of Wayanad Wildlife Sanctuary, explored on forest department jeep safaris through teak and bamboo forest; elephants, gaur and deer are common.",
+    "whyFamous": "One of the best places in Kerala to see wild elephants, on a forest corridor joined to Bandipur and Mudumalai.",
+    "bestTime": "October to May; early morning and late afternoon safaris. The forest can close at times, for example in the dry season.",
+    "history": "Wayanad Wildlife Sanctuary was established in 1973 and covers about 344 square kilometres in four ranges: Sulthan Bathery, Muthanga, Kurichiat and Tholpetty. It was brought under Project Elephant in 1991–92 and forms part of the Nilgiri Biosphere Reserve, continuous with Nagarhole and Bandipur in Karnataka and Mudumalai in Tamil Nadu.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Wayanad_Wildlife_Sanctuary",
+    "notes": "Safaris are run only by the Forest Department in their own vehicles, with limited permits each session; queues start early. Do not stop or get out of vehicles on the highway through the forest.",
+    "mapQuery": "Muthanga Wildlife Sanctuary",
+    "nearby": [
+     "sultan-bathery-jain-temple",
+     "edakkal-caves"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wayanad_Wildlife_Sanctuary-WUS06221.jpg",
+     "caption": "Spotted deer in the sanctuary"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snap_during_safari_in_Wayanad_Wildlife_Sanctuary_9837.JPG",
+     "caption": "Watchtower in the forest"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wayanad_Wildlife_Sanctuary-WUS06174.jpg",
+     "caption": "Barking deer browsing"
+    }
+   ]
+  },
+  {
+   "id": "tholpetty-wildlife-sanctuary",
+   "destinationId": "wayanad",
+   "fields": {
+    "name": "Tholpetty Wildlife Sanctuary",
+    "area": "Tholpetty, north Wayanad",
+    "circuit": "Mananthavady & Thirunelli",
+    "tags": [
+     "Wildlife",
+     "Safari",
+     "Forest"
+    ],
+    "crowd": "Moderate; limited safari permits",
+    "duration": "2–3 hours",
+    "overview": "The northern range of Wayanad Wildlife Sanctuary on the Karnataka border, with jeep safaris through tall deciduous forest.",
+    "whyFamous": "Quieter than Muthanga, with good chances of elephants, gaur, deer and birds; it adjoins Nagarhole National Park.",
+    "bestTime": "October to May; early morning safaris give the best sightings.",
+    "history": "Tholpetty is one of the four ranges of Wayanad Wildlife Sanctuary, set up in 1973 and part of the Nilgiri Biosphere Reserve. The sanctuary's north and south parts are separated by plantations, and Tholpetty's forests run continuously into Nagarhole across the state border.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Wayanad_Wildlife_Sanctuary",
+    "notes": "Safaris are run only by the Forest Department, with limited permits each session. Like other Wayanad sites, it can close at short notice when the district issues heavy-rain alerts.",
+    "mapQuery": "Tholpetty Wildlife Sanctuary",
+    "nearby": [
+     "thirunelli-temple",
+     "kuruvadweep"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wayanad_Wildlife_Sanctuary,_Tholpetty_Range_-_panoramio_(28).jpg",
+     "caption": "Road through the Tholpetty forest"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tholpetty_Wildlife_Sanctuary,_Wayanad_-_panoramio_(1).jpg",
+     "caption": "Spotted deer in the undergrowth"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wayanad_Wildlife_Sanctuary,_Tholpetty_Range_-_panoramio.jpg",
+     "caption": "Tall moist deciduous forest"
+    }
+   ]
+  },
+  {
+   "id": "kuruvadweep",
+   "destinationId": "wayanad",
+   "fields": {
+    "name": "Kuruva Island (Kuruvadweep)",
+    "area": "Near Mananthavady",
+    "circuit": "Mananthavady & Thirunelli",
+    "tags": [
+     "Nature",
+     "Forest",
+     "Birding",
+     "Popular"
+    ],
+    "crowd": "Popular; daily visitor cap",
+    "duration": "2–3 hours",
+    "overview": "A cluster of forested islands in the Kabini, crossed by raft and bamboo bridges, with walking trails under the trees and rocky river channels.",
+    "whyFamous": "Wayanad's most visited eco-tourism spot: uninhabited river islands rich in birds, butterflies and plants.",
+    "bestTime": "Usually open from about October/December to May; closed in the monsoon when the river floods.",
+    "history": "Kuruvadweep is a protected river delta of about 950 acres on the Kabini, made up of three wooded, uninhabited islands and several smaller ones that flood seasonally. Rare birds such as the Malabar trogon live here. Entry is controlled by the Kerala Forest Department because elephants and other animals use the islands, and access has been suspended at times for safety.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kuruvadweep",
+    "notes": "A daily visitor limit applies and tickets are sold at the gate only, so arrive early. Closed in the monsoon; check with DTPC Wayanad or the Forest Department for the season's opening date.",
+    "mapQuery": "Kuruva Island, Wayanad",
+    "nearby": [
+     "pazhassi-raja-tomb",
+     "thirunelli-temple",
+     "tholpetty-wildlife-sanctuary"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snap_from_Kuruvadweep_area_0088.JPG",
+     "caption": "The Kabini around the islands"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kuruva_island_bridges.jpg",
+     "caption": "Bamboo bridges on Kuruva island"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:..._at_Kuruvadweep_(49105723736).jpg",
+     "caption": "Trees standing in the river channels"
+    }
+   ]
+  },
+  {
+   "id": "thirunelli-temple",
+   "destinationId": "wayanad",
+   "fields": {
+    "name": "Thirunelli Temple",
+    "area": "Thirunelli",
+    "circuit": "Mananthavady & Thirunelli",
+    "tags": [
+     "Spiritual",
+     "Pilgrimage",
+     "Heritage",
+     "Hills"
+    ],
+    "crowd": "Moderate; very busy on Karkidaka Vavu",
+    "duration": "1–2 hours",
+    "overview": "An ancient Vishnu temple in a forested valley under the Brahmagiri hills, with granite colonnades and a stone aqueduct bringing hill water to the shrine.",
+    "whyFamous": "Kerala's foremost place for ancestral rites, performed in the Papanasini stream a short walk from the temple.",
+    "bestTime": "October to February. The Karkidaka Vavu (July–August) and Thulam Vavu new-moon days draw very large crowds for ancestral rites.",
+    "history": "Tradition holds that Brahma, travelling over the Brahmagiri hills, found an image of Vishnu set in a gooseberry (nelli) tree here and recognised the valley as Vishnu's abode, giving Thirunelli its name. Several Puranas refer to it as Sahyamalaka Kshetra. The temple is counted among the 108 Abhimana Kshethrams of the Vaishnava tradition and stands at about 900 m.\n\nAbout a kilometre away, the Papanasini stream flows down from the hills; pilgrims perform bali, offerings for departed ancestors, at a rock on its bank.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Thirunelli_Temple",
+    "notes": "Dress modestly and follow the temple's rules for entering the inner shrine. The road passes through forest where elephants are common, so avoid driving at night.",
+    "mapQuery": "Thirunelli Temple, Wayanad",
+    "nearby": [
+     "pakshipathalam",
+     "tholpetty-wildlife-sanctuary"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thirunelli_Temple_and_around_(18).jpg",
+     "caption": "The granite colonnade of Thirunelli Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stone_aqueduct_at_Thirunelli_Temple.jpg",
+     "caption": "The stone aqueduct that carries water to the temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thirunelli_Temple_and_around_(15).jpg",
+     "caption": "Mist over the Brahmagiri hills"
+    }
+   ]
+  },
+  {
+   "id": "pakshipathalam",
+   "destinationId": "wayanad",
+   "fields": {
+    "name": "Pakshipathalam",
+    "area": "Brahmagiri hills, above Thirunelli",
+    "circuit": "Mananthavady & Thirunelli",
+    "tags": [
+     "Trekking",
+     "Birding",
+     "Forest",
+     "Less visited"
+    ],
+    "crowd": "Usually quieter; permits limited",
+    "duration": "Full day trek",
+    "overview": "A remote forest trek up the Brahmagiri hills from Thirunelli to a jumble of giant boulders and caves where birds roost.",
+    "whyFamous": "A tough, rewarding trek through shola forest and grassland with views across the Western Ghats and good birding.",
+    "bestTime": "November to February; the trail closes in the monsoon.",
+    "history": "Pakshipathalam lies about 7 km north-east of Thirunelli at around 1,740 m on the Brahmagiri hills; the Karnataka side of the same hills is Brahmagiri. Its name means 'the underworld of birds'. Among the boulders is a cave said to have been used by sages in olden times, and the Papanasini stream rises on these slopes.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Pakshipathalam_Bird_Sanctuary",
+    "notes": "Only with a Forest Department permit and guide, arranged in advance; group sizes are limited and the trek is long and steep. Elephants use these forests.",
+    "mapQuery": "Pakshipathalam, Thirunelli",
+    "nearby": [
+     "thirunelli-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pakshi_pathalam.jpg",
+     "caption": "Granite boulders at Pakshipathalam"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pakshipathalam_-_views_from_the_way_to_Pakshipathalam_from_Thirunelli_(170).jpg",
+     "caption": "Grassland on the trail from Thirunelli"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pakshipathalam_-_views_from_the_way_to_Pakshipathalam_from_Thirunelli_(12).jpg",
+     "caption": "Forested valleys below the trail"
+    }
+   ]
+  },
+  {
+   "id": "pazhassi-raja-tomb",
+   "destinationId": "wayanad",
+   "fields": {
+    "name": "Pazhassi Raja Tomb & Museum",
+    "area": "Mananthavady",
+    "circuit": "Mananthavady & Thirunelli",
+    "tags": [
+     "Heritage",
+     "Museum",
+     "History"
+    ],
+    "crowd": "Usually quieter",
+    "duration": "30–45 min",
+    "overview": "A hilltop memorial on the bank of the Kabini marking where Pazhassi Raja was cremated, with a small museum beside it.",
+    "whyFamous": "A tribute to the 'Lion of Kerala', who led a long guerrilla war against the East India Company from these forests.",
+    "bestTime": "Any time of year.",
+    "history": "Kerala Varma Pazhassi Raja (1753–1805) ruled the Kottayam kingdom in north Malabar and fought the East India Company in two campaigns, from the forests of Wayanad. He was killed in a fight at Mavila Thodu, near the Kerala–Karnataka border, on 30 November 1805. His body was cremated at Mananthavady on the bank of the Kabini, where this memorial stands. A museum was added in 1996 by the Kerala State Archaeology Department, with his sword, coins of Kerala dynasties and tools used by tribal communities.",
+    "historySourceUrl": "https://keralatourism.org/destination/pazhassi-tomb-wayanad/212",
+    "notes": "Small entry fee for the museum; check opening days and hours locally.",
+    "mapQuery": "Pazhassi Tomb, Mananthavady",
+    "nearby": [
+     "kuruvadweep",
+     "thirunelli-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pazhassi_Tomb.jpg",
+     "caption": "The Pazhassi Raja tomb above the Kabini"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pazhassi_tomb_-waynad.jpg",
+     "caption": "The memorial and its terrace"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tomb_of_Veera_Pazhassi_Raja_at_Mananthawadi_in_Wayanadu.JPG",
+     "caption": "Tomb of Veera Pazhassi Raja at Mananthavady"
+    }
+   ]
+  }
+ ]
+}
