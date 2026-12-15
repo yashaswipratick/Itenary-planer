@@ -122,10 +122,21 @@ its editor. A gap with no freely licensed source anywhere can be marked “no fr
 can still be filled. Public pages leave out sections that have no content instead of showing them empty; a place without
 photos shows a “See photos on Google Maps” tile instead, which opens the place on Google Maps in a new tab.
 
-**Import content:** Admin → *Import content* applies a content pack (JSON, kept in `content/`) to existing
-places: text fields, extra Commons photos and “no free source” marks. It previews every change (before and after,
-photo licences looked up) and applies nothing until you click *Apply*, under your own sign-in, so it is recorded in
-the edit history. Re-applying the same pack changes nothing.
+**Import content:** Admin → *Import content* applies a content pack (JSON, kept in `content/`). It creates the
+destinations and places it names that don't exist yet (with hero photo, photos and nearby places) and updates
+existing ones in the listed fields only (text fields, extra Commons photos, “no free source” marks). It previews
+every change (before and after, photo licences looked up) and applies nothing until you click *Apply*, under your
+own sign-in, so it is recorded in the edit history. Re-applying the same pack changes nothing.
+
+```json
+{ "destinations": [ { "id": "…", "fields": { "name": "…", "country": "…", "state": "…", "tagline": "…",
+      "summary": "…", "bestTime": "…", "historySourceUrl": "…" },
+    "heroPhoto": { "sourceUrl": "https://commons.wikimedia.org/wiki/File:…", "caption": "…" } } ],
+  "places": [ { "id": "…", "destinationId": "… (new places only)",
+      "fields": { "name": "…", "circuit": "…", "area": "…", "tags": ["…"], "overview": "…", "nearby": ["place-id"] },
+      "addPhotos": [ { "sourceUrl": "https://commons.wikimedia.org/wiki/File:…", "caption": "…" } ],
+      "markNoFreeSource": ["PHOTOS", "HISTORY"] } ] }
+```
 
 **Edit history:** every admin write records who, when, what kind of edit and each changed field before and after
 (saves that change nothing are not recorded). It is shown on the Admin page and in each editor, is admin-only, and
