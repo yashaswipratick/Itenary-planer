@@ -1,0 +1,1012 @@
+{
+ "destinations": [
+  {
+   "id": "mysuru",
+   "fields": {
+    "name": "Mysuru (Mysore)",
+    "country": "India",
+    "state": "Karnataka",
+    "tagline": "Royal palaces, Dasara, Srirangapatna and Hoysala temples",
+    "summary": "Mysuru, long the capital of the Wadiyar kings, is Karnataka's city of palaces: the illuminated Mysore Palace, art galleries, a historic market, Chamundi Hill and the oldest zoo in India. Short drives lead to Tipu Sultan's island capital at Srirangapatna, a riverside bird sanctuary, Brindavan Gardens, the Hoysala temple at Somanathapura and the Kaveri's waterfalls.",
+    "bestTime": "October to February for pleasant weather and sightseeing; September–October for the ten-day Dasara festival, when the palace is lit nightly and the city is at its busiest. March to May is hot; the monsoon (June–September) brings full waterfalls and green countryside.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mysore"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mysore_Palace_12.jpg",
+    "caption": "Mysore Palace at dusk"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "mysore-palace",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Mysore Palace (Amba Vilas)",
+    "area": "Mysuru city centre",
+    "circuit": "Palace & Old City",
+    "tags": [
+     "Famous",
+     "Heritage",
+     "Palace",
+     "Culture"
+    ],
+    "crowd": "Very popular; festival peaks",
+    "duration": "90–120 min",
+    "overview": "The former royal residence of the Wadiyar kings and the centrepiece of Mysuru: a vast Indo-Saracenic palace of domes, arches and towers set in walled grounds, with ornate durbar halls, stained glass and painted ceilings inside.",
+    "whyFamous": "One of the largest palaces in India and the city's defining landmark. On Sunday and public-holiday evenings thousands of bulbs outline the building, and during Dasara it is the stage for the royal celebrations and procession.",
+    "bestTime": "October to February, when days are pleasant; mornings are best before the heat and crowds build. Come back for the Sunday-evening illumination, or in September–October for Dasara.",
+    "history": "A small fort stood on this site from the late 14th century, and the Wadiyar family made it their seat as Mysore grew into a kingdom. The timber palace that replaced earlier buildings burned down in 1897, during a royal wedding.\n\nMaharaja Krishnaraja Wodeyar IV commissioned the present palace the same year, with the British architect Henry Irwin as designer. Built between 1897 and 1912, it blends Indo-Islamic, Rajput, Hoysala and Gothic elements into the Indo-Saracenic style. Its main halls are open to visitors as a museum.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mysore_Palace",
+    "notes": "Footwear is left at the counter and photography inside the halls is restricted. The palace is lit on Sunday and public-holiday evenings for about 45 minutes from 7 pm, free to watch from the grounds; a sound-and-light show runs on other evenings. Timings change during Dasara, so check before going.",
+    "mapQuery": "Mysore Palace, Mysuru",
+    "nearby": [
+     "jaganmohan-palace",
+     "devaraja-market",
+     "mysore-zoo",
+     "st-philomenas-cathedral"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mysore_Palace_12.jpg",
+     "caption": "Mysore Palace across the forecourt"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mysore_Palace_2812.jpg",
+     "caption": "The Jaya Maarthaanda gate"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mysore_Palace_Windows.jpg",
+     "caption": "Carved balconies on the palace front"
+    }
+   ]
+  },
+  {
+   "id": "jaganmohan-palace",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Jaganmohan Palace & Art Gallery",
+    "area": "Mysuru city centre",
+    "circuit": "Palace & Old City",
+    "tags": [
+     "Heritage",
+     "Museum",
+     "Art",
+     "Less visited"
+    ],
+    "crowd": "Usually quieter",
+    "duration": "60–90 min",
+    "overview": "A 19th-century royal mansion a short walk west of Mysore Palace, now the Sri Jayachamarajendra Art Gallery, with paintings, musical instruments and royal artefacts.",
+    "whyFamous": "Its collection includes works by Raja Ravi Varma and the famous glowing 'Lady with the Lamp' painting, in a quieter setting than the main palace.",
+    "bestTime": "October to February, when days are pleasant; mornings are best before the heat and crowds build.",
+    "history": "Begun in 1856 and completed in 1861, Jaganmohan Palace is among the oldest modern buildings in Mysuru. The royal family lived here whenever Mysore Palace was being rebuilt, most recently after the old palace burned down in 1897. It was later turned into an art gallery named after Maharaja Jayachamarajendra Wadiyar, and its hall is still used for concerts and events.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Jaganmohan_Palace",
+    "notes": "Photography inside the gallery is usually not allowed. Combine it with Mysore Palace, which is about 200 m away.",
+    "mapQuery": "Jaganmohan Palace Art Gallery, Mysuru",
+    "nearby": [
+     "mysore-palace",
+     "devaraja-market",
+     "jayalakshmi-vilas"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_view_of_Jaganmohan_Palace.jpg",
+     "caption": "Jaganmohan Palace, now the Jayachamarajendra Art Gallery"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jaganmohan_Palace_3425.jpg",
+     "caption": "The palace facade from the west"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jaganmohan_palace_detail_01.jpg",
+     "caption": "Painted stucco detail above a doorway"
+    }
+   ]
+  },
+  {
+   "id": "devaraja-market",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Devaraja Market",
+    "area": "Sayyaji Rao Road, Mysuru",
+    "circuit": "Palace & Old City",
+    "tags": [
+     "Market",
+     "Culture",
+     "Shopping",
+     "Popular"
+    ],
+    "crowd": "Busy, especially mornings and festivals",
+    "duration": "45–60 min",
+    "overview": "Mysuru's historic covered market: lanes of jasmine and marigold garlands, fruit, spices, kumkum powder piled in coloured cones, incense, sandalwood oil and Mysore betel leaves.",
+    "whyFamous": "One of the most photographed places in the city and the best way to see everyday Mysuru life, a few minutes' walk from the palace.",
+    "bestTime": "Mornings, when flowers arrive fresh. Busiest and most colourful before festivals.",
+    "history": "The market was built in 1886, at first for a weekly market, over the canal that once carried drinking water to the palace. It was named in 1925 after the 17th-century ruler Dodda Devaraja Wadiyar and covers more than three acres, with over a thousand shops inside stone-walled arcades on all four sides.\n\nThe old structure has been partly damaged in recent years, and its restoration or rebuilding has been debated by the city.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Devaraja_Market",
+    "notes": "Ask before photographing vendors. Expect polite but persistent offers to visit oil and incense shops; buying is optional. Parts of the old building may be closed for safety work.",
+    "mapQuery": "Devaraja Market, Mysuru",
+    "nearby": [
+     "mysore-palace",
+     "jaganmohan-palace",
+     "st-philomenas-cathedral"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Devaraja_Market,_Mysore_(306989724).jpg",
+     "caption": "Flower stalls inside Devaraja Market"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mysore_-_Fruit_vendor.jpg",
+     "caption": "Fruit vendor's display"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mysuru_-_Devaraja_Market_Entrance.jpg",
+     "caption": "The market's entrance on Sayyaji Rao Road"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mysore_-_Flower_vendors.jpg",
+     "caption": "Flower sellers at work"
+    }
+   ]
+  },
+  {
+   "id": "st-philomenas-cathedral",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "St. Philomena's Cathedral",
+    "area": "Ashoka Road, Mysuru",
+    "circuit": "Palace & Old City",
+    "tags": [
+     "Heritage",
+     "Spiritual",
+     "Architecture"
+    ],
+    "crowd": "Moderate; festival peaks",
+    "duration": "30–45 min",
+    "overview": "A neo-Gothic cathedral with twin spires rising about 53 m, stained-glass windows and a crypt holding a relic of St. Philomena.",
+    "whyFamous": "One of the tallest churches in Asia, its spires a landmark across the north of the city.",
+    "bestTime": "October to February, when days are pleasant; mornings are best before the heat and crowds build. Christmas brings services, lights and crowds.",
+    "history": "The cathedral was built from 1936 during the reign of Maharaja Krishnaraja Wadiyar IV, who laid its foundation stone, on the site of an earlier church. Its design was inspired by Cologne Cathedral in Germany. It is the seat of the Catholic Diocese of Mysore and is formally the Cathedral of St. Joseph and St. Philomena.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/St._Philomena%27s_Cathedral,_Mysore",
+    "notes": "It is a working church: dress modestly, keep quiet during services and follow signs about photography inside.",
+    "mapQuery": "St. Philomena's Cathedral, Mysuru",
+    "nearby": [
+     "devaraja-market",
+     "mysore-palace"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philomena_Church_rear_view_(2).jpg",
+     "caption": "The cathedral and its grounds"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Philomena's_Church.jpg",
+     "caption": "Twin spires of St. Philomena's"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:India_-_St._Philomena's_Church_01.jpg",
+     "caption": "St. Philomena's Cathedral, Mysuru"
+    }
+   ]
+  },
+  {
+   "id": "mysore-zoo",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Mysore Zoo (Sri Chamarajendra Zoological Gardens)",
+    "area": "Indiranagar, Mysuru",
+    "circuit": "Palace & Old City",
+    "tags": [
+     "Wildlife",
+     "Family activity",
+     "Popular"
+    ],
+    "crowd": "Popular; weekends busy",
+    "duration": "2–3 hours",
+    "overview": "A large, leafy zoo near the palace with tree-shaded walking loops and over 160 species, including elephants, big cats, gorillas and giraffes.",
+    "whyFamous": "The oldest zoo in India still in operation and one of its best-kept, popular with families.",
+    "bestTime": "October to February; arrive at opening time, when animals are most active and the paths are cool.",
+    "history": "The zoo began in 1892 on about ten acres of the royal summer palace grounds, started by Maharaja Chamaraja Wadiyar and named after him. It has since grown to about 157 acres and is run by the Zoo Authority of Karnataka, which also manages Karanji Lake next door.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mysore_Zoo",
+    "notes": "Closed on Tuesdays (except some holiday weeks). Plastic is restricted inside; battery vehicles are available for those who cannot walk the full loop.",
+    "mapQuery": "Mysore Zoo, Mysuru",
+    "nearby": [
+     "karanji-lake",
+     "mysore-palace",
+     "lalitha-mahal"
+    ],
+    "officialUrl": "https://mysuruzoo.info/"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_of_Mysore_Zoo.jpg",
+     "caption": "Entrance of Mysore Zoo"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Main_Loop_Mysore_Zoo_India_Feb23_R16_07006.jpg",
+     "caption": "Tree-lined main loop inside the zoo"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Chamarajendra_Zoological_Gardens.jpg",
+     "caption": "Sri Chamarajendra Zoological Gardens gate"
+    }
+   ]
+  },
+  {
+   "id": "karanji-lake",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Karanji Lake & Nature Park",
+    "area": "Siddhartha Layout, Mysuru",
+    "circuit": "Palace & Old City",
+    "tags": [
+     "Lake",
+     "Birding",
+     "Nature",
+     "Family activity"
+    ],
+    "crowd": "Usually quieter",
+    "duration": "60–90 min",
+    "overview": "A lake at the foot of Chamundi Hill with wooded islands, a butterfly park, boating and one of India's largest walk-through aviaries.",
+    "whyFamous": "A calm green escape next to the zoo, good for birdwatching with Chamundi Hill as a backdrop.",
+    "bestTime": "October to March; early morning for birds.",
+    "history": "Karanji Lake covers about 90 hectares, of which some 55 hectares are open water. It is owned and managed by the Mysore Zoo authority, which developed the nature park, aviary and butterfly park on its shores. The Regional Museum of Natural History stands on its bank.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Karanji_Lake",
+    "notes": "Separate ticket from the zoo. Closed on Tuesdays along with the zoo.",
+    "mapQuery": "Karanji Lake, Mysuru",
+    "nearby": [
+     "mysore-zoo",
+     "lalitha-mahal",
+     "chamundi-hills"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karanji_lake_pic.jpg",
+     "caption": "Islands on Karanji Lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamundi_From_Karanji_Mysore_Nov23_A7C_08173.jpg",
+     "caption": "Chamundi Hill seen across Karanji Lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weeds_North_Karanji_Lake_Mysore_Nov23_A7C_08167.jpg",
+     "caption": "Palms and lilies on the north shore"
+    }
+   ]
+  },
+  {
+   "id": "jayalakshmi-vilas",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Jayalakshmi Vilas Mansion",
+    "area": "Manasagangotri, Mysuru",
+    "circuit": "University & Lakes",
+    "tags": [
+     "Heritage",
+     "Museum",
+     "Less visited"
+    ],
+    "crowd": "Usually quieter",
+    "duration": "45–60 min",
+    "overview": "An elegant 1905 mansion on the University of Mysore campus, now a folklore and heritage museum with doll collections, folk art and royal objects.",
+    "whyFamous": "A restored royal mansion and Karnataka's Folklore Museum, visited far less than the city palaces.",
+    "bestTime": "October to February, when days are pleasant; mornings are best before the heat and crowds build.",
+    "history": "The mansion was built in 1905 by Maharaja Chamaraja Wadiyar for his eldest daughter, Princess Jayalakshmi Ammani. It now belongs to the University of Mysore and houses the university's Folklore Museum, with exhibits of folk crafts, costumes and village life from across Karnataka.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Folklore_Museum_(Mysuru)",
+    "notes": "On a university campus: check opening hours, which follow the university calendar.",
+    "mapQuery": "Jayalakshmi Vilas Mansion, Mysuru",
+    "nearby": [
+     "kukkarahalli-lake",
+     "jaganmohan-palace"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jayalakshmi_Vilas_Mansion_3.jpg",
+     "caption": "Jayalakshmi Vilas Mansion"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jayalakshmi_Vilas_Mansion_Interior.jpg",
+     "caption": "Inside the mansion's arcaded hall"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jayalakshmi_Vilas_Mansion_Mysore.JPG",
+     "caption": "The mansion on the Manasagangotri campus"
+    }
+   ]
+  },
+  {
+   "id": "kukkarahalli-lake",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Kukkarahalli Lake",
+    "area": "Manasagangotri, Mysuru",
+    "circuit": "University & Lakes",
+    "tags": [
+     "Lake",
+     "Birding",
+     "Nature",
+     "Less visited"
+    ],
+    "crowd": "Usually quieter",
+    "duration": "45–60 min",
+    "overview": "A city lake beside the University of Mysore with a walking track along its bund, popular with morning walkers and birdwatchers.",
+    "whyFamous": "Good birding in the middle of the city, especially in winter, with sunset views across the water.",
+    "bestTime": "November to March for migratory birds; early morning or near sunset.",
+    "history": "The lake was created in 1864 under Mummadi Krishnaraja Wodeyar to irrigate farmland outside the city, and once supplied drinking water to Mysuru. Encroachment and sewage later degraded it, and the University of Mysore and citizen groups have worked to protect and restore it as the city's green lung.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kukkarahalli_Lake",
+    "notes": "The walking path has set public hours. No boating; keep to the track.",
+    "mapQuery": "Kukkarahalli Lake, Mysuru",
+    "nearby": [
+     "jayalakshmi-vilas",
+     "jaganmohan-palace"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kukkarahalli_Lake.jpg",
+     "caption": "Kukkarahalli Lake with Chamundi Hill beyond"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kukkarahally_lake_Mysore.JPG",
+     "caption": "The lake's grassy shore"
+    }
+   ]
+  },
+  {
+   "id": "lalitha-mahal",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Lalitha Mahal Palace",
+    "area": "Near Chamundi Hill, Mysuru",
+    "circuit": "Chamundi Hill",
+    "tags": [
+     "Heritage",
+     "Palace",
+     "Architecture"
+    ],
+    "crowd": "Usually quieter",
+    "duration": "30–60 min",
+    "overview": "A brilliant white palace on raised ground at the foot of Chamundi Hill, now run as a heritage hotel.",
+    "whyFamous": "Mysuru's second-largest palace, with a dome modelled on St Paul's Cathedral in London; a well-known film location.",
+    "bestTime": "October to February, when days are pleasant; mornings are best before the heat and crowds build. Late afternoon light suits the white facade.",
+    "history": "Maharaja Krishnaraja Wodeyar IV built the palace in 1921 for the exclusive stay of the Governor-General of India. Its architect, E. W. Fritchley, drew on St Paul's Cathedral for the central dome. It became a heritage hotel in 1974, run by the India Tourism Development Corporation until 2018, when it passed to a Karnataka government company.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Lalitha_Mahal",
+    "notes": "It is a hotel: visitors not staying usually need to buy a meal or pay a visit fee to go inside; the exterior can be seen from the approach road.",
+    "mapQuery": "Lalitha Mahal Palace Hotel, Mysuru",
+    "nearby": [
+     "chamundi-hills",
+     "sand-sculpture-museum",
+     "karanji-lake"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lalitha_Mahal_Palace_Hotel.jpg",
+     "caption": "Lalitha Mahal from its front drive"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lalit_Mahal_2789.jpg",
+     "caption": "The domed white facade"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Day_at_Palace.jpg",
+     "caption": "Evening light on the colonnades"
+    }
+   ]
+  },
+  {
+   "id": "chamundeshwari-temple",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Chamundeshwari Temple",
+    "area": "Chamundi Hill",
+    "circuit": "Chamundi Hill",
+    "tags": [
+     "Famous",
+     "Spiritual",
+     "Pilgrimage",
+     "Hills"
+    ],
+    "crowd": "Very popular; long queues on Fridays and festivals",
+    "duration": "60–120 min",
+    "overview": "The hilltop temple of Goddess Chamundeshwari, guardian deity of the Mysore royal family, with a tall seven-tiered gopura visible from the city.",
+    "whyFamous": "The goddess is revered as Karnataka's Nada Devi (state goddess); legend says she slew the demon Mahishasura here, giving Mysuru its name.",
+    "bestTime": "Weekday mornings, to avoid the long Friday, weekend and Ashada-month queues; Dasara is the high point of the year.",
+    "history": "Legend holds that Goddess Durga, as Chamundeshwari, killed the buffalo-demon Mahishasura on this hill; the region came to be called Mahishuru, later Mysuru. The shrine is centuries old, and the Wadiyar kings, whose family deity she is, endowed and enlarged it over time.\n\nThe temple stands at about 1,000 m, some 13 km from the city.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chamundeshwari_Temple",
+    "notes": "Dress modestly and leave footwear at the stand. A special-entry ticket shortens the queue. Monkeys are bold near the top: keep food out of sight.",
+    "mapQuery": "Chamundeshwari Temple, Chamundi Hills, Mysuru",
+    "nearby": [
+     "chamundi-hills",
+     "lalitha-mahal",
+     "sand-sculpture-museum"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamundeshwari_Temple_Mysore.jpg",
+     "caption": "The temple gopura on Chamundi Hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mysore_-_Chamundeshwari_Temple_2.jpg",
+     "caption": "Chamundeshwari Temple and its courtyard"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamundeshwari_Temple_(51056388238).jpg",
+     "caption": "Carved figures on the gopura"
+    }
+   ]
+  },
+  {
+   "id": "chamundi-hills",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Chamundi Hill & Nandi",
+    "area": "Chamundi Hill",
+    "circuit": "Chamundi Hill",
+    "tags": [
+     "Hills",
+     "Viewpoint",
+     "Trekking",
+     "Heritage"
+    ],
+    "crowd": "Moderate; busy weekends",
+    "duration": "1–3 hours",
+    "overview": "The 1,000-metre hill that overlooks Mysuru, with a road to the top, a stone stairway of more than 1,000 steps and a giant monolithic Nandi bull partway up.",
+    "whyFamous": "Views over the city and palace, and the Nandi bull, about 4.9 m tall, carved from a single rock in the 17th century.",
+    "bestTime": "October to February, at sunrise or late afternoon. Climb the steps early to avoid the heat.",
+    "history": "The hill takes its name from the Chamundeshwari Temple at its summit. The stone stairway and the Nandi statue were commissioned in 1659 by Dodda Devaraja Wodeyar. The hill rises to an average of about 1,060 m above sea level, some 13 km by road from the city centre.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chamundi_Hills",
+    "notes": "The steps are steep and exposed: carry water and start early. Many walkers climb up and take a bus or auto back down.",
+    "mapQuery": "Nandi statue, Chamundi Hills, Mysuru",
+    "nearby": [
+     "chamundeshwari-temple",
+     "lalitha-mahal",
+     "karanji-lake"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nandi_(Bull)_on_Chamundi_Hills_Mysore_(8367780110).jpg",
+     "caption": "The monolithic Nandi on Chamundi Hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamundi_Hills_(Image_1),_Mysore,_Karnataka,_India.jpg",
+     "caption": "Mysuru plains seen from the hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:J.C.Nagar_Welcome_Board_to_Chamundi_Hills.jpg",
+     "caption": "The arch at the foot of the hill road"
+    }
+   ]
+  },
+  {
+   "id": "sand-sculpture-museum",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Mysore Sand Sculpture Museum",
+    "area": "Chamundi Hill Road, Mysuru",
+    "circuit": "Chamundi Hill",
+    "tags": [
+     "Art",
+     "Family activity",
+     "Museum"
+    ],
+    "crowd": "Moderate",
+    "duration": "30–45 min",
+    "overview": "An indoor gallery of large, finely detailed sand sculptures on themes from mythology, Mysuru's heritage and wildlife.",
+    "whyFamous": "India's first sand sculpture museum, all its works by one artist, M. N. Gowri.",
+    "bestTime": "Any time of year; a good stop on the way to or from Chamundi Hill.",
+    "history": "The museum opened in 2014 on about an acre at the base of Chamundi Hill, with some 150 sculptures. Each was made by the sand artist M. N. Gowri using around 115 truckloads of sand, grouped into themes such as Mysuru's culture, wildlife and religion.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mysore_Sand_Sculpture_Museum",
+    "notes": "Small entry fee. The sculptures are fragile: do not touch them.",
+    "mapQuery": "Mysore Sand Sculpture Museum",
+    "nearby": [
+     "chamundi-hills",
+     "lalitha-mahal",
+     "mysore-zoo"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sand_museum_Mysore_sculpture.jpg",
+     "caption": "A sand sculpture of a goddess"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:IMG_MYSORE_SAND_ART_MEUSEUM_DSC001.jpg",
+     "caption": "Detail of a carved sand relief"
+    }
+   ]
+  },
+  {
+   "id": "srirangapatna-ranganathaswamy-temple",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Sri Ranganathaswamy Temple",
+    "area": "Srirangapatna",
+    "circuit": "Srirangapatna & KRS",
+    "tags": [
+     "Spiritual",
+     "Pilgrimage",
+     "Heritage"
+    ],
+    "crowd": "Moderate; festival peaks",
+    "duration": "45–60 min",
+    "overview": "A large Vishnu temple on the Kaveri island of Srirangapatna, with a carved gopura and the reclining image of Ranganatha.",
+    "whyFamous": "The temple gave the island town its name and is the first of the 'Pancharanga' Vishnu temples along the Kaveri.",
+    "bestTime": "October to February, when days are pleasant; mornings are best before the heat and crowds build. Mornings are quieter.",
+    "history": "The temple was founded in 894 CE by Tirumalaiah, a local chief serving the Western Ganga dynasty; the Hoysalas and later the Vijayanagara rulers enlarged it. Because Srirangapatna is the first of the Ranganatha temples going downstream on the Kaveri, its deity is called Adi Ranga. The island town around it later became Tipu Sultan's capital.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangapatna",
+    "notes": "Dress modestly and leave footwear outside. The temple closes for a few hours in the afternoon.",
+    "mapQuery": "Sri Ranganathaswamy Temple, Srirangapatna",
+    "nearby": [
+     "srirangapatna-fort",
+     "daria-daulat-bagh",
+     "gumbaz-srirangapatna"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Ranganathaswami_Temple,_Srirangaptna.jpg",
+     "caption": "The temple's main gopura"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marvellous_Sri_Ranganathaswamy_Temple.jpg",
+     "caption": "Carved tower above the sanctum"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ranganathaswamy_Temple,_Srirangapatna_Karnataka_India_including_Rama_and_Krishna.jpg",
+     "caption": "Pillared hall inside the temple"
+    }
+   ]
+  },
+  {
+   "id": "srirangapatna-fort",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Srirangapatna Fort",
+    "area": "Srirangapatna",
+    "circuit": "Srirangapatna & KRS",
+    "tags": [
+     "Heritage",
+     "History",
+     "Less visited"
+    ],
+    "crowd": "Usually quieter",
+    "duration": "45–60 min",
+    "overview": "The ramparts, gateways and dungeons of Tipu Sultan's island fort, including the spot where he fell in 1799 and the breach the British made in the walls.",
+    "whyFamous": "Scene of the final Siege of Seringapatam, which ended the Anglo-Mysore Wars and Tipu Sultan's rule.",
+    "bestTime": "October to February, when days are pleasant; mornings are best before the heat and crowds build.",
+    "history": "A fort was first built here in 1454 by Timmanna Nayaka, a Vijayanagara chief. Hyder Ali and his son Tipu Sultan, rulers of Mysore in the late 18th century, rebuilt and heavily fortified it with French help, with the Kaveri protecting it on several sides. British and allied forces stormed it in May 1799; Tipu died in the fighting and his palace inside the walls was later demolished. Several remains, including Colonel Bailey's Dungeon and the walls near the breach where Tipu's body was found, are protected by the Archaeological Survey of India.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Tipu_Sultan_Fort",
+    "notes": "The remains are spread out across the town: a car or auto makes it easier to see the gate, dungeon, obelisk and Tipu's death spot.",
+    "mapQuery": "Srirangapatna Fort",
+    "nearby": [
+     "srirangapatna-ranganathaswamy-temple",
+     "daria-daulat-bagh",
+     "gumbaz-srirangapatna"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Srirangapatna_Fort_wall_in_Srirangapatnam_03.jpg",
+     "caption": "A gateway in the Srirangapatna fort wall"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Srirangapatnam_Light_and_Sound_Show_near_Old_Fort_wall.jpg",
+     "caption": "Fort bastion with the Jamia Masjid behind"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Srirangapatnam_Fort_5.JPG",
+     "caption": "Ruined walls of the old fort"
+    }
+   ]
+  },
+  {
+   "id": "daria-daulat-bagh",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Daria Daulat Bagh (Tipu's Summer Palace)",
+    "area": "Srirangapatna",
+    "circuit": "Srirangapatna & KRS",
+    "tags": [
+     "Heritage",
+     "Palace",
+     "Museum",
+     "Garden"
+    ],
+    "crowd": "Moderate",
+    "duration": "45–60 min",
+    "overview": "Tipu Sultan's teak summer palace in formal gardens, its walls covered with colourful frescoes, including battle scenes from the Anglo-Mysore wars.",
+    "whyFamous": "Its painted walls and the museum of Tipu-era objects inside make it the highlight of Srirangapatna.",
+    "bestTime": "October to February, when days are pleasant; mornings are best before the heat and crowds build.",
+    "history": "Tipu Sultan built the palace in 1784; its name means 'garden of the wealth of the sea'. Made mostly of teak in an Indo-Islamic style, it stands on a raised platform in a large garden. After Tipu's defeat in 1799, Colonel Arthur Wellesley, later the Duke of Wellington, lived here for a time. It is now a museum maintained by the Archaeological Survey of India.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Daria_Daulat_Bagh",
+    "notes": "Photography inside the palace is not allowed. Timings listed online vary; plan for roughly 9 am to 5 pm and check locally.",
+    "mapQuery": "Daria Daulat Bagh, Srirangapatna",
+    "nearby": [
+     "gumbaz-srirangapatna",
+     "srirangapatna-fort",
+     "srirangapatna-ranganathaswamy-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gumbaj_containing_tomb_of_Tipu_Sultan.jpg",
+     "caption": "Daria Daulat Bagh beyond its water channel"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tipu_Sultan_Palace_Srirangapatnam.jpg",
+     "caption": "The palace and its formal garden"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colorful_Frescoes_of_Daria_Daulat_Bagh.jpg",
+     "caption": "Painted frescoes on the palace walls"
+    }
+   ]
+  },
+  {
+   "id": "gumbaz-srirangapatna",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "The Gumbaz",
+    "area": "Srirangapatna",
+    "circuit": "Srirangapatna & KRS",
+    "tags": [
+     "Heritage",
+     "Architecture"
+    ],
+    "crowd": "Moderate",
+    "duration": "30–45 min",
+    "overview": "A domed mausoleum in a cypress-lined garden, with polished black stone pillars and lacquered doors, holding the tombs of Tipu Sultan and his parents.",
+    "whyFamous": "The resting place of Tipu Sultan, the 'Tiger of Mysore', and one of the finest Islamic monuments in south India.",
+    "bestTime": "October to February, when days are pleasant; mornings are best before the heat and crowds build.",
+    "history": "Tipu Sultan built the Gumbaz in 1784 as a tomb for his father Hyder Ali and his mother Fakhr-un-Nissa. After he was killed defending Srirangapatna in 1799, he was buried here beside them. The interior walls carry Tipu's tiger-stripe motif.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gumbaz,_Srirangapatna",
+    "notes": "Leave footwear outside the tomb and dress modestly.",
+    "mapQuery": "Gumbaz, Srirangapatna",
+    "nearby": [
+     "daria-daulat-bagh",
+     "srirangapatna-fort",
+     "ranganathittu-bird-sanctuary"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gumbaz_-_Srirangapatna.jpg",
+     "caption": "The Gumbaz, Tipu Sultan's family mausoleum"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gumbaz-_Srirangapatna-Karnataka-DSC_1533.jpg",
+     "caption": "Avenue leading to the Gumbaz"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gumbaj_containing_tomb_of_Tipu_Sultan,_Srirangapatna.jpg",
+     "caption": "Ivory-white dome and black stone pillars"
+    }
+   ]
+  },
+  {
+   "id": "ranganathittu-bird-sanctuary",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Ranganathittu Bird Sanctuary",
+    "area": "Near Srirangapatna",
+    "circuit": "Srirangapatna & KRS",
+    "tags": [
+     "Birding",
+     "Wildlife",
+     "Nature",
+     "Family activity"
+    ],
+    "crowd": "Popular; weekends busy",
+    "duration": "1–2 hours",
+    "overview": "Six small islands in the Kaveri where painted storks, pelicans, egrets, ibises and cormorants nest, seen up close from guided boats; mugger crocodiles bask on the rocks.",
+    "whyFamous": "Karnataka's largest bird sanctuary and a Ramsar wetland of international importance.",
+    "bestTime": "Roughly November to May, when the nesting colonies are busiest; arrive at opening time for the best light and calm water.",
+    "history": "The islets formed when a weir was built across the Kaveri around 1645. The ornithologist Salim Ali saw their value as nesting grounds and urged the Maharaja of Mysore to protect them, and the area was declared a sanctuary in 1940. It was designated a Ramsar site in 2022.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ranganathittu_Bird_Sanctuary",
+    "notes": "Boat rides are the highlight but stop when the river runs high in the monsoon. Weekends can mean a long wait for boats. Bring binoculars and do not feed the birds or crocodiles.",
+    "mapQuery": "Ranganathittu Bird Sanctuary",
+    "nearby": [
+     "gumbaz-srirangapatna",
+     "srirangapatna-fort",
+     "krs-dam"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spot-billed_Pelican_Rising_Flight_Ranganathittu_Feb24_D72_26266.jpg",
+     "caption": "Spot-billed pelican taking off"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Islands_River_Ranganathittu_Srirangapatna_Jan24_A7C_09120.jpg",
+     "caption": "River islets where the birds nest"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pied_kingfisher%40ranganthittu.jpg",
+     "caption": "Pied kingfishers on a branch"
+    }
+   ]
+  },
+  {
+   "id": "krs-dam",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Krishnaraja Sagara (KRS) Dam",
+    "area": "KRS, Mandya district",
+    "circuit": "Srirangapatna & KRS",
+    "tags": [
+     "Reservoir",
+     "Scenic",
+     "Heritage"
+    ],
+    "crowd": "Popular; weekends busy",
+    "duration": "30–45 min",
+    "overview": "A long masonry dam across the Kaveri holding back a large reservoir, with Brindavan Gardens laid out below it.",
+    "whyFamous": "A landmark of early-20th-century engineering that still supplies water to Mysuru, Bengaluru and the farms of Mandya.",
+    "bestTime": "Best just after the monsoon (August–November) when the reservoir is full; evenings to combine with the garden fountains.",
+    "history": "Work on the dam was ordered in 1911 by Maharaja Krishnaraja Wadiyar IV, who pressed ahead during a famine and in hard financial times. Sir M. Visvesvaraya, the state's chief engineer, planned it and fitted 48 automatic gates that open and close as the reservoir rises and falls. Built of surki mortar rather than concrete, it lies below the confluence of the Kaveri, Hemavati and Lakshmana Tirtha, and is named after the Maharaja.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Krishna_Raja_Sagara",
+    "notes": "Walking on top of the dam is usually not allowed for security reasons; the view is from the garden side.",
+    "mapQuery": "Krishnaraja Sagara Dam",
+    "nearby": [
+     "brindavan-gardens",
+     "ranganathittu-bird-sanctuary",
+     "srirangapatna-fort"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krishna_raja_sagara_dam.JPG",
+     "caption": "Sluice gates of the KRS dam"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krishnaraja_Sagar_Dam_(10328803183).jpg",
+     "caption": "The dam wall and reservoir"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vrindavan_Gardens,_Krishana_Raja_Sagara,_Mysore_1002.jpg",
+     "caption": "The dam seen from the gardens below"
+    }
+   ]
+  },
+  {
+   "id": "brindavan-gardens",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Brindavan Gardens",
+    "area": "KRS, Mandya district",
+    "circuit": "Srirangapatna & KRS",
+    "tags": [
+     "Famous",
+     "Garden",
+     "Family activity",
+     "Popular"
+    ],
+    "crowd": "Very popular; evenings crowded",
+    "duration": "1.5–2 hours",
+    "overview": "Terraced Mughal-style gardens below the KRS dam with fountains, topiary and flower beds, famous for its evening musical fountain show.",
+    "whyFamous": "One of the most visited gardens in India, drawing about two million visitors a year.",
+    "bestTime": "October to February, arriving in the late afternoon to walk the gardens and stay for the fountain show after dusk.",
+    "history": "The gardens were laid out from 1927 and completed in 1932, during the building of the KRS dam. Sir Mirza Ismail, Dewan of Mysore, founded them, and the German botanist and landscape designer Gustav Krumbiegel designed them.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Brindavan_Gardens",
+    "notes": "The musical fountain runs in the evening, roughly 6:30–7:30 pm on weekdays and longer at weekends; check at the gate, as times change. A boat crosses to the north side of the garden.",
+    "mapQuery": "Brindavan Gardens, KRS",
+    "nearby": [
+     "krs-dam",
+     "ranganathittu-bird-sanctuary"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:20171027114550_IMG_0655(1).jpg",
+     "caption": "Terraced fountains of Brindavan Gardens"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brindavan_Gardens.JPG",
+     "caption": "Lawns and flowerbeds"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brindavan_Gardens_(10327540005).jpg",
+     "caption": "The garden's central water channel"
+    }
+   ]
+  },
+  {
+   "id": "somanathapura-temple",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Chennakeshava Temple, Somanathapura",
+    "area": "Somanathapura",
+    "circuit": "Kaveri Temples & Falls",
+    "tags": [
+     "Heritage",
+     "Architecture",
+     "Less visited"
+    ],
+    "crowd": "Usually quieter",
+    "duration": "45–60 min",
+    "overview": "A small, perfectly preserved Hoysala temple on a star-shaped platform, with three shrines and walls covered in intricate carved friezes.",
+    "whyFamous": "Among the finest Hoysala temples anywhere; it is part of the Sacred Ensembles of the Hoysalas, a UNESCO World Heritage Site since 2023.",
+    "bestTime": "October to February, when days are pleasant; mornings are best before the heat and crowds build. Morning light shows the carvings well.",
+    "history": "Somanatha, a general of the Hoysala king Narasimha III, consecrated the temple in 1258. It has three sanctums dedicated to forms of Vishnu, set in a courtyard ringed by a pillared cloister of small shrines. In 2023 UNESCO inscribed it, with the temples at Belur and Halebidu, as the Sacred Ensembles of the Hoysalas.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chennakeshava_Temple,_Somanathapura",
+    "notes": "Maintained by the Archaeological Survey of India; it is a monument, not a working temple. About 35 km east of Mysuru, so it pairs well with Talakadu.",
+    "mapQuery": "Chennakeshava Temple, Somanathapura",
+    "nearby": [
+     "talakadu",
+     "shivanasamudra-falls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_temple_de_Chennakesava_(Somanathapura,_Inde)_(14465165685).jpg",
+     "caption": "Chennakeshava Temple, Somanathapura"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ChennaKeshava_Temple,Somanathapura-Dr_Murali_Mohan_Gurram_(123).jpg",
+     "caption": "The star-shaped temple on its platform"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_View_of_Chennakesava_Temple,_Somanathapura.jpg",
+     "caption": "The temple seen through the cloister"
+    }
+   ]
+  },
+  {
+   "id": "talakadu",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Talakadu",
+    "area": "Talakadu",
+    "circuit": "Kaveri Temples & Falls",
+    "tags": [
+     "Heritage",
+     "Spiritual",
+     "Offbeat"
+    ],
+    "crowd": "Usually quieter; very busy during Panchalinga Darshana",
+    "duration": "1–2 hours",
+    "overview": "A temple town on the Kaveri where many ancient shrines lie half-buried in sand dunes, with the Vaidyeshvara temple and riverside sandy beaches.",
+    "whyFamous": "Known for its sand-swallowed temples and for the Panchalinga Darshana festival, held only every few years.",
+    "bestTime": "October to February, when days are pleasant; mornings are best before the heat and crowds build. Avoid midday, when the sand gets very hot.",
+    "history": "Talakadu was once a capital of the Western Ganga dynasty and later passed to the Cholas, Hoysalas and Vijayanagara rulers. Over the centuries sand spread over the town where the Kaveri bends, burying more than thirty temples. A local legend tells of a three-fold curse that Talakadu would turn to sand and the Mysore kings would lack heirs.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Talakadu",
+    "notes": "Walking between the temples means crossing loose, hot sand: go barefoot only where required and carry water.",
+    "mapQuery": "Talakadu temples",
+    "nearby": [
+     "somanathapura-temple",
+     "shivanasamudra-falls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vaidyeshvara_Temple_(1000_AD)_at_Talakad.JPG",
+     "caption": "Vaidyeshvara Temple at Talakadu"
+    }
+   ]
+  },
+  {
+   "id": "shivanasamudra-falls",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Shivanasamudra Falls (Gagana Chukki & Bhara Chukki)",
+    "area": "Malavalli taluk",
+    "circuit": "Kaveri Temples & Falls",
+    "tags": [
+     "Waterfall",
+     "Scenic",
+     "Viewpoint"
+    ],
+    "crowd": "Moderate; monsoon peaks",
+    "duration": "1–2 hours",
+    "overview": "Twin waterfalls where the Kaveri splits around an island: Gagana Chukki plunges into a gorge and Bhara Chukki spreads wide over rocks a few kilometres away.",
+    "whyFamous": "A powerful monsoon spectacle, and the site of a pioneering hydroelectric station opened in 1902.",
+    "bestTime": "July to October, when the river is full; the falls shrink sharply in the dry months.",
+    "history": "The Kaveri drops about 90 m here in a series of falls that can spread to about 300 m wide in the monsoon. In 1902 a hydroelectric station was opened here, built to supply power to the machinery of the Kolar Gold Fields.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Shivanasamudra_Falls",
+    "notes": "Stay behind barriers; the rocks are slippery and swimming is dangerous. Coracle rides at Bhara Chukki run only when water levels allow.",
+    "mapQuery": "Gagana Chukki falls viewpoint",
+    "nearby": [
+     "talakadu",
+     "somanathapura-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gagana_Chukki_(1).jpg",
+     "caption": "Gagana Chukki falls in full flow"
+    }
+   ]
+  },
+  {
+   "id": "nanjangud-temple",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Srikanteshwara Temple, Nanjangud",
+    "area": "Nanjangud",
+    "circuit": "Pilgrim Day Trips",
+    "tags": [
+     "Spiritual",
+     "Pilgrimage",
+     "Heritage"
+    ],
+    "crowd": "Popular; festival peaks",
+    "duration": "60–90 min",
+    "overview": "A large Shiva temple on the Kapila (Kabini) river with a towering gopura, long pillared corridors and many shrines.",
+    "whyFamous": "One of Karnataka's major Shiva pilgrimage centres, called the 'Kashi of the South'; its chariot festival draws huge crowds.",
+    "bestTime": "October to February, when days are pleasant; mornings are best before the heat and crowds build. The Dodda Jathre chariot festival is the busiest time.",
+    "history": "Nanjundeshwara means 'the god who drank poison', after the legend of Shiva swallowing the poison that rose from the churning of the ocean. The temple's origins go back to the Ganga dynasty, and the Cholas, Hoysalas and Wodeyars of Mysore all enlarged it. Its gateway tower, about 120 feet (37 m) tall, was built by Devarajammanni, a queen of the Mysore royal family.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Srikanteshwara_Temple,_Nanjangud",
+    "notes": "Dress modestly and leave footwear outside. About 25 km south of Mysuru, on the road towards Ooty and Wayanad.",
+    "mapQuery": "Srikanteshwara Temple, Nanjangud",
+    "nearby": [
+     "mysore-palace"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Srikanteshvara_Temple,_Nanjangud.JPG",
+     "caption": "Srikanteshwara Temple, Nanjangud"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Open_mantapa_with_sala_roofs_in_the_Srikanteshwara_temple_complex_at_Nanjangud.JPG",
+     "caption": "An open mantapa in the temple complex"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pillared_entrance_into_the_Srikanteshwara_temple_complex_at_Nanjangud.jpg",
+     "caption": "Pillared entrance to the complex"
+    }
+   ]
+  },
+  {
+   "id": "melukote",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Melukote",
+    "area": "Pandavapura taluk",
+    "circuit": "Pilgrim Day Trips",
+    "tags": [
+     "Spiritual",
+     "Heritage",
+     "Hills",
+     "Offbeat"
+    ],
+    "crowd": "Usually quieter; festival peaks",
+    "duration": "Half day",
+    "overview": "A hilltop temple town above the Kaveri valley, with the Cheluvanarayana Swamy temple, the Yoganarasimha shrine on the summit and large stepped temple tanks.",
+    "whyFamous": "A major Sri Vaishnava centre linked with the saint Ramanuja, known for its Vairamudi festival and its film-set-like stepped tanks.",
+    "bestTime": "October to February, when days are pleasant; mornings are best before the heat and crowds build. The Vairamudi festival is the busiest time.",
+    "history": "The saint Ramanujacharya lived at Melukote for about twelve years in the early 12th century, making it a leading centre of Sri Vaishnavism. The Cheluvanarayana Swamy temple received gifts from the Mysore kings, including the jewelled crowns brought out for the annual Vairamudi festival. The town is also home to the Academy of Sanskrit Research, which holds thousands of manuscripts.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Melukote",
+    "notes": "The climb to the Yoganarasimha temple is a long flight of steps. About 50 km north of Mysuru.",
+    "mapQuery": "Melukote",
+    "nearby": [
+     "krs-dam",
+     "srirangapatna-ranganathaswamy-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melukotetemple.jpg",
+     "caption": "Yoganarasimha Temple on its rocky hilltop"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSCN0171_MELKOTE,_KARNATAKA.jpg",
+     "caption": "Melukote and its temple tank from above"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melukote,_Karnataka_IMG_8291_(43844704485).jpg",
+     "caption": "Stepped tank (kalyani) at Melukote"
+    }
+   ]
+  }
+ ]
+}
