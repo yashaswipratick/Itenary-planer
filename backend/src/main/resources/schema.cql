@@ -160,3 +160,14 @@ CREATE TABLE IF NOT EXISTS catalog_changes_by_entity (
     after          map<text, text>,
     PRIMARY KEY ((entity_type, entity_id), id)
 ) WITH CLUSTERING ORDER BY (id DESC);
+
+-- Content gaps an admin has marked as "no free source" (issue #11), so the gaps list stops listing them.
+-- Q: all marks (the catalogue is small; one partition per entity type)
+CREATE TABLE IF NOT EXISTS accepted_gaps (
+    entity_type text,
+    entity_id   text,
+    gap         text,
+    accepted_at timestamp,
+    accepted_by text,
+    PRIMARY KEY ((entity_type), entity_id, gap)
+);

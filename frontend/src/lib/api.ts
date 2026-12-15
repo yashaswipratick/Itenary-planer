@@ -1,6 +1,6 @@
 import { signOut, storedToken } from './auth'
 import type {
-  Change, Destination, DestinationInput, Itinerary, Photo, PhotoSuggestion, ItineraryInput, ItineraryListItem, Place, PlaceDetail, PlaceInput,
+  Change, ContentGapItem, Destination, GapKind, DestinationInput, Itinerary, Photo, PhotoSuggestion, ItineraryInput, ItineraryListItem, Place, PlaceDetail, PlaceInput,
   PlaceSummary, PlanRequest, PlanResponse,
 } from './types'
 
@@ -91,6 +91,11 @@ export const adminApi = {
   createPlace: (body: PlaceInput) => adminRequest<Place>('/api/admin/places', json('POST', body)),
   updatePlace: (id: string, body: PlaceInput) =>
     adminRequest<Place>(`/api/admin/places/${encodeURIComponent(id)}`, json('PUT', body)),
+  contentGaps: () => adminRequest<ContentGapItem[]>('/api/admin/content-gaps'),
+  /** Mark a gap "no free source" (accepted) or open it again. */
+  setGapAccepted: (entityType: 'destination' | 'place', id: string, gap: GapKind, accepted: boolean) =>
+    adminRequest<void>(`/api/admin/${entityType === 'place' ? 'places' : 'destinations'}/${encodeURIComponent(id)}/accepted-gaps/${gap.toLowerCase()}`,
+      { method: accepted ? 'PUT' : 'DELETE' }),
   recentChanges: (limit = 20) => adminRequest<Change[]>(`/api/admin/changes?limit=${limit}`),
   placeChanges: (id: string, limit = 20) =>
     adminRequest<Change[]>(`/api/admin/places/${encodeURIComponent(id)}/changes?limit=${limit}`),

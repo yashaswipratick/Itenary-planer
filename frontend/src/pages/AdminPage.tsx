@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
+import ContentGaps from '../components/AdminGaps'
 import { ChangeFeed } from '../components/AdminHistory'
 import { ErrorBox, Loading } from '../components/Status'
 import { adminApi, api, ApiError, type AdminProfile } from '../lib/api'
@@ -91,6 +92,10 @@ export default function AdminPage() {
           </div>
           <button className="btn small ghost" onClick={leave}>Sign out</button>
           <AdminDestinations />
+          <section className="admin-section">
+            <div className="admin-head"><h2>Content gaps</h2></div>
+            <ContentGaps />
+          </section>
           <section className="admin-section">
             <div className="admin-head"><h2>Recent changes</h2></div>
             <ChangeFeed load={adminApi.recentChanges} showEntity />

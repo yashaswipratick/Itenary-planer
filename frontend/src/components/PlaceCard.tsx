@@ -1,5 +1,6 @@
 import Img from './Img'
 import { Link } from 'react-router-dom'
+import MapsPhotoLink from './MapsPhotoLink'
 import type { PlaceSummary } from '../lib/types'
 
 interface Props {
@@ -11,12 +12,18 @@ interface Props {
 export default function PlaceCard({ place, selected, onToggle }: Props) {
   return (
     <article className={'place-card' + (selected ? ' selected' : '')}>
-      <Link to={`/places/${place.id}`} className="card-photo">
-        {place.coverPhoto
-          ? <Img src={place.coverPhoto.url} width={500} alt={place.coverPhoto.caption || place.name} loading="lazy" />
-          : <div className="placeholder" aria-hidden>🏞</div>}
-        {!!place.photoCount && place.photoCount > 1 && <span className="photo-count">{place.photoCount} photos</span>}
-      </Link>
+      {place.coverPhoto
+        ? (
+          <Link to={`/places/${place.id}`} className="card-photo">
+            <Img src={place.coverPhoto.url} width={500} alt={place.coverPhoto.caption || place.name} loading="lazy" />
+            {!!place.photoCount && place.photoCount > 1 && <span className="photo-count">{place.photoCount} photos</span>}
+          </Link>
+        )
+        : (
+          <div className="card-photo">
+            <MapsPhotoLink query={[place.name, place.area].filter(Boolean).join(', ')} name={place.name} />
+          </div>
+        )}
       <div className="card-body">
         <div className="tags">{place.tags.map((t) => <span key={t} className="tag">{t}</span>)}</div>
         <h3><Link to={`/places/${place.id}`}>{place.name}</Link></h3>

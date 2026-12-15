@@ -10,11 +10,12 @@ const FIELD_LABELS: Record<string, string> = {
   circuit: 'Circuit', tags: 'Tags', crowd: 'Crowds', duration: 'Typical visit', overview: 'Overview',
   whyFamous: 'Why it is famous', history: 'History', notes: 'Practical notes', mapQuery: 'Maps search text',
   officialUrl: 'Official website', nearby: 'Nearby places', photos: 'Photos', visibility: 'Visibility',
+  noFreeSource: 'Marked “no free source”',
 }
 
 const ACTIONS: Record<Change['action'], string> = {
   CREATED: 'created', EDITED: 'edited', HIDDEN: 'hid', SHOWN: 'showed again',
-  PHOTOS: 'changed the photos of', HERO_PHOTO: 'changed the hero photo of',
+  PHOTOS: 'changed the photos of', HERO_PHOTO: 'changed the hero photo of', GAPS: 'updated the content gaps of',
 }
 
 const RELATIVE = new Intl.RelativeTimeFormat(undefined, { numeric: 'auto' })
