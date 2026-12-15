@@ -1,0 +1,784 @@
+{
+ "destinations": [
+  {
+   "id": "ooty",
+   "fields": {
+    "name": "Ooty (Udhagamandalam)",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "tagline": "Queen of Hill Stations: gardens, lakes, a toy train and the Nilgiri hills",
+    "summary": "Ooty is the seat of the Nilgiris district at about 2,240 m in the Western Ghats. It is a colonial hill station of gardens, a boating lake and the UNESCO-listed Nilgiri Mountain Railway, with tea-estate country around Coonoor and Kotagiri, quiet lakes and grasslands to the west, and the forests of Mudumalai below the Sigur ghat. Developed by John Sullivan, collector of Coimbatore, from 1819 onwards, it later became the summer capital of the Madras Presidency.",
+    "bestTime": "October to June. April–May is peak season with the flower show and very large crowds; October–March is cooler and quieter, with frosty nights from December to February. The monsoon (June–September) brings heavy rain and mist. Vehicles registered outside the Nilgiris need a Nilgiris e-pass (apply online at epass.tnega.org); daily caps on tourist vehicles may apply in peak season, so check the current rules before travelling.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ooty"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nilgiri_Biosphere_Reserve-Wenlock_Downs-WUS06098.jpg",
+    "caption": "Grassland and shola on the Wenlock Downs near Ooty"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "ooty-botanical-garden",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Government Botanical Garden",
+    "area": "Ooty town",
+    "circuit": "Ooty Town & Doddabetta",
+    "tags": [
+     "Garden",
+     "Nature",
+     "Family activity",
+     "Popular"
+    ],
+    "crowd": "Very busy in April–May; moderate otherwise",
+    "duration": "1–2 hours",
+    "overview": "A large terraced garden on the lower slopes of Doddabetta, with lawns, glasshouses, lily ponds, an Italian-style garden, a fern house and a fossilised tree trunk.",
+    "whyFamous": "Ooty's best-known sight and home of the annual May flower show, held here since 1896.",
+    "bestTime": "April–May for the flower show and full bloom (expect very large crowds); October–March for quieter visits.",
+    "history": "The garden was laid out in 1848, designed by William Graham McIvor, on a layout first prepared by the Marquis of Tweeddale. It began as a vegetable garden paid for by a monthly subscription among European residents. Today it covers about 22 hectares on terraces between roughly 2,250 and 2,500 m and is run by the Tamil Nadu Horticulture Department. At its centre lies a fossilised tree trunk said to be around 20 million years old. The first flower show was held in 1896 and is still the highlight of the summer season.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Government_Botanical_Garden,_Udhagamandalam",
+    "notes": "Entry ticket and camera fee; the garden is on a slope, so wear comfortable shoes. Flower-show days in May bring heavy traffic and parking limits in town.",
+    "mapQuery": "Government Botanical Garden, Ooty",
+    "nearby": [
+     "ooty-rose-garden",
+     "stone-house-ooty",
+     "st-stephens-church-ooty",
+     "doddabetta-peak"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Udhagamandalam-Government_Botanical_Garden-WUS05983.jpg",
+     "caption": "Lawns and conifers in the Government Botanical Garden"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Udhagamandalam-Government_Botanical_Garden-WUS05976.jpg",
+     "caption": "Terraced paths climbing the garden"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Udhagamandalam-Government_Botanical_Garden-WUS05961.jpg",
+     "caption": "Flower bed on the main lawn"
+    }
+   ]
+  },
+  {
+   "id": "ooty-lake",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Ooty Lake & Boat House",
+    "area": "Ooty town",
+    "circuit": "Ooty Town & Doddabetta",
+    "tags": [
+     "Lake",
+     "Boating",
+     "Family activity",
+     "Popular"
+    ],
+    "crowd": "Very busy at weekends and in season",
+    "duration": "1–2 hours",
+    "overview": "A man-made lake at the edge of town, ringed by eucalyptus, with paddle, rowing and motor boats from the TTDC boat house, plus a mini-train and play area.",
+    "whyFamous": "The lake around which British Ootacamund grew, and the town's most popular family outing.",
+    "bestTime": "October to June; April–May is peak season and very crowded, October–March is quieter and clearer. Early morning for calm water.",
+    "history": "John Sullivan, collector of Coimbatore and founder of Ooty, had streams in the valley dammed in 1824 to form the lake, first used for fishing and ferries. It has breached its bund three times and has shrunk over the years, giving way to the bus stand, race course and lake park; it now covers about 26 hectares. The Tamil Nadu Tourism Development Corporation took it over in 1973 for boating. A railway line runs along one shore, and boat races are held in May.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ooty_Lake",
+    "notes": "Boating is ticketed by boat type and ends in the evening; queues are long in season. Life jackets are provided.",
+    "mapQuery": "Ooty Boat House, Ooty Lake",
+    "nearby": [
+     "nilgiri-mountain-railway",
+     "stone-house-ooty",
+     "st-stephens-church-ooty"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ooty_Lake_in_Tamil_Nadu_04.jpg",
+     "caption": "Ooty Lake ringed by eucalyptus"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honeymoon_Boathouse_ooty.jpg",
+     "caption": "A boathouse on the lake shore"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ooty_lake(1).jpg",
+     "caption": "The lake from a boat"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:LAKE_AT_ITS_BEAUTY.jpg",
+     "caption": "Boats out on Ooty Lake"
+    }
+   ]
+  },
+  {
+   "id": "ooty-rose-garden",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Government Rose Garden",
+    "area": "Vijayanagaram, Ooty",
+    "circuit": "Ooty Town & Doddabetta",
+    "tags": [
+     "Garden",
+     "Flowers",
+     "Family activity"
+    ],
+    "crowd": "Busy in April–May",
+    "duration": "45–60 min",
+    "overview": "Five curving terraces of roses on the slopes of Elk Hill, with pavilions and views over the town.",
+    "whyFamous": "One of the largest rose gardens in India, with thousands of varieties including miniatures, hybrid teas, floribundas, ramblers and unusual 'black' and 'green' roses.",
+    "bestTime": "April to June for peak flowering; the garden stays green the rest of the year with fewer blooms.",
+    "history": "The Rose Park was created in 1995 to mark the centenary of the Ooty flower show held in the Botanical Garden. It spreads over about 4 hectares at around 2,200 m in Vijayanagaram and is maintained by the Tamil Nadu Horticulture Department. When it opened it held 1,919 varieties of roses; the collection has grown since. It has carried several names, including Centenary Rose Park and Nootrandu Roja Poonga.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Government_Rose_Garden,_Ooty",
+    "notes": "Entry ticket and camera fee. Paths are terraced with steps.",
+    "mapQuery": "Government Rose Garden, Ooty",
+    "nearby": [
+     "ooty-botanical-garden",
+     "ooty-lake",
+     "st-stephens-church-ooty"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rose_Garden_View_in_Ooty,_Tamil_Nadu.JPG",
+     "caption": "Rose beds along a terrace path"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rose_Garden,_Ooty_5.jpg",
+     "caption": "The curving terraces with the town behind"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rose_Garden,_Ooty_9.jpg",
+     "caption": "A pavilion among the terraces"
+    }
+   ]
+  },
+  {
+   "id": "stone-house-ooty",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Stone House",
+    "area": "Government Arts College, Ooty",
+    "circuit": "Ooty Town & Doddabetta",
+    "tags": [
+     "Heritage",
+     "Colonial",
+     "Architecture",
+     "History"
+    ],
+    "crowd": "Quiet",
+    "duration": "20–30 min",
+    "overview": "The first bungalow built in Ooty, a stone house with red chimneys and gables on the Government Arts College campus, with an old oak in front.",
+    "whyFamous": "The house where John Sullivan began the hill station; locals called it Kal Bangala, the stone bungalow.",
+    "bestTime": "Any time of year.",
+    "history": "John Sullivan began building the house in 1822, on land bought from the Toda people for one rupee an acre. Tribal people called it Kal Bangala, kal meaning stone. The tree in front is known as Sullivan's oak. The house is now the official residence of the principal of the Government Arts College.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Stone_House,_Ooty",
+    "notes": "It stands on a working college campus; view it from outside and check locally whether any part is open to visitors.",
+    "mapQuery": "Stone House, Government Arts College, Ooty",
+    "nearby": [
+     "ooty-lake",
+     "st-stephens-church-ooty",
+     "ooty-botanical-garden"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stone_House,_Ooty_2.jpg",
+     "caption": "Stone House, the first bungalow in Ooty"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stone_House,_Ooty_3.jpg",
+     "caption": "The gabled front and porch"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stone_House,_Ooty_1.jpg",
+     "caption": "Stone House behind its boundary wall"
+    }
+   ]
+  },
+  {
+   "id": "st-stephens-church-ooty",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "St. Stephen's Church",
+    "area": "Ooty town",
+    "circuit": "Ooty Town & Doddabetta",
+    "tags": [
+     "Church",
+     "Heritage",
+     "Colonial",
+     "Architecture"
+    ],
+    "crowd": "Usually calm",
+    "duration": "20–30 min",
+    "overview": "A cream-coloured Gothic church on a hill on the road to Mysuru, one of the oldest churches in the Nilgiris.",
+    "whyFamous": "Its massive roof beams were taken from Tipu Sultan's palace at Srirangapatna and hauled up the Sigur ghat.",
+    "bestTime": "Any time of year; Sunday mornings are for services.",
+    "history": "Stephen Lushington, Governor of Madras, laid the foundation stone on 23 April 1829, the birthday of King George IV. The church was consecrated by John Matthias Turner, Bishop of Calcutta, on 5 November 1830, and has been part of the Church of South India since 1947. It was designed by Captain John James Underwood of the Madras Regiment. Inside are a painting of the Last Supper and stained-glass windows.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/St._Stephen's_Church,_Udhagamandalam",
+    "notes": "A working church: dress modestly, keep quiet and avoid service times.",
+    "mapQuery": "St. Stephen's Church, Ooty",
+    "nearby": [
+     "stone-house-ooty",
+     "ooty-botanical-garden",
+     "ooty-lake"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Stephen_Church,_Ooty_01.jpg",
+     "caption": "St. Stephen's Church, Ooty"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Stephen_Church,_Ooty_02.jpg",
+     "caption": "The Gothic front and tower"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rear_Left_Stephens_Church_Ooty_Jun22_A7C_02012.jpg",
+     "caption": "Pinnacles along the side of the church"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Main_Gate_Stephens_Church_Ooty_Jun22_A7C_02040.jpg",
+     "caption": "The main gate"
+    }
+   ]
+  },
+  {
+   "id": "nilgiri-mountain-railway",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Nilgiri Mountain Railway (Toy Train)",
+    "area": "Mettupalayam – Coonoor – Ooty",
+    "circuit": "Ooty Town & Doddabetta",
+    "tags": [
+     "Heritage",
+     "UNESCO",
+     "Train ride",
+     "Scenic"
+    ],
+    "crowd": "Seats sell out early in season",
+    "duration": "Ooty–Coonoor about 1–1.5 hours; Mettupalayam–Ooty about 5 hours",
+    "overview": "A metre-gauge mountain railway climbing from Mettupalayam in the plains to Ooty via Coonoor, through tea estates, forest, tunnels and bridges; the rack section is worked by steam.",
+    "whyFamous": "A UNESCO World Heritage Site and the only rack railway in India, with the steepest track in Asia.",
+    "bestTime": "All year; October to March for clear views. The monsoon can bring landslides and suspended services.",
+    "history": "Plans for the railway were made in 1854, but the line from Mettupalayam to Coonoor only opened in June 1899. It was extended to Fernhill in September 1908 and to Udhagamandalam by 15 October 1908. Between Kallar and Coonoor it uses the Abt rack-and-pinion system, with gradients up to 1 in 12 (8.33%). The full 45.8 km route has 209 curves, 16 tunnels and 250 bridges. In July 2005 UNESCO added it to the Darjeeling Himalayan Railway as the Mountain Railways of India.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Nilgiri_Mountain_Railway",
+    "notes": "Book on IRCTC well ahead; the uphill run is slow and popular. Extra holiday specials (Mettupalayam–Ooty) run on Fridays and Sundays from 11 Dec 2026 to 28 Feb 2027, departing about 9:10 am. Timings and fares change; check IRCTC before travel.",
+    "mapQuery": "Udhagamandalam Railway Station",
+    "nearby": [
+     "ooty-lake",
+     "sims-park-coonoor",
+     "dolphins-nose-coonoor"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Train_(32917905920).jpg",
+     "caption": "A steam train climbing near Coonoor"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:NMR_train_at_Ketti_05-02-26_75.jpeg",
+     "caption": "The toy train at Ketti station"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mettupalayam-Ooty-Narrow_gauge_railway_line.jpg",
+     "caption": "The line through the Nilgiri forest"
+    }
+   ]
+  },
+  {
+   "id": "doddabetta-peak",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Doddabetta Peak",
+    "area": "Ooty–Kotagiri road",
+    "circuit": "Ooty Town & Doddabetta",
+    "tags": [
+     "Viewpoint",
+     "Peak",
+     "Scenic",
+     "Popular"
+    ],
+    "crowd": "Very busy mid-morning in season",
+    "duration": "1–1.5 hours",
+    "overview": "The highest point in the Nilgiris, reached by road, with a telescope house and wide views over Ooty and the surrounding hills.",
+    "whyFamous": "At 2,637 m it is the highest peak in the Nilgiri range; the name means 'big hill' in Kannada and Badaga.",
+    "bestTime": "October to March, early morning, before cloud rolls in. Views are often lost in mist during the monsoon.",
+    "history": "Doddabetta rises to 2,637 m about 9 km from Ooty and is ringed by reserved forest, with shola in the hollows and stunted rhododendrons near the top. The TTDC telescope house on the summit opened on 18 June 1983. It is one of the highest peaks in South India.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Doddabetta",
+    "notes": "The summit is cold and windy; carry a jacket. Traffic queues form on the summit road in season. Entry and parking are ticketed.",
+    "mapQuery": "Doddabetta Peak, Ooty",
+    "nearby": [
+     "ooty-botanical-garden",
+     "ooty-rose-garden"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nilgiri_Biosphere_Reserve-Doddabetta-WUS06013.jpg",
+     "caption": "Clouds over the Nilgiris from Doddabetta"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doddabetta_view_from_telescope_chamber.JPG",
+     "caption": "The summit area from the telescope house"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doddabetta_entrance.JPG",
+     "caption": "The entrance arch on the summit road"
+    }
+   ]
+  },
+  {
+   "id": "kamaraj-sagar-dam",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Kamaraj Sagar Dam (Sandynalla)",
+    "area": "Wenlock Downs, near Ooty",
+    "circuit": "Lakes & Wenlock Downs",
+    "tags": [
+     "Reservoir",
+     "Scenic",
+     "Picnic",
+     "Film locations"
+    ],
+    "crowd": "Usually quiet",
+    "duration": "30–45 min",
+    "overview": "A reservoir among pine forest and grassland on the slopes of the Wenlock Downs, popular for picnics and film shoots.",
+    "whyFamous": "A quiet stop on the Wenlock Downs and a well-known film-shooting location.",
+    "bestTime": "October to June; April–May is peak season and very crowded, October–March is quieter and clearer.",
+    "history": "Also called the Sandynalla reservoir, the dam lies about 10 km from the Ooty bus stand on the slopes of the Wenlock Downs. It stores about 26.6 million cubic metres of water.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kamaraj_Sagar_Dam",
+    "notes": "No formal facilities; the banks can be slippery. Do not swim in the reservoir.",
+    "mapQuery": "Kamaraj Sagar Dam, Ooty",
+    "nearby": [
+     "pykara-falls-lake",
+     "avalanche-lake-ooty"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamaraj_Sagar_Dam.jpg",
+     "caption": "Kamaraj Sagar Dam and reservoir"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_near_Kamraja_Dam_Ooty.jpg",
+     "caption": "The reservoir among pine forest"
+    }
+   ]
+  },
+  {
+   "id": "pykara-falls-lake",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Pykara Falls & Lake",
+    "area": "Pykara, Ooty–Gudalur road",
+    "circuit": "Lakes & Wenlock Downs",
+    "tags": [
+     "Waterfall",
+     "Boating",
+     "Nature",
+     "Family activity"
+    ],
+    "crowd": "Busy at weekends",
+    "duration": "2–3 hours for both",
+    "overview": "Broad cascades on the Pykara river among shola forest and grassland, and a reservoir upstream with a boat house.",
+    "whyFamous": "The Pykara river is sacred to the Todas, and its waters drive one of the oldest hydroelectric stations in South India.",
+    "bestTime": "July to October, after the monsoon, for the strongest flow; October–March for clear weather.",
+    "history": "The Pykara rises at Mukurthi peak and flows through the Mukurthi, Pykara and Glenmorgan dams before joining the Moyar, a tributary of the Bhavani and the Kaveri. The last two drops of its falls are about 55 m and 61 m. The power station's first 6.65 MW unit was commissioned in October 1932; it still generates about 60 MW. The area holds fenced sholas, Toda settlements and grassy meadows.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Pykara",
+    "notes": "Pykara is about 19 km from Ooty. Falls and boating are ticketed separately. Rocks near the water are slippery: stay behind the railings.",
+    "mapQuery": "Pykara Falls, Ooty",
+    "nearby": [
+     "kamaraj-sagar-dam",
+     "avalanche-lake-ooty"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:PykaraFalls.jpg",
+     "caption": "Pykara Falls spreading over rock"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pykara_lake_-_panoramio_(1).jpg",
+     "caption": "The cascades in full flow"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:IMAG0776t.jpg",
+     "caption": "Rapids above the falls"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:IMAG0778t.jpg",
+     "caption": "The river and forest at Pykara"
+    }
+   ]
+  },
+  {
+   "id": "avalanche-lake-ooty",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Avalanche Lake",
+    "area": "Avalanche, Nilgiris",
+    "circuit": "Lakes & Wenlock Downs",
+    "tags": [
+     "Lake",
+     "Forest",
+     "Eco-tourism",
+     "Scenic"
+    ],
+    "crowd": "Limited numbers by eco-tour",
+    "duration": "Eco-tour about 2 hours; half day from Ooty",
+    "overview": "A remote lake in rolling shola and grassland country, reached by the Forest Department eco-tour from the Avalanche checkpost.",
+    "whyFamous": "Named after a huge landslide in the early 1800s; it is one of the wettest corners of South India, with a trout hatchery nearby.",
+    "bestTime": "October to March for clear skies; mornings are best. Eco-tours may be suspended in heavy rain.",
+    "history": "The lake lies about 28 km from Ooty and takes its name from a great landslide in the early 1800s. On 9 August 2019 Avalanche recorded 92.1 cm of rain in 24 hours, the highest 24-hour total recorded in South India. Magnolias, orchids and rhododendrons grow around it, and a trout hatchery stands nearby.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Avalanche_Lake,_Nilgiris",
+    "notes": "Private vehicles stop at the forest checkpost; the Forest Department runs a ticketed eco-tour vehicle of about 2 hours that stops at viewpoints and ends at the lake. Book at the counter on the day; fares and timings change, so confirm locally. Visitors arriving in a vehicle from outside the Nilgiris need the Nilgiris e-pass (see the destination notes).",
+    "mapQuery": "Avalanche Lake, Ooty",
+    "nearby": [
+     "emerald-lake-ooty",
+     "pykara-falls-lake",
+     "kamaraj-sagar-dam"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avalanche_Lake,_Nilgiri_Hills.jpg",
+     "caption": "Avalanche Lake in the Nilgiri hills"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avalanche_Lake_Ooty.jpg",
+     "caption": "The lake at dusk"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avalanche,_Ooty_2.jpg",
+     "caption": "The valley above the lake"
+    }
+   ]
+  },
+  {
+   "id": "emerald-lake-ooty",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Emerald Lake",
+    "area": "Emerald, Nilgiris",
+    "circuit": "Lakes & Wenlock Downs",
+    "tags": [
+     "Lake",
+     "Tea estates",
+     "Scenic",
+     "Sunrise"
+    ],
+    "crowd": "Usually quiet",
+    "duration": "45–60 min",
+    "overview": "A quiet reservoir among tea gardens in the area called the 'silent valley', joined to Avalanche Lake and good for sunrise and sunset.",
+    "whyFamous": "Tea estates on every side and a calm lake that sees far fewer visitors than those near Ooty.",
+    "bestTime": "October to March; early morning or late afternoon.",
+    "history": "Emerald Lake lies near Emerald village, about 25 km from Ooty, in a region known as the silent valley. It is known for its fish, the birds around it and sunrise and sunset views. Tea estates surround it, and visitors can buy tea locally.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Emerald_Lake_(Ooty)",
+    "notes": "Few facilities; carry water and snacks. Combine with Avalanche Lake.",
+    "mapQuery": "Emerald Lake, Ooty",
+    "nearby": [
+     "avalanche-lake-ooty",
+     "pykara-falls-lake"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ooty_Emerald_Lake_01.jpg",
+     "caption": "Emerald Lake below the hills"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panoramic_View_of_Emerald_and_Avalache_-_panoramio.jpg",
+     "caption": "Emerald and Avalanche lakes among tea gardens"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bridge_Separating_Emerald_and_Avalanche_Lakes_-_panoramio.jpg",
+     "caption": "The bridge between the two lakes"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emerald_Lake_(15855042933).jpg",
+     "caption": "The lake and tea estates on a misty day"
+    }
+   ]
+  },
+  {
+   "id": "sims-park-coonoor",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Sim's Park",
+    "area": "Coonoor",
+    "circuit": "Coonoor",
+    "tags": [
+     "Garden",
+     "Botanical",
+     "Family activity"
+    ],
+    "crowd": "Moderate; busy in May",
+    "duration": "1 hour",
+    "overview": "A natural park-cum-botanical garden on undulating land in Coonoor, with terraced flower beds, lawns, rockeries and trees from many countries.",
+    "whyFamous": "A Victorian park-cum-botanical garden that hosts the annual fruit and vegetable show in May.",
+    "bestTime": "April–May for flowers and the fruit show; October–March for quieter visits.",
+    "history": "J.D. Sims and Major Murray developed the park in 1874 around the natural lie of the land. It covers 12 hectares at about 1,780 m. Its trees include the rudraksh bead tree, cinnamon, araucaria, oaks, magnolias, pines, tree ferns and camellias.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sim's_Park,_Coonoor",
+    "notes": "Entry ticket and camera fee. Coonoor is about 19 km from Ooty by road, or a short ride on the toy train.",
+    "mapQuery": "Sim's Park, Coonoor",
+    "nearby": [
+     "dolphins-nose-coonoor",
+     "lambs-rock-coonoor",
+     "nilgiri-mountain-railway"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agapanthus_africanus_-_Sims_Park.jpg",
+     "caption": "Agapanthus in bloom at Sim's Park"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colourful_flowers_at_Sim's_Park,_Coonoor.JPG",
+     "caption": "Flower terraces in the park"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bunte_Blumen_bei_Sim's_Park,_Coonoor.JPG",
+     "caption": "Bedding flowers along a path"
+    }
+   ]
+  },
+  {
+   "id": "dolphins-nose-coonoor",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Dolphin's Nose Viewpoint",
+    "area": "Near Coonoor",
+    "circuit": "Coonoor",
+    "tags": [
+     "Viewpoint",
+     "Scenic",
+     "Waterfall views"
+    ],
+    "crowd": "Busy mid-morning",
+    "duration": "30–45 min",
+    "overview": "A rocky promontory with railings above deep ravines, looking across to Catherine Falls.",
+    "whyFamous": "The rock is shaped like a dolphin's nose, and it is the best place to see the whole of Catherine Falls.",
+    "bestTime": "October to March, mornings, before cloud fills the valleys.",
+    "history": "Dolphin's Nose stands at over 1,550 m, about 10 km from Coonoor, with ravines dropping away on both sides. Catherine Falls can be seen in full from here, across the valley.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Dolphin's_Nose,_Coonoor",
+    "notes": "The road from Coonoor is narrow and winding; plan to combine it with Lamb's Rock on the same road. Monkeys are bold here.",
+    "mapQuery": "Dolphin's Nose View Point, Coonoor",
+    "nearby": [
+     "lambs-rock-coonoor",
+     "catherine-falls",
+     "sims-park-coonoor"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dolphin's_Nose,_Coonoor,_Nilgiris_District,_Tamil_Nadu,_India.jpg",
+     "caption": "The Dolphin's Nose viewing platform above the clouds"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_the_Dolphin_Peak_in_Ooty,Tamil_Nadu.JPG",
+     "caption": "The valley from the viewpoint"
+    }
+   ]
+  },
+  {
+   "id": "lambs-rock-coonoor",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Lamb's Rock",
+    "area": "Near Coonoor",
+    "circuit": "Coonoor",
+    "tags": [
+     "Viewpoint",
+     "Scenic",
+     "Tea estates"
+    ],
+    "crowd": "Moderate",
+    "duration": "30 min",
+    "overview": "A cliff-edge viewpoint looking down on the Coimbatore plains and tea and coffee estates.",
+    "whyFamous": "Sweeping views across to the plains of Coimbatore on clear days.",
+    "bestTime": "October to March; mornings for the clearest air.",
+    "history": "Lamb's Rock lies about 8 km from Coonoor on the slopes of the Nilgiri hills, overlooking the Coimbatore plains and the tea and coffee estates below.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Lamb's_Rock",
+    "notes": "Stay behind the fences at the edge. It is on the way to Dolphin's Nose.",
+    "mapQuery": "Lamb's Rock, Coonoor",
+    "nearby": [
+     "dolphins-nose-coonoor",
+     "sims-park-coonoor"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pic_from_Lamb's_Rock.jpg",
+     "caption": "The plains from Lamb's Rock"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rocky_Edges,_Lamb's_Rock,_Coonoor.jpg",
+     "caption": "Rocky edges at Lamb's Rock"
+    }
+   ]
+  },
+  {
+   "id": "catherine-falls",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Catherine Falls",
+    "area": "Near Kotagiri",
+    "circuit": "Kotagiri",
+    "tags": [
+     "Waterfall",
+     "Scenic",
+     "Nature"
+    ],
+    "crowd": "Usually quiet",
+    "duration": "1 hour",
+    "overview": "A two-tier waterfall in a deep gorge off the Mettupalayam road, best seen from Dolphin's Nose across the valley; a road also reaches its top.",
+    "whyFamous": "The upper drop is the second highest in the Nilgiri hills; the two falls together are about 76 m.",
+    "bestTime": "During and just after the monsoon, July to November, for the strongest flow; the fall is thin in the dry months.",
+    "history": "The falls are on the upper Kallar river, reached by a road branching off the Mettupalayam road at Aravenu. They are often said to be named after the wife of M.D. Cockburn, who introduced coffee planting to Kotagiri, but the name St. Catherine's Falls was already in use in 1852, long before Catherine Cockburn died in 1879. The local name is Geddhehaada Halla.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Catherine_Falls",
+    "notes": "Do not try to climb down to the pools. The road to the top of the falls is narrow.",
+    "mapQuery": "Catherine Falls, Kotagiri",
+    "nearby": [
+     "dolphins-nose-coonoor",
+     "kodanad-viewpoint"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catherine_Falls.jpg",
+     "caption": "Catherine Falls in its gorge"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Catherine_Falls.jpg",
+     "caption": "The falls between rock walls"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catherine_Falls_view_from_Dolphin's_Nose.jpg",
+     "caption": "Catherine Falls from Dolphin's Nose"
+    }
+   ]
+  },
+  {
+   "id": "kodanad-viewpoint",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Kodanad Viewpoint",
+    "area": "East of Kotagiri",
+    "circuit": "Kotagiri",
+    "tags": [
+     "Viewpoint",
+     "Scenic",
+     "Tea estates",
+     "Offbeat"
+    ],
+    "crowd": "Usually quiet",
+    "duration": "45–60 min (plus the drive)",
+    "overview": "A viewpoint on the eastern edge of the Nilgiris, through tea estates beyond Kotagiri, looking over the Moyar valley towards Rangaswamy Peak and Pillar and the Bhavanisagar reservoir.",
+    "whyFamous": "A sweeping eastern view over the edge of the plateau, much quieter than the viewpoints near Ooty.",
+    "bestTime": "October to March, early morning; it is often misty in the monsoon.",
+    "history": "Kodanad lies about 18 km east of Kotagiri on the eastern edge of the Nilgiris; because of its position it is also called 'Terminus Country'.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kodanad_View_Point",
+    "notes": "The road from Kotagiri is narrow and winds through tea estates; allow time. Few facilities.",
+    "mapQuery": "Kodanad View Point, Kotagiri",
+    "nearby": [
+     "catherine-falls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodannad_view_point,_Nilgiris.jpg",
+     "caption": "The view from Kodanad over the eastern Nilgiris"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodanadu_view_point.jpg",
+     "caption": "Rangaswamy Peak and Pillar from Kodanad"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Far_pavilions,Kodanad,tamilnadu_-_panoramio.jpg",
+     "caption": "Hills fading into haze below Kodanad"
+    }
+   ]
+  },
+  {
+   "id": "mudumalai-national-park",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Mudumalai National Park & Tiger Reserve",
+    "area": "Theppakadu, Masinagudi",
+    "circuit": "Mudumalai & Sigur",
+    "tags": [
+     "Wildlife",
+     "Safari",
+     "Elephants",
+     "Forest"
+    ],
+    "crowd": "Safari seats limited; busy at weekends",
+    "duration": "Half day to a full day",
+    "overview": "A tiger reserve in the Nilgiri foothills where the forests of Tamil Nadu, Karnataka and Kerala meet, with Forest Department safaris from Theppakadu and an elephant camp.",
+    "whyFamous": "Part of the Nilgiri Biosphere Reserve, joining Bandipur and Wayanad, with tigers, elephants, gaur and at least 266 bird species.",
+    "bestTime": "March to June and September to January; parts may close in the fire season or after heavy rain.",
+    "history": "The name comes from Tamil for 'ancient hill forest'. The British leased the forest for logging in 1857, and about 60 km² became a wildlife sanctuary in 1940. It joined the Nilgiri Biosphere Reserve in 1986 and was declared a tiger reserve in 2007. The national park covers 321 km² between 850 and 1,250 m, drained by the Moyar river, and borders Bandipur to the north and the Wayanad sanctuary to the west.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mudumalai_National_Park",
+    "notes": "Safaris are run only by the Forest Department from the Theppakadu reception; private jeep 'safaris' outside the park are not official. Elephant-camp feeding is usually early morning and late afternoon; confirm timings locally. Check night-time road restrictions on the highways through the reserve. Visitors arriving in a vehicle from outside the Nilgiris need the Nilgiris e-pass (see the destination notes).",
+    "mapQuery": "Theppakadu Elephant Camp, Mudumalai",
+    "nearby": [
+     "kalhatti-falls-ooty"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dry_Forest_Theppakadu_Mudumalai_Mar21_A7C_00505.jpg",
+     "caption": "Dry deciduous forest near Theppakadu"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_camp_at_Mudumalai_Tiger_Reserve,_Tamil_Nadu_DSC00761.jpg",
+     "caption": "The elephant camp at Mudumalai"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masinagudi,_India_(Unsplash_xBNpwPOA8iQ).jpg",
+     "caption": "Scrub forest near Masinagudi"
+    }
+   ]
+  },
+  {
+   "id": "kalhatti-falls-ooty",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Kalhatti Falls",
+    "area": "Kalhatti, Sigur ghat road",
+    "circuit": "Mudumalai & Sigur",
+    "tags": [
+     "Waterfall",
+     "Nature",
+     "Birdwatching"
+    ],
+    "crowd": "Usually quiet",
+    "duration": "45–60 min",
+    "overview": "A falls on the Sigur plateau beside the steep Ooty–Masinagudi ghat road, in forest rich in birds.",
+    "whyFamous": "Also known as Bird Watcher's Falls; deer, wild buffalo and sambar come to drink nearby.",
+    "bestTime": "July to November for the strongest flow; October–March for birding.",
+    "history": "Kalhatti Falls lies about 13 km from Ooty at about 1,600 m on the Sigur plateau, on the Ooty–Mysuru road through the Sigur ghat. The area is rich in birds, and wild animals come to drink. The falls are reached on foot from Kalhatti village.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kalhatti_Falls_(Ooty)",
+    "notes": "The Kalhatti–Masinagudi ghat is very steep with many hairpin bends; drive in low gear and check any vehicle restrictions before using it.",
+    "mapQuery": "Kalhatti Falls, Ooty",
+    "nearby": [
+     "mudumalai-national-park",
+     "ooty-lake"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sholur,_Tamil_Nadu,_India_-_panoramio_-_Robert_Helvie_(2).jpg",
+     "caption": "Kalhatti Falls over a granite face"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalhatty_Falls_ooty.jpg",
+     "caption": "Kalhatti Falls in the monsoon"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sholur,_Tamil_Nadu,_India_-_panoramio_-_Robert_Helvie_(1).jpg",
+     "caption": "The falls in the forest"
+    }
+   ]
+  }
+ ]
+}
