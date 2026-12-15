@@ -122,6 +122,11 @@ its editor. A gap with no freely licensed source anywhere can be marked “no fr
 can still be filled. Public pages leave out sections that have no content instead of showing them empty; a place without
 photos shows a “See photos on Google Maps” tile instead, which opens the place on Google Maps in a new tab.
 
+**Import content:** Admin → *Import content* applies a content pack (JSON, kept in `content/`) to existing
+places: text fields, extra Commons photos and “no free source” marks. It previews every change (before and after,
+photo licences looked up) and applies nothing until you click *Apply*, under your own sign-in, so it is recorded in
+the edit history. Re-applying the same pack changes nothing.
+
 **Edit history:** every admin write records who, when, what kind of edit and each changed field before and after
 (saves that change nothing are not recorded). It is shown on the Admin page and in each editor, is admin-only, and
 expires after `ROAMPLAN_HISTORY_RETENTION_DAYS` (default 365; 0 = keep forever).

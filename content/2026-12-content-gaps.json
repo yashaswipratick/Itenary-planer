@@ -1,0 +1,262 @@
+{
+ "places": [
+  {
+   "id": "nishani-motte",
+   "fields": {
+    "duration": "6–8 hours (full day)",
+    "crowd": "Quiet; capped at 300 trekkers a day",
+    "overview": "A guided forest-and-grassland trek inside the Talakaveri Wildlife Sanctuary near Bhagamandala. The trail starts at the Talakaveri forest checkpost and climbs to Nishani Motte, a summit of about 1,270 m (4,170 ft), with open grassy ridges on the final stretch.",
+    "whyFamous": "One of Kodagu's best-known treks: about 14–15 km there and back through evergreen forest, ending in a steep, grassy last kilometre with sweeping views over the Western Ghats around Talakaveri and Bhagamandala. Daily numbers are capped, so the trail stays far quieter than Coorg's roadside viewpoints.",
+    "bestTime": "October to March, when the trail is drier and the views clearer. June to October is very wet and leech-heavy, and permits may be suspended in heavy monsoon. Start early: trekking is only allowed between 6 AM and 6 PM.",
+    "history": "Nishani Motte lies inside the Talakaveri Wildlife Sanctuary, the protected forest around the source of the Kaveri at Talakaveri. Because the route runs through the sanctuary it is managed by the Karnataka Forest Department: every trekker needs a permit, each group must go with a forest guide, and the number of trekkers per day is limited. An anti-poaching camp on the route can be used for overnight stays only with the department's prior permission.",
+    "historySourceUrl": "https://karnatakatourism.org/attractions/nishani-motte",
+    "notes": "A forest permit is required: book it online on the Kodagu eco-tourism trek portal (route “Talakaveri – Nishanimotte”) or at the FRH office in Bhagamandala with government ID; a forest guide is mandatory for every group. There are no shops, toilets or drinking water on the trail, so carry enough water and food, and wear shoes with good grip for the steep final kilometre. No plastic, alcohol or littering."
+   },
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "galibeedu-chapandi-kere",
+   "fields": {
+    "crowd": "Quiet",
+    "duration": "20–40 min",
+    "overview": "A small, marshy lake (kere) at Galibeedu village in the hills west of Madikeri. It is a village beauty spot rather than a managed attraction: open water and reeds framed by coffee and forest slopes, with no ticketing or facilities.",
+    "whyFamous": "Visitors who stop mention the quiet, the birdlife and photogenic reflections. Some describe it as more swamp than lake, so treat it as a short detour on the Galibeedu road rather than a destination in its own right.",
+    "bestTime": "Mornings from October to February, after the monsoon, when the water is fuller and the air clearer. Skip it in heavy rain.",
+    "notes": "A short drive from Madikeri; pair it with Madikeri Fort and Raja's Seat. There are no facilities, the banks can be muddy, and much of the surrounding land is private, so stay on the road side."
+   },
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kaapi-nele-adventure-trek",
+   "fields": {
+    "overview": "Kaapi Nele is a family-run coffee estate at Ammathi in south Coorg that hosts small-group walks: estate and paddy-ridge trails, a sunset trek and coffee tastings, led by planters who grow shade coffee on the property.",
+    "whyFamous": "A hands-on way into Coorg's coffee country: you walk through a working shade-grown estate with the people who farm it, hear about Kodava life and folklore, and taste coffee from the estate.",
+    "bestTime": "October to March. The coffee harvest runs from about December to February, and the estate is fragrant with white blossom after the first summer showers (around February–April). Book a session in advance."
+   },
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kabbe-betta-view",
+   "fields": {
+    "bestTime": "October to February for clear, green ridges; early mornings give the best visibility. June to September is very wet and often fogged in.",
+    "whyFamous": "A quieter alternative to Coorg's busiest viewpoints, with open grassy ridges, misty hills and a rural approach. It pairs well with Chelavara Falls, which lies at the foot of the Kabbe hills."
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kabe_Hills_near_Virajpet,_Karnataka.jpg",
+     "caption": "Grassy slopes of the Kabbe hills"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kabe_Hills_near_Virajpet,_Karnataka_3.jpg",
+     "caption": "Kabbe hills ridgeline in the monsoon mist"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "chiklihole-reservoir",
+   "fields": {
+    "crowd": "Quiet; busier when the old temple is visible",
+    "overview": "A small irrigation reservoir in the Kaveri basin, about 14 km from Kushalnagar and 23 km from Madikeri. Its curved earthen dam has no gates, so after good rains water spills over the crest in a wide, shallow sheet, with forest and coffee country all around.",
+    "whyFamous": "Quiet water for sunsets, picnics and photography, and an easy add-on to Dubare Elephant Camp about 8 km away. In dry years, the old Shiva temple drowned by the reservoir re-emerges from the water and draws visitors from across the district.",
+    "bestTime": "June to March, when the reservoir is full; the overflow is at its best just after the monsoon. Come in the late afternoon for the sunset.",
+    "history": "The Chiklihole dam was built in 1983 to store about 0.18 tmcft of water for irrigating farmland downstream. When the reservoir filled, it submerged an old Shiva temple. In 1993 the family who had looked after the temple built a new Vishwanatha temple nearby and installed the old temple's main idol there. The original temple still stands in the reservoir and reappears when the water drops very low, as it did briefly in 2017 and again in the long dry spell of 2023–24.",
+    "historySourceUrl": "https://starofmysore.com/?p=391940",
+    "notes": "No public transport and no shops at the reservoir: hire a cab from Kushalnagar, Suntikoppa or Madikeri and bring water and snacks. Don't walk out to the submerged temple or wade in when it is exposed: the reservoir bed is soft and water levels change."
+   },
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "coorg-adventure-park",
+   "fields": {
+    "overview": "A privately run adventure park on the Bylakuppe–Madikeri road at Baichanahalli, near Kaveri Nisargadhama outside Kushalnagar. Travel listings describe rope courses, ziplining, rock climbing and obstacle challenges suited to families and groups."
+   },
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "coorg-hanging-bridge",
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "dubare-elephant-camp",
+   "fields": {
+    "overview": "An elephant camp on the banks of the Kaveri near Kushalnagar, about 29 km from Madikeri. Visitors cross the river to the camp, where mahouts bathe and feed the elephants in the morning and talk about how the animals are cared for.",
+    "whyFamous": "Coorg's best-known wildlife experience and a favourite with families: watching elephants being scrubbed in the river at close quarters. The camp's elephants have also taken part in the Mysuru Dasara procession.",
+    "bestTime": "October to March. Arrive for the morning session (about 9–11 AM), when the elephants are bathed; there is a shorter evening slot (about 4:30–5:30 PM). Activities close during heavy monsoon rain, and river rafting runs roughly October to February.",
+    "history": "Dubare started as an elephant training camp of the Karnataka Forest Department, on a forested stretch of the Kaveri. It is now run by the Forest Department together with Jungle Lodges and Resorts, and offers visitors elephant bathing and feeding, coracle rides, nature walks and, in season, rafting on the river.",
+    "historySourceUrl": "https://www.trawell.in/karnataka/coorg/dubare-elephant-camp",
+    "notes": "Entry and each activity (bathing, rides, coracle, rafting) are ticketed separately, and queues build on weekends, so arrive early. Wear clothes that can get wet, follow the mahouts' instructions and never approach an elephant on your own."
+   }
+  },
+  {
+   "id": "kote-abbe-falls",
+   "fields": {
+    "name": "Kote Abbe Falls",
+    "crowd": "Quiet",
+    "duration": "45–60 min plus the drive",
+    "overview": "A seasonal waterfall at Mukkodlu village, about 25 km from Madikeri and some 8 km below Mandalpatti. The stream spills over a broad rock step into a pool surrounded by forest. It is uncommercialised and usually the least crowded waterfall near Madikeri.",
+    "whyFamous": "A peaceful alternative to the busy Abbey Falls, and an easy add-on on the way down from Mandalpatti (a 20–25 minute drive).",
+    "bestTime": "July to October, during and just after the monsoon, when there is water; it thins out in the dry months.",
+    "notes": "There is no bus service and the last stretch is a rough road, best done by jeep (often combined with a Mandalpatti jeep trip). Entry is free and there are no facilities. Do not enter the water during the monsoon or climb wet rocks."
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kotte_Abbe_Falls.jpg",
+     "caption": "Kote Abbe Falls near Madikeri"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "mercara-gold-estate",
+   "fields": {
+    "duration": "About 2 hours",
+    "overview": "A working coffee-and-spice estate about 8 km from Madikeri (turn off the Madikeri–Mangaluru road at Katekeri). It runs a guided walk of about two hours through the plantation, ending at its coffee museum with a cup of filter coffee.",
+    "whyFamous": "Shows how coffee and spices like pepper and cardamom are grown, picked, processed and roasted. It's good context for Coorg's plantation country, and visitors rate it highly.",
+    "bestTime": "October to March for dry paths; book a morning tour in advance, especially on weekends.",
+    "notes": "The walk crosses sloping, sometimes slippery ground. Umbrellas are provided in the rain, but bring a raincoat. The operator advises against the walk for pregnant travellers and people with back or spinal injuries."
+   },
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "omkareshwara-temple",
+   "fields": {
+    "overview": "A Shiva temple in the heart of Madikeri, built by the Kodagu king Lingarajendra II. Its domes and corner turrets look more like a mosque than a South Indian temple, set beside a large temple tank.",
+    "whyFamous": "Its unusual blend of Kerala-style tiled roofs with Islamic-style domes makes it one of Coorg's most distinctive buildings, and it is an easy walk from Madikeri Fort and Raja's Seat.",
+    "bestTime": "October to March for pleasant weather. Open 6:30 AM–12 noon and 5–8 PM daily; early mornings are calmest.",
+    "history": "The temple was built in 1820 by Lingarajendra II, king of Kodagu. Tradition says he raised it as atonement after a Brahmin was killed during his campaigns, and that its Shivalinga was brought from Kashi (Varanasi). The design is unusual: a central dome with turrets at the corners in an Islamic style, combined with Kerala-style tiled roofs and no pillared hall. A copper plate on the entrance door frame records the temple's history, and in front lies a large tank with a small mantapa in the middle.",
+    "historySourceUrl": "https://karnatakatourism.org/tour-item/omkareshwara-temple/",
+    "notes": "Entry is free. Dress modestly, remove footwear before entering, and follow the temple's rules on photography. Raja's Seat and Madikeri Fort are within walking distance."
+   }
+  },
+  {
+   "id": "rajas-tomb",
+   "fields": {
+    "overview": "Gaddige, the royal tombs of Kodagu's Haleri kings, on a hillock at the edge of Madikeri. Domed tombs with slender corner turrets sit in a quiet garden with a view over part of the town.",
+    "bestTime": "Daylight hours; late afternoon is best, when the domes catch the light.",
+    "history": "Gaddige is the burial ground of the Haleri kings who ruled Kodagu. Its two main tombs, built in an Indo-Saracenic style with central domes and corner turrets, hold Dodda Vira Rajendra and his queen, and his brother Lingarajendra (1820). Dodda Vira Rajendra ruled Kodagu from 1780 to 1809, freed it from Tipu Sultan's occupation and founded the town of Virajpet; he is deified locally and his tomb is still worshipped. The complex also holds the tombs of the royal priest and two army commanders.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Dodda_Vira_Rajendra",
+    "notes": "About 1.5 km from the Madikeri bus stand; take an auto or walk. Combine it with Omkareshwara Temple, Madikeri Fort and Raja's Seat for a half-day in town. Respect the site: the tombs are still places of worship."
+   }
+  },
+  {
+   "id": "bird-man-of-coorg",
+   "fields": {
+    "tags": [
+     "OFFBEAT",
+     "Birding",
+     "Guided"
+    ],
+    "crowd": "Small private groups",
+    "duration": "Half-day outings, by arrangement",
+    "overview": "Not a sight but a local guide: “Bird Man of Coorg” is Ganesh H R, a birder based at Nanjarayapattana near Kushalnagar who has spent around twenty years watching birds in Kodagu. He leads guided bird-watching outings, as well as history walks, village visits and treks.",
+    "whyFamous": "Kodagu has more than 300 recorded bird species, many of them Western Ghats specialities, and a local guide who knows the right estates, streams and forest edges makes a big difference to what you see.",
+    "bestTime": "Early mornings (about 6–9 AM) from November to March, when the weather is dry and winter migrants are around. Book a date in advance.",
+    "officialUrl": "https://birdmanofcoorg.com",
+    "notes": "Outings are by arrangement only: book through the Bird Man of Coorg website. Bring binoculars if you have them, wear muted colours and expect to walk on village and estate paths."
+   },
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "honnamana-kere",
+   "fields": {
+    "crowd": "Quiet, except at festivals",
+    "duration": "1–2 hours",
+    "overview": "A wide lake at Doddamalthe village near Somwarpet, ringed by coffee plantations and the rocky hills of Gavi Betta and Mori Betta. The Honnamma temple stands on its bank, and a small cave shrine sits on the hill above.",
+    "whyFamous": "Often called the largest lake in Coorg, and one of its calmest stops: mirror-like reflections in the morning, lilies along the edges, a short climb to the cave temple for a view over the water, and sunsets over the hills. Boating and fishing are offered.",
+    "bestTime": "October to March. Come in the morning for mist and reflections, or the evening for sunset. The Gowri festival (August–September) brings large crowds.",
+    "history": "Honnamana Kere, at Doddamalthe about 6 km from Somwarpet, is described as the biggest lake in Kodagu. It is named after the goddess Honnamma: local legend says she gave her life for the good of the people, and a temple was built for her beside the lake. Every year during the Gowri festival a special puja is held and a bagina, an offering of the goddess's belongings, is presented to the lake. Newly married couples in particular come to pray at that time.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Honnamana_Kere",
+    "notes": "Open roughly 8 AM–6 PM; entry is free. About 46 km from Madikeri and 7 km from Somwarpet, so it fits a north-Coorg day. Facilities are basic; take care at the water's edge and on the steps up to the cave temple."
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honnammana_Temple_Across_Lake_Coorg_Apr24_A7C_10413.jpg",
+     "caption": "Honnamma temple reflected in the lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_Honnammana_Lake_Temple_Coorg_Apr24_A7C_10368.jpg",
+     "caption": "The lake and temple from across the water"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_Lilies_Honnammana_Lake_Coorg_Apr24_A7C_10373.jpg",
+     "caption": "Water lilies in the morning mist"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_Above_Honnammana_Lake_Coorg_Apr24_A7C_10396.jpg",
+     "caption": "The lake from Cave Hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cave_Temple_Honnammana_Coorg_Apr24_A7C_10392.jpg",
+     "caption": "Cave temple on the hill above the lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_Honnammana_Kere_Coorg_Apr24_A7C_10519.jpg",
+     "caption": "Sunset over Honnamana Kere"
+    }
+   ]
+  },
+  {
+   "id": "greenway-coffee-island",
+   "fields": {
+    "overview": "A coffee estate near Suntikoppa, a short drive from Kushalnagar, that runs guided plantation walks covering coffee from picking and processing to roasting. Spices such as pepper, cardamom and vanilla grow alongside, and the walk ends with freshly brewed coffee.",
+    "bestTime": "November to February, during the coffee harvest and the driest, most pleasant weather."
+   },
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "areekamala-viewpoint",
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "alakapuri-waterfalls",
+   "fields": {
+    "bestTime": "June to November, when the falls are full; the paths can be slippery in heavy rain. Open 9 AM–5 PM.",
+    "history": "Alakapuri is fed by a stream that rises in the forests of Karnataka at about 4,000 ft and drops roughly 200 ft through the lower Western Ghats at Kanjirakolly, in Kannur district. The water falls in three stages, of which Alakapuri is the second. The site is managed by the Kannur District Tourism Promotion Council and lies next to the Sasipara viewpoint.",
+    "historySourceUrl": "https://www.dtpckannur.com/destination/alakapuri-waterfalls",
+    "notes": "Drive to the parking area, then walk about 10 minutes. A small entry fee is charged (tickets on site only). About 58 km from Kannur and 43 km from Kannur airport. Stay out of the water at high flow and don't climb wet rocks."
+   }
+  },
+  {
+   "id": "ezharakund-waterfalls",
+   "fields": {
+    "bestTime": "Open 9 AM–6 PM daily. The falls carry water most of the year and are fullest from June to November; heavy rain can make the rocks dangerous.",
+    "history": "Ezharakund means “seven and a half pits” in Malayalam, after the rock pools the stream carves as it drops through seven cascades in the Paithalmala valley near the Kerala–Karnataka border. The site is developed and maintained by the Kannur District Tourism Promotion Council, with a walk of about 2 km on railed paths from the Chathamala facility centre to the main falls.",
+    "historySourceUrl": "https://www.keralatourism.org/destination/ezharakund-waterfalls-kannur-unique/705/",
+    "notes": "At Vellad, about 52 km from Kannur and 38 km from Taliparamba, roughly 2 km from the Pottenplavu bus stop. The site has safety rails, lifeguards who guide swimmers to the safer pools, changing rooms and a tea stall; an entry fee is charged (tickets on site only). Carry water and snacks for the walk."
+   }
+  }
+ ]
+}

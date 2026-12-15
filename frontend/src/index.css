@@ -323,3 +323,18 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, .btn:focus-vi
 .maps-photo-text { font-size: 0.85rem; font-weight: 600; background: var(--card); border-radius: 99px; padding: 0.3rem 0.8rem; box-shadow: 0 1px 3px rgb(0 0 0 / 0.12); }
 .maps-photo:hover .maps-photo-text, .maps-photo:focus-visible .maps-photo-text { text-decoration: underline; }
 .place-maps-photo { border-radius: 14px; margin-bottom: 1.25rem; }
+
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8rem; }
+.file-btn { cursor: pointer; }
+.import-list { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 0.6rem; }
+.import-item { border: 1px solid var(--line); border-radius: 10px; padding: 0.7rem 0.9rem; }
+.import-item.done { border-color: color-mix(in srgb, var(--green) 50%, var(--line)); }
+.import-item.failed { border-color: var(--danger); }
+.import-head { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.import-item details { margin-top: 0.4rem; }
+.import-photos { list-style: none; padding: 0; margin: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.import-photos li { width: 140px; display: grid; gap: 0.2rem; }
+.import-photos img, .import-photos .placeholder { width: 140px; height: 94px; min-height: 0; object-fit: cover; border-radius: 6px; font-size: 1.2rem; }
+.danger-badge { background: color-mix(in srgb, var(--danger) 12%, transparent); color: var(--danger); }
+.import-page > label.wide { display: grid; gap: 0.35rem; margin: 0.75rem 0; }
+.import-page textarea { width: 100%; box-sizing: border-box; resize: vertical; }

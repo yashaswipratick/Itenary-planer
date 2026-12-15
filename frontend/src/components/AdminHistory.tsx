@@ -3,15 +3,8 @@ import { Link } from 'react-router-dom'
 import type { Change } from '../lib/types'
 import { useAsync } from '../lib/hooks'
 import { ErrorBox, Loading } from './Status'
+import { FIELD_LABELS } from '../lib/fieldLabels'
 
-const FIELD_LABELS: Record<string, string> = {
-  name: 'Name', country: 'Country', state: 'State / region', tagline: 'Tagline', summary: 'About',
-  bestTime: 'Best time to visit', historySourceUrl: 'History source', heroPhoto: 'Hero photo', area: 'Area',
-  circuit: 'Circuit', tags: 'Tags', crowd: 'Crowds', duration: 'Typical visit', overview: 'Overview',
-  whyFamous: 'Why it is famous', history: 'History', notes: 'Practical notes', mapQuery: 'Maps search text',
-  officialUrl: 'Official website', nearby: 'Nearby places', photos: 'Photos', visibility: 'Visibility',
-  noFreeSource: 'Marked “no free source”',
-}
 
 const ACTIONS: Record<Change['action'], string> = {
   CREATED: 'created', EDITED: 'edited', HIDDEN: 'hid', SHOWN: 'showed again',
