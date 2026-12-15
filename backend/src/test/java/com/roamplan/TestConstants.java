@@ -96,4 +96,8 @@ public final class TestConstants {
     public static final String SEARCH_PHOTO = "File:Zorbo falls from above.jpg";
     public static final String SEARCH_NON_FREE = "File:Zorbo falls nonfree.jpg";
     public static final String SEARCH_UNRELATED = "File:Unrelated waterfall.jpg";
+
+    /** Stands in for the commit and branch Render sets on a deploy (RENDER_GIT_COMMIT, RENDER_GIT_BRANCH). */
+    public static final String DEPLOY_COMMIT = "0123456789abcdef0123456789abcdef01234567";
+    public static final String DEPLOY_BRANCH = "test-branch";
 }

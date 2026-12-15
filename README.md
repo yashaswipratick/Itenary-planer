@@ -199,6 +199,8 @@ The token file can be the JSON downloaded from Astra or a text file containing o
 
    Render stores them encrypted and mounts them at `/etc/secrets/`; `render.yaml` only points at those paths. The API decodes the base64 bundle at startup (a plain zip also works, e.g. locally).
 3. Deploy, then check `https://<service>.onrender.com/actuator/health` returns `{"status":"UP"}`.
+   `https://<service>.onrender.com/actuator/info` shows the commit and branch Render is running (from Render's
+   `RENDER_GIT_COMMIT` / `RENDER_GIT_BRANCH`). Every merge to `dev` deploys once its GitHub checks pass.
 
 Free Render services sleep after about 15 minutes idle; the first request after that takes about a minute while the API wakes.
 

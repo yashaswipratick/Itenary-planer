@@ -66,7 +66,17 @@ roamplan:
     allowed-origins: ${ROAMPLAN_CORS_ORIGINS:}   # comma-separated; empty = same-origin only
 
 management:
+  info:
+    env:
+      enabled: true   # publish the info.* properties below at /actuator/info
   endpoints:
     web:
       exposure:
         include: health,info
+
+# What is running, at /actuator/info. Render sets RENDER_GIT_COMMIT and RENDER_GIT_BRANCH on every deploy;
+# they are empty when running elsewhere.
+info:
+  app:
+    commit: ${RENDER_GIT_COMMIT:}
+    branch: ${RENDER_GIT_BRANCH:}
