@@ -21,12 +21,12 @@
     },
     {
       "id": "kerala-border",
-      "name": "Kannur hills",
+      "name": "Kannur",
       "country": "India",
       "state": "Kerala",
-      "tagline": "Waterfalls and hill viewpoints in the Western Ghats foothills of eastern Kannur",
-      "summary": "Hill viewpoints and waterfalls in the Western Ghats foothills of eastern Kannur district, Kerala: Kalanki and the Areekamala viewpoint, and the Ezharakund and Alakapuri falls. The hill roads climb towards the Karnataka border, so the area combines easily with a trip to southern Coorg.",
-      "bestTime": "Post-monsoon (September to January) for flowing waterfalls with safer access; avoid heavy-rain days on hill roads.",
+      "tagline": "Forts, theyyam and drive-in beaches on the north Malabar coast, rising to Western Ghats hills",
+      "summary": "Kannur, the old Cannanore, is Kerala's northern district between the Arabian Sea and the Western Ghats, which form its eastern border with Karnataka's Kodagu. The coast holds the Portuguese-built St. Angelo Fort, the Arakkal palace of Kerala's only Muslim royal family and the British fort town of Thalassery, while Muzhappilangad is billed as the longest drive-in beach in Asia. Kannur is the main centre of theyyam, the ritual dance worship performed at shrines, family houses and sacred groves, and is known for handloom weaving. Inland, the ground climbs through Taliparamba and Iritty to forested hills, viewpoints and waterfalls; Paithalmala, at about 1,370 m, is among its highest hills.",
+      "bestTime": "November to February is the most comfortable: temperatures around 24 °C in December–January, calm seas and the heart of the theyyam season, which runs from about October to May (dates vary by shrine). April and May are hot, with daytime highs near 35 °C. The southwest monsoon (June to September) brings very heavy rain, about two-thirds of Kannur's roughly 3,400 mm a year; the hill waterfalls are at their fullest then, but landslides are common in the hills and the sea is rough.",
       "heroPhoto": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Beauty_of_Pulikurumba_3.jpg/960px-Beauty_of_Pulikurumba_3.jpg",
         "caption": "Forested ridges of the eastern Kannur hills, seen from Pulikurumba",
@@ -1355,7 +1355,7 @@
       "destinationId": "kerala-border",
       "name": "Kalanki — The Queen of Hills",
       "area": "Ullikkal",
-      "circuit": "Kannur Hills & Viewpoints",
+      "circuit": "Eastern Hills & Viewpoints",
       "tags": [
         "OFFBEAT",
         "Hill Viewpoint"
@@ -1390,7 +1390,7 @@
       "destinationId": "kerala-border",
       "name": "Alakapuri Waterfalls",
       "area": "Kanjirakolly",
-      "circuit": "Kannur Waterfalls",
+      "circuit": "Hill Waterfalls",
       "tags": [
         "OFFBEAT",
         "Waterfall"
@@ -1426,7 +1426,7 @@
       "destinationId": "kerala-border",
       "name": "Areekamala Viewpoint (Valiya Areekamala)",
       "area": "Valiya Areekamala",
-      "circuit": "Kannur Hills & Viewpoints",
+      "circuit": "Eastern Hills & Viewpoints",
       "tags": [
         "OFFBEAT",
         "Hill Views"
@@ -1453,7 +1453,7 @@
       "destinationId": "kerala-border",
       "name": "Ezharakund Waterfalls",
       "area": "Vellad / Kudianmala",
-      "circuit": "Kannur Waterfalls",
+      "circuit": "Hill Waterfalls",
       "tags": [
         "OFFBEAT",
         "Waterfall"
