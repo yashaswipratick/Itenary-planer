@@ -36,7 +36,7 @@ export default function DestinationPage() {
     <>
       <section className="dest-hero" style={d.heroPhoto ? { backgroundImage: `url("${d.heroPhoto.url}")` } : undefined}>
         <div className="dest-hero-inner">
-          <p className="eyebrow">{d.state}, {d.country}</p>
+          <p className="eyebrow">{[d.country, d.state, d.district].filter(Boolean).join(' › ')}</p>
           <h1>{d.name}</h1>
           <p>{d.tagline}</p>
         </div>

@@ -59,9 +59,9 @@ class HistoryRulesTest {
 
     @Test
     void clearedFieldsAndLongTextAreReadable() {
-        Destination before = new Destination("d", "Coorg", "India", "Karnataka", "Hills", "x".repeat(5000), null,
+        Destination before = new Destination("d", "Coorg", "India", "Karnataka", "Kodagu", "Hills", "x".repeat(5000), null,
                 null, A, T1, "a");
-        Destination after = new Destination("d", "Coorg", "India", "  ", "Hills", "y", null, null, null, T2, "a");
+        Destination after = new Destination("d", "Coorg", "India", "  ", "Kodagu", "Hills", "y", null, null, null, T2, "a");
         List<FieldChange> c = Changes.diff(Changes.snapshot(before), Changes.snapshot(after));
         assertThat(c).extracting(FieldChange::field).containsExactly("state", "summary", "heroPhoto");
         assertThat(c.get(0)).isEqualTo(new FieldChange("state", "Karnataka", null));

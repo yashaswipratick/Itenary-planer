@@ -73,6 +73,7 @@ class AdminCatalogIT extends IntegrationTest {
         body.put("name", name);
         body.put("country", "India");
         body.put("state", "Test State");
+        body.put("district", "Test District");
         body.put("tagline", "A tagline");
         body.put("summary", "A summary");
         body.put("bestTime", "October to March");
@@ -83,6 +84,7 @@ class AdminCatalogIT extends IntegrationTest {
         String id = newId();
         Response r = post("/api/admin/destinations", destinationBody(id, name), "Authorization", ADMIN);
         assertThat(r.status()).as("create destination").isEqualTo(201);
+        assertThat(r.body().get("district").asString()).as("district is saved").isEqualTo("Test District");
         createdDestinations.add(id);
         return r.body();
     }
