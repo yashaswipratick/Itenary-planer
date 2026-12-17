@@ -1,0 +1,1476 @@
+{
+ "destinations": [
+  {
+   "id": "udupi",
+   "fields": {
+    "name": "Udupi",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Udupi",
+    "tagline": "Temple town of the Krishna Matha, with Manipal and Pajaka beside it",
+    "summary": "Udupi is the district headquarters and a pilgrimage town built around the Sri Krishna Matha, founded in the 13th century by Madhvacharya, the Dvaita philosopher. Car Street and the eight monasteries (Ashta Mathas) are the heart of the town, with the older Anantheshwara temple next door. Within a few kilometres are Pajaka, Madhvacharya's birthplace, the Kunjarugiri hill shrine, Manipal's lake and heritage village, and the old Alupa-era capital of Barkur.",
+    "bestTime": "October to February is dry and mild. March to May is hot and humid; June to September brings very heavy monsoon rain (the district averages over 4,000 mm a year). The Krishna Matha is busiest around Krishna Janmashtami.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Udupi_Sri_Krishna_Matha"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Udipi_Shrikrishna_Temple.jpg",
+    "caption": "The Sri Krishna temple gateway in Udupi"
+   }
+  },
+  {
+   "id": "malpe-kaup",
+   "fields": {
+    "name": "Malpe and Kaup Coast",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Udupi",
+    "tagline": "Fishing harbour, basalt islands, lighthouse and delta backwaters on Udupi's shore",
+    "summary": "The coast west and south of Udupi packs in Malpe, the district's largest fishing harbour, and the ferry to St. Mary's Islands with their columns of ancient volcanic rock. South of Malpe the road runs past Kaup with its 1901 lighthouse, the quiet Mattu shore and Padubidri's beach, while to the north the Suvarna river splits into a delta of coconut islands at Kodi Bengre and Kemmannu.",
+    "bestTime": "October to March is the best window for beaches and boat rides. St. Mary's Island has been closed to visitors in the monsoon (a 2025 order covered 16 May to 15 September); check with Malpe ferry operators or the Udupi tourism office before travelling.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/St._Mary's_Islands"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Mary's_Island_uduppi.jpg",
+    "caption": "St. Mary's Island off Malpe"
+   }
+  },
+  {
+   "id": "kundapura",
+   "fields": {
+    "name": "Kundapura, Maravanthe and Kollur",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Udupi",
+    "tagline": "Five-river estuary beaches, Mukti Sthala temples and the Mookambika forest",
+    "summary": "North of Udupi the coast around Kundapura is a string of estuary beaches where the five rivers of the Panchagangavali meet the sea, from Kodi to Gangolli, Trasi and Maravanthe, where the highway runs between the sea and the Souparnika river. Inland sit three of the old Mukti Sthalas (Koteshwara, Anegudde and the Alupa-era village of Hattiangadi) and, 35 km from Kundapura, the Kollur Mookambika temple under the Kodachadri hills, with the Mookambika Wildlife Sanctuary and waterfalls behind it.",
+    "bestTime": "October to February for beaches, temples and forest walks. Waterfall trails (Koosalli, Belkal Theertha) are best after the monsoon, roughly October to December, and are risky during heavy rain. Kollur is crowded during Navaratri.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kollur_Mookambika_Temple"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maravanthe_Beach.jpg",
+    "caption": "Sunset at Maravanthe beach"
+   }
+  },
+  {
+   "id": "karkala",
+   "fields": {
+    "name": "Karkala",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Udupi",
+    "tagline": "Jain heritage town with a 42-foot Bahubali and a four-faced basadi",
+    "summary": "Karkala, the former Pandya Nagari, is one of Karnataka's main Jain centres. A monolithic Bahubali statue was consecrated here on 13 February 1432, and across from it stands the granite Chaturmukha Basadi of 1586. The town has lakes, the Hiriyangadi basadi with its tall manastambha, a basadi on an island in Anekere lake, and nearby the Kere Basadi at Varanga, the Nellitheertha cave temple and St Lawrence's shrine at Attur.",
+    "bestTime": "October to February. Summers are hot and the monsoon is very wet. Mahamastakabhisheka of the Bahubali statue is a rare event held at intervals of years; check dates locally.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Karkala"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gomateshwara_Statue_and_around,_Karkala_VRVTMRKOLLUR2015_(11).jpg",
+    "caption": "The Gommateshwara statue on its hill in Karkala"
+   }
+  },
+  {
+   "id": "hebri",
+   "fields": {
+    "name": "Hebri and Someshwara",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Udupi",
+    "tagline": "Western Ghats rainforest, Sita river and hidden falls below Agumbe",
+    "summary": "Hebri, Udupi district's newest taluk headquarters, sits at the foot of the Ghats on the road to Agumbe. The Someshwara Wildlife Sanctuary around it holds wet evergreen forest, king cobra country and the Sita river, with the Forest Department's Sitanadi nature camp and trek-in waterfalls such as Kudlu Theertha and Jomlu Theertha.",
+    "bestTime": "October to February for treks; the falls are fullest just after the monsoon, but the forest department has closed Kudlu Theertha during the monsoon for safety. Leeches are common in wet months. Check permits and closures at the Hebri or Someshwara forest office.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Someshwara_Wildlife_Sanctuary"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Someshwara_WLS_welecom_sign,_Agumbe_Ghat_(top_end)_(16043204810).jpg",
+    "caption": "Entrance sign of Someshwara Wildlife Sanctuary"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "udupi-krishna-matha",
+   "destinationId": "udupi",
+   "fields": {
+    "name": "Udupi Sri Krishna Matha",
+    "area": "Car Street, Udupi",
+    "circuit": "Krishna Matha and Car Street",
+    "tags": [
+     "temple",
+     "pilgrimage",
+     "Dvaita",
+     "Madhvacharya",
+     "food"
+    ],
+    "crowd": "Busy on weekends, festivals and Janmashtami; quietest on weekday mornings",
+    "duration": "2-3 hours",
+    "overview": "The temple of Krishna at the centre of Udupi, set among the eight monasteries (Ashta Mathas) of Car Street. Devotees see the deity not directly but through a silver-plated window with nine holes, and the temple serves free meals at noon.",
+    "whyFamous": "Founded in the 13th century by Madhvacharya, founder of the Dvaita school of Vedanta, who by tradition found the Krishna idol in a ball of gopichandana clay. Outside the temple the Kanakana Kindi window recalls the saint-poet Kanakadasa; legend says the idol turned to face him, though historians treat that as a later story and say the idol always faced west. The temple is popularly called Anna Brahma for feeding large numbers of devotees.",
+    "bestTime": "October to February. Weekday mornings for shorter queues; expect crowds at Janmashtami.",
+    "notes": "Timings reported by travel sites are roughly early morning to about 9:30 pm; check locally. Dress modestly. Karnataka Tourism lists entry as free with paid special darshan. The Anantheshwara temple stands in the same complex area.",
+    "mapQuery": "Udupi Sri Krishna Matha, Car Street, Udupi",
+    "nearby": [
+     "anantheshwara-temple-udupi",
+     "kunjarugiri-durga-temple",
+     "pajaka-kshetra",
+     "hasta-shilpa-heritage-village"
+    ],
+    "history": "The Krishna Matha was founded by the Vaishnavite saint Madhvacharya in the 13th century. Wikipedia notes that the Kanakadasa story of the idol turning west is a folk tradition recorded centuries later; historical records place the idol facing west from the temple's founding. Kanakadasa, a non-Brahmin devotee, is said to have seen the deity through a crack in the wall that the chief priest Vadiraja Tirtha widened into the window now called Kanakana Kindi.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Udupi_Sri_Krishna_Matha"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Udipi_Shrikrishna_Temple.jpg",
+     "caption": "Entrance gateway of the Udupi Sri Krishna temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Udupi_Sri_krishna_temple_01.jpg",
+     "caption": "The temple front at night"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:KANAKANA_KINDI(_WINDOW).JPG",
+     "caption": "Kanakana Kindi, the window through which Krishna is viewed"
+    }
+   ]
+  },
+  {
+   "id": "anantheshwara-temple-udupi",
+   "destinationId": "udupi",
+   "fields": {
+    "name": "Anantheshwara Temple",
+    "area": "Car Street, Udupi",
+    "circuit": "Krishna Matha and Car Street",
+    "tags": [
+     "temple",
+     "Shiva",
+     "Alupa",
+     "pilgrimage"
+    ],
+    "crowd": "Quiet compared with the Krishna Matha",
+    "duration": "30-45 minutes",
+    "overview": "A Shiva temple beside the Krishna Matha, regarded as the oldest temple in Udupi and managed by the Puttige Matha, one of the Ashta Mathas.",
+    "whyFamous": "According to Wikipedia it was built under the Alupa kings in the 8th century CE and is considered among the oldest in Tulu Nadu. Sanskrit texts call the town Rajata Pitha (silver seat) after the legend of King Ramabhoja worshipping Shiva here. It is said to be where Madhvacharya wrote and taught his Tattvavada works.",
+    "bestTime": "October to February; early morning.",
+    "notes": "Hours reported as about 4 am to 9 pm; check locally.",
+    "mapQuery": "Anantheshwara Temple, Car Street, Udupi",
+    "nearby": [
+     "udupi-krishna-matha",
+     "kunjarugiri-durga-temple",
+     "pajaka-kshetra"
+    ],
+    "history": "Built in the 8th century CE during Alupa rule and described as the oldest temple in Udupi, managed by Puttige Matha. Madhva Brahmins serve as priests and follow rituals set by Madhvacharya's Tantra Sara Sangraha.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Anantheshwara_Temple,_Udupi"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kunjarugiri-durga-temple",
+   "destinationId": "udupi",
+   "fields": {
+    "name": "Kunjarugiri Durga Temple",
+    "area": "Kunjarugiri, near Shankarapura",
+    "circuit": "Pajaka and Kunjarugiri",
+    "tags": [
+     "hill temple",
+     "Durga",
+     "viewpoint",
+     "Madhvacharya"
+    ],
+    "crowd": "Quiet except festivals and school trips",
+    "duration": "1-1.5 hours",
+    "overview": "A hilltop Durga temple (Durga Betta) reached by nearly 250 to 300 steps, about 11 km from Udupi. The hill has four sacred ponds and views over the coastal plain.",
+    "whyFamous": "Tradition credits Parashurama with installing the Durga idol here. Madhvacharya is said to have visited as a child; a rock in a cave bears footprints venerated as his, and four tirthas (Dhanus, Gada, Bana and Parashu) circle the hill.",
+    "bestTime": "October to February; go in the morning or late afternoon.",
+    "notes": "Offbeat blog sources describe a nearby Chamundeshwari hilltop shrine facing Kunjarugiri; unverified, check locally. Combine with Pajaka (1-2 km).",
+    "mapQuery": "Kunjarugiri Durga Temple, Udupi",
+    "nearby": [
+     "pajaka-kshetra",
+     "udupi-krishna-matha"
+    ],
+    "history": "Legend recorded by Wikipedia: Parashurama made a nose ring from a pearl found in the sea and adorned the idol; the sea is said to keep moving closer to the hill. Madhvacharya reportedly leapt from here to Pajaka when his mother called. These are traditions, not documented history.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kunjarugiri"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Main_entrance_of_Durga_temple_Kunjarugiri.jpg",
+     "caption": "Main entrance of the Durga temple on Kunjarugiri hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kunjarugiri-08.jpg",
+     "caption": "View from the hilltop"
+    }
+   ]
+  },
+  {
+   "id": "pajaka-kshetra",
+   "destinationId": "udupi",
+   "fields": {
+    "name": "Pajaka Kshetra",
+    "area": "Pajaka, Udupi taluk",
+    "circuit": "Pajaka and Kunjarugiri",
+    "tags": [
+     "pilgrimage",
+     "Madhvacharya",
+     "village",
+     "Dvaita"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "The village where the Dvaita philosopher Madhvacharya was born, with shrines associated with him, a short drive from Udupi.",
+    "whyFamous": "Pajaka is the birthplace of Sri Madhvacharya, founder of the Dvaita school, which gave rise to the Udupi Ashta Mathas.",
+    "bestTime": "October to February.",
+    "notes": "Wikipedia gives only the birthplace fact; details of the shrines and any visiting hours are unconfirmed, so check locally. Pairs naturally with Kunjarugiri, about 1 to 2 km away.",
+    "mapQuery": "Pajaka Kshetra, Udupi",
+    "nearby": [
+     "kunjarugiri-durga-temple",
+     "udupi-krishna-matha"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "hasta-shilpa-heritage-village",
+   "destinationId": "udupi",
+   "fields": {
+    "name": "Hasta Shilpa Heritage Village",
+    "area": "Manipal",
+    "circuit": "Manipal",
+    "tags": [
+     "museum",
+     "heritage",
+     "architecture",
+     "Manipal"
+    ],
+    "crowd": "Moderate; guided tours at set times",
+    "duration": "1.5-2 hours",
+    "overview": "An open-air museum in Manipal of restored and reconstructed traditional houses and timber structures from across peninsular India, with craft displays.",
+    "whyFamous": "Created by Udupi banker Vijayanath Shenoy (1934-2017), who opened it in 1997. Karnataka Tourism describes it as an open-air museum of restored timber homes and palaces, about 5 km from Udupi railway station.",
+    "bestTime": "Year-round except heavy rain; October to February is pleasant.",
+    "notes": "Hours and fees vary by source (commonly 10 am to 5 pm, a day of the week closed, adult ticket around INR 200-300). Check locally before going. Address reported as near Christ Church, Alevoor-Manipal Road.",
+    "mapQuery": "Hasta Shilpa Heritage Village, Manipal",
+    "nearby": [
+     "manipal-lake",
+     "udupi-krishna-matha"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Udupi_August_2023_(53123183686).jpg",
+     "caption": "Traditional houses in the heritage village grounds"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Udupi_August_2023_(53123385164).jpg",
+     "caption": "A restored timber house with a fountain"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "manipal-lake",
+   "destinationId": "udupi",
+   "fields": {
+    "name": "Manipal Lake",
+    "area": "Manipal",
+    "circuit": "Manipal",
+    "tags": [
+     "lake",
+     "boating",
+     "town",
+     "Manipal"
+    ],
+    "crowd": "Busy on evenings and weekends",
+    "duration": "1 hour",
+    "overview": "The small freshwater lake in the middle of Manipal, roughly 500 m across, with boating. The town takes its name from it.",
+    "whyFamous": "Manipal's name derives from the Tulu 'Manna Palla', 'muddy lake', commonly called Manipal Lake. Nearby student haunts include End Point and Tree Park.",
+    "bestTime": "Evenings, October to February.",
+    "notes": "Travel sites report a small entry fee and hourly boat hire; confirm on site. Manipal also has several university museums (anatomy, TMA Pai); opening rules vary, check locally.",
+    "mapQuery": "Manipal Lake, Manipal, Udupi",
+    "nearby": [
+     "hasta-shilpa-heritage-village",
+     "udupi-krishna-matha"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "barkur",
+   "destinationId": "udupi",
+   "fields": {
+    "name": "Barkur",
+    "area": "Barkur, Brahmavar taluk",
+    "circuit": "Around Udupi",
+    "tags": [
+     "heritage",
+     "temples",
+     "Alupa",
+     "fort ruins",
+     "Jain basadi"
+    ],
+    "crowd": "Quiet",
+    "duration": "2-3 hours",
+    "overview": "A temple town on the Seetha river, 16 km from Udupi, with Chowlikere Ganapathy temple, the large Panchalingeshwara temple, the ruined Kathale Basadi and remains of a Vijayanagara-era fort.",
+    "whyFamous": "Barkur (Barakanyapura) was an ancient capital of the Alupa kingdom and later a flourishing port in the 15th and 16th centuries. Its tiled-roof temples look like Kerala temples but have no gopurams.",
+    "bestTime": "October to February.",
+    "notes": "Candidate sub-sites such as Mekkekattu and Kallu Ganapathi temples are mentioned by one blog only and are not listed separately. Check temple timings locally.",
+    "mapQuery": "Barkur, Udupi",
+    "nearby": [
+     "udupi-krishna-matha",
+     "hasta-shilpa-heritage-village"
+    ],
+    "history": "Wikipedia states Barkur was the capital of the Alupa kingdom, a Vijayanagara province in the 14th century (governor Pandarideva under Harihara II) and a Hoysala sub-capital for a time. Two forts' remains survive. Kathale Basadi is dated by archaeologists to the 8th to 12th century; the fort is attributed to Harihara I and spreads over about 20 acres.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Barkur"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kattale_basadi.jpg",
+     "caption": "Kattale basadi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:'KALCHAPRA'_monument..JPG",
+     "caption": "A stone monument in Barkur"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:'St_Peter's_Church'_in_Barkur_town..JPG",
+     "caption": "St Peter's Church in Barkur town"
+    }
+   ]
+  },
+  {
+   "id": "malpe-beach",
+   "destinationId": "malpe-kaup",
+   "fields": {
+    "name": "Malpe Beach and Sea Walk",
+    "area": "Malpe",
+    "circuit": "Malpe and the islands",
+    "tags": [
+     "beach",
+     "harbour",
+     "sea walk",
+     "fishing"
+    ],
+    "crowd": "Busy at sunset and weekends",
+    "duration": "2-3 hours",
+    "overview": "A sandy beach beside one of the Karnataka coast's biggest fishing harbours, about 6 km west of Udupi, with a sea walk and the tourist jetty for St. Mary's Island boats.",
+    "whyFamous": "Malpe is an old port: Ptolemy mentions it in the 2nd century CE, according to Wikipedia. The sea walk (inaugurated 27 January 2018) looks over the beach, St. Mary's Island and Bhadargad Island, and the beach has a statue of a fishing family and a 15-foot Jatayu statue.",
+    "bestTime": "October to March; sunset.",
+    "notes": "Strong currents in the monsoon; follow lifeguard and police warnings. Tickets for St. Mary's Island are sold at the beach.",
+    "mapQuery": "Malpe Beach, Udupi",
+    "nearby": [
+     "st-marys-islands",
+     "daria-bahadurgad-fort",
+     "kaup-beach-lighthouse"
+    ],
+    "history": "Wikipedia notes Malpe is an ancient sea port, mentioned by the Greek geographer Ptolemy in the 2nd century CE. The sea walk was inaugurated on 27 January 2018.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Malpe"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_at_Malpe_Beach.jpg",
+     "caption": "Sunrise over the Malpe breakwater"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malpe_(2071132608).jpg",
+     "caption": "Fishing boats in Malpe harbour"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malpe_(2071126452).jpg",
+     "caption": "Malpe beach"
+    }
+   ]
+  },
+  {
+   "id": "st-marys-islands",
+   "destinationId": "malpe-kaup",
+   "fields": {
+    "name": "St. Mary's Islands",
+    "area": "Off Malpe",
+    "circuit": "Malpe and the islands",
+    "tags": [
+     "island",
+     "geology",
+     "boat",
+     "National Geological Monument"
+    ],
+    "crowd": "Busy on weekends in season",
+    "duration": "2-3 hours",
+    "overview": "A chain of four small uninhabited islands off Malpe, famous for columnar lava, with palm trees, shells and a short boat ride from the Malpe jetty.",
+    "whyFamous": "The islands are known for columnar rhyolitic lava, with columns up to about 6 m, and were declared a National Geological Monument by the Geological Survey of India. Wikipedia says Vasco da Gama landed here in 1498, set up a cross and named one island O Padrao de Santa Maria.",
+    "bestTime": "Mid-September to May when boats run.",
+    "notes": "Access in 2026: boats do not run in the monsoon. A 2025 order closed the island from 16 May to 15 September, and in 2025 boats had not resumed by 16 September because of rough seas. Reported return fares are about INR 250-300, boats often leave when enough passengers gather. Check with Malpe ferry operators first.",
+    "mapQuery": "St. Mary's Island, Malpe",
+    "nearby": [
+     "malpe-beach",
+     "daria-bahadurgad-fort"
+    ],
+    "history": "Per Wikipedia, Vasco da Gama landed on the islands in 1498 and named one of them in honour of Mary; the Geological Survey of India declared them a National Geological Monument (the article gives both 1975 and 2001). The basalt dates to more than 90 million years ago according to the article's scientific studies; other sources give differing ages.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/St._Mary's_Islands"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Mary's_Island_uduppi.jpg",
+     "caption": "St. Mary's Island seen from the rocks"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Highest_point_on_the_Island.jpg",
+     "caption": "Columnar basalt on the highest point of the island"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cocoanut_Island.jpg",
+     "caption": "Basalt columns and the sandy shore"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Mary's_island_4.jpg",
+     "caption": "Rock formations on the island"
+    }
+   ]
+  },
+  {
+   "id": "daria-bahadurgad-fort",
+   "destinationId": "malpe-kaup",
+   "fields": {
+    "name": "Daria Bahadurgad Island",
+    "area": "Off Malpe",
+    "circuit": "Malpe and the islands",
+    "tags": [
+     "fort",
+     "island",
+     "history"
+    ],
+    "crowd": "Rarely visited",
+    "duration": "Seen from Malpe or on boat trips",
+    "overview": "One of the four islands of the St. Mary's chain, named Daryabahadurgarh Island in the geological description, with a fort ruin associated with it by travel sources.",
+    "whyFamous": "Travel sites say a fort here was built by Basavappa Naik and sits about 2 km from Malpe; Wikipedia names the island as part of the St. Mary's chain.",
+    "bestTime": "October to March.",
+    "notes": "Thin entry: only a travel blog (Traveltriangle) describes the fort; Wikipedia only names the island. Visiting arrangements are unclear; ask boatmen at Malpe.",
+    "mapQuery": "Daria Bahadurgad, Malpe",
+    "nearby": [
+     "malpe-beach",
+     "st-marys-islands"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kaup-beach-lighthouse",
+   "destinationId": "malpe-kaup",
+   "fields": {
+    "name": "Kaup Beach and Lighthouse",
+    "area": "Kaup",
+    "circuit": "Kaup and the south coast",
+    "tags": [
+     "beach",
+     "lighthouse",
+     "fort",
+     "temples"
+    ],
+    "crowd": "Busy at sunset",
+    "duration": "1.5-2 hours",
+    "overview": "A rocky-edged beach with a 27 m lighthouse that can be climbed for views, a fort ruin on the headland and the three Mariamma shrines of Kaup town.",
+    "whyFamous": "The British Raj built the lighthouse in 1901; it is 27.12 m tall according to Wikipedia. The Kapu Fort was constructed in 1743 by Basappa Nayaka of the Keladi dynasty and later reinforced by Tipu Sultan as a coastal battery.",
+    "bestTime": "October to March, late afternoon.",
+    "notes": "The lighthouse climb is reported at about INR 10, with a small camera fee; hours differ by source (often late afternoon). The national lighthouse portal has ticket booking; check locally.",
+    "mapQuery": "Kaup Lighthouse, Kapu, Udupi",
+    "nearby": [
+     "mattu-beach",
+     "padubidri-beach",
+     "malpe-beach"
+    ],
+    "history": "Wikipedia (Kapu, Udupi): fort built 1743 by Basappa Nayaka of Keladi; Tipu Sultan occupied it in the late 18th century; the lighthouse was built in 1901 by the British and is 27.12 m high.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kapu,_Udupi"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kapu_Beach_Lighthouse_.jpg",
+     "caption": "Kapu lighthouse and rocks from above"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaup_beach_light_house_(2146232846).jpg",
+     "caption": "Kaup lighthouse against the sky"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lighthouse_kaup.jpg",
+     "caption": "The striped Kaup lighthouse"
+    }
+   ]
+  },
+  {
+   "id": "mattu-beach",
+   "destinationId": "malpe-kaup",
+   "fields": {
+    "name": "Mattu Beach",
+    "area": "Mattu, near Katapady",
+    "circuit": "Kaup and the south coast",
+    "tags": [
+     "beach",
+     "village",
+     "brinjal",
+     "quiet"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A quiet strip of coast between the sea and a small river, reached from Katapady via the Annekatta bridge. The village is known for the pale round Mattu gulla brinjal.",
+    "whyFamous": "Mattu gulla is grown only here, per Wikipedia, and the first harvest is offered to Krishna at the Udupi Matha; the seed is said to come from Vadiraja Swami.",
+    "bestTime": "October to February.",
+    "notes": "Travel sites mention bioluminescence at night in some seasons; unverified. Swim only where locals advise.",
+    "mapQuery": "Mattu Beach, Udupi",
+    "nearby": [
+     "kaup-beach-lighthouse",
+     "padubidri-beach"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mattu_beach1.jpg",
+     "caption": "Mattu beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mattu_beach.jpg",
+     "caption": "Mattu beach and rocks"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mattigulla.jpg",
+     "caption": "Mattu gulla, the local round brinjal"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "padubidri-beach",
+   "destinationId": "malpe-kaup",
+   "fields": {
+    "name": "Padubidri Beach",
+    "area": "Padubidri",
+    "circuit": "Kaup and the south coast",
+    "tags": [
+     "beach",
+     "Blue Flag",
+     "family"
+    ],
+    "crowd": "Moderate; busy at weekends",
+    "duration": "1-3 hours",
+    "overview": "A clean beach on the Udupi-Mangaluru stretch of the coast, listed among the places of interest at Padubidri as a Blue Flag beach.",
+    "whyFamous": "Padubidri Beach has Blue Flag certification according to Karnataka Tourism and Wikipedia's Padubidri page lists it as the 'Blue Flag Beach'. Padubidri town is also known for the biennial Dakkebali ritual.",
+    "bestTime": "October to March.",
+    "notes": "Travel sites report a small entry fee (about INR 30) and set hours; confirm on site. Blue Flag status is reviewed periodically; check current status.",
+    "mapQuery": "Padubidri Blue Flag Beach, Udupi",
+    "nearby": [
+     "kaup-beach-lighthouse",
+     "mattu-beach"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kodi-bengre",
+   "destinationId": "malpe-kaup",
+   "fields": {
+    "name": "Kodi Bengre and Suvarna Delta",
+    "area": "Tonse, Kodi Bengre",
+    "circuit": "Suvarna delta",
+    "tags": [
+     "backwaters",
+     "delta",
+     "houseboat",
+     "beach"
+    ],
+    "crowd": "Quiet, busier at weekends",
+    "duration": "2-3 hours",
+    "overview": "A thin 4 km strip of land where the Suvarna river meets the sea, splitting into a delta of a dozen coconut-covered islands. Houseboat rides run in the backwaters.",
+    "whyFamous": "Wikipedia describes Bengre as a strip almost 4 km long holding back the sea on one side and the river on the other, barely 50 m wide at places, nicknamed Delta Beach. The islands are known as Kuduru.",
+    "bestTime": "October to March.",
+    "notes": "Houseboat operators and rates vary; ask locally. Roughly 12 km from Udupi according to blogs.",
+    "mapQuery": "Kodi Bengre Beach, Udupi",
+    "nearby": [
+     "kemmannu-hanging-bridge",
+     "malpe-beach"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tonse_hanging_bridge.jpg",
+     "caption": "Backwaters at Kodi Bengre"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kemmannu-hanging-bridge",
+   "destinationId": "malpe-kaup",
+   "fields": {
+    "name": "Kemmannu Hanging Bridge",
+    "area": "Kemmannu, Tonse",
+    "circuit": "Suvarna delta",
+    "tags": [
+     "bridge",
+     "backwaters",
+     "island"
+    ],
+    "crowd": "Quiet",
+    "duration": "45-60 minutes",
+    "overview": "A suspension footbridge across a branch of the Suvarna river linking Thimmankudru island to the mainland, with palms and fishing boats around.",
+    "whyFamous": "Wikipedia says the bridge was built by 2 Karnataka Engineer NCC with local contributions and named Deepak after a late NCC cadet. A travel guide gives its length as about 280 ft.",
+    "bestTime": "October to March, morning or evening.",
+    "notes": "Walk with care and avoid crowding the bridge. Check the bridge's current condition with locals.",
+    "mapQuery": "Kemmannu Hanging Bridge, Udupi",
+    "nearby": [
+     "kodi-bengre"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tonse_hanging_bridge.jpg",
+     "caption": "Hanging bridge at Tonse, Kemmannu"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kodi-beach-kundapura",
+   "destinationId": "kundapura",
+   "fields": {
+    "name": "Kodi Beach (Kundapura)",
+    "area": "Kodi, Kundapura",
+    "circuit": "Kundapura coast",
+    "tags": [
+     "beach",
+     "estuary",
+     "sea walk"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A beach about 4 km from Kundapura where the Panchagangavali river reaches the sea, with a long sea walk and views across the estuary to Gangolli.",
+    "whyFamous": "Karnataka's district page lists Kodi among the Arabian Sea beaches; a blog notes the Gangolli end point lies opposite Kodi across the river.",
+    "bestTime": "October to March.",
+    "notes": "Not the same as Kodi Bengre near Udupi. Reported distances come from blogs; check locally.",
+    "mapQuery": "Kodi Beach, Kundapura",
+    "nearby": [
+     "gangolli",
+     "trasi-beach",
+     "maravanthe-beach"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kundapur_estury.jpg",
+     "caption": "The Kundapur estuary"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "gangolli",
+   "destinationId": "kundapura",
+   "fields": {
+    "name": "Gangolli",
+    "area": "Gangolli, Kundapura taluk",
+    "circuit": "Kundapura coast",
+    "tags": [
+     "estuary",
+     "fishing port",
+     "backwaters",
+     "church"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A peninsula town at the mouth of the Panchagangavali estuary with a working fishing harbour, backwaters and an old Catholic parish.",
+    "whyFamous": "Five rivers (Souparnika, Varahi, Kedaka, Chakra, Kubja) meet here as the Panchagangavali. Wikipedia says Alupa and then Vijayanagara and Keladi rule held the area, and the Portuguese had a trading factory at Gangolli; the Keladi forces destroyed their fleet here in the 1650s.",
+    "bestTime": "October to March.",
+    "notes": "Wikipedia mentions tourists joining fishermen on fishing trips; arrangements are informal, ask locally.",
+    "mapQuery": "Gangolli, Kundapura",
+    "nearby": [
+     "kodi-beach-kundapura",
+     "trasi-beach",
+     "maravanthe-beach"
+    ],
+    "history": "Wikipedia (Kundapur): the Portuguese set up trading factories at Basrur and Gangolli; Keladi forces under Shivappa Nayaka destroyed the Portuguese fleet at Gangolli by 1652 and the Portuguese left the region by 1654.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kundapur"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mackerel_unloaded_on_Gangolli_Bunder.jpg",
+     "caption": "Mackerel unloaded at Gangolli bunder"
+    }
+   ]
+  },
+  {
+   "id": "trasi-beach",
+   "destinationId": "kundapura",
+   "fields": {
+    "name": "Trasi Beach",
+    "area": "Trasi, 12 km north of Kundapura",
+    "circuit": "Kundapura coast",
+    "tags": [
+     "beach",
+     "turtles",
+     "quiet"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A quiet beach on the highway north of Kundapura, a nesting site for Olive Ridley sea turtles according to Wikipedia.",
+    "whyFamous": "The village's beach is a nesting destination for Olive Ridley turtles and sits near Maravanthe.",
+    "bestTime": "October to March.",
+    "notes": "Wikipedia only states the nesting fact; nesting season and any turtle-watch programme are unverified. Keep lights off at night and keep away from nests.",
+    "mapQuery": "Trasi Beach, Kundapura",
+    "nearby": [
+     "maravanthe-beach",
+     "gangolli"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trasi_beach.jpg",
+     "caption": "Waves at Trasi beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trasi_beach_1.jpg",
+     "caption": "Trasi beach"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "maravanthe-beach",
+   "destinationId": "kundapura",
+   "fields": {
+    "name": "Maravanthe Beach",
+    "area": "Maravanthe, Byndoor taluk",
+    "circuit": "Kundapura coast",
+    "tags": [
+     "beach",
+     "river",
+     "highway",
+     "sunset"
+    ],
+    "crowd": "Moderate on weekends",
+    "duration": "1-2 hours",
+    "overview": "A beach where the national highway runs between the Arabian Sea and the Souparnika river, giving a sea on one side and a river on the other.",
+    "whyFamous": "Wikipedia notes Outlook Traveller called it one of Karnataka's most beautiful beaches. The Souparnika almost touches the sea here before turning west. Nicknamed Virgin Beach.",
+    "bestTime": "October to March; sunset.",
+    "notes": "Home stays and resorts are nearby; a Maraswamy temple is mentioned by one blog. Stay out of rough sea.",
+    "mapQuery": "Maravanthe Beach, Byndoor",
+    "nearby": [
+     "trasi-beach",
+     "kollur-mookambika-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maravanthe_Beach.jpg",
+     "caption": "Sunset at Maravanthe beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maravanthe_Beach_(8321056203).jpg",
+     "caption": "The highway beside the sea at Maravanthe"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maravanthe_Beach_(8321048619).jpg",
+     "caption": "Maravanthe beach"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "koteshwara-kotilingeshwara-temple",
+   "destinationId": "kundapura",
+   "fields": {
+    "name": "Koteshwara Kotilingeshwara Temple",
+    "area": "Koteshwara, Kundapura taluk",
+    "circuit": "Mukti Sthala temples",
+    "tags": [
+     "temple",
+     "Shiva",
+     "Mukti Sthala",
+     "festival"
+    ],
+    "crowd": "Very busy during Kodi Habba",
+    "duration": "1 hour",
+    "overview": "An ancient Shiva temple with a large tank (Kotitirtha, about 4 acres), one of the Mukti Sthalas of coastal Karnataka.",
+    "whyFamous": "Wikipedia lists Koteshwara among the Seven Mukti Sthalas associated with Parashurama. The annual Kodi Habba festival in November or December draws large crowds for a chariot procession.",
+    "bestTime": "October to February; Kodi Habba in November-December.",
+    "notes": "The Wikipedia article is the only detailed source; check temple timings locally.",
+    "mapQuery": "Kotilingeshwara Temple, Koteshwara, Kundapura",
+    "nearby": [
+     "anegudde-vinayaka-temple",
+     "hattiangadi-siddhivinayaka-temple"
+    ],
+    "history": "Legend says a million sages meditated here, giving the name Kotee-Ishwara. Locals believe the Pandavas built the temple, but some stone inscriptions link it to the rulers of Basrur (Wikipedia).",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Koteshwara"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "anegudde-vinayaka-temple",
+   "destinationId": "kundapura",
+   "fields": {
+    "name": "Anegudde Vinayaka Temple",
+    "area": "Kumbhashi, Kundapura taluk",
+    "circuit": "Mukti Sthala temples",
+    "tags": [
+     "temple",
+     "Ganesha",
+     "Mukti Sthala",
+     "hill"
+    ],
+    "crowd": "Busy on festival days",
+    "duration": "1 hour",
+    "overview": "A well-known Ganesha temple on the Anegudde hillock at Kumbhashi, beside the highway between Udupi and Kundapura.",
+    "whyFamous": "Kumbhashi is one of the seven Mukti Sthalas and its Ganapati temple is mentioned in Vadiraja Tirtha's Tirtha Prabandha, according to Wikipedia.",
+    "bestTime": "October to March; Rathotsava is held in early December per a travel blog.",
+    "notes": "Hours reported about 6 am to 8:30 pm; check locally.",
+    "mapQuery": "Anegudde Vinayaka Temple, Kumbhashi",
+    "nearby": [
+     "koteshwara-kotilingeshwara-temple",
+     "hattiangadi-siddhivinayaka-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anegudde_Sri_Vinayaka_Temple_22_08_26_260000.jpeg",
+     "caption": "Anegudde Sri Vinayaka temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anegudde_Sri_Vinayaka_Temple_22_08_37_641000.jpeg",
+     "caption": "Anegudde temple and its tree"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "hattiangadi-siddhivinayaka-temple",
+   "destinationId": "kundapura",
+   "fields": {
+    "name": "Hattiangadi Siddhivinayaka Temple",
+    "area": "Hattiangadi, Kundapura taluk",
+    "circuit": "Mukti Sthala temples",
+    "tags": [
+     "temple",
+     "Ganesha",
+     "Alupa",
+     "Varahi river"
+    ],
+    "crowd": "Moderate",
+    "duration": "1-1.5 hours",
+    "overview": "A Ganesha temple on the bank of the Varahi river, said to be the only temple in India where Vinayaka's idol has matted hair; the village also has old basadis and temples.",
+    "whyFamous": "Wikipedia says the idol is carved in Saligrama stone, about 2.5 ft high, and the temple is thought to date to the 7th or 8th century. Hattiangadi (Pattinagara) was the capital of the Alupa dynasty.",
+    "bestTime": "October to March.",
+    "notes": "Photography and timings are set by the temple; check locally.",
+    "mapQuery": "Hattiangadi Siddhivinayaka Temple, Kundapura",
+    "nearby": [
+     "koteshwara-kotilingeshwara-temple",
+     "anegudde-vinayaka-temple"
+    ],
+    "history": "Hattiangadi was an Alupa capital in the 7th-8th centuries, later ruled by the Hoysalas, and was known as Goshtipura for its debates (Wikipedia). The village also has Jain basadis and several old temples.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hattiangadi"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kollur-mookambika-temple",
+   "destinationId": "kundapura",
+   "fields": {
+    "name": "Kollur Mookambika Temple",
+    "area": "Kollur, Byndoor taluk",
+    "circuit": "Kollur and the ghats",
+    "tags": [
+     "temple",
+     "Devi",
+     "pilgrimage",
+     "Kodachadri",
+     "Mukti Sthala"
+    ],
+    "crowd": "Very busy, especially in Navaratri and on weekends",
+    "duration": "2-3 hours",
+    "overview": "A Devi temple on the southern bank of the Souparnika river at the foot of the Kodachadri hills, one of the five or seven Mukti Sthalas of the region.",
+    "whyFamous": "The main deity is a self-born linga with a golden line, with a four-armed panchaloha idol of Mookambika installed by Adi Shankara according to tradition. Many pilgrims come from Kerala. Rathotsava in Phalguna and Navaratri in Ashwin are the main festivals.",
+    "bestTime": "October to February; avoid Navaratri crowds if you prefer quiet.",
+    "notes": "Timings reported as about 5:30 am to 1:30 pm and 3 pm to 9 pm; check locally. Temple is within the Mookambika Wildlife Sanctuary.",
+    "mapQuery": "Kollur Mookambika Temple",
+    "nearby": [
+     "mookambika-wildlife-sanctuary",
+     "koosalli-falls",
+     "belkal-theertha-falls",
+     "maravanthe-beach"
+    ],
+    "history": "Wikipedia recounts the legend that Goddess Shakti slew the demon Mookasura here, giving the name Mookambika, and that Adi Shankara established the present form. Wikipedia also notes a popular belief about a 2,400-year-old iron pillar here is mistaken: the pillar is at the Kodachadri Moola Mookambika temple.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kollur_Mookambika_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mookambika_temple_inside-2.jpg",
+     "caption": "Devotees inside the Mookambika temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Mookambika_Temple,_Kollur.jpg",
+     "caption": "Sri Mookambika Temple, Kollur"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mangalore_yogesa_03.JPG",
+     "caption": "Temple signboard at Kollur"
+    }
+   ]
+  },
+  {
+   "id": "mookambika-wildlife-sanctuary",
+   "destinationId": "kundapura",
+   "fields": {
+    "name": "Mookambika Wildlife Sanctuary",
+    "area": "Kollur and Kodachadri",
+    "circuit": "Kollur and the ghats",
+    "tags": [
+     "wildlife",
+     "forest",
+     "Kodachadri",
+     "birds"
+    ],
+    "crowd": "Quiet",
+    "duration": "Half to full day",
+    "overview": "A 370 sq km Western Ghats sanctuary behind Kollur with evergreen forest, grassland and the Kodachadri hills.",
+    "whyFamous": "Wikipedia: notified in 1974, expanded to 370.37 sq km; home to tiger, leopard, dhole, gaur, lion-tailed macaque, king cobra and hornbills. Kollur temple and the Chakra and Souparnika rivers lie within it.",
+    "bestTime": "October to February.",
+    "notes": "Access is controlled by the Forest Department; permits and routes (including Kodachadri) can change. A travel blog mentions Anejhari butterfly camp stays inside the sanctuary; unconfirmed. Check locally.",
+    "mapQuery": "Mookambika Wildlife Sanctuary, Kollur",
+    "nearby": [
+     "kollur-mookambika-temple",
+     "koosalli-falls",
+     "belkal-theertha-falls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kudajadri_Hills_during_Monsoon.jpg",
+     "caption": "Kodachadri hills in the monsoon"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mookambika_Wildlife_Sanctuary.jpg",
+     "caption": "Forest and hills in the Mookambika sanctuary"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "koosalli-falls",
+   "destinationId": "kundapura",
+   "fields": {
+    "name": "Koosalli Falls",
+    "area": "Koosalli, Byndoor taluk",
+    "circuit": "Kollur and the ghats",
+    "tags": [
+     "waterfall",
+     "trek",
+     "monsoon"
+    ],
+    "crowd": "Quiet",
+    "duration": "Half day",
+    "overview": "A multi-tiered waterfall in a deep forested gorge near Koosalli village, reached by a trek of about 4 km each way according to a blog.",
+    "whyFamous": "Wikipedia describes six cascades dropping from a height of 470 feet.",
+    "bestTime": "October to December after the monsoon.",
+    "notes": "Trails can be slippery and dangerous in heavy rain; go with local guides and check forest department rules. Another blog lists Arasinagundi and Kudumari falls nearby; not verified.",
+    "mapQuery": "Koosalli Falls, Byndoor",
+    "nearby": [
+     "belkal-theertha-falls",
+     "kollur-mookambika-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "belkal-theertha-falls",
+   "destinationId": "kundapura",
+   "fields": {
+    "name": "Belkal Theertha Falls",
+    "area": "Near Kollur, Byndoor taluk",
+    "circuit": "Kollur and the ghats",
+    "tags": [
+     "waterfall",
+     "trek",
+     "forest"
+    ],
+    "crowd": "Quiet",
+    "duration": "3-4 hours",
+    "overview": "A waterfall of about 300 ft reached by a rainforest trail near Kollur; one blog gives the trek as about 3 km each way, via Gulvadi.",
+    "whyFamous": "Karnataka Tourism's Udupi page lists it as a roughly 300 ft waterfall reached by a rainforest trail.",
+    "bestTime": "October to December.",
+    "notes": "Thin entry, from Karnataka Tourism and a blog. Trek permission and closures change; check with the Forest Department and locals.",
+    "mapQuery": "Belkal Theertha Falls, Kollur",
+    "nearby": [
+     "koosalli-falls",
+     "kollur-mookambika-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "gommateshwara-statue-karkala",
+   "destinationId": "karkala",
+   "fields": {
+    "name": "Gommateshwara (Bahubali) Statue",
+    "area": "Karkala",
+    "circuit": "Bahubali hill",
+    "tags": [
+     "Jain",
+     "monolith",
+     "pilgrimage",
+     "hill"
+    ],
+    "crowd": "Moderate",
+    "duration": "1 hour",
+    "overview": "A monolithic statue of Bahubali about 42 feet tall on a rocky hill in the middle of Karkala, with the Brahmadeva pillar in front.",
+    "whyFamous": "Wikipedia calls it the second tallest Bahubali statue after Shravanabelagola. It was commissioned by Veera Pandya Bhairarasa of the Santara dynasty and consecrated on Wednesday, 13 February 1432.",
+    "bestTime": "October to February.",
+    "notes": "Mahamastakabhisheka is held at intervals; check dates. Remove footwear near the statue.",
+    "mapQuery": "Gommateshwara Statue, Karkala",
+    "nearby": [
+     "chaturmukha-basadi-karkala",
+     "anekere-kere-basadi-karkala",
+     "hiriyangadi-neminatha-basadi"
+    ],
+    "history": "Per Wikipedia, an inscription published in Epigraphia Indica vol. VII records Vira Pandya, son of Bhairava, as patron, prompted by the Jain teacher Lalitakirti; Franz Kielhorn computed the date as 13 February 1432. The tale of the sculptor Kalkuda is local tradition, not in the inscription. The Brahmadeva pillar in front was installed in 1436.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gommateshwara_statue,_Karkala"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:KARKALA_GOMATESHWARA_TEMPLE-Dr._Murali_Mohan_Gurram_(16).jpg",
+     "caption": "The Gommateshwara statue against a purple sky"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gomateshwara_Statue_and_around,_Karkala_VRVTMRKOLLUR2015_(11).jpg",
+     "caption": "The hill with the statue"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jaina_statue_of_Gomateswara_N-KA-B201.JPG",
+     "caption": "Gommateshwara statue and enclosure"
+    }
+   ]
+  },
+  {
+   "id": "chaturmukha-basadi-karkala",
+   "destinationId": "karkala",
+   "fields": {
+    "name": "Chaturmukha Basadi",
+    "area": "Karkala",
+    "circuit": "Bahubali hill",
+    "tags": [
+     "Jain",
+     "basadi",
+     "granite",
+     "architecture"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A symmetrical granite Jain temple with four identical entrances, facing the Bahubali statue across Karkala.",
+    "whyFamous": "Built in 1586 by Immadi Bhairarasa Vodeya, it enshrines life-size images of Aranatha, Mallinatha and Munisuvrata and is called Tribhuvana Tilaka Jina Chaityalaya in an inscription.",
+    "bestTime": "October to February.",
+    "notes": "A travel site lists visiting hours like 10 am to 2 pm and 4 pm to 5:30 pm; check locally.",
+    "mapQuery": "Chaturmukha Basadi, Karkala",
+    "nearby": [
+     "gommateshwara-statue-karkala",
+     "anekere-kere-basadi-karkala"
+    ],
+    "history": "Wikipedia: built by Bhairava II in 1586, recorded in a long inscription on a black granite slab inside; the temple stands on Chikkabetta hill facing the Bahubali statue installed in 1432.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chaturmukha_Basadi,_Karkala"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaturmukha_basadi_3.jpg",
+     "caption": "Chaturmukha Basadi, Karkala"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaturmukha_Basadi_-_Aranatha,Mallinatha,Munisuvrata_Swamy,_VRVTMRKOLLUR2015_(12).jpg",
+     "caption": "The basadi seen from the hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaturmukha_Basadi_-_Aranatha,Mallinatha,Munisuvrata_Swamy,_VRVTMRKOLLUR2015_(15).jpg",
+     "caption": "Front of the basadi with the Tirthankara shrine"
+    }
+   ]
+  },
+  {
+   "id": "anekere-kere-basadi-karkala",
+   "destinationId": "karkala",
+   "fields": {
+    "name": "Anekere and Kere Basadi",
+    "area": "Karkala",
+    "circuit": "Town basadis and lakes",
+    "tags": [
+     "Jain",
+     "lake",
+     "basadi"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A lake in the heart of Karkala with a Jain basadi on an island, traditionally ascribed to the Pandya ruler of 1545.",
+    "whyFamous": "Wikipedia credits Pandya VI with the Kere Basadi in the middle of Anekere lake in 1545 CE. The lake's name 'Anekere' means elephant lake.",
+    "bestTime": "October to February.",
+    "notes": "Access to the basadi may be limited; check locally. Not to be confused with the Kere Basadi at Varanga.",
+    "mapQuery": "Anekere, Karkala",
+    "nearby": [
+     "chaturmukha-basadi-karkala",
+     "hiriyangadi-neminatha-basadi",
+     "ramasamudra-lake-karkala"
+    ],
+    "history": "Wikipedia (Karkala) credits Pandya VI with construction of the Kere Basadi in Anekere in 1545 AD.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Karkala"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anekere_Chaturmukha_basadi_complex.jpg",
+     "caption": "Anekere lake basadi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anekere_Jain_Basadi_Karkala.jpg",
+     "caption": "Causeway to the Anekere basadi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anekere_lake.jpg",
+     "caption": "Anekere lake"
+    }
+   ]
+  },
+  {
+   "id": "hiriyangadi-neminatha-basadi",
+   "destinationId": "karkala",
+   "fields": {
+    "name": "Hiriyangadi Neminatha Basadi",
+    "area": "Hiriyangadi, Karkala",
+    "circuit": "Town basadis and lakes",
+    "tags": [
+     "Jain",
+     "basadi",
+     "manastambha",
+     "ASI"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 minutes",
+    "overview": "An old Jain basadi in Karkala with a tall carved pillar (manastambha), listed among Karkala's ASI-protected sites.",
+    "whyFamous": "Wikipedia says Abhinava Pandya installed the manastambha in front of the Neminatha Basadis in 1457; it is an intricately carved pillar 54 feet high.",
+    "bestTime": "October to February.",
+    "notes": "Wikipedia lists Hiriyangadi and the Manasthamba as ASI-protected sites; details of the basadi itself are sparse. Check locally.",
+    "mapQuery": "Hiriyangadi Neminatha Basadi, Karkala",
+    "nearby": [
+     "anekere-kere-basadi-karkala",
+     "chaturmukha-basadi-karkala"
+    ],
+    "history": "Wikipedia (Karkala): the manastambha at Hiriyangadi was installed in 1457 AD by Abhinava Pandya; the pillar is 54 feet high.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Karkala"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_great_manustamba.jpg",
+     "caption": "The great manastambha"
+    }
+   ]
+  },
+  {
+   "id": "ramasamudra-lake-karkala",
+   "destinationId": "karkala",
+   "fields": {
+    "name": "Ramasamudra Lake",
+    "area": "Karkala",
+    "circuit": "Town basadis and lakes",
+    "tags": [
+     "lake",
+     "heritage",
+     "quiet"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A scenic lake in Karkala, one of several in the town.",
+    "whyFamous": "Wikipedia says King Veera Bhairava's son Ramanatha died early, and the lake was made in his memory; it still survives.",
+    "bestTime": "October to February.",
+    "notes": "Wikipedia's separate article titled Ramasamudra concerns a village in Yadgir district, not this lake. Thin entry.",
+    "mapQuery": "Ramasamudra Lake, Karkala",
+    "nearby": [
+     "anekere-kere-basadi-karkala",
+     "gommateshwara-statue-karkala"
+    ],
+    "history": "Per Wikipedia (Karkala), the lake was created in memory of Ramanatha, who died before his father.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Karkala"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "varanga-kere-basadi",
+   "destinationId": "karkala",
+   "fields": {
+    "name": "Varanga Kere Basadi",
+    "area": "Varanga, Karkala taluk",
+    "circuit": "Around Karkala",
+    "tags": [
+     "Jain",
+     "lake basadi",
+     "12th century"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A 12th-century Jain temple in the middle of a lake, reached by a causeway in a village known as a Jain centre.",
+    "whyFamous": "Wikipedia says Kere Basadi is unique for being in the middle of a lake. The main idol is Parshvanatha, the 23rd Tirthankara, and the plan is chaturmukha with four entrances and a Jain matha attached.",
+    "bestTime": "October to February.",
+    "notes": "Kathale, Mathada and Chandranath basadis are also in Varanga per Wikipedia. Hours unverified; check locally. On the road to Hebri.",
+    "mapQuery": "Kere Basadi, Varanga",
+    "nearby": [
+     "nellitheertha-cave-temple"
+    ],
+    "history": "Wikipedia (Varanga): Kere Basadi is a 12th-century temple; Neminatha Basadi in the village is dated to the 9th century.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Varanga"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kere_Basadi_-_Varanga.jpg",
+     "caption": "Kere Basadi at Varanga"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Varanga_Lake_Jain_Temple_Varanga._Karnataka.jpg",
+     "caption": "Varanga lake and basadi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Varanga_Jain_Temple_20250819-190219.png",
+     "caption": "The basadi in the lake with a boatman"
+    }
+   ]
+  },
+  {
+   "id": "nellitheertha-cave-temple",
+   "destinationId": "karkala",
+   "fields": {
+    "name": "Nellitheertha Cave Temple",
+    "area": "Nellitheertha, Karkala taluk",
+    "circuit": "Around Karkala",
+    "tags": [
+     "cave",
+     "temple",
+     "Shiva"
+    ],
+    "crowd": "Moderate on Mondays and festivals",
+    "duration": "1 hour",
+    "overview": "A Shiva (Somanatheshwara) temple beside a natural cave about 200 m long, entered by crawling on knees; inside is a lake and a linga.",
+    "whyFamous": "Wikipedia says the temple dates to at least 1487 CE. Access to the cave is restricted and visitors crawl in.",
+    "bestTime": "October to February.",
+    "notes": "Check whether the cave is open and any water levels before going, especially in the monsoon. Not suitable for claustrophobic visitors.",
+    "mapQuery": "Nellitheertha Cave Temple",
+    "nearby": [
+     "varanga-kere-basadi"
+    ],
+    "history": "Wikipedia dates the temple to at least 1487 CE.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Nellitheertha_Cave_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:NelliSomanatha.jpg",
+     "caption": "Deity at Nellitheertha"
+    }
+   ]
+  },
+  {
+   "id": "st-lawrence-shrine-attur",
+   "destinationId": "karkala",
+   "fields": {
+    "name": "St Lawrence Shrine, Attur",
+    "area": "Attur, Karkala taluk",
+    "circuit": "Around Karkala",
+    "tags": [
+     "church",
+     "pilgrimage",
+     "festival",
+     "ASI"
+    ],
+    "crowd": "Very busy at the January feast",
+    "duration": "45 minutes",
+    "overview": "A neo-Gothic church at Attur whose annual feast in late January draws people of all faiths.",
+    "whyFamous": "Wikipedia (Karkala) says people of all religions gather every January for the feast of St Lawrence; it is listed among ASI-protected sites in Karkala.",
+    "bestTime": "January for the feast; otherwise October to March.",
+    "notes": "Sunday service times affect visiting hours; check locally.",
+    "mapQuery": "St Lawrence Church, Attur, Karkala",
+    "nearby": [
+     "varanga-kere-basadi",
+     "gommateshwara-statue-karkala"
+    ],
+    "history": "Sources disagree on the build year: Wikipedia's Karkala article says 1845, while a travel blog says 1759. Not stated here as fact.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Karkala"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "someshwara-wildlife-sanctuary",
+   "destinationId": "hebri",
+   "fields": {
+    "name": "Someshwara Wildlife Sanctuary",
+    "area": "Hebri to Agumbe",
+    "circuit": "Sitanadi valley",
+    "tags": [
+     "wildlife",
+     "rainforest",
+     "Western Ghats",
+     "king cobra"
+    ],
+    "crowd": "Quiet",
+    "duration": "Half to full day",
+    "overview": "A 314 sq km Western Ghats sanctuary across Udupi and Shivamogga districts, through which the Udupi-Agumbe road passes, with perennial Sita river.",
+    "whyFamous": "Wikipedia: set up in 1974, expanded to 314.25 sq km in 2011, joined to Mookambika, Sharavathi and Kudremukh protected areas. Fauna listed includes tiger, leopard, gaur, lion-tailed macaque, king cobra and hornbills.",
+    "bestTime": "October to February.",
+    "notes": "Fees reported at about INR 200 for adults; forest department rules change. Check locally.",
+    "mapQuery": "Someshwara Wildlife Sanctuary, Hebri",
+    "nearby": [
+     "sitanadi-nature-camp",
+     "kudlu-theertha-falls",
+     "jomlu-theertha-falls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Someshwara_WLS_welecom_sign,_Agumbe_Ghat_(top_end)_(16043204810).jpg",
+     "caption": "Someshwara Wildlife Sanctuary welcome sign"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "sitanadi-nature-camp",
+   "destinationId": "hebri",
+   "fields": {
+    "name": "Sitanadi Nature Camp",
+    "area": "Someshwara Wildlife Sanctuary",
+    "circuit": "Sitanadi valley",
+    "tags": [
+     "nature camp",
+     "stay",
+     "river",
+     "rafting"
+    ],
+    "crowd": "Quiet",
+    "duration": "Half day or overnight",
+    "overview": "A Forest Department nature camp on the Sita river inside Someshwara Wildlife Sanctuary, with river trails and rafting reported.",
+    "whyFamous": "Wikipedia says the sanctuary houses the Sitanadi nature camp run by the Karnataka Forest Department. Blogs describe a ride along the Seetha river with falls, viewpoints and a temple.",
+    "bestTime": "October to February.",
+    "notes": "Booking process and 2026 availability are unverified; check with the forest office. Rafting rates reported are about INR 2,000 per head; unconfirmed.",
+    "mapQuery": "Sitanadi Nature Camp, Someshwara",
+    "nearby": [
+     "someshwara-wildlife-sanctuary",
+     "kudlu-theertha-falls"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kudlu-theertha-falls",
+   "destinationId": "hebri",
+   "fields": {
+    "name": "Kudlu Theertha Falls",
+    "area": "Nadpal, near Hebri",
+    "circuit": "Waterfalls",
+    "tags": [
+     "waterfall",
+     "trek",
+     "Someshwara"
+    ],
+    "crowd": "Quiet",
+    "duration": "Half day",
+    "overview": "A waterfall of about 150 ft inside Someshwara sanctuary reached by a trek through forest with a river crossing near the falls.",
+    "whyFamous": "Travel sources describe a roughly 150 ft fall reached after Hebri; one blog gives the best time as December and January.",
+    "bestTime": "December and January per a blog.",
+    "notes": "The Forest Department has been reported to close the falls in the monsoon for safety. Entry fees and permissions vary by source (about INR 50-100); check at the Hebri or Someshwara forest office.",
+    "mapQuery": "Kudlu Theertha Falls, Hebri",
+    "nearby": [
+     "someshwara-wildlife-sanctuary",
+     "jomlu-theertha-falls"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "jomlu-theertha-falls",
+   "destinationId": "hebri",
+   "fields": {
+    "name": "Jomlu Theertha Falls",
+    "area": "Near Belve, Nadpal",
+    "circuit": "Waterfalls",
+    "tags": [
+     "waterfall",
+     "forest",
+     "Someshwara"
+    ],
+    "crowd": "Quiet",
+    "duration": "2-3 hours",
+    "overview": "A small waterfall (about 20 ft per a travel guide) in the Someshwara sanctuary near Belve village.",
+    "whyFamous": "Listed by a travel guide among falls near Hebri.",
+    "bestTime": "After monsoon.",
+    "notes": "Thin entry from a single travel guide; access and permission unverified, check locally. Avoid in heavy monsoon.",
+    "mapQuery": "Jomlu Theertha Falls, Hebri",
+    "nearby": [
+     "kudlu-theertha-falls",
+     "someshwara-wildlife-sanctuary"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  }
+ ]
+}

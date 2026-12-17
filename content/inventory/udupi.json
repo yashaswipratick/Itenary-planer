@@ -1,0 +1,1010 @@
+[
+ {
+  "name": "Udupi Sri Krishna Matha",
+  "altNames": [
+   "Krishna Mutt",
+   "Shri Krishna Temple"
+  ],
+  "taluk": "Udupi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Udupi_Sri_Krishna_Matha"
+ },
+ {
+  "name": "Anantheshwara Temple Udupi",
+  "altNames": [
+   "Anantheshwara"
+  ],
+  "taluk": "Udupi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Anantheshwara_Temple,_Udupi"
+ },
+ {
+  "name": "Chandramouleshwara Temple Udupi",
+  "altNames": [],
+  "taluk": "Udupi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Only Traveltriangle names it (in the Matha complex); the Wikipedia article of that name is a different temple at Unkal, Hubballi",
+  "sourceUrl": "https://traveltriangle.com/blog/places-to-visit-in-udupi/"
+ },
+ {
+  "name": "Kunjarugiri Hill Temple",
+  "altNames": [
+   "Kunjarugiri",
+   "Kunjarugiri Durga Temple"
+  ],
+  "taluk": "Udupi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kunjarugiri"
+ },
+ {
+  "name": "Pajaka Kshetra",
+  "altNames": [
+   "Pajaka",
+   "Madhvacharya Birthplace"
+  ],
+  "taluk": "Udupi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pajaka"
+ },
+ {
+  "name": "Mookambika Temple Kollur",
+  "altNames": [
+   "Kollur Mookambika"
+  ],
+  "taluk": "Byndoor",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kollur_Mookambika_Temple"
+ },
+ {
+  "name": "Mookambika Wildlife Sanctuary",
+  "altNames": [
+   "Kollur Wildlife Sanctuary"
+  ],
+  "taluk": "Byndoor",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mookambika_Wildlife_Sanctuary"
+ },
+ {
+  "name": "Belkal Theertha Falls",
+  "altNames": [
+   "Belkal Teertha",
+   "Belakal Theertha"
+  ],
+  "taluk": "Byndoor",
+  "kind": "falls",
+  "status": "written",
+  "reason": "thin: Karnataka Tourism page and a blog",
+  "sourceUrl": "https://www.karnatakatourism.org/destinations/udupi/"
+ },
+ {
+  "name": "Arasinagundi Falls",
+  "altNames": [
+   "Arasina Gundi"
+  ],
+  "taluk": "Byndoor",
+  "kind": "falls",
+  "status": "left-out",
+  "reason": "single weak mention, no page confirming location",
+  "sourceUrl": "https://www.enidhi.net/2021/10/udupi-offbeat-tourist-places.html"
+ },
+ {
+  "name": "Koosalli Falls",
+  "altNames": [
+   "Kusalli Falls",
+   "Koosalli Waterfalls"
+  ],
+  "taluk": "Byndoor",
+  "kind": "falls",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Koosalli_Waterfalls"
+ },
+ {
+  "name": "Kudumari Falls",
+  "altNames": [],
+  "taluk": "Byndoor",
+  "kind": "falls",
+  "status": "left-out",
+  "reason": "single blog mention only",
+  "sourceUrl": "https://www.enidhi.net/2021/10/udupi-offbeat-tourist-places.html"
+ },
+ {
+  "name": "Anejhari Butterfly Camp",
+  "altNames": [
+   "Anejari"
+  ],
+  "taluk": "Byndoor",
+  "kind": "park",
+  "status": "merged-into:mookambika-wildlife-sanctuary",
+  "reason": "only Traveltriangle; noted as unconfirmed",
+  "sourceUrl": "https://traveltriangle.com/blog/places-to-visit-in-udupi/"
+ },
+ {
+  "name": "Maravanthe Beach",
+  "altNames": [
+   "Maravante"
+  ],
+  "taluk": "Byndoor",
+  "kind": "beach",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Maravanthe"
+ },
+ {
+  "name": "Maravanthe Maraswamy Temple",
+  "altNames": [],
+  "taluk": "Byndoor",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "one blog mention; not separately confirmed",
+  "sourceUrl": "https://traveltriangle.com/blog/places-to-visit-in-udupi/"
+ },
+ {
+  "name": "Byndoor Beach",
+  "altNames": [
+   "Baindur"
+  ],
+  "taluk": "Byndoor",
+  "kind": "beach",
+  "status": "left-out",
+  "reason": "no page confirming as a visit site beyond candidate list",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Byndoor"
+ },
+ {
+  "name": "Ottinene Beach",
+  "altNames": [
+   "Ottinane",
+   "Ottinene Viewpoint"
+  ],
+  "taluk": "Byndoor",
+  "kind": "beach",
+  "status": "left-out",
+  "reason": "single blog mention (eNidhi)",
+  "sourceUrl": "https://www.enidhi.net/2021/10/udupi-offbeat-tourist-places.html"
+ },
+ {
+  "name": "Someshwara Temple Ottinene",
+  "altNames": [],
+  "taluk": "Byndoor",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "single blog mention",
+  "sourceUrl": "https://www.enidhi.net/2021/10/udupi-offbeat-tourist-places.html"
+ },
+ {
+  "name": "Kshitija Nesara Dhama",
+  "altNames": [],
+  "taluk": "Byndoor",
+  "kind": "viewpoint",
+  "status": "left-out",
+  "reason": "single blog mention",
+  "sourceUrl": "https://www.enidhi.net/2021/10/udupi-offbeat-tourist-places.html"
+ },
+ {
+  "name": "Shiroor Beach",
+  "altNames": [],
+  "taluk": "Byndoor",
+  "kind": "beach",
+  "status": "left-out",
+  "reason": "no confirming page for the beach",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shiroor"
+ },
+ {
+  "name": "Kodi Beach",
+  "altNames": [
+   "Kodi Bengre",
+   "Kundapura Kodi"
+  ],
+  "taluk": "Kundapura",
+  "kind": "beach",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Udupi_district"
+ },
+ {
+  "name": "Kodi Bengre Backwaters",
+  "altNames": [
+   "Kodi Bengre"
+  ],
+  "taluk": "Udupi",
+  "kind": "other",
+  "status": "written",
+  "reason": "as Kodi Bengre and Suvarna Delta",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tonse"
+ },
+ {
+  "name": "Kundapura Beach Panchagangavali",
+  "altNames": [
+   "Panchagangavali River"
+  ],
+  "taluk": "Kundapura",
+  "kind": "other",
+  "status": "merged-into:kodi-beach-kundapura",
+  "reason": "same estuary",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gangolli"
+ },
+ {
+  "name": "Gangolli Beach",
+  "altNames": [],
+  "taluk": "Kundapura",
+  "kind": "beach",
+  "status": "merged-into:gangolli",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gangolli"
+ },
+ {
+  "name": "Trasi Beach",
+  "altNames": [
+   "Trasi Maravanthe"
+  ],
+  "taluk": "Kundapura",
+  "kind": "beach",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Trasi"
+ },
+ {
+  "name": "Uppunda Beach",
+  "altNames": [],
+  "taluk": "Byndoor",
+  "kind": "beach",
+  "status": "left-out",
+  "reason": "Wikipedia mentions a beach only in passing",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uppunda"
+ },
+ {
+  "name": "Koteshwara Temple",
+  "altNames": [
+   "Kotilingeshwara",
+   "Koteshwara"
+  ],
+  "taluk": "Kundapura",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Koteshwara"
+ },
+ {
+  "name": "Kundeshwara Temple Kundapura",
+  "altNames": [],
+  "taluk": "Kundapura",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "only etymology mention; current visit value unconfirmed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kundapur"
+ },
+ {
+  "name": "Kundapura Hatiyangadi",
+  "altNames": [],
+  "taluk": "Kundapura",
+  "kind": "other",
+  "status": "merged-into:hattiangadi-siddhivinayaka-temple",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hattiangadi"
+ },
+ {
+  "name": "Anegudde Vinayaka Temple",
+  "altNames": [
+   "Kumbashi",
+   "Anegudde"
+  ],
+  "taluk": "Kundapura",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kumbashi"
+ },
+ {
+  "name": "Kumbhashi",
+  "altNames": [],
+  "taluk": "Kundapura",
+  "kind": "temple",
+  "status": "merged-into:anegudde-vinayaka-temple",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kumbashi"
+ },
+ {
+  "name": "Hattiangadi Siddhivinayaka Temple",
+  "altNames": [
+   "Hattiangadi"
+  ],
+  "taluk": "Kundapura",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hattiangadi"
+ },
+ {
+  "name": "Kemmannu Hanging Bridge",
+  "altNames": [
+   "Kemmannu Suspension Bridge",
+   "Thonse"
+  ],
+  "taluk": "Udupi",
+  "kind": "other",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tonse"
+ },
+ {
+  "name": "Kemmannu Beach",
+  "altNames": [],
+  "taluk": "Udupi",
+  "kind": "beach",
+  "status": "left-out",
+  "reason": "no confirming page",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kemmannu"
+ },
+ {
+  "name": "Malpe Beach",
+  "altNames": [],
+  "taluk": "Udupi",
+  "kind": "beach",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Malpe"
+ },
+ {
+  "name": "St Mary's Island",
+  "altNames": [
+   "Thonsepar",
+   "Coconut Island"
+  ],
+  "taluk": "Udupi",
+  "kind": "other",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/St._Mary's_Islands"
+ },
+ {
+  "name": "Daria Bahadurgad Fort",
+  "altNames": [
+   "Bahadurgad",
+   "Malpe Fort"
+  ],
+  "taluk": "Udupi",
+  "kind": "fort",
+  "status": "written",
+  "reason": "thin, travel blog only for the fort; island named on Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/St._Mary's_Islands"
+ },
+ {
+  "name": "Malpe Harbour",
+  "altNames": [
+   "Malpe Fishing Harbour"
+  ],
+  "taluk": "Udupi",
+  "kind": "other",
+  "status": "merged-into:malpe-beach",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Malpe"
+ },
+ {
+  "name": "Tonse Beach",
+  "altNames": [
+   "Thonse Beach"
+  ],
+  "taluk": "Udupi",
+  "kind": "beach",
+  "status": "merged-into:kodi-bengre",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tonse"
+ },
+ {
+  "name": "Kaup Beach",
+  "altNames": [
+   "Kapu Beach"
+  ],
+  "taluk": "Udupi",
+  "kind": "beach",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kapu,_Udupi"
+ },
+ {
+  "name": "Kaup Lighthouse",
+  "altNames": [
+   "Kapu Lighthouse"
+  ],
+  "taluk": "Udupi",
+  "kind": "heritage",
+  "status": "merged-into:kaup-beach-lighthouse",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kapu,_Udupi"
+ },
+ {
+  "name": "Kaup Fort",
+  "altNames": [
+   "Kapu Fort"
+  ],
+  "taluk": "Udupi",
+  "kind": "fort",
+  "status": "merged-into:kaup-beach-lighthouse",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kapu,_Udupi"
+ },
+ {
+  "name": "Kaup Mari Gudi Temple",
+  "altNames": [
+   "Kaup Mariamman"
+  ],
+  "taluk": "Udupi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Wikipedia lists three Mariamman shrines without details; not separately written",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kapu,_Udupi"
+ },
+ {
+  "name": "Padubidri Beach",
+  "altNames": [
+   "Padubidri Blue Flag",
+   "Padubidri"
+  ],
+  "taluk": "Udupi",
+  "kind": "beach",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Padubidri"
+ },
+ {
+  "name": "Mattu Beach",
+  "altNames": [
+   "Mattu"
+  ],
+  "taluk": "Udupi",
+  "kind": "beach",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mattu,_Karnataka"
+ },
+ {
+  "name": "Pithrody Beach",
+  "altNames": [
+   "Udyavara Pithrody"
+  ],
+  "taluk": "Udupi",
+  "kind": "beach",
+  "status": "left-out",
+  "reason": "Traveltriangle only, not a confirmed standalone",
+  "sourceUrl": "https://traveltriangle.com/blog/places-to-visit-in-udupi/"
+ },
+ {
+  "name": "Hejmadi Beach",
+  "altNames": [
+   "Hejamadi Kodi"
+  ],
+  "taluk": "Udupi",
+  "kind": "beach",
+  "status": "left-out",
+  "reason": "no confirming page for beach",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hejamadi"
+ },
+ {
+  "name": "Jumadi Islands",
+  "altNames": [
+   "Haradi Island"
+  ],
+  "taluk": "Udupi",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "single travel blog",
+  "sourceUrl": "https://traveltriangle.com/blog/places-to-visit-in-udupi/"
+ },
+ {
+  "name": "Kudlu Theertha Falls",
+  "altNames": [
+   "Kudlu Teertha",
+   "Sita Falls"
+  ],
+  "taluk": "Hebri",
+  "kind": "falls",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://traveltriangle.com/blog/places-to-visit-in-udupi/"
+ },
+ {
+  "name": "Jomlu Theertha Falls",
+  "altNames": [
+   "Jomlu Teertha"
+  ],
+  "taluk": "Hebri",
+  "kind": "falls",
+  "status": "written",
+  "reason": "thin",
+  "sourceUrl": "https://traveltriangle.com/blog/places-to-visit-in-udupi/"
+ },
+ {
+  "name": "Someshwara Wildlife Sanctuary",
+  "altNames": [
+   "Someshwara Sanctuary"
+  ],
+  "taluk": "Hebri",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Someshwara_Wildlife_Sanctuary"
+ },
+ {
+  "name": "Sitanadi Nature Camp",
+  "altNames": [
+   "Seethanadi Nature Camp"
+  ],
+  "taluk": "Hebri",
+  "kind": "park",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Someshwara_Wildlife_Sanctuary"
+ },
+ {
+  "name": "Varanga Jain Basadi",
+  "altNames": [
+   "Varanga Neminatha Basadi",
+   "Kere Basadi"
+  ],
+  "taluk": "Hebri",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "as Varanga Kere Basadi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Varanga"
+ },
+ {
+  "name": "Nadpal Hebri",
+  "altNames": [],
+  "taluk": "Hebri",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "village only; falls and sanctuary written",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hebri"
+ },
+ {
+  "name": "Barkur Fort",
+  "altNames": [
+   "Barkuru"
+  ],
+  "taluk": "Brahmavara",
+  "kind": "fort",
+  "status": "merged-into:barkur",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Barkur"
+ },
+ {
+  "name": "Barkur Temples",
+  "altNames": [
+   "Barkuru",
+   "Mekkekattu",
+   "Kallu Ganapathi"
+  ],
+  "taluk": "Brahmavara",
+  "kind": "temple",
+  "status": "merged-into:barkur",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Barkur"
+ },
+ {
+  "name": "Mekkekattu Temple",
+  "altNames": [],
+  "taluk": "Brahmavara",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "single blog mention",
+  "sourceUrl": "https://www.enidhi.net/2021/10/udupi-offbeat-tourist-places.html"
+ },
+ {
+  "name": "Kallu Ganapathi Temple Barkur",
+  "altNames": [],
+  "taluk": "Brahmavara",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "single blog mention",
+  "sourceUrl": "https://www.enidhi.net/2021/10/udupi-offbeat-tourist-places.html"
+ },
+ {
+  "name": "Brahmavara Beach",
+  "altNames": [],
+  "taluk": "Brahmavara",
+  "kind": "beach",
+  "status": "left-out",
+  "reason": "no confirming page",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Brahmavar"
+ },
+ {
+  "name": "Haladi Temple",
+  "altNames": [
+   "Haladi"
+  ],
+  "taluk": "Kundapura",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Wikipedia Halady only mentions a Mahaganapathi temple near Kolankal",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Halady"
+ },
+ {
+  "name": "Tombattu Falls",
+  "altNames": [
+   "Tombattu Waterfalls"
+  ],
+  "taluk": "Kundapura",
+  "kind": "falls",
+  "status": "left-out",
+  "reason": "single blog mention",
+  "sourceUrl": "https://www.enidhi.net/2021/10/udupi-offbeat-tourist-places.html"
+ },
+ {
+  "name": "Bharathkal Haladi Bridge",
+  "altNames": [],
+  "taluk": "Kundapura",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "single blog mention",
+  "sourceUrl": "https://www.enidhi.net/2021/10/udupi-offbeat-tourist-places.html"
+ },
+ {
+  "name": "Kolankal Temple",
+  "altNames": [],
+  "taluk": "Kundapura",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "single blog mention",
+  "sourceUrl": "https://www.enidhi.net/2021/10/udupi-offbeat-tourist-places.html"
+ },
+ {
+  "name": "Metkalgudde Vinayaka Temple",
+  "altNames": [],
+  "taluk": "Kundapura",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "single blog mention",
+  "sourceUrl": "https://www.enidhi.net/2021/10/udupi-offbeat-tourist-places.html"
+ },
+ {
+  "name": "Chaturmukha Basadi Karkala",
+  "altNames": [
+   "Chaturmukha Basadi"
+  ],
+  "taluk": "Karkala",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chaturmukha_Basadi,_Karkala"
+ },
+ {
+  "name": "Bahubali Statue Karkala",
+  "altNames": [
+   "Gommateshwara Karkala",
+   "Gomateshwara"
+  ],
+  "taluk": "Karkala",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gommateshwara_statue,_Karkala"
+ },
+ {
+  "name": "Ramasamudra Lake Karkala",
+  "altNames": [
+   "Ramasamudra Tank"
+  ],
+  "taluk": "Karkala",
+  "kind": "lake",
+  "status": "written",
+  "reason": "thin",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Karkala"
+ },
+ {
+  "name": "Anekere Basadi",
+  "altNames": [
+   "Anekere",
+   "Anekere Jain Basadi"
+  ],
+  "taluk": "Karkala",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Karkala"
+ },
+ {
+  "name": "Hiriyangadi Neminatha Basadi",
+  "altNames": [
+   "Hiriyangadi"
+  ],
+  "taluk": "Karkala",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "thin",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Karkala"
+ },
+ {
+  "name": "Durga Falls Karkala",
+  "altNames": [
+   "Durga Waterfalls"
+  ],
+  "taluk": "Karkala",
+  "kind": "falls",
+  "status": "left-out",
+  "reason": "single blog mention",
+  "sourceUrl": "https://www.enidhi.net/2021/10/udupi-offbeat-tourist-places.html"
+ },
+ {
+  "name": "Koti Chennaya Theme Park",
+  "altNames": [],
+  "taluk": "Karkala",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "Wikipedia Koti Chennaya is a film; park only in a blog",
+  "sourceUrl": "https://www.enidhi.net/2021/10/udupi-offbeat-tourist-places.html"
+ },
+ {
+  "name": "St Lawrence Church Attur",
+  "altNames": [
+   "Attur Church"
+  ],
+  "taluk": "Karkala",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "build year disputed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Karkala"
+ },
+ {
+  "name": "Karkala Venkataramana Temple",
+  "altNames": [],
+  "taluk": "Karkala",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "named only in ASI list on Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Karkala"
+ },
+ {
+  "name": "Karkala Ananthashayana Temple",
+  "altNames": [],
+  "taluk": "Karkala",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "named only in ASI list on Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Karkala"
+ },
+ {
+  "name": "Nitte Shri Vishnumurthy Temple",
+  "altNames": [],
+  "taluk": "Karkala",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "no confirming page",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Karkala"
+ },
+ {
+  "name": "Sri Sadashiva Temple Nandikur",
+  "altNames": [],
+  "taluk": "Karkala",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "no confirming page",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nandicoor"
+ },
+ {
+  "name": "Nellitheertha Cave Temple",
+  "altNames": [
+   "Nelli Teertha",
+   "Nellikaru"
+  ],
+  "taluk": "Karkala",
+  "kind": "cave",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nellitheertha_Cave_Temple"
+ },
+ {
+  "name": "Manipal Lake",
+  "altNames": [
+   "Manipal End Point"
+  ],
+  "taluk": "Udupi",
+  "kind": "lake",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Manipal"
+ },
+ {
+  "name": "Manipal Hastha Shilpa Museum",
+  "altNames": [
+   "Hasta Shilpa Heritage Village"
+  ],
+  "taluk": "Udupi",
+  "kind": "museum",
+  "status": "written",
+  "reason": "as Hasta Shilpa Heritage Village",
+  "sourceUrl": "https://www.karnatakatourism.org/destinations/udupi/"
+ },
+ {
+  "name": "Manipal Anatomy Museum",
+  "altNames": [
+   "Anatomy and Pathology Museum"
+  ],
+  "taluk": "Udupi",
+  "kind": "museum",
+  "status": "left-out",
+  "reason": "university museum, opening unconfirmed (mentioned in Manipal Lake notes)",
+  "sourceUrl": "https://www.enidhi.net/2021/10/udupi-offbeat-tourist-places.html"
+ },
+ {
+  "name": "TMA Pai Museum",
+  "altNames": [
+   "TMA Pai Memorial Museum"
+  ],
+  "taluk": "Udupi",
+  "kind": "museum",
+  "status": "left-out",
+  "reason": "university museum, opening unconfirmed",
+  "sourceUrl": "https://www.enidhi.net/2021/10/udupi-offbeat-tourist-places.html"
+ },
+ {
+  "name": "Manipal Tree Park",
+  "altNames": [],
+  "taluk": "Udupi",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "only a mention on the Manipal Wikipedia page",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Manipal"
+ },
+ {
+  "name": "Corporation Bank Heritage Museum",
+  "altNames": [
+   "Syndicate Bank Museum"
+  ],
+  "taluk": "Udupi",
+  "kind": "museum",
+  "status": "left-out",
+  "reason": "single travel blog",
+  "sourceUrl": "https://traveltriangle.com/blog/places-to-visit-in-udupi/"
+ },
+ {
+  "name": "Kodavoor Beach",
+  "altNames": [],
+  "taluk": "Udupi",
+  "kind": "beach",
+  "status": "left-out",
+  "reason": "no confirming page",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodavoor"
+ },
+ {
+  "name": "Parampalli Mangrove",
+  "altNames": [
+   "Parampalli Mangrove Boardwalk"
+  ],
+  "taluk": "Udupi",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "kayaking mentioned by two blogs only; not written",
+  "sourceUrl": "https://traveltriangle.com/blog/places-to-visit-in-udupi/"
+ },
+ {
+  "name": "Saligrama Mangrove",
+  "altNames": [
+   "Padukere Mangrove"
+  ],
+  "taluk": "Udupi",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "same as above",
+  "sourceUrl": "https://www.enidhi.net/2021/10/udupi-offbeat-tourist-places.html"
+ },
+ {
+  "name": "Saligrama Guru Narasimha Temple",
+  "altNames": [
+   "Saligrama"
+  ],
+  "taluk": "Udupi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "no source found; Wikipedia Shaligram is about the stone",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shaligram"
+ },
+ {
+  "name": "Shankaranarayana Temple",
+  "altNames": [
+   "Shankaranarayana"
+  ],
+  "taluk": "Kundapura",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "listed only as a Mukti Kshetra, no details",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Udupi_district"
+ },
+ {
+  "name": "Kota Padukere Beach",
+  "altNames": [],
+  "taluk": "Udupi",
+  "kind": "beach",
+  "status": "left-out",
+  "reason": "only named in the district beach list",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Udupi_district"
+ },
+ {
+  "name": "Gulvadi Dam",
+  "altNames": [],
+  "taluk": "Kundapura",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "single blog mention",
+  "sourceUrl": "https://www.enidhi.net/2021/10/udupi-offbeat-tourist-places.html"
+ },
+ {
+  "name": "Karkala Bhairaraya Palace",
+  "altNames": [],
+  "taluk": "Karkala",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "no confirming source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Karkala"
+ },
+ {
+  "name": "Pernankila",
+  "altNames": [
+   "Pernankila Shree Jnaneshwari"
+  ],
+  "taluk": "Udupi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "village article has no visit information",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pernankila"
+ },
+ {
+  "name": "Perdoor Anantapadmanabha Temple",
+  "altNames": [
+   "Perdoor"
+  ],
+  "taluk": "Udupi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "no confirming source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Perdoor"
+ },
+ {
+  "name": "Kaup Janardhana Temple",
+  "altNames": [],
+  "taluk": "Udupi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "listed only as a temple in Kaup",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kapu,_Udupi"
+ },
+ {
+  "name": "Sri Venkataramana Temple Udupi",
+  "altNames": [],
+  "taluk": "Udupi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "no confirming source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Udupi"
+ },
+ {
+  "name": "Barkana Falls / Agumbe / Narasimha Parvatha",
+  "altNames": [],
+  "taluk": "Hebri",
+  "kind": "falls",
+  "status": "left-out",
+  "reason": "in Shivamogga district, not Udupi",
+  "sourceUrl": "https://traveltriangle.com/blog/places-to-visit-in-udupi/"
+ },
+ {
+  "name": "Sri Kantheshwara Temple Kanthavara, Kateel, Padutirupathi",
+  "altNames": [],
+  "taluk": "Udupi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "named only as a list item on Wikipedia Udupi district, no details",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Udupi_district"
+ }
+]
