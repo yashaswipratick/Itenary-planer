@@ -1,0 +1,337 @@
+{
+ "destinations": [
+  {
+   "id": "mudumalai",
+   "fields": {
+    "name": "Mudumalai & Masinagudi",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "tagline": "Elephant and tiger country below the Nilgiris, where the forests of three states meet",
+    "summary": "Mudumalai Tiger Reserve covers the forested northern foothills of the Nilgiris, on the Sigur plateau where Tamil Nadu meets Karnataka and Kerala. Forest Department safaris and the old elephant camp are at Theppakadu on the Mysuru–Ooty highway; Masinagudi, just outside the national park, is the base for most stays. The steep Kalhatti (Sigur) ghat climbs from here to Ooty, while the highway west through Gudalur passes Needle Rock and Frog Hill viewpoints. The forest continues north across the Moyar river into Bandipur.",
+    "bestTime": "October to May is the main season; December–February is coolest. The dry months (about February to April) bring the best sightings at waterholes but also fire risk, and safaris can be suspended (they were halted during the drought of March 2026). June–September is wet and green. The highway through Mudumalai and Bandipur is closed to traffic at night (9 pm–6 am on the Bandipur side). Vehicles registered outside the Nilgiris need a Nilgiris e-pass (epass.tnega.org). Since 29 November 2026 non-local tourist vehicles may only drive up the Kalhatti ghat from Masinagudi to Ooty, with a separate e-pass and a daily cap (reported as 200 on weekdays and 500 at weekends), and not down it; use the Gudalur road otherwise. Check current rules before travelling.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mudumalai_National_Park"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_North_Mudumalai_MDR_700_Sep24_A7CR_02965.jpg",
+    "caption": "The Mudumalai forest stretching north from the Masinagudi–Theppakadu road"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "mudumalai-national-park",
+   "destinationId": "mudumalai",
+   "fields": {
+    "circuit": "Theppakadu & Masinagudi",
+    "notes": "Safaris are run only by the Forest Department from the Theppakadu reception; report about 30 minutes before your slot. Private jeep 'safaris' outside the park are not official. Safaris can be suspended in drought or fire season, so check before you go. The highway through the reserve is closed to traffic at night. Vehicles registered outside the Nilgiris need a Nilgiris e-pass (epass.tnega.org).",
+    "officialUrl": "https://mudumalaitigerreserve.tn.gov.in/",
+    "nearby": [
+     "theppakadu-elephant-camp",
+     "masinagudi",
+     "moyar-river-gorge",
+     "kalhatti-falls-ooty"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Watering_Hole_Theppakadu_Mudumalai_Mar21_A7C_00516.jpg",
+     "caption": "A forest waterhole near Theppakadu"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dry_Teak_Forest_Theppakadu_Mudumalai_Mar21_A7C_00488.jpg",
+     "caption": "Teak forest in the dry season"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forest_in_Mudumalai,_2021_safari_in_Mudumalai.jpg",
+     "caption": "Greener forest seen on a Mudumalai safari"
+    }
+   ]
+  },
+  {
+   "id": "kalhatti-falls-ooty",
+   "destinationId": "mudumalai",
+   "fields": {
+    "circuit": "Sigur Ghat",
+    "notes": "The falls are on the Kalhatti (Sigur) ghat, which has 36 hairpin bends. Since 29 November 2026 non-local tourist vehicles may only drive up it (Masinagudi to Ooty) with a separate e-pass and a daily cap, and may not come down it; check the current rules before planning a stop here.",
+    "nearby": [
+     "kalhatti-sigur-ghat",
+     "masinagudi",
+     "mudumalai-national-park"
+    ]
+   }
+  },
+  {
+   "id": "theppakadu-elephant-camp",
+   "destinationId": "mudumalai",
+   "fields": {
+    "name": "Theppakadu Elephant Camp",
+    "area": "Theppakadu, Mudumalai",
+    "circuit": "Theppakadu & Masinagudi",
+    "tags": [
+     "Elephants",
+     "Wildlife",
+     "Family"
+    ],
+    "crowd": "Busy at feeding time, especially at weekends",
+    "duration": "45–60 min",
+    "overview": "The Forest Department's elephant camp beside the Moyar river at Theppakadu, where visitors can watch the camp elephants being fed and bathed by their mahouts and kavadis.",
+    "whyFamous": "One of the oldest elephant camps in Asia, and the setting of the Oscar-winning documentary The Elephant Whisperers, about the camp's Bomman and Bellie and the orphaned calves they raised.",
+    "bestTime": "Early morning or late afternoon, at the feeding sessions; October to May for drier weather.",
+    "history": "The camp was set up in the early 20th century for elephants used in the timber trade; Wikipedia gives 1910, while press reports give 1917. After the Government took over the forests, the working elephants (kumkis) were kept for other tasks, such as patrolling during the monsoon. Bellie later became the first woman kavadi (elephant caretaker) at the camp.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Theppakadu",
+    "notes": "Run by the Forest Department; buy tickets at the Theppakadu reception. Visiting and feeding times are fixed (morning and late afternoon) and change from time to time, so confirm locally. Elephant rides have been suspended. Private 'elephant feeding' camps around Masinagudi are separate and unofficial.",
+    "mapQuery": "Theppakadu Elephant Camp, Mudumalai",
+    "officialUrl": "https://mudumalaitigerreserve.tn.gov.in/",
+    "nearby": [
+     "mudumalai-national-park",
+     "masinagudi",
+     "moyar-river-gorge"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahout_Bath_Camp_Elephant_Moyar_Mudumalai_Mar21_A7C_00322.jpg",
+     "caption": "A mahout bathing a camp elephant in the Moyar at Theppakadu"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raghu_Juvenile_Camp_Elephant_Bathing_Theppakadu_Mudumalai_Mar21_A7C_00611.jpg",
+     "caption": "Raghu, one of the young camp elephants, at bath time"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camp_Elephant_Sitting_River_Mudumalai_Mar21_A7C_00388.jpg",
+     "caption": "A camp elephant resting in the river"
+    }
+   ]
+  },
+  {
+   "id": "masinagudi",
+   "destinationId": "mudumalai",
+   "fields": {
+    "name": "Masinagudi",
+    "area": "Sigur plateau, Nilgiris",
+    "circuit": "Theppakadu & Masinagudi",
+    "tags": [
+     "Village",
+     "Wildlife",
+     "Base",
+     "Birdwatching"
+    ],
+    "crowd": "Quiet; busy with stays at weekends",
+    "duration": "Overnight base",
+    "overview": "A village in scrub and dry forest on the Sigur plateau, just outside Mudumalai National Park, with the Nilgiri hills rising behind it. Most stays for Mudumalai are here, and deer, peafowl and elephants are often seen on the roads around it.",
+    "whyFamous": "The usual base for Mudumalai safaris and the Kalhatti ghat to Ooty, known for jungle lodges and birdwatching.",
+    "bestTime": "October to May; December–February is coolest.",
+    "history": "Masinagudi lies at about 950 m on the Sigur plateau, about 30 km from Ooty on the road to Theppakadu, in the buffer zone of Mudumalai Tiger Reserve. About 85% of its 134 km² is forest. It is home to Irula people, and the name is said to come from the goddess Manasi Amman.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Masinagudi",
+    "notes": "Only Forest Department safaris from Theppakadu enter the national park; private jeep drives around Masinagudi are outside it. Do not stop or get out of vehicles near wild elephants, and do not drive after dark in the forest. Vehicles registered outside the Nilgiris need a Nilgiris e-pass (epass.tnega.org).",
+    "mapQuery": "Masinagudi, Tamil Nadu",
+    "nearby": [
+     "mudumalai-national-park",
+     "theppakadu-elephant-camp",
+     "moyar-river-gorge",
+     "kalhatti-falls-ooty",
+     "kalhatti-sigur-ghat"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:MasinagudiLakshmiNagar.jpg",
+     "caption": "Masinagudi with the Nilgiri hills behind"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple_Wide_Masinagudi_Nilgiris_Jun23_A7C_05214.jpg",
+     "caption": "A temple on the main road through Masinagudi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masinagudi,_India_(Unsplash_95m0Xk-ryUc).jpg",
+     "caption": "A red-whiskered bulbul near Masinagudi"
+    }
+   ]
+  },
+  {
+   "id": "moyar-river-gorge",
+   "destinationId": "mudumalai",
+   "fields": {
+    "name": "Moyar River & Gorge",
+    "area": "Moyar, near Masinagudi",
+    "circuit": "Theppakadu & Masinagudi",
+    "tags": [
+     "River",
+     "Gorge",
+     "Nature",
+     "Wildlife"
+    ],
+    "crowd": "Quiet",
+    "duration": "1–2 hours",
+    "overview": "The Moyar river runs through Mudumalai and then drops into a deep gorge, the 'Mysore Ditch', that forms the border between Tamil Nadu and Karnataka and between the Mudumalai and Bandipur forests.",
+    "whyFamous": "The gorge and the Moyar Falls below Theppakadu are among the wildest landscapes of the Nilgiri foothills, and the river is a lifeline for wildlife in the dry season.",
+    "bestTime": "September to January, when the river is full and the forest green.",
+    "history": "The Moyar rises off the Masinagudi–Ooty road and flows east to join the Bhavani at the Bhavanisagar reservoir; it is a tributary of the Bhavani and so of the Kaveri. Below Theppakadu it falls into a gorge about 20 km long and up to about 260 m deep, known as the Mysore Ditch, which marks the northern edge of the Sigur plateau. In the late 1700s Tipu Sultan kept a fort and a trade route along the river here.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Moyar_River",
+    "notes": "The gorge and falls are inside forest; entering needs Forest Department permission, which is rarely given, and the rocks are slippery and have caused deaths. View the river from public roads and bridges only.",
+    "mapQuery": "Moyar River, Masinagudi",
+    "nearby": [
+     "masinagudi",
+     "theppakadu-elephant-camp",
+     "mudumalai-national-park"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moyar_River_Theppakadu_Mar21_A7C_00304.jpg",
+     "caption": "The Moyar river at Theppakadu"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moyar_River_Camp_Elephant_Bath_Mudumalai_Mar21_A7C_00333.jpg",
+     "caption": "The Moyar in the dry season, with camp elephants bathing downstream"
+    }
+   ]
+  },
+  {
+   "id": "kalhatti-sigur-ghat",
+   "destinationId": "mudumalai",
+   "fields": {
+    "name": "Kalhatti (Sigur) Ghat Road",
+    "area": "Masinagudi to Ooty",
+    "circuit": "Sigur Ghat",
+    "tags": [
+     "Scenic drive",
+     "Hairpin bends",
+     "Views"
+    ],
+    "crowd": "Traffic capped for tourist vehicles",
+    "duration": "1–1.5 hours by road",
+    "overview": "The steep short cut from the Mysuru–Ooty highway at Theppakadu up to Ooty through Masinagudi and Kalhatti, climbing from the Sigur plateau to the Nilgiris plateau through 36 hairpin bends with views over the forest.",
+    "whyFamous": "Much the steepest way up to Ooty from the Mysuru side, and about 30 km shorter than the Gudalur road.",
+    "bestTime": "Daytime only; October to May for clear views.",
+    "history": "The Sigur ghat is one of the five main ghat roads into the Nilgiris. It leaves the Gudalur ghat at Theppakadu and climbs to Ooty through Kalhatti, saving about 30 km on the Gudalur road. It is by far the steeper route, has 36 hairpin bends and is closed overnight. It crosses the Sigur plateau for about 33 km between Ooty and Theppakadu.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Nilgiri_Ghat_Roads",
+    "notes": "Since 29 November 2026 non-local tourist vehicles may only drive up (Masinagudi to Ooty), with a separate e-pass from epass.tnega.org and a daily cap (reported as 200 on weekdays and 500 at weekends, in a daytime window); they may not drive down. Use low gear, and use the Gudalur road if your pass is not confirmed.",
+    "mapQuery": "Kalhatti Ghat Road",
+    "nearby": [
+     "kalhatti-falls-ooty",
+     "masinagudi"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nilgiris_seen_from_Bokkapuram_Tribal_Reserve_Forest.jpg",
+     "caption": "The Nilgiris escarpment seen from Bokkapuram, below the Kalhatti ghat"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Young_tusker_Sigur_July_2010_AJTJ_v1.JPG",
+     "caption": "A young tusker in the Sigur forest"
+    }
+   ]
+  },
+  {
+   "id": "needle-rock-viewpoint",
+   "destinationId": "mudumalai",
+   "fields": {
+    "name": "Needle Rock View Point",
+    "area": "Near Gudalur, NH 181",
+    "circuit": "Gudalur Road",
+    "tags": [
+     "Viewpoint",
+     "Short walk",
+     "Tea estates"
+    ],
+    "crowd": "Moderate; busy at weekends",
+    "duration": "45–60 min",
+    "overview": "A grassy rocky summit about 1 km on foot from the Ooty–Gudalur highway, with a 360° view over tea estates, Gudalur town and the Mudumalai forest.",
+    "whyFamous": "Named after the sharp peak west of Gudalur (Oosi Malai, 'needle mountain' in Tamil); the view takes in Frog Hill, the Wilson pine plantations and the Mudumalai forest.",
+    "bestTime": "October to May on a clear morning; mist is common in the monsoon.",
+    "history": "The viewpoint is about 8 km from Gudalur on the way from Ooty on National Highway 181, and is reached by a walk of about 1 km from the road. From the top you can see the Wilson pine plantations, Frog Hill, Kokkal Hill, the Rockwood hills, the Silver Cloud tea estates, Gudalur town and the Mudumalai forest. It has been used as a location for Tamil films.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Needle_Rock_View_Point",
+    "notes": "Wear shoes with grip: the path is rocky and slippery after rain. Forest entry hours apply; check timings and any ticket at the gate.",
+    "mapQuery": "Needle Rock View Point, Gudalur",
+    "nearby": [
+     "frog-hill-viewpoint",
+     "nadugani-gene-pool-garden"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Needle_Rock_View_Point_IMG_20250630_153910241.jpg",
+     "caption": "The shelter at the top of Needle Rock View Point"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Needle_Rock_View_Point_IMG_20250630_151814081.jpg",
+     "caption": "Looking down the valley from the viewpoint"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gudalur_Needle_Rock_Valley_View_Nilgiris_Aug25_A7CR_07358.jpg",
+     "caption": "Gudalur town seen from the Needle Rock valley view"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Needle_Rock_View_Point_IMG_20250630_152112355.jpg",
+     "caption": "Forested hills below the viewpoint"
+    }
+   ]
+  },
+  {
+   "id": "nadugani-gene-pool-garden",
+   "destinationId": "mudumalai",
+   "fields": {
+    "name": "Nadugani Gene Pool Garden",
+    "area": "Nadugani, Gudalur–Nilambur road",
+    "circuit": "Gudalur Road",
+    "tags": [
+     "Garden",
+     "Forest",
+     "Eco-tourism",
+     "Viewpoint"
+    ],
+    "crowd": "Usually quiet",
+    "duration": "1–2 hours",
+    "overview": "A Forest Department conservation garden and eco-tourism centre in the rainforest west of Gudalur, with fern, orchid and medicinal-plant zones, an interpretation centre and two viewpoints over the hills.",
+    "whyFamous": "A collection of about 1,500 plant species from the Western and Eastern Ghats, run with the local Paniya community; in 2026 Neelakurinji bloomed on the slopes here.",
+    "bestTime": "September to May; the area gets heavy monsoon rain.",
+    "history": "The Gene Pool Garden was established in 1989 under the Hill Area Development Programme at Nadugani in the Gudalur forest division, about 12 km from Gudalur, and covers about 242 hectares. It was set up to conserve and propagate plants endemic to the Western Ghats, and about 1,500 species were planted in zones such as orchids, ferns, bamboo, canes, medicinal plants and shola trees. After about two decades of neglect for want of funds it was redeveloped for eco-tourism, managed by the Forest Department with an Eco-Development Committee of Paniya people from nearby Kozhikolli village.",
+    "historySourceUrl": "https://www.downtoearth.org.in/forests/gudalur-s-gene-pool-garden-is-an-example-of-participatory-forest-management-78061",
+    "notes": "Small entry fee. Access rules for the forest areas have changed over the years, so check at the gate or with the Gudalur forest office; stay on marked paths, as elephants use this forest.",
+    "mapQuery": "Gene Pool Garden, Nadugani, Gudalur",
+    "nearby": [
+     "needle-rock-viewpoint",
+     "frog-hill-viewpoint"
+    ]
+   },
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "frog-hill-viewpoint",
+   "destinationId": "mudumalai",
+   "fields": {
+    "name": "Frog Hill View Point",
+    "area": "NH 181, above Gudalur",
+    "circuit": "Gudalur Road",
+    "tags": [
+     "Viewpoint",
+     "Roadside",
+     "Tea estates"
+    ],
+    "crowd": "Roadside stop; traffic can back up",
+    "duration": "15–30 min",
+    "overview": "A roadside viewpoint on the Ooty–Gudalur highway facing a hill said to look like a sitting frog, with tea estates and villages in the valley below.",
+    "whyFamous": "The hill's frog shape, best seen from this point, and wide views over the Gudalur valley.",
+    "bestTime": "October to May on a clear day.",
+    "history": "Frog Hill View Point, also called Valley View Point, is a viewpoint above Gudalur on National Highway 181, the Ooty–Gudalur road, about 12 km from Gudalur. Needle Rock View Point, about 8 km from Gudalur on the same road, looks across to Frog Hill.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Frog_Hill_View_Point",
+    "notes": "The highway here is narrow and steep with heavy buses and trucks, and traffic can back up badly. Park only where it is safe off the road; do not stop on the bends. Combine with Needle Rock View Point, a few kilometres further on.",
+    "mapQuery": "Frog Hill View Point, Gudalur",
+    "nearby": [
+     "needle-rock-viewpoint",
+     "nadugani-gene-pool-garden"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frog_Hill_NH-181_Nilgiris_Aug25_A7CR_07360.jpg",
+     "caption": "Frog Hill beside NH 181 above Gudalur"
+    }
+   ]
+  }
+ ]
+}
