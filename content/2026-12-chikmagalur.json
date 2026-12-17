@@ -1,0 +1,843 @@
+{
+ "destinations": [
+  {
+   "id": "chikmagalur",
+   "fields": {
+    "name": "Chikmagalur",
+    "country": "India",
+    "state": "Karnataka",
+    "tagline": "Coffee country and the highest peaks of Karnataka",
+    "summary": "Chikmagalur (Chikkamagaluru) is a hill town at about 1,090 m in the Chandra Drona range of the Western Ghats, third highest city in Karnataka. Coffee estates cover the slopes; the Baba Budan range around it holds Mullayanagiri, the state's highest peak, and the cave shrine of Baba Budangiri, where tradition says coffee first reached India. Beyond are the waterfalls and grasslands of Kemmangundi, Bhadra tiger reserve, the shola hills of Kudremukh and the temple towns of Sringeri and Horanadu, with the Hoysala temples of Amruthapura, Belavadi, Belur and Halebidu as day trips.",
+    "bestTime": "November to February is cool and clear (winter lows around 11 C), best for peaks and views. June to October is green and the waterfalls run full, but rain and mist cut views and some trails and falls close or restrict entry. March to May is warm. Access rules around Mullayanagiri, Baba Budangiri and the Kudremukh trails change often (vehicle slots, closures around the December Datta Jayanti festival and the March Urs, fire-season and monsoon trekking bans): check locally before you go.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chikmagalur"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mullayyanagiri1.jpg",
+    "caption": "Green ridges of the Mullayanagiri range, Chikmagalur"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "mullayanagiri-peak",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Mullayanagiri Peak",
+    "area": "Mullayanagiri",
+    "circuit": "Mullayanagiri & Baba Budan Hills",
+    "tags": [
+     "Famous",
+     "Trek",
+     "Viewpoint",
+     "Highest peak"
+    ],
+    "crowd": "Very busy at sunrise and on weekends",
+    "duration": "2-3 hrs",
+    "overview": "The highest peak in Karnataka, a grassy summit above Chikmagalur reached by a steep road and a flight of stone and concrete steps to a small hilltop temple.",
+    "whyFamous": "At about 1,925-1,930 m (sources differ by a few metres) it is the highest point in Karnataka and the high point of the Baba Budan range, with sweeping views over coffee country and the Western Ghats. The summit has a small temple to the sage Mullappa Swamy and a police radio relay station.",
+    "bestTime": "November to February for clear air; start early for sunrise before mist and crowds. In the monsoon the hill is green but often fogged in and slippery.",
+    "history": "The peak takes its name from a small shrine at the summit dedicated to the sage Mullappa Swamy, said to have meditated in caves a little below the top. Before the present road and the 464 stone and concrete steps existed, trekkers used a trail known as Sarpadari; it is still cherished by walkers. The origins of the deity are, in the words of the source, ambiguous.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mullayyanagiri",
+    "notes": "Access rules changed in 2025: authorities announced slot-based vehicle entry and weekend limits on private vehicles at Mullayanagiri to curb congestion and landslide risk, and entry to the hills has been closed to tourists for several days around Datta Jayanti in December (for example 22-27 December 2023) and during the March Urs. Dec 2026 falls in the Datta Jayanti period, so check the district administration's latest order or local news before travelling. Expect strong wind and cold at the top.",
+    "mapQuery": "Mullayanagiri Peak, Chikmagalur",
+    "nearby": [
+     "baba-budangiri-dattatreya-peetha",
+     "hirekolale-lake",
+     "manikyadhara-falls",
+     "jhari-falls-chikmagalur"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mullayyanagiri1.jpg",
+     "caption": "Clouds over the green slopes near Mullayanagiri"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:MULLAYYANGIRI.jpg",
+     "caption": "The steps and entrance arch on the climb to the Mullayanagiri summit"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mullayyanagiri4.JPG",
+     "caption": "The ridge and road to the Mullayanagiri summit"
+    }
+   ]
+  },
+  {
+   "id": "baba-budangiri-dattatreya-peetha",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Baba Budangiri & Dattatreya Peeta",
+    "area": "Baba Budan Hills",
+    "circuit": "Mullayanagiri & Baba Budan Hills",
+    "tags": [
+     "Spiritual",
+     "Pilgrimage",
+     "Coffee history",
+     "Viewpoint"
+    ],
+    "crowd": "Busy on weekends; very large crowds at festivals",
+    "duration": "2-3 hrs",
+    "overview": "A high crescent-shaped range of grassland and coffee slopes with a cave shrine revered by both Hindus and Muslims, linked in tradition to the first coffee grown in India.",
+    "whyFamous": "The range (Baba Budangiri, about 1,895 m, also called Chandradrona) is said to be where the Sufi saint Baba Budan planted coffee brought from Mokha in Yemen, starting India's coffee story. The shrine in a cave, known to Hindus as Dattatreya Peeta and to Muslims as the dargah of Baba Budan, is a rare shared pilgrimage site.",
+    "bestTime": "November to February for clear views; rain and fog in the monsoon. Datta Jayanti (December) and the Urs (March) bring huge pilgrim crowds and restrictions.",
+    "history": "The shrine is named after the Sufi saint Baba Budan, and its origin appears to blend reverence for an 11th-century Sufi, Dada Hayath, for the 17th-century Baba Budan, and for Dattatreya. Tradition says Baba Budan brought coffee from Mokha. The cave is cared for by a Muslim custodian, while some Hindus claim it as the seat of Dattatreya, and the status of the site has long been contested; the Supreme Court has ruled that only ceremonies performed before 1975 are permitted. The range's older name, Chandra Dona, refers to its crescent shape.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Baba_Budangiri",
+    "notes": "A contested, sensitive site: follow police and temple instructions and keep to the rules at the shrine (dress modestly, footwear off). Tourist entry has been banned for several days around Datta Jayanti in December in past years (for example 22-27 December 2023) and large vehicles limited during the March Urs; Dec 2026 is in the Datta Jayanti period, so check the district administration's latest order. Private-vehicle limits on weekends have also been reported. Check locally.",
+    "mapQuery": "Baba Budangiri, Chikmagalur",
+    "nearby": [
+     "mullayanagiri-peak",
+     "manikyadhara-falls",
+     "jhari-falls-chikmagalur",
+     "hirekolale-lake"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baba_Budangiri,_Chikmagalur_(2024)_31.jpg",
+     "caption": "Misty grassland slopes of the Baba Budan range"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baba_Budangiri,_Chikmagalur_(2024)_22.jpg",
+     "caption": "A pond on the high grassland at Baba Budangiri"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baba_Budangiri,_Chikmagalur_(2024)_14.jpg",
+     "caption": "Jeeps at the hilltop car park, Baba Budangiri"
+    }
+   ]
+  },
+  {
+   "id": "manikyadhara-falls",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Manikyadhara Falls",
+    "area": "Baba Budan Hills",
+    "circuit": "Mullayanagiri & Baba Budan Hills",
+    "tags": [
+     "Waterfall",
+     "Sacred",
+     "Short walk"
+    ],
+    "crowd": "Moderate; busier on weekends and in the monsoon",
+    "duration": "1-1.5 hrs",
+    "overview": "A small waterfall in the Baba Budan hills, reached down more than 200 steps; the water is held sacred by visitors.",
+    "whyFamous": "A popular stop on the Baba Budangiri circuit, a modest cascade (roughly 30 ft according to Karnataka Tourism) in forested hillside, valued for its setting and the belief in its holy water.",
+    "bestTime": "August to March, when there is water and the steps are less slippery than in peak rain.",
+    "notes": "The descent is more than 200 steps, steep and slippery in rain. Sources disagree on its distance from the Baba Budangiri shrine, so ask at the shrine or your driver. Waterfall bathing and entry rules change with rain and safety orders: check locally.",
+    "mapQuery": "Manikyadhara Falls, Baba Budangiri, Chikmagalur",
+    "nearby": [
+     "baba-budangiri-dattatreya-peetha",
+     "mullayanagiri-peak",
+     "jhari-falls-chikmagalur"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hill,_Manikyadhara.jpg",
+     "caption": "A rocky hill near Manikyadhara Falls in the Baba Budan range"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "jhari-falls-chikmagalur",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Jhari (Buttermilk) Falls",
+    "area": "Baba Budan Hills",
+    "circuit": "Mullayanagiri & Baba Budan Hills",
+    "tags": [
+     "Waterfall",
+     "Jeep ride",
+     "Nature"
+    ],
+    "crowd": "Moderate; busy on monsoon weekends",
+    "duration": "2-3 hrs",
+    "overview": "A wide, thin sheet of white water over steep rock among forest and coffee plantations near Mullayanagiri; also called Buttermilk Falls.",
+    "whyFamous": "The falls are usually visited together with Mullayanagiri and Baba Budangiri. Water from the mountains slides over steep rocks in a broad white layer, with a pool at the base popular for a dip when conditions are safe.",
+    "bestTime": "After the monsoon (roughly September to January) when there is water and the track is passable; very slippery in peak rain.",
+    "notes": "About 24 km from Chikmagalur; the last 5 km to the falls can be done only by jeep, so hire a jeep. Swimming is risky when the water is high: heed local warnings, and check locally for closures.",
+    "mapQuery": "Jhari Falls, Chikmagalur",
+    "nearby": [
+     "mullayanagiri-peak",
+     "baba-budangiri-dattatreya-peetha",
+     "manikyadhara-falls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jhari_Fall.jpg",
+     "caption": "Water spreading over a rock face at Jhari Falls"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "hirekolale-lake",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Hirekolale Lake",
+    "area": "Chikmagalur outskirts",
+    "circuit": "Mullayanagiri & Baba Budan Hills",
+    "tags": [
+     "Lake",
+     "Quiet",
+     "Photography",
+     "Picnic"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-60 min",
+    "overview": "A reservoir about 10 km from Chikmagalur on the road to Mullayanagiri, with the hills rising behind it.",
+    "whyFamous": "A calm photo stop and picnic spot on the way up to Mullayanagiri; the range can be seen from the water's edge.",
+    "bestTime": "Year round; the monsoon is greenest, early morning and evening are best for light.",
+    "notes": "A man-made reservoir for drinking water and irrigation, so stay on the roadside viewpoints and keep back from the edge; the approach road is narrow with sharp bends. Listed as having no boating and no entry fee by travel guides, which may change: check locally.",
+    "mapQuery": "Hirekolale Lake, Chikmagalur",
+    "nearby": [
+     "mullayanagiri-peak",
+     "ayyanakere-lake",
+     "baba-budangiri-dattatreya-peetha"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hirekolale_Lake_overlooking_Mullayyana_Giri.jpg",
+     "caption": "Evening light on Hirekolale Lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hirekolale_Lake.jpg",
+     "caption": "Hirekolale Lake in the hills"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hirekolale_Lake1.jpg",
+     "caption": "The Hirekolale reservoir with the hills beyond"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "ayyanakere-lake",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Ayyanakere Lake",
+    "area": "Sakharayapatna",
+    "circuit": "Mullayanagiri & Baba Budan Hills",
+    "tags": [
+     "Lake",
+     "Quiet",
+     "Scenic",
+     "Photography"
+    ],
+    "crowd": "Quiet",
+    "duration": "45-90 min",
+    "overview": "A large irrigation lake about 18 km from Chikmagalur near Sakharayapatna, with the cone of Shakunagiri hill behind.",
+    "whyFamous": "A scenic, little-visited lake that feeds fields in surrounding villages; the pointed Shakunagiri hill across the water gives it its look.",
+    "bestTime": "Post-monsoon (October to January) when the lake is full; sunrise and sunset are the best light.",
+    "history": "The lake is believed to have been built originally by Rukmangada Raya, the ruler of Sakharayapatna, and was renovated in 1156 CE under the Hoysala kings. Today it feeds about 1,560 hectares of farmland through 10 canals.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ayyanakere",
+    "notes": "Few facilities and no organised activities, so carry water and food. Keep to the bund and shore.",
+    "mapQuery": "Ayyanakere Lake, Chikmagalur",
+    "nearby": [
+     "hirekolale-lake",
+     "mullayanagiri-peak"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_view_of_Ayyanakere_Lake_from_Southeast..jpg",
+     "caption": "Ayyanakere Lake with the Shakunagiri hill beyond"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ayyankere.jpg",
+     "caption": "Rocks on the shore of Ayyanakere Lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_Ayyankere.jpg",
+     "caption": "Sunset over Ayyanakere"
+    }
+   ]
+  },
+  {
+   "id": "kemmangundi-hill-station",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Kemmangundi Hill Station",
+    "area": "Kemmangundi",
+    "circuit": "Kemmangundi & Bhadra",
+    "tags": [
+     "Hill station",
+     "Famous",
+     "Gardens",
+     "Nature"
+    ],
+    "crowd": "Moderate; busy on weekends",
+    "duration": "Half day to 1 day",
+    "overview": "A quiet hill station at about 1,434 m, ringed by the Baba Budan range, with rose gardens, streams and short walks to waterfalls and viewpoints.",
+    "whyFamous": "Once a royal summer retreat, now a base for Z Point, Hebbe Falls, Kallathigiri Falls and the grassy ridges around.",
+    "bestTime": "October to February for cool, clear weather (December is the coldest month); the monsoon is lush but wet and misty.",
+    "history": "Kemmangundi, named from Kannada words for red (kempu), soil (mannu) and pit (gundi), was set up as the summer retreat of Krishnaraja Wodeyar IV and is also called Sri Krishnarajendra Hill Station. He later donated it to the Government of Karnataka; the Horticulture Department now maintains the resort and the Krishnarajendra botanical park, where many varieties of roses are grown, beside the Raj Bhavan guesthouse.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kemmangundi",
+    "notes": "About 53 km from Chikmagalur by road. Roads and paths to the falls can be closed in heavy rain. Check locally.",
+    "mapQuery": "Kemmangundi Hill Station, Chikmagalur",
+    "nearby": [
+     "z-point-kemmangundi",
+     "hebbe-falls",
+     "kallathigiri-falls",
+     "bhadra-wildlife-sanctuary"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kemmangundi_Landscape.jpg",
+     "caption": "Grassy hills around Kemmangundi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_view_of_clouds_mountains_and_rural_life_Kemmangundi_Karnataka_India_2014.jpg",
+     "caption": "Cloud over the mountains near Kemmangundi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kemmanagundi_View.jpg",
+     "caption": "A peak seen from Kemmangundi"
+    }
+   ]
+  },
+  {
+   "id": "z-point-kemmangundi",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Z Point",
+    "area": "Kemmangundi",
+    "circuit": "Kemmangundi & Bhadra",
+    "tags": [
+     "Viewpoint",
+     "Trek",
+     "Short trek",
+     "Sunset"
+    ],
+    "crowd": "Moderate",
+    "duration": "1.5-2.5 hrs",
+    "overview": "A vantage point above Kemmangundi reached by a steep uphill walk of about 45 minutes from Raj Bhavan, passing Shanthi Falls on the way.",
+    "whyFamous": "A vantage point with views over the valleys and ridges of the Baba Budan range.",
+    "bestTime": "October to February; go early or late in the day.",
+    "notes": "The walk is steep: wear proper shoes, carry water, and check the weather. Forest and trail rules can change: check locally.",
+    "mapQuery": "Z Point, Kemmangundi",
+    "nearby": [
+     "kemmangundi-hill-station",
+     "hebbe-falls",
+     "kallathigiri-falls"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "hebbe-falls",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Hebbe Falls",
+    "area": "Kemmangundi",
+    "circuit": "Kemmangundi & Bhadra",
+    "tags": [
+     "Waterfall",
+     "Famous",
+     "Jeep ride",
+     "Trek"
+    ],
+    "crowd": "Moderate; busy on weekends",
+    "duration": "3-4 hrs",
+    "overview": "A 168 m waterfall inside a coffee estate near Kemmangundi, falling in two stages: Dodda (Big) Hebbe and Chikka (Small) Hebbe.",
+    "whyFamous": "One of the best-known falls of the Western Ghats, reached by a downhill walk or jeep ride through coffee and forest from Raj Bhavan.",
+    "bestTime": "After the monsoon (September to January) for good water and safer tracks; peak rain can close the route.",
+    "notes": "About 8 km from Raj Bhavan by a track, on foot or by a hired jeep (the jeeps charge a separate fee). It lies in the Bhadra reserve area, so forest rules apply; the pool and rocks are slippery, so keep out of fast water. Check locally for entry and closures.",
+    "mapQuery": "Hebbe Falls, Kemmangundi, Chikmagalur",
+    "nearby": [
+     "kemmangundi-hill-station",
+     "z-point-kemmangundi",
+     "kallathigiri-falls",
+     "bhadra-wildlife-sanctuary"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hebbe_falls_in_Kemmangundi_Karnataka_India.jpg",
+     "caption": "Hebbe Falls seen from a distance, dropping through forest"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hebbe_falls_-a_popular_tourist-hiking_spot_in_Karnatak.jpg",
+     "caption": "The lower cascade and rocks at Hebbe Falls"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hebbe_Falls.jpg",
+     "caption": "Visitors at the foot of Hebbe Falls"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kallathigiri-falls",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Kallathigiri Falls",
+    "area": "Kemmangundi",
+    "circuit": "Kemmangundi & Bhadra",
+    "tags": [
+     "Waterfall",
+     "Temple",
+     "Nature"
+    ],
+    "crowd": "Moderate",
+    "duration": "1.5-2.5 hrs",
+    "overview": "A waterfall about 10 km from Kemmangundi where water falls around 122 m, with a small temple beside it.",
+    "whyFamous": "A scenic fall and pilgrim spot: the temple is attributed to the time of the Vijayanagara Empire, and local legend links the place to the sage Agastya.",
+    "bestTime": "After the monsoon (September to January).",
+    "history": "According to Wikipedia, the temple here is attributed to the times of the Vijayanagara Empire, and local legend associates the place with the sage Agastya.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kemmangundi",
+    "notes": "About 10 km from Kemmangundi. Kallathigiri is also spelt Kalhattigiri. Check locally for access and closures.",
+    "mapQuery": "Kallathigiri Falls, Chikmagalur",
+    "nearby": [
+     "kemmangundi-hill-station",
+     "hebbe-falls",
+     "z-point-kemmangundi"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kallathigiri_falls_(28204534956).jpg",
+     "caption": "Water pouring over rocks at Kallathigiri Falls"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Near_Kallathigiri_falls_(27622708343).jpg",
+     "caption": "A cascade on the stream near Kallathigiri Falls"
+    }
+   ]
+  },
+  {
+   "id": "bhadra-wildlife-sanctuary",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Bhadra Wildlife Sanctuary & Tiger Reserve",
+    "area": "Lakkavalli & Muthodi",
+    "circuit": "Kemmangundi & Bhadra",
+    "tags": [
+     "Wildlife",
+     "Safari",
+     "Tiger reserve",
+     "Nature"
+    ],
+    "crowd": "Quiet; busier at weekends",
+    "duration": "Half day to 2 days",
+    "overview": "A tiger reserve in the Western Ghats with forest, shola grassland and the Bhadra reservoir, west of Chikmagalur, ringed by Mullayanagiri, Hebbegiri, Gangegiri and Baba Budangiri.",
+    "whyFamous": "One of India's Project Tiger reserves, and the first in the country to complete a village relocation programme. Its Hebbe Giri, at 1,875 m, is the sanctuary's highest peak; Hebbe Falls and Manikyadhara Falls lie in or beside it.",
+    "bestTime": "October to May for wildlife (waterholes in the dry months); the monsoon is lush but many forest roads are closed.",
+    "history": "The area was first declared Jagara Valley Wildlife Sanctuary in 1951 and extended and renamed Bhadra Wildlife Sanctuary in 1974. It became a Project Tiger reserve in 1998. The original relocation plan dates from 1974 and was fully implemented by 2002, when 26 villages inside the sanctuary were moved to M C Halli, about 50 km away.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bhadra_Wildlife_Sanctuary",
+    "notes": "Safari arrangements change and the official page lists a field director's office at Chikmagalur for bookings. A guide reports Muthodi safari slots of about 6-7:30 am and 3-4:30 pm (30-35 km from Chikmagalur) and Lakkavalli jeep and boat safaris through lodges. In November 2026 authorities were reported to be exploring new safaris, so confirm timings, prices and bookings on the official site or with the reserve office.",
+    "mapQuery": "Bhadra Tiger Reserve, Lakkavalli, Chikmagalur",
+    "nearby": [
+     "hebbe-falls",
+     "kemmangundi-hill-station",
+     "kallathigiri-falls"
+    ],
+    "officialUrl": "https://bhadratigerreserve.in/"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Backwaters_of_Bhadra_(51102232185).jpg",
+     "caption": "Backwaters of the Bhadra reservoir at the edge of the reserve"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vista_(51103943255).jpg",
+     "caption": "Hills and water at the Bhadra reservoir"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forest_at_Bhadra_dam_(51102913914).jpg",
+     "caption": "Dry deciduous forest above the Bhadra reservoir"
+    }
+   ]
+  },
+  {
+   "id": "sringeri-sharada-peetha",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Sringeri Sharada Peetham",
+    "area": "Sringeri",
+    "circuit": "Sringeri & Western Malnad",
+    "tags": [
+     "Spiritual",
+     "Pilgrimage",
+     "Famous",
+     "Heritage"
+    ],
+    "crowd": "Busy; very large crowds at festivals",
+    "duration": "2-3 hrs",
+    "overview": "A hill town on the Tunga river and the seat of the Sringeri Sharada Peetham, one of the four cardinal monasteries traditionally founded by Adi Shankara, with the Sharadamba temple and the Vidyashankara temple.",
+    "whyFamous": "Tradition names it Adi Shankara's first matha, in the Advaita Vedanta tradition. The Sharadamba temple and the Vidyashankara temple stand on the north bank of the Tunga, and the matha runs Vedic schools and maintains libraries of Sanskrit manuscripts.",
+    "bestTime": "October to March for pleasant weather. Festivals such as Shankara Jayanti and Guru Purnima draw crowds; Sringeri gets nearly 4 m of rain a year, mostly June to August.",
+    "history": "By tradition Adi Shankara chose the site after seeing a cobra shield a frog from the sun, and installed Sureshvaracharya as the first pontiff. Historians note that the early history before the 14th century is poorly documented. Records from the 14th century on show the matha closely tied to the Vijayanagara Empire: the Vidyashankara temple was begun soon after the empire's founding in 1336 and completed in 1338, Harihara and Bukka made a land grant to the guru in 1346, and Vidyaranya became the 12th head in 1375.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sringeri_Sharada_Peetham",
+    "notes": "A working temple town: dress modestly and follow darshan and photography rules. Visiting hours and queues vary; check the matha's official site for timings.",
+    "mapQuery": "Sringeri Sharada Peetham, Sringeri",
+    "nearby": [
+     "kigga-rishyashringeshwara-temple",
+     "horanadu-annapoorneshwari-temple",
+     "kudremukh-national-park"
+    ],
+    "officialUrl": "https://www.sringeri.net/"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_distant_view_of_the_Sringeri_Sharada_Peetham.jpg",
+     "caption": "A distant view of Sringeri and the Sharada Peetham among forest"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dakshinamnaya_Sri_Sharada_Peetham_2,_Sringeri,_Karnataka_02.jpg",
+     "caption": "A carved and shuttered doorway on a temple of the Sringeri Peetham"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dakshinamnaya_Sri_Sharada_Peetham_4,_Sringeri,_Karnataka_08.jpg",
+     "caption": "Sculpted wall panels on a stone temple at Sringeri"
+    }
+   ]
+  },
+  {
+   "id": "kigga-rishyashringeshwara-temple",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Kigga & Rishyashringeshwara Temple",
+    "area": "Kigga",
+    "circuit": "Sringeri & Western Malnad",
+    "tags": [
+     "Temple",
+     "Legend",
+     "Nature"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hrs",
+    "overview": "A small village about 9 km from Sringeri with the Rishyashringeshwara temple and Narasimha Parvatha, the tallest peak in the Agumbe Ghats; Sirimane Falls is nearby.",
+    "whyFamous": "Linked to the sage Rishyashringa of the Ramayana, whose legend gives Sringeri its name; the temple is said to be one of the oldest in Karnataka.",
+    "bestTime": "October to March; the monsoon is very wet.",
+    "history": "Local tradition ties Kigga to the Ramayana story of the sage Rishyashringa, the son of Vibhandaka, who brought rain to a famine-struck kingdom. The source describes the temple as perhaps one of the oldest in Karnataka, but gives no firm date.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kigga",
+    "notes": "A short side trip from Sringeri, usually combined with Sirimane Falls. Check locally for temple timings and trail access.",
+    "mapQuery": "Rishyashringeshwara Temple, Kigga, Sringeri",
+    "nearby": [
+     "sringeri-sharada-peetha",
+     "horanadu-annapoorneshwari-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peak_pole_Narasimha_Parvatha_Kigga.jpg",
+     "caption": "The grassy summit of Narasimha Parvatha near Kigga"
+    }
+   ]
+  },
+  {
+   "id": "horanadu-annapoorneshwari-temple",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Horanadu Annapoorneshwari Temple",
+    "area": "Horanadu",
+    "circuit": "Sringeri & Western Malnad",
+    "tags": [
+     "Spiritual",
+     "Pilgrimage",
+     "Temple",
+     "Famous"
+    ],
+    "crowd": "Busy; very large crowds on festival days",
+    "duration": "1.5-2 hrs",
+    "overview": "A hill temple village in Kalasa taluk, at about 831 m, home to the Annapoorneshwari Temple.",
+    "whyFamous": "A pilgrimage village in the Malnad hills, set among forested slopes near Kalasa and the Kudremukh range.",
+    "bestTime": "October to March; the monsoon is very wet.",
+    "notes": "Dress modestly and follow temple rules on footwear and photography. It is about 9 km from Kalasa. Darshan timings and rules change, so check locally.",
+    "mapQuery": "Sri Kshetra Horanadu Annapoorneshwari Temple, Horanadu",
+    "nearby": [
+     "sringeri-sharada-peetha",
+     "kudremukh-national-park",
+     "hanumana-gundi-falls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horanadu.jpg",
+     "caption": "Entrance of the temple complex at Horanadu"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horanadu,_India._(7829087470).jpg",
+     "caption": "Hills and fields around Horanadu"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kudremukh-national-park",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Kudremukh National Park",
+    "area": "Kalasa & Kudremukh",
+    "circuit": "Sringeri & Western Malnad",
+    "tags": [
+     "Trek",
+     "Wildlife",
+     "National park",
+     "Grassland",
+     "Nature"
+    ],
+    "crowd": "Quiet; trails capped",
+    "duration": "Full day to 2 days",
+    "overview": "A Western Ghats national park of rolling shola grassland and rainforest, named after the horse-faced Kudremukh mountain, shared by Chikmagalur and Dakshina Kannada districts.",
+    "whyFamous": "A biodiversity hotspot with tiger, leopard and dhole, lion-tailed macaque and gaur, and some of the best grassland trekking in Karnataka. The peak (about 1,890 m) is Karnataka's second highest after Mullayanagiri.",
+    "bestTime": "October to February for trekking; the park gets about 7,000 mm of rain a year, so the monsoon is very wet and trails close.",
+    "history": "Kudremukh was declared a national park in 1987 after years of campaigning by environmentalists. Iron-ore mining by KIOCL in the hills fragmented habitat, and residents inside the park opposed its creation. The park covers about 600 sq km and adjoins Someshwara Wildlife Sanctuary.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kudremukh_National_Park",
+    "notes": "Trekking has been tightly regulated: reports say trails were closed in January 2026 for fire risk, reopened from 1 June with advance online booking, and a new SOP in August 2026 requires a guide for each group of ten and bans single-use plastic and flash photography. Status in mid-December 2026 was not confirmed: check the Kudremukh Wildlife Division and the forest booking portal. Nearest village base is Kalasa, about 23 km.",
+    "mapQuery": "Kudremukh National Park, Kalasa",
+    "nearby": [
+     "hanumana-gundi-falls",
+     "horanadu-annapoorneshwari-temple",
+     "sringeri-sharada-peetha"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kudremukha_High_Altitude_Montane_Shola_Grasslands_And_Forest_Ecosystem_In_Valleys.jpg",
+     "caption": "Grass ridges and shola forest in Kudremukh National Park"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kudremukha_National_Park.jpg",
+     "caption": "The ridge of Kudremukh in the national park"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kuduremukha-NationalPark_Grassland.jpg",
+     "caption": "Rolling green grassland in the park"
+    }
+   ]
+  },
+  {
+   "id": "hanumana-gundi-falls",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Hanumana Gundi Falls",
+    "area": "Kudremukh",
+    "circuit": "Sringeri & Western Malnad",
+    "tags": [
+     "Waterfall",
+     "Nature",
+     "Short walk"
+    ],
+    "crowd": "Moderate; busy on weekends",
+    "duration": "1.5-2.5 hrs",
+    "overview": "A 22 m tiered waterfall (also called Suthanabbe Falls) in the hills of Kudremukh National Park, at about 996 m.",
+    "whyFamous": "A pretty, forest-fringed cascade with rock pools, on the Kudremukh side of Chikmagalur district.",
+    "bestTime": "September to January, after the monsoon has eased.",
+    "notes": "Lies inside the Kudremukh area, so forest rules apply. Access, entry fees and safety closures for the falls and nearby pools change: check locally.",
+    "mapQuery": "Hanumana Gundi Falls, Kudremukh",
+    "nearby": [
+     "kudremukh-national-park",
+     "horanadu-annapoorneshwari-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hanumangundi_Falls_during_Monsoon.jpg",
+     "caption": "Hanumana Gundi Falls in the monsoon"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hanumangundi_Falls.jpg",
+     "caption": "The cascade and rock pool at Hanumana Gundi Falls"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hanumanagundi_Falls.jpg",
+     "caption": "The upper fall in the forest"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "amruthapura-amrutheshwara-temple",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Amrutheshwara Temple, Amruthapura",
+    "area": "Amruthapura",
+    "circuit": "Hoysala Temples (Day Trips)",
+    "tags": [
+     "Heritage",
+     "Hoysala",
+     "Temple",
+     "Architecture"
+    ],
+    "crowd": "Quiet",
+    "duration": "45-75 min",
+    "overview": "A medium-sized Hoysala temple built in 1196 with a wide open hall and 140 large relief panels of the epics on its outer wall.",
+    "whyFamous": "A Hoysala temple noted for its comparatively large panels of the Ramayana, Krishna's life and the Mahabharata.",
+    "bestTime": "October to February; mornings for light.",
+    "history": "The temple was built in 1196 CE by Amrutheshwara Dandanayaka, a commander under the Hoysala king Veera Ballala II. It has one shrine tower (ekakuta), a closed hall and a wide open hall. Its outer parapet carries 140 panels: 70 for the Ramayana on the south wall, shown in an unusual anti-clockwise order, 25 for Krishna's life and 45 for the Mahabharata. The sculptor Ruvari Mallitamma is said to have begun his career here, and a large inscription near the porch holds poems by the Kannada poet Janna.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Amrutesvara_Temple,_Amruthapura",
+    "notes": "About 67 km north of Chikmagalur town, near Tarikere on the NH 206 corridor. A day trip by road. Check locally for opening hours.",
+    "mapQuery": "Amrutheshwara Temple, Amruthapura, Tarikere",
+    "nearby": [
+     "belavadi-veera-narayana-temple",
+     "kemmangundi-hill-station"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amrutesvara_temple_at_Amruthapura_in_Chikkamagaluru_district.JPG",
+     "caption": "The Amrutheshwara temple and its shrine tower"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Profile_of_Amrutesvara_temple_at_Amruthapura_in_Chikkamagaluru_district.JPG",
+     "caption": "The carved outer wall of the Amrutheshwara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Overall_view_of_the_whole_temple_from_main_gate._Amruthapura,_Chikmagalur,_karnataka.JPG",
+     "caption": "The temple seen from the main gate"
+    }
+   ]
+  },
+  {
+   "id": "belavadi-veera-narayana-temple",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Veera Narayana Temple, Belavadi",
+    "area": "Belavadi",
+    "circuit": "Hoysala Temples (Day Trips)",
+    "tags": [
+     "Heritage",
+     "Hoysala",
+     "Temple",
+     "Architecture"
+    ],
+    "crowd": "Quiet",
+    "duration": "45-75 min",
+    "overview": "A large three-shrined Hoysala temple of about 1200 with a huge pillared hall, in a village about 29 km from Chikmagalur.",
+    "whyFamous": "One of the largest and best-preserved Hoysala temples, known more for its architecture and its polished, lathe-turned pillars than for small carved panels.",
+    "bestTime": "October to February.",
+    "history": "The Veera Narayana temple is a trikuta (three-shrined) temple of soapstone built around 1200 CE under the Hoysala king Veera Ballala II. The oldest part is the shrine of Viranarayana (Vishnu); the very large hall and the shrines of Gopala and Yoga-Narasimha followed by about 1206. It was damaged in the 14th century and is now an Archaeological Survey of India protected monument.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Veera_Narayana_Temple,_Belavadi",
+    "notes": "About 29 km south-east of Chikmagalur town and 11 km from Halebidu, so it fits between the two. Remove footwear; check locally for hours.",
+    "mapQuery": "Veera Narayana Temple, Belavadi, Chikmagalur",
+    "nearby": [
+     "halebidu-hoysaleswara-temple",
+     "belur-chennakeshava-temple",
+     "amruthapura-amrutheshwara-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:VeeranarayanaTemple-Belavadi-Karnataka-JM29.jpg",
+     "caption": "The Veera Narayana temple and its flagstaff"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:VeeranarayanaTemple-Belavadi-Karnataka-JM31.jpg",
+     "caption": "Carved wall panels of the Veera Narayana temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:VeeranarayanaTemple_Lathe_turned_pillars_in_outer_mantapa-Belavadi-Karnataka-JM30.jpg",
+     "caption": "Lathe-turned pillars in the temple hall"
+    }
+   ]
+  },
+  {
+   "id": "belur-chennakeshava-temple",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Chennakeshava Temple, Belur (day trip)",
+    "area": "Belur (Hassan district)",
+    "circuit": "Hoysala Temples (Day Trips)",
+    "tags": [
+     "Heritage",
+     "Hoysala",
+     "UNESCO",
+     "Temple",
+     "Day trip"
+    ],
+    "crowd": "Busy; peak at weekends and festivals",
+    "duration": "1.5-2.5 hrs",
+    "overview": "A 12th-century Hoysala temple to Vishnu in Belur, Hassan district, still in daily worship, part of the 2023 UNESCO World Heritage Site Sacred Ensembles of the Hoysalas. A day trip from Chikmagalur, not in Chikmagalur district.",
+    "whyFamous": "The temple is famous for its carved friezes of dancers, musicians and the epics. It has been in worship without a break since 1117, unlike Halebidu, and sits in a walled complex with several shrines.",
+    "bestTime": "October to February; go early, as the temple is busiest from mid-morning.",
+    "history": "King Vishnuvardhana commissioned the temple in 1117 CE, and it was built over three generations, taking 103 years to finish. Belur was an early Hoysala capital; the capital later moved to Halebidu. The temple was plundered and damaged in 14th-century raids, repaired under the Vijayanagara Empire (a seven-storey brick gateway in 1397) and again in later centuries; the tower over the sanctum was removed in the 19th century. Unlike Halebidu's temple, worship here continues.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chennakeshava_Temple,_Belur",
+    "notes": "An active temple: dress modestly, remove footwear, follow photography rules. It is in Hassan district, about 35 km from Hassan town; plan it as a day trip by road from Chikmagalur and check the drive time locally.",
+    "mapQuery": "Chennakeshava Temple, Belur, Karnataka",
+    "nearby": [
+     "halebidu-hoysaleswara-temple",
+     "belavadi-veera-narayana-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ChennakesavaTemple-Belur-Karnataka-JM03.jpg",
+     "caption": "The Chennakeshava temple on its raised platform"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chennakesava_Temple_(South_entrance),_Belur_01.jpg",
+     "caption": "The south entrance and its carved stairway"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bell_inside_courtyard.jpg",
+     "caption": "A bell in the temple courtyard"
+    }
+   ]
+  },
+  {
+   "id": "halebidu-hoysaleswara-temple",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Hoysaleswara Temple, Halebidu (day trip)",
+    "area": "Halebidu (Hassan district)",
+    "circuit": "Hoysala Temples (Day Trips)",
+    "tags": [
+     "Heritage",
+     "Hoysala",
+     "UNESCO",
+     "Temple",
+     "Day trip"
+    ],
+    "crowd": "Busy; peak at weekends",
+    "duration": "1.5-2.5 hrs",
+    "overview": "A 12th-century twin Shiva temple in the former Hoysala capital, Halebidu, covered in about 340 large reliefs; part of the 2023 UNESCO World Heritage Site Sacred Ensembles of the Hoysalas. A day trip from Chikmagalur, not in Chikmagalur district.",
+    "whyFamous": "The largest Shaiva temple the Hoysalas built, carved of soapstone, with friezes of the Ramayana, Mahabharata and Bhagavata Purana and an unusual twin-sanctum plan.",
+    "bestTime": "October to February; go early or late for softer light on the carvings.",
+    "history": "Building began around 1121 CE under King Vishnuvardhana of the Hoysala Empire, with the king's grant of land recorded in a nearby inscription dated 1121. The twin temple is dedicated to Hoysaleswara (the king) and Shantaleswara (the queen Shantala Devi), with two Nandi shrines and a 7-foot Surya statue. Halebidu (Dorasamudra) was plundered in the early 14th century and became known as Halebidu, meaning old camp; the temple's towers are lost, and it is protected and restored by the Archaeological Survey of India.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hoysaleswara_Temple",
+    "notes": "Hassan district, about 30 km from Hassan town and 16 km from Belur: plan as a day trip, ideally with Belur and Belavadi, and check the drive time from Chikmagalur locally. Check locally for hours and fees.",
+    "mapQuery": "Hoysaleswara Temple, Halebidu, Karnataka",
+    "nearby": [
+     "belur-chennakeshava-temple",
+     "belavadi-veera-narayana-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoysaleswara_Temple_Halebid_Karnataka_by_Sumita_Roy_Dutta_DSCN6261_38.jpg",
+     "caption": "Pillars and the carved temple platform at Halebidu"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoysaleswara_Temple_Halebid_Karnataka_by_Sumita_Roy_Dutta_DSCN6301_03.jpg",
+     "caption": "The Hoysaleswara temple and its perforated stone screens"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoysaleswara_Temple_Halebid_Karnataka_by_Sumita_Roy_Dutta_DSCN6261_28.jpg",
+     "caption": "A turned pillar in the Hoysaleswara temple"
+    }
+   ]
+  }
+ ]
+}
