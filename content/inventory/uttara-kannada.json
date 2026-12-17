@@ -1,0 +1,1311 @@
+[
+ {
+  "name": "Vibhuti Falls",
+  "altNames": [],
+  "taluk": "Ankola",
+  "kind": "falls",
+  "status": "written",
+  "placeId": "vibhuti-falls",
+  "destination": "gokarna",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Vibhuthi_Falls"
+ },
+ {
+  "name": "Murudeshwar Shiva Statue and Raja Gopura",
+  "altNames": [],
+  "taluk": "Bhatkal",
+  "kind": "heritage",
+  "status": "written",
+  "placeId": "murudeshwar-shiva-statue",
+  "destination": "murudeshwar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Murdeshwar"
+ },
+ {
+  "name": "Murudeshwar Beach",
+  "altNames": [],
+  "taluk": "Bhatkal",
+  "kind": "beach",
+  "status": "written",
+  "placeId": "murudeshwar-beach",
+  "destination": "murudeshwar",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Netrani Island",
+  "altNames": [],
+  "taluk": "Bhatkal",
+  "kind": "island",
+  "status": "written",
+  "placeId": "netrani-island",
+  "destination": "murudeshwar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Netrani_Island"
+ },
+ {
+  "name": "Shri Chitrapur Math, Shirali",
+  "altNames": [],
+  "taluk": "Bhatkal",
+  "kind": "math",
+  "status": "written",
+  "placeId": "chitrapur-math-shirali",
+  "destination": "murudeshwar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chitrapur_Math"
+ },
+ {
+  "name": "Hadavalli Jain Basadis",
+  "altNames": [],
+  "taluk": "Bhatkal",
+  "kind": "heritage",
+  "status": "written",
+  "placeId": "hadavalli-basadis",
+  "destination": "murudeshwar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hadavalli"
+ },
+ {
+  "name": "Bhatkal Temples and Basadis (ASI group)",
+  "altNames": [],
+  "taluk": "Bhatkal",
+  "kind": "heritage",
+  "status": "written",
+  "placeId": "bhatkal-temples-basadis",
+  "destination": "murudeshwar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Monuments_of_National_Importance_in_Uttara_Kannada_district"
+ },
+ {
+  "name": "Bhatkal Jamia Masjid",
+  "altNames": [],
+  "taluk": "Bhatkal",
+  "kind": "heritage",
+  "status": "written",
+  "placeId": "bhatkal-jamia-masjid",
+  "destination": "murudeshwar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bhatkal"
+ },
+ {
+  "name": "Hog Island (Jallikund Gudda)",
+  "altNames": [],
+  "taluk": "Bhatkal",
+  "kind": "island",
+  "status": "written",
+  "placeId": "hog-island-bhatkal",
+  "destination": "murudeshwar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bhatkal"
+ },
+ {
+  "name": "Kasarkod Eco Beach, Honnavar",
+  "altNames": [],
+  "taluk": "Honnavar",
+  "kind": "beach",
+  "status": "written",
+  "placeId": "honnavar-eco-beach",
+  "destination": "murudeshwar",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Kandla Mangrove Boardwalk",
+  "altNames": [],
+  "taluk": "Honnavar",
+  "kind": "nature",
+  "status": "written",
+  "placeId": "kandla-mangrove-boardwalk",
+  "destination": "murudeshwar",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Basavaraj Durga Island",
+  "altNames": [],
+  "taluk": "Honnavar",
+  "kind": "fort",
+  "status": "written",
+  "placeId": "basavaraj-durga-island",
+  "destination": "murudeshwar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Basavaraj_Durga_Island"
+ },
+ {
+  "name": "Honnavar Lighthouse",
+  "altNames": [],
+  "taluk": "Honnavar",
+  "kind": "other",
+  "status": "written",
+  "placeId": "honnavar-lighthouse",
+  "destination": "murudeshwar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Honnavar_Lighthouse"
+ },
+ {
+  "name": "Idagunji Mahaganapati Temple",
+  "altNames": [],
+  "taluk": "Honnavar",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "idagunji-ganapati-temple",
+  "destination": "murudeshwar",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Kodlamane Vishnumurthy Temple",
+  "altNames": [],
+  "taluk": "Honnavar",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "kodlamane-vishnumurthy-temple",
+  "destination": "murudeshwar",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Karikaanamma (Karikana Parameshwari) Temple",
+  "altNames": [],
+  "taluk": "Honnavar",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "karikaanamma-temple",
+  "destination": "murudeshwar",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Gerusoppa Chaturmukha Basadi and Ruins",
+  "altNames": [],
+  "taluk": "Honnavar",
+  "kind": "heritage",
+  "status": "written",
+  "placeId": "gerusoppa-chaturmukha-basadi",
+  "destination": "murudeshwar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gerusoppa"
+ },
+ {
+  "name": "Jog Falls (Uttara Kannada side)",
+  "altNames": [],
+  "taluk": "Siddapur",
+  "kind": "falls",
+  "status": "left-out",
+  "placeId": "jog-falls-uk",
+  "destination": "murudeshwar",
+  "reason": "Jog Falls is covered in the Shivamogga district pack (the falls are mostly on the Shivamogga side)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jog_Falls"
+ },
+ {
+  "name": "Karwar Beach (Rabindranath Tagore Beach)",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "beach",
+  "status": "written",
+  "placeId": "karwar-beach-tagore",
+  "destination": "karwar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Karwar"
+ },
+ {
+  "name": "INS Chapal Warship Museum",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "museum",
+  "status": "written",
+  "placeId": "ins-chapal-warship-museum",
+  "destination": "karwar",
+  "reason": "",
+  "sourceUrl": "https://www.wikipedia.com/wiki/INS_Chapal_(K94)"
+ },
+ {
+  "name": "Sadashivgad Fort",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "fort",
+  "status": "written",
+  "placeId": "sadashivgad-fort",
+  "destination": "karwar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sadashivgad"
+ },
+ {
+  "name": "Devbagh Beach",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "beach",
+  "status": "written",
+  "placeId": "devbagh-beach",
+  "destination": "karwar",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Binaga Beach",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "beach",
+  "status": "written",
+  "placeId": "binaga-beach",
+  "destination": "karwar",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Majali Beach",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "beach",
+  "status": "written",
+  "placeId": "majali-beach",
+  "destination": "karwar",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Kurumgad Island",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "island",
+  "status": "written",
+  "placeId": "kurumgad-island",
+  "destination": "karwar",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Oyster Rock Lighthouse (Devgad Island)",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "lighthouse",
+  "status": "written",
+  "placeId": "oyster-rock-lighthouse",
+  "destination": "karwar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Oyster_Rock_Lighthouse"
+ },
+ {
+  "name": "Tilmati Beach",
+  "altNames": [],
+  "taluk": "Ankola",
+  "kind": "beach",
+  "status": "written",
+  "placeId": "tilmati-beach",
+  "destination": "karwar",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Belekeri Beach",
+  "altNames": [],
+  "taluk": "Ankola",
+  "kind": "beach",
+  "status": "written",
+  "placeId": "belekeri-beach",
+  "destination": "karwar",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Nadibag Beach",
+  "altNames": [],
+  "taluk": "Ankola",
+  "kind": "beach",
+  "status": "written",
+  "placeId": "nadibag-beach",
+  "destination": "karwar",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Belambar and Keni Beaches",
+  "altNames": [],
+  "taluk": "Ankola",
+  "kind": "beach",
+  "status": "written",
+  "placeId": "belambar-beach",
+  "destination": "karwar",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Honey Beach",
+  "altNames": [],
+  "taluk": "Ankola",
+  "kind": "beach",
+  "status": "written",
+  "placeId": "honey-beach-ankola",
+  "destination": "karwar",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Ankola Shantadurga Temple",
+  "altNames": [],
+  "taluk": "Ankola",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "ankola-shantadurga-temple",
+  "destination": "karwar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ankola"
+ },
+ {
+  "name": "Dandeli Wildlife Sanctuary (Kali Tiger Reserve)",
+  "altNames": [],
+  "taluk": "Dandeli",
+  "kind": "wildlife",
+  "status": "written",
+  "placeId": "dandeli-wildlife-sanctuary",
+  "destination": "dandeli",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kali_Tiger_Reserve"
+ },
+ {
+  "name": "Kali River White-Water Rafting",
+  "altNames": [],
+  "taluk": "Dandeli",
+  "kind": "activity",
+  "status": "written",
+  "placeId": "kali-river-rafting",
+  "destination": "dandeli",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Syntheri Rocks",
+  "altNames": [],
+  "taluk": "Haliyal",
+  "kind": "viewpoint",
+  "status": "written",
+  "placeId": "syntheri-rocks",
+  "destination": "dandeli",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Sykes Point",
+  "altNames": [],
+  "taluk": "Haliyal",
+  "kind": "viewpoint",
+  "status": "written",
+  "placeId": "sykes-point",
+  "destination": "dandeli",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Kavala Caves",
+  "altNames": [],
+  "taluk": "Joida",
+  "kind": "cave",
+  "status": "written",
+  "placeId": "kavala-caves",
+  "destination": "dandeli",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Ulavi Channabasaveshwara Shrine and Caves",
+  "altNames": [],
+  "taluk": "Joida",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "ulavi-channabasaveshwara",
+  "destination": "dandeli",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ulavi"
+ },
+ {
+  "name": "Anshi National Park and Anshi Falls",
+  "altNames": [],
+  "taluk": "Joida",
+  "kind": "wildlife",
+  "status": "written",
+  "placeId": "anshi-national-park",
+  "destination": "dandeli",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kali_Tiger_Reserve"
+ },
+ {
+  "name": "Supa Dam (Ganeshgudi)",
+  "altNames": [],
+  "taluk": "Joida",
+  "kind": "dam",
+  "status": "written",
+  "placeId": "supa-dam",
+  "destination": "dandeli",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Supa_Dam"
+ },
+ {
+  "name": "Kodasalli Dam",
+  "altNames": [],
+  "taluk": "Yellapur",
+  "kind": "dam",
+  "status": "written",
+  "placeId": "kodasalli-dam",
+  "destination": "dandeli",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodasalli_Dam"
+ },
+ {
+  "name": "Kadra Dam",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "dam",
+  "status": "written",
+  "placeId": "kadra-dam",
+  "destination": "dandeli",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kadra_Dam"
+ },
+ {
+  "name": "Devakar Falls (Vajra Falls)",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "falls",
+  "status": "written",
+  "placeId": "devakar-falls",
+  "destination": "dandeli",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Attiveri Bird Sanctuary",
+  "altNames": [],
+  "taluk": "Mundgod",
+  "kind": "wildlife",
+  "status": "written",
+  "placeId": "attiveri-bird-sanctuary",
+  "destination": "dandeli",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Mundgod Tibetan Settlement (Doeguling)",
+  "altNames": [],
+  "taluk": "Mundgod",
+  "kind": "cultural",
+  "status": "written",
+  "placeId": "mundgod-tibetan-settlement",
+  "destination": "dandeli",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mundgod"
+ },
+ {
+  "name": "Bedsgav Chalukyan Temple",
+  "altNames": [],
+  "taluk": "Mundgod",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "bedsgav-chalukya-temple",
+  "destination": "dandeli",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mundgod"
+ },
+ {
+  "name": "Bachanaki Dam",
+  "altNames": [],
+  "taluk": "Mundgod",
+  "kind": "dam",
+  "status": "written",
+  "placeId": "bachanaki-dam",
+  "destination": "dandeli",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Sirsi Marikamba Temple (Marigudi)",
+  "altNames": [],
+  "taluk": "Sirsi",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "sirsi-marikamba-temple",
+  "destination": "sirsi",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sirsi_Marikamba_Temple"
+ },
+ {
+  "name": "Banavasi Madhukeshwara Temple",
+  "altNames": [],
+  "taluk": "Sirsi",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "banavasi-madhukeshwara-temple",
+  "destination": "sirsi",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Banavasi"
+ },
+ {
+  "name": "Sahasralinga",
+  "altNames": [],
+  "taluk": "Sirsi",
+  "kind": "other",
+  "status": "written",
+  "placeId": "sahasralinga",
+  "destination": "sirsi",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Sonda Vadiraja Math",
+  "altNames": [],
+  "taluk": "Sirsi",
+  "kind": "math",
+  "status": "written",
+  "placeId": "sonda-vadiraja-math",
+  "destination": "sirsi",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sirsi,_Karnataka"
+ },
+ {
+  "name": "Swarnavalli Math, Sonda",
+  "altNames": [],
+  "taluk": "Sirsi",
+  "kind": "math",
+  "status": "written",
+  "placeId": "sonda-swarnavalli-math",
+  "destination": "sirsi",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Sonda Jain Math (Swadi Jain Math)",
+  "altNames": [],
+  "taluk": "Sirsi",
+  "kind": "math",
+  "status": "written",
+  "placeId": "sonda-jain-math",
+  "destination": "sirsi",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sirsi,_Karnataka"
+ },
+ {
+  "name": "Sonda Fort and King's Seat",
+  "altNames": [],
+  "taluk": "Sirsi",
+  "kind": "fort",
+  "status": "written",
+  "placeId": "sonda-fort-kings-seat",
+  "destination": "sirsi",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Monuments_of_National_Importance_in_Uttara_Kannada_district"
+ },
+ {
+  "name": "Manjuguni Venkataramana Temple",
+  "altNames": [],
+  "taluk": "Sirsi",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "manjuguni-venkataramana-temple",
+  "destination": "sirsi",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Bilagi Basadis and Temples",
+  "altNames": [],
+  "taluk": "Siddapur",
+  "kind": "heritage",
+  "status": "written",
+  "placeId": "bilagi-jain-basadis",
+  "destination": "sirsi",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Monuments_of_National_Importance_in_Uttara_Kannada_district"
+ },
+ {
+  "name": "Unchalli Falls (Lushington Falls)",
+  "altNames": [],
+  "taluk": "Siddapur",
+  "kind": "falls",
+  "status": "written",
+  "placeId": "unchalli-falls",
+  "destination": "sirsi",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Unchalli_Falls"
+ },
+ {
+  "name": "Burude Falls",
+  "altNames": [],
+  "taluk": "Siddapur",
+  "kind": "falls",
+  "status": "written",
+  "placeId": "burude-falls",
+  "destination": "sirsi",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Benne Hole Falls",
+  "altNames": [],
+  "taluk": "Sirsi",
+  "kind": "falls",
+  "status": "written",
+  "placeId": "benne-hole-falls",
+  "destination": "sirsi",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Benne_Hole_Falls"
+ },
+ {
+  "name": "Shivaganga Falls",
+  "altNames": [],
+  "taluk": "Sirsi",
+  "kind": "falls",
+  "status": "written",
+  "placeId": "shivaganga-falls",
+  "destination": "sirsi",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Mavinagundi Falls",
+  "altNames": [],
+  "taluk": "Siddapur",
+  "kind": "falls",
+  "status": "written",
+  "placeId": "mavinagundi-falls",
+  "destination": "sirsi",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Magod Falls",
+  "altNames": [],
+  "taluk": "Yellapur",
+  "kind": "falls",
+  "status": "written",
+  "placeId": "magod-falls",
+  "destination": "sirsi",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Sathodi Falls",
+  "altNames": [],
+  "taluk": "Yellapur",
+  "kind": "falls",
+  "status": "written",
+  "placeId": "sathodi-falls",
+  "destination": "sirsi",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Lalguli Falls",
+  "altNames": [],
+  "taluk": "Yellapur",
+  "kind": "falls",
+  "status": "written",
+  "placeId": "lalguli-falls",
+  "destination": "sirsi",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Dhareshwar Temple",
+  "altNames": [],
+  "taluk": "Kumta",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "dhareshwar-temple",
+  "destination": "gokarna",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/destinations/uttara-kannada"
+ },
+ {
+  "name": "Mirjan Fort",
+  "altNames": [],
+  "taluk": "Kumta",
+  "kind": "fort",
+  "status": "merged-into:mirjan-fort",
+  "reason": "Already a live Gokarna place; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gokarna,_Karnataka"
+ },
+ {
+  "name": "Yana Caves",
+  "altNames": [],
+  "taluk": "Kumta",
+  "kind": "cave",
+  "status": "merged-into:yana-caves",
+  "reason": "Already a live Gokarna place; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gokarna,_Karnataka"
+ },
+ {
+  "name": "Murudeshwar Temple",
+  "altNames": [],
+  "taluk": "Bhatkal",
+  "kind": "temple",
+  "status": "merged-into:murudeshwar-temple",
+  "reason": "Already a live Gokarna place; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gokarna,_Karnataka"
+ },
+ {
+  "name": "Apsarakonda Falls",
+  "altNames": [],
+  "taluk": "Honnavar",
+  "kind": "falls",
+  "status": "merged-into:apsarakonda-honnavar",
+  "reason": "Already a live Gokarna place; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gokarna,_Karnataka"
+ },
+ {
+  "name": "Gokarna Mahabaleshwar Temple",
+  "altNames": [],
+  "taluk": "Kumta",
+  "kind": "temple",
+  "status": "merged-into:mahabaleshwar-temple-gokarna",
+  "reason": "Already a live Gokarna place; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gokarna,_Karnataka"
+ },
+ {
+  "name": "Om Beach",
+  "altNames": [],
+  "taluk": "Kumta",
+  "kind": "beach",
+  "status": "merged-into:om-beach-gokarna",
+  "reason": "Already a live Gokarna place; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gokarna,_Karnataka"
+ },
+ {
+  "name": "Kudle Beach",
+  "altNames": [],
+  "taluk": "Kumta",
+  "kind": "beach",
+  "status": "merged-into:kudle-beach",
+  "reason": "Already a live Gokarna place; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gokarna,_Karnataka"
+ },
+ {
+  "name": "Half Moon Beach",
+  "altNames": [],
+  "taluk": "Kumta",
+  "kind": "beach",
+  "status": "merged-into:half-moon-beach-gokarna",
+  "reason": "Already a live Gokarna place; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gokarna,_Karnataka"
+ },
+ {
+  "name": "Paradise Beach",
+  "altNames": [],
+  "taluk": "Kumta",
+  "kind": "beach",
+  "status": "merged-into:paradise-beach-gokarna",
+  "reason": "Already a live Gokarna place; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gokarna,_Karnataka"
+ },
+ {
+  "name": "Gokarna Main Beach",
+  "altNames": [],
+  "taluk": "Kumta",
+  "kind": "beach",
+  "status": "merged-into:gokarna-main-beach",
+  "reason": "Already a live Gokarna place; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gokarna,_Karnataka"
+ },
+ {
+  "name": "Bhadrakali Temple Gokarna",
+  "altNames": [],
+  "taluk": "Kumta",
+  "kind": "temple",
+  "status": "merged-into:bhadrakali-temple-gokarna",
+  "reason": "Already a live Gokarna place; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gokarna,_Karnataka"
+ },
+ {
+  "name": "Maha Ganapati Temple Gokarna",
+  "altNames": [],
+  "taluk": "Kumta",
+  "kind": "temple",
+  "status": "merged-into:maha-ganapati-temple-gokarna",
+  "reason": "Already a live Gokarna place; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gokarna,_Karnataka"
+ },
+ {
+  "name": "Koti Teertha",
+  "altNames": [],
+  "taluk": "Kumta",
+  "kind": "lake",
+  "status": "merged-into:koti-teertha-gokarna",
+  "reason": "Already a live Gokarna place; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gokarna,_Karnataka"
+ },
+ {
+  "name": "Pir Fort",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "fort",
+  "status": "merged-into:sadashivgad-fort",
+  "reason": "Same locality as Sadashivgad; Portuguese-era name for the earlier fort",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sadashivgad"
+ },
+ {
+  "name": "Murudeshwar Shiva Statue and Raja Gopura (candidate row)",
+  "altNames": [],
+  "taluk": "Bhatkal",
+  "kind": "heritage",
+  "status": "merged-into:murudeshwar-shiva-statue",
+  "reason": "Written as its own place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Murdeshwar"
+ },
+ {
+  "name": "Gersoppa Chaturmukha Basadi / Gersoppa Jain Basadis",
+  "altNames": [],
+  "taluk": "Honnavar",
+  "kind": "heritage",
+  "status": "merged-into:gerusoppa-chaturmukha-basadi",
+  "reason": "Merged group at Gerusoppa (ASI list)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gerusoppa"
+ },
+ {
+  "name": "Bhatkal Chandranatha Basadi",
+  "altNames": [],
+  "taluk": "Bhatkal",
+  "kind": "heritage",
+  "status": "merged-into:bhatkal-temples-basadis",
+  "reason": "ASI group in Bhatkal town",
+  "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Monuments_of_National_Importance_in_Uttara_Kannada_district"
+ },
+ {
+  "name": "Keni Beach",
+  "altNames": [],
+  "taluk": "Ankola",
+  "kind": "beach",
+  "status": "merged-into:belambar-beach",
+  "reason": "Neighbouring beach grouped with Belambar",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ankola"
+ },
+ {
+  "name": "Belekere Port",
+  "altNames": [],
+  "taluk": "Ankola",
+  "kind": "other",
+  "status": "merged-into:belekeri-beach",
+  "reason": "Working port, same village",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ankola"
+ },
+ {
+  "name": "Kulgi Nature Camp",
+  "altNames": [],
+  "taluk": "Haliyal",
+  "kind": "park",
+  "status": "merged-into:dandeli-wildlife-sanctuary",
+  "reason": "Forest-department camp inside the reserve",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Anshi Falls",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "falls",
+  "status": "merged-into:anshi-national-park",
+  "reason": "Waterfall near Anshi village, grouped with the park",
+  "sourceUrl": "https://traveltriangle.com/blog/places-to-visit-in-karwar/"
+ },
+ {
+  "name": "Tibetan Camp Mundgod",
+  "altNames": [],
+  "taluk": "Mundgod",
+  "kind": "other",
+  "status": "merged-into:mundgod-tibetan-settlement",
+  "reason": "Written as Mundgod Tibetan Settlement",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mundgod"
+ },
+ {
+  "name": "Bhatkal Fort",
+  "altNames": [],
+  "taluk": "Bhatkal",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "No page names a surviving visitable fort; candidate was low confidence",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Honnavar Fort",
+  "altNames": [],
+  "taluk": "Honnavar",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "Wikipedia only mentions a 16th-century Portuguese fortress without surviving remains; low",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Jali Beach Bhatkal",
+  "altNames": [],
+  "taluk": "Bhatkal",
+  "kind": "beach",
+  "status": "left-out",
+  "reason": "Only a single weak listing; unverified",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Nakhuda Beach",
+  "altNames": [],
+  "taluk": "Bhatkal",
+  "kind": "beach",
+  "status": "left-out",
+  "reason": "Low confidence, no named source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Lighthouse Beach Bhatkal",
+  "altNames": [],
+  "taluk": "Bhatkal",
+  "kind": "beach",
+  "status": "left-out",
+  "reason": "Low confidence, no named source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Mirjan Beach",
+  "altNames": [],
+  "taluk": "Kumta",
+  "kind": "beach",
+  "status": "left-out",
+  "reason": "Low confidence; covered by the live Mirjan Fort entry",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Kumta Beach",
+  "altNames": [],
+  "taluk": "Kumta",
+  "kind": "beach",
+  "status": "left-out",
+  "reason": "Low confidence; no named source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Hosapatna Ruins",
+  "altNames": [],
+  "taluk": "Honnavar",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "Low confidence; no source found",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Sharavathi Valley Wildlife Sanctuary",
+  "altNames": [],
+  "taluk": "Honnavar",
+  "kind": "wildlife",
+  "status": "left-out",
+  "reason": "Could not confirm from a fetched page; left out",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Kali Hornbill Eco Park",
+  "altNames": [],
+  "taluk": "Dandeli",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "Single listing; could not confirm opening or identity",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Moulangi Eco Park",
+  "altNames": [],
+  "taluk": "Dandeli",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "Single weak listing",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Bhimgad Wildlife Sanctuary",
+  "altNames": [],
+  "taluk": "Khanapur",
+  "kind": "wildlife",
+  "status": "left-out",
+  "reason": "In Belagavi district, not Uttara Kannada",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Sonda Fort (separate)",
+  "altNames": [],
+  "taluk": "Sirsi",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "Covered by sonda-fort-kings-seat",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Bhimanagudda",
+  "altNames": [],
+  "taluk": "Sirsi",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "Low confidence, no source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Halasinakatte",
+  "altNames": [],
+  "taluk": "Sirsi",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "Low confidence, no source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Mahabaleshwara Temple Mundgod",
+  "altNames": [],
+  "taluk": "Mundgod",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Low confidence, no source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Jenukallu Gudda",
+  "altNames": [],
+  "taluk": "Ankola",
+  "kind": "hill",
+  "status": "left-out",
+  "reason": "Only a candidate row; no page confirmed it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Basakal Hill",
+  "altNames": [],
+  "taluk": "Ankola",
+  "kind": "hill",
+  "status": "left-out",
+  "reason": "Low, unverified",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Tulasi Hill",
+  "altNames": [],
+  "taluk": "Ankola",
+  "kind": "hill",
+  "status": "left-out",
+  "reason": "Low, unverified",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Shejjeshwar Temple",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Low, unverified",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Kavadi Kere Lake",
+  "altNames": [],
+  "taluk": "Yellapur",
+  "kind": "lake",
+  "status": "left-out",
+  "reason": "Only a single travel-site mention; unverified",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Mailmane Falls",
+  "altNames": [],
+  "taluk": "Yellapur",
+  "kind": "falls",
+  "status": "left-out",
+  "reason": "No source named it beyond the candidate list",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Anjediv Island",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "island",
+  "status": "left-out",
+  "reason": "Naval-controlled; not open to visitors",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Kot Shiveshvar (Siveshvar fort)",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "Named by Wikipedia only as ruins with a graveyard and a tunnel; too thin and no access info",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Rock Garden, Karwar",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "Single list mention, no details",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Kali River Garden, Kodibag",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "Single list mention, no details",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Sub-Regional Science Centre, Kodibag",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "museum",
+  "status": "left-out",
+  "reason": "Minor modern facility",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Chaitanya Park",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "Single list mention",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Chendia and Nagarmadi falls",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "falls",
+  "status": "left-out",
+  "reason": "Single list mention, no details",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Guddahalli Peak",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "hill",
+  "status": "left-out",
+  "reason": "Single list mention",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Habbu Mountain",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "hill",
+  "status": "left-out",
+  "reason": "Single list mention",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Hyder Ghat Pass",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "viewpoint",
+  "status": "left-out",
+  "reason": "Single list mention",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Mudgeri Dam",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "Single list mention",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Shirve Ghat",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "viewpoint",
+  "status": "left-out",
+  "reason": "Single list mention",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Makkeri",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "Single list mention",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Colonel Hill Pillar, Ramatirtha, Gunavante Shambhulingeshwara",
+  "altNames": [],
+  "taluk": "Honnavar",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "Named only in Wikipedia's Honnavar list; Gunavante relates to Idagunji's Yakshagana institution, no visiting detail",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Muregar Falls",
+  "altNames": [],
+  "taluk": "Sirsi",
+  "kind": "falls",
+  "status": "left-out",
+  "reason": "Only one travel mention; location unclear",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Kailasa Gudda",
+  "altNames": [],
+  "taluk": "Sirsi",
+  "kind": "hill",
+  "status": "left-out",
+  "reason": "Only one travel mention",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Sirsi Mahaganapathi Temple",
+  "altNames": [],
+  "taluk": "Sirsi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Only one travel mention",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Gudavi Bird Sanctuary",
+  "altNames": [],
+  "taluk": "Soraba",
+  "kind": "wildlife",
+  "status": "left-out",
+  "reason": "In Shivamogga district",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Kalimath Temple, Yellapur",
+  "altNames": [],
+  "taluk": "Yellapur",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Only one travel mention",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Kali Bridge (Kali River Bridge)",
+  "altNames": [],
+  "taluk": "Karwar",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "Viewed from Sadashivgad; covered in that entry",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Yellapur ASI sites Bedakani, Bailur, Hosur, Somasagar, Gudhapur",
+  "altNames": [],
+  "taluk": "Various",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "Minor ASI-listed hero stones, inscriptions and carved stones with no visitor value",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ },
+ {
+  "name": "Kumta ASI tiger sculpture and tombs",
+  "altNames": [],
+  "taluk": "Kumta",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "Minor ASI-listed items, no visitor value",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uttara_Kannada"
+ }
+]
