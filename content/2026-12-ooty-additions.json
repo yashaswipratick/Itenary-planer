@@ -1,0 +1,791 @@
+{
+ "destinations": [
+  {
+   "id": "ooty",
+   "fields": {
+    "summary": "Ooty is the seat of the Nilgiris district at about 2,240 m in the Western Ghats. It is a colonial hill station of gardens, a boating lake, a busy bazaar and the UNESCO-listed Nilgiri Mountain Railway, with tea country on the Doddabetta and Ketti side, pine forest, quiet lakes and the open Wenlock Downs to the west, and the wild Mukurthi grasslands and Upper Bhavani beyond Avalanche. Developed by John Sullivan, collector of Coimbatore, from 1819 onwards, it later became the summer capital of the Madras Presidency. Coonoor, Kotagiri and Mudumalai–Masinagudi are close by and have their own pages."
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "ooty-tea-factory-museum",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Tea Factory & Tea Museum",
+    "area": "Doddabetta Road, Ooty",
+    "circuit": "Ooty Town & Doddabetta",
+    "tags": [
+     "Tea",
+     "Museum",
+     "Family activity",
+     "Shopping"
+    ],
+    "crowd": "Busy in season and on weekends",
+    "duration": "1–1.5 hours",
+    "overview": "A working tea factory with a small museum on the road up to Doddabetta, about 4 km from town. You walk past the machines that wither, roll, cut, dry and sort the leaf, then finish at a tasting counter and shop.",
+    "whyFamous": "The easiest way to see how Nilgiri tea is made, from fresh leaf to packed tea, in a single short visit.",
+    "bestTime": "October to June; April–May is peak season and very crowded, October–March is quieter and clearer. Combine it with Doddabetta in the morning, before the summit road gets busy.",
+    "history": "The Nilgiris has been a tea-growing district since the colonial era, and tea is still the hills' main crop. The factory and museum cover about an acre on Doddabetta Road. Panels and a short video explain the history of tea in India and its spread across the Nilgiri hills, and the machinery shows the CTC (cut, tear, curl) method used for much of the tea grown here.",
+    "historySourceUrl": "https://www.tamilnadutourism.tn.gov.in/destinations/tea-museum--tea-factory-ooty",
+    "notes": "Small entry fee. The shop sells a range of Nilgiri teas, and visitors are offered a cup to taste.",
+    "mapQuery": "Tea Factory and Tea Museum, Doddabetta Road, Ooty",
+    "nearby": [
+     "doddabetta-peak",
+     "ooty-botanical-garden",
+     "ketti-valley-viewpoint"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ooty-tea-factory.jpg",
+     "caption": "The Tea Factory on Doddabetta Road"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tea_Factory_and_Tea_Museum,_Othagamandalam,_Tamil_Nadu,_India.jpg",
+     "caption": "Stalls outside the tea factory, with Ooty below"
+    }
+   ]
+  },
+  {
+   "id": "elk-hill-murugan-temple",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Elk Hill Murugan Temple",
+    "area": "Elk Hill, Ooty",
+    "circuit": "Ooty Town & Doddabetta",
+    "tags": [
+     "Temple",
+     "Viewpoint",
+     "Spiritual"
+    ],
+    "crowd": "Quiet most days; very busy at Thaipusam",
+    "duration": "45–60 min",
+    "overview": "A hilltop temple to Lord Murugan on Elk Hill above the town, built in the South Indian style with a gopuram (gateway tower) and colourful sculptures. It has wide views over Ooty and the surrounding Nilgiri hills.",
+    "whyFamous": "A peaceful temple with one of the best views over Ooty town, and the focus of the town's Thaipusam festival.",
+    "bestTime": "Any time of year. Thaipusam (January or February) brings processions, kavadi offerings and large crowds; mornings are clearest for the view.",
+    "history": "",
+    "historySourceUrl": "",
+    "notes": "Open roughly 9 am to 6 pm. Remove footwear before entering, and dress modestly.",
+    "mapQuery": "Elk Hill Murugan Temple, Ooty",
+    "nearby": [
+     "ooty-rose-garden",
+     "ooty-lake",
+     "charring-cross-ooty"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_Elk_Hill_Ooty_Nilgiris_Aug25_A7CR_07250.jpg",
+     "caption": "Elk Hill rising above Ooty town"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "karnataka-siri-horticulture-garden",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Karnataka Siri Horticulture Garden",
+    "area": "Fern Hill, Ooty",
+    "circuit": "Ooty Town & Doddabetta",
+    "tags": [
+     "Garden",
+     "Flowers",
+     "Family activity"
+    ],
+    "crowd": "Moderate; busier in May",
+    "duration": "1–1.5 hours",
+    "overview": "A landscaped garden on Fern Hill, developed by the Karnataka government, with lawns, flower beds, a glass house for temperate plants, topiary, small ponds and an Italian-style garden. It is quieter and newer than the Botanical Garden in town.",
+    "whyFamous": "A garden laid out by the state of Karnataka inside Tamil Nadu, on land once owned by the Mysore royal family, and a venue for flower shows.",
+    "bestTime": "April–May for full bloom; October–March for quieter visits. Check local news for the dates of the flower shows held here.",
+    "history": "The Fern Hill land was given by the former Maharaja of Mysore to help farmers grow potato, and it was later developed by the Karnataka government. The garden, renamed Karnataka Siri Horticulture Garden, opened to the public on 8 January 2018. It was inaugurated by Karnataka's horticulture minister S. S. Mallikarjuna, who described it as a symbol of friendship between Karnataka and Tamil Nadu. It covers about 38 acres and cost around Rs 12 crore to build; at the opening only about 60 per cent of the land had been laid out.",
+    "historySourceUrl": "https://www.business-standard.com/article/pti-stories/new-park-developed-by-karnataka-in-ooty-118010801037_1.html",
+    "notes": "Entry ticket, with a camera fee. The garden is on a slope with steps.",
+    "mapQuery": "Karnataka Siri Horticulture Garden, Fern Hill, Ooty",
+    "nearby": [
+     "ooty-lake",
+     "thread-garden-ooty",
+     "ooty-botanical-garden"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Views_inside_Karnataka_Siri_Horticulture_Garden_Ooty_(10).jpg",
+     "caption": "Lawns and paths in the Karnataka Siri Horticulture Garden"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Views_inside_Karnataka_Siri_Horticulture_Garden_Ooty_(16).jpg",
+     "caption": "The hedge maze"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Views_inside_Karnataka_Siri_Horticulture_Garden_Ooty_(24).jpg",
+     "caption": "Petunias in bloom"
+    }
+   ]
+  },
+  {
+   "id": "thread-garden-ooty",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Thread Garden",
+    "area": "North Lake Road, Ooty",
+    "circuit": "Ooty Town & Doddabetta",
+    "tags": [
+     "Museum",
+     "Handicraft",
+     "Family activity",
+     "Indoor"
+    ],
+    "crowd": "Busy in season",
+    "duration": "30–45 min",
+    "overview": "An indoor exhibition opposite the Ooty Boat House where every plant, flower and lily pond is made by hand from coloured thread wound over canvas and wire, with no needles and no machines.",
+    "whyFamous": "A one-off handicraft display: about 100 kinds of plants and flowers made from thread, a good stop on a rainy day or with children.",
+    "bestTime": "Any time of year; it is indoors, so it works in the monsoon too.",
+    "history": "The garden is the work of Antony Joseph, from Koratty in Kerala's Thrissur district, a former college lecturer who took over his family's textile-brush business. He developed a technique he calls 'four dimensional hand wound embroidery': canvas is cut into the shape of a leaf or petal, glued, and wrapped neatly in thread. In 1988 he started a work centre with nine women; he later trained about 50 women, and after 12 years of work they had made around 100 plant species. He chose the site opposite the Ooty Boat House for the display, which has been listed in Indian record books as the first thread garden in the world.",
+    "historySourceUrl": "https://www.thebetterindia.com/46486/thread-garden-antony-joseph-ooty-nilgiris-flowers-embroidery/",
+    "notes": "Ticketed. Small glass-encased thread flowers are sold at the counter.",
+    "mapQuery": "Thread Garden, North Lake Road, Ooty",
+    "nearby": [
+     "ooty-lake",
+     "karnataka-siri-horticulture-garden",
+     "thunder-world-ooty"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%AE%A8%E0%AF%82%E0%AE%B2%E0%AF%8D_%E0%AE%AA%E0%AF%82%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE_07.jpg",
+     "caption": "Plants and flowers made entirely of thread"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%AE%A8%E0%AF%82%E0%AE%B2%E0%AF%8D_%E0%AE%AA%E0%AF%82%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE_22.jpg",
+     "caption": "A path through the thread garden"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%AE%A8%E0%AF%82%E0%AE%B2%E0%AF%8D_%E0%AE%AA%E0%AF%82%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE_25.jpg",
+     "caption": "Thread flower beds with labelled species"
+    }
+   ]
+  },
+  {
+   "id": "thunder-world-ooty",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Thunder World",
+    "area": "Ooty town",
+    "circuit": "Ooty Town & Doddabetta",
+    "tags": [
+     "Amusement park",
+     "Kids",
+     "Family activity"
+    ],
+    "crowd": "Busy on weekends and in season",
+    "duration": "1–2 hours",
+    "overview": "A small private amusement park in town, best known for its dinosaur park of large life-size models, plus a haunted house and 5D shows aimed at children.",
+    "whyFamous": "An easy half-day for families with young children, between the lakeside sights.",
+    "bestTime": "Any time of year; mornings are quieter in April–May.",
+    "history": "",
+    "historySourceUrl": "",
+    "notes": "Privately run and ticketed; hours change with the season, so check at the counter. Some reviewers find parts of it in need of upkeep.",
+    "mapQuery": "Thunder World, Ooty",
+    "nearby": [
+     "ooty-lake",
+     "thread-garden-ooty"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinosaurs_Set_in_Thunder_World_Amusement_Park_-_Ooty,Tamil_Nadu.JPG",
+     "caption": "Dinosaur models at Thunder World"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thunder_World_Amusement_Park_in_Ooty,Tamil_Nadu.JPG",
+     "caption": "A dinosaur hatching from an egg"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "government-museum-ooty",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Government Museum",
+    "area": "Ooty–Mysore Road, Ooty",
+    "circuit": "Ooty Town & Doddabetta",
+    "tags": [
+     "Museum",
+     "Culture",
+     "Tribal heritage",
+     "Indoor"
+    ],
+    "crowd": "Quiet",
+    "duration": "45–60 min",
+    "overview": "A state museum on the Mysore road with galleries on the tribes of the Nilgiris, local ecology, taxidermy, geology, musical instruments, old sculpture, and arts and crafts of Tamil Nadu.",
+    "whyFamous": "The best place in town to learn about the Toda and other indigenous communities of the Nilgiris, with their crafts, ornaments, clothing, farm tools and model houses.",
+    "bestTime": "Any time of year; a good choice on a wet afternoon.",
+    "history": "",
+    "historySourceUrl": "",
+    "notes": "Closed on Fridays and second Saturdays. Not to be confused with the separate Tribal Research Centre museum at M. Palada, about 10 km away.",
+    "mapQuery": "Government Museum, Mysore Road, Ooty",
+    "nearby": [
+     "charring-cross-ooty",
+     "st-stephens-church-ooty",
+     "stone-house-ooty"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Government_Museum,_Ooty_(96144).jpg",
+     "caption": "Toda dress and tools in the tribal gallery"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Government_Museum,_Ooty_(91887).jpg",
+     "caption": "Traditional pottery on display"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Government_Museum,_Ooty_(88922).jpg",
+     "caption": "The Birds of the Nilgiris gallery"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "charring-cross-ooty",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Charring Cross & Commercial Road",
+    "area": "Ooty town centre",
+    "circuit": "Ooty Town & Doddabetta",
+    "tags": [
+     "Shopping",
+     "Food",
+     "Street",
+     "Popular"
+    ],
+    "crowd": "Very busy, especially evenings and weekends",
+    "duration": "1–2 hours",
+    "overview": "The town's main junction, marked by the ornate Adam's Fountain, where Commercial Road meets the Ooty–Coonoor road. Commercial Road, the main shopping street, is lined with shops selling homemade chocolates, tea, spices and handicrafts, and with bakeries and cafés.",
+    "whyFamous": "Ooty's busiest shopping street, and the place to buy the town's homemade chocolates and Ooty varkey, a crisp, flaky local biscuit.",
+    "bestTime": "Any time; evenings are liveliest. Around Christmas, look out for the 'Santa Comes to Town' procession.",
+    "history": "Charring Cross sits on National Highway 67 and is one of the town's best-known landmarks. Commercial Road is the main commercial street, with heavy traffic on foot and by road. Since 1985 it has hosted an annual Christmas procession, 'Santa Comes to Town', organised by Needle Industries of Ketti, in which Santa rides a sleigh down the road handing out balloons; book fairs are also held here. Ooty varkey received a Geographical Indication tag in 2022–23.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Commercial_road,_Ooty",
+    "notes": "Footpaths are narrow and crowded, and parking is very limited; walk down from the bus stand or your hotel. Buy chocolates from shops that make their own.",
+    "mapQuery": "Charring Cross, Ooty",
+    "nearby": [
+     "government-museum-ooty",
+     "st-stephens-church-ooty",
+     "stone-house-ooty",
+     "elk-hill-murugan-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Udhagamandalam_-_Charring_Cross-WUS06055.jpg",
+     "caption": "Adam's Fountain at Charring Cross"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charing_Cross_in_Ooty.jpg",
+     "caption": "Charring Cross junction and shops"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adam's_Fountain.jpg",
+     "caption": "Adam's Fountain lit up at night"
+    }
+   ]
+  },
+  {
+   "id": "marlimund-lake",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Marlimund Lake",
+    "area": "Pudumund, about 3.5 km from Ooty",
+    "circuit": "Ooty Town & Doddabetta",
+    "tags": [
+     "Lake",
+     "Nature",
+     "Quiet",
+     "Offbeat"
+    ],
+    "crowd": "Very quiet",
+    "duration": "20–40 min",
+    "overview": "A small rain-fed reservoir in the hills north of town, surrounded by forest and farmland. It is a drinking-water source for Ooty, so there is no boating; it is a quiet roadside stop for a view and a short walk.",
+    "whyFamous": "Ooty's oldest piped water source, a peaceful contrast to the crowded lakes in town.",
+    "bestTime": "October to June; April–May is peak season and very crowded, October–March is quieter and clearer.",
+    "history": "A water-supply scheme for Ootacamund was first proposed in 1850 by Captain Ouchterlony of the Madras Regiment, but it was not taken up until the late 1860s. The Marlimund dam was finished, and the reservoir filled, by November 1870, making it the town's main water source. By the end of the 19th century it could no longer meet demand, and work began on the Tiger Hill dam in 1901, although Marlimund remained the principal supply. It still serves the town, especially the Pudumund area. In 2024 the municipality decided to fence about 400 m of the shore along the public road to stop littering and contamination, leaving the remote shores open for wildlife.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Marlimund_Lake",
+    "notes": "This is a protected drinking-water reservoir: no swimming, boating or littering. Parts of the shore are fenced.",
+    "mapQuery": "Marlimund Lake, Ooty",
+    "nearby": [
+     "ooty-pine-forest",
+     "kamaraj-sagar-dam",
+     "government-museum-ooty"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:SW_Marlimund_Lake_Ooty_Aug25_A7CR_07285.jpg",
+     "caption": "Marlimund Lake and its intake jetty"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:SW_Marlimund_Lake_Ooty_Aug25_A7CR_07269.jpg",
+     "caption": "The reservoir among the trees"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marlimund_Lake_Ooty_Nilgiris_Dec15_DSC01213.jpg",
+     "caption": "The old intake tower on Marlimund Lake"
+    }
+   ]
+  },
+  {
+   "id": "ooty-pine-forest",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Pine Forest",
+    "area": "Ooty–Gudalur road, near Thalaikundha",
+    "circuit": "Lakes & Wenlock Downs",
+    "tags": [
+     "Forest",
+     "Nature",
+     "Photography",
+     "Popular"
+    ],
+    "crowd": "Busy at weekends and in season",
+    "duration": "45–60 min",
+    "overview": "A hillside of tall, evenly planted pines on the road west of Ooty, sloping down towards the Kamaraj Sagar (Sandynalla) reservoir. Paths wind between the trees, and horse rides are offered.",
+    "whyFamous": "One of the most filmed spots around Ooty, with neat rows of pines and a view down to the reservoir.",
+    "bestTime": "October to June; April–May is peak season and very crowded, October–March is quieter and clearer. Early morning for mist between the trees and fewer people.",
+    "history": "The pines are not native to the Nilgiris. The hills were once grassland and shola forest, and when the British settled Ooty they planted pine, wattle and eucalyptus, along with tea, which came to replace much of the native vegetation. Plantations like this one are a legacy of that period.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ooty",
+    "notes": "Small entry and camera fees. The slope is steep and slippery after rain. The forest department occasionally closes the spot when tigers are seen nearby, as it did for a while in June 2024.",
+    "mapQuery": "Pine Forest, Ooty",
+    "nearby": [
+     "kamaraj-sagar-dam",
+     "wenlock-downs-ooty",
+     "pykara-falls-lake"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_forest_Ooty.jpg",
+     "caption": "Rows of tall pines on the slope"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wild_Horse_In_Pine_Forest.jpg",
+     "caption": "A horse grazing among the pines"
+    }
+   ]
+  },
+  {
+   "id": "wenlock-downs-ooty",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Wenlock Downs (6th & 9th Mile)",
+    "area": "Ooty–Gudalur road, about 15 km from Ooty",
+    "circuit": "Lakes & Wenlock Downs",
+    "tags": [
+     "Grassland",
+     "Nature",
+     "Photography",
+     "Picnic"
+    ],
+    "crowd": "Busy at weekends; crowds gather at the shooting spots",
+    "duration": "1–2 hours",
+    "overview": "Rolling grassy downs dotted with shola forest along the road towards Pykara. The 6th Mile and 9th Mile stops, known locally as the 'Shooting Spot' or 'Shooting Medu', are open meadows where you can walk out over the hills.",
+    "whyFamous": "The classic open landscape of the Nilgiris plateau, and a backdrop for countless films.",
+    "bestTime": "October to June; April–May is peak season and very crowded, October–March is quieter and clearer. Fog often rolls in from the Mukurthi side later in the day.",
+    "history": "The downs were a favourite hunting ground in British times: hounds were kept at Ooty for hunting across the open grasslands of the Wenlock Downs. Today the area also holds the Gymkhana Golf Club, the Hindustan Photo Films factory and a state sheep farm, and the Kamaraj Sagar reservoir lies on its slopes. The meadows are known locally as Shooting Point or Shooting Medu after the many film crews that work here.",
+    "historySourceUrl": "https://www.tamilnadutourism.tn.gov.in/destinations/shooting-point-ooty",
+    "notes": "Small entry and camera fees at the maintained spots. Stay on the open grassland and away from the shola edges, where wildlife shelters.",
+    "mapQuery": "Wenlock Downs 9th Mile Shooting Point, Ooty",
+    "nearby": [
+     "ooty-pine-forest",
+     "pykara-falls-lake",
+     "kamaraj-sagar-dam"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nilgiri_Biosphere_Reserve-Wenlock_Downs-WUS06098.jpg",
+     "caption": "Grassland and shola on the Wenlock Downs"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nilgiri_Biosphere_Reserve-Wenlock_Downs-WUS06099.jpg",
+     "caption": "Rolling downs with forest beyond"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nilgiri_Biosphere_Reserve-Wenlock_Downs-WUS06104.jpg",
+     "caption": "Open meadow and distant hills"
+    }
+   ]
+  },
+  {
+   "id": "cairn-hill-ooty",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Cairn Hill Forest",
+    "area": "Avalanche road, about 3 km from Ooty",
+    "circuit": "Lakes & Wenlock Downs",
+    "tags": [
+     "Forest",
+     "Nature walk",
+     "Birdwatching",
+     "Eco-tourism"
+    ],
+    "crowd": "Quiet",
+    "duration": "1–2 hours",
+    "overview": "A forest reserve on the Avalanche road just outside town, with a shady cypress plantation, shola patches, a hanging bridge, an interpretation centre and an old watchtower. The Forest Department runs an easy guided 3 km walk here.",
+    "whyFamous": "The closest real forest walk to Ooty, cool and quiet, with good birdwatching.",
+    "bestTime": "October to June; April–May is peak season and very crowded, October–March is quieter and clearer. Early morning for birds.",
+    "history": "Cairn Hill covers about 168 hectares of the upper Nilgiri plateau. Its cypress plantation, one of the oldest in the hills, was raised in the 1860s, and the area was later turned into an eco-tourism centre with an orchidarium and interpretation centre. The name is said to come from piles of stones (cairns) found on the hill. Birds seen here include the Malabar pied hornbill, crested serpent eagle and black-and-orange flycatcher.",
+    "historySourceUrl": "https://www.tamilnadutourism.tn.gov.in/destinations/cairn-hill",
+    "notes": "Entry fee; the guided walk is booked through Trek Tamil Nadu and starts from the interpretation centre. Tigers, leopards and gaur live in these forests, so stay with the guide and on the trail.",
+    "mapQuery": "Cairn Hill, Avalanche Road, Ooty",
+    "nearby": [
+     "avalanche-lake-ooty",
+     "emerald-lake-ooty",
+     "ooty-botanical-garden"
+    ],
+    "officialUrl": "https://trektamilnadu.com/trail/cairn-hill-trekking-tamil-nadu"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "upper-bhavani-lake",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Upper Bhavani Lake",
+    "area": "Beyond Avalanche, about 50 km from Ooty",
+    "circuit": "Mukurthi & Upper Bhavani",
+    "tags": [
+     "Lake",
+     "Wildlife",
+     "Forest safari",
+     "Offbeat"
+    ],
+    "crowd": "Limited by permits; quiet",
+    "duration": "Half day",
+    "overview": "A remote reservoir deep in the Nilgiri Biosphere Reserve, reached only by Forest Department bus or jeep through shola and grassland from the Avalanche check post, with stops at viewpoints on the way.",
+    "whyFamous": "The source of the Bhavani River, set among some of the wildest forest in the Nilgiris, with a chance of seeing elephants and other wildlife.",
+    "bestTime": "September to May. Safaris may be suspended in heavy rain, high fire risk or when wildlife is close to the road.",
+    "history": "Upper Bhavani lies in the Nilgiri hills of the Western Ghats, where the Bhavani River begins. The Upper Bhavani Dam was built across the river at its source.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Upper_Bhavani",
+    "notes": "Private vehicles must stop at the Avalanche forest check post, where tickets for the Forest Department safari are sold, subject to availability and weather. Fares and timings change; check with the Nilgiris forest office before going. Carry water and warm layers.",
+    "mapQuery": "Avalanche Check Post, Ooty",
+    "nearby": [
+     "avalanche-lake-ooty",
+     "emerald-lake-ooty",
+     "mukurthi-national-park"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakkidi_Backwaters_(16287722160).jpg",
+     "caption": "Lakkidi backwaters of the Upper Bhavani reservoir"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Upper_Bhavani_-Shola_Forest.jpg",
+     "caption": "The Upper Bhavani reservoir between grassy hills"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakkidi.jpg",
+     "caption": "Low water at Lakkidi, Upper Bhavani"
+    }
+   ]
+  },
+  {
+   "id": "parsons-valley-reservoir",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Parsons Valley Reservoir",
+    "area": "About 12–15 km west of Ooty",
+    "circuit": "Mukurthi & Upper Bhavani",
+    "tags": [
+     "Lake",
+     "Trekking",
+     "Forest",
+     "Permit needed"
+    ],
+    "crowd": "Very quiet; permit only",
+    "duration": "Half day to full day",
+    "overview": "A reservoir in reserved forest at about 2,200 m on the edge of Mukurthi National Park, surrounded by shola, pine and grassland. It is the starting point for the Forest Department's guided trek to Mukurthi Hut.",
+    "whyFamous": "Ooty's main drinking-water reservoir and the gateway to the Mukurthi grasslands, best seen on foot with a forest guide.",
+    "bestTime": "September to November and February to May. Treks may be cancelled in heavy rain.",
+    "history": "The reservoir is a hydel and drinking-water reservoir built by the Tamil Nadu government, and a primary source of drinking water for Ooty, nearby villages and the defence establishments at Wellington. The surrounding valley, at about 2,196 m and covering some 202 hectares, is reserved forest within the Nilgiri Biosphere Reserve, home to tigers, panthers and gaur, and a base for both short and long treks.",
+    "historySourceUrl": "https://www.tamilnadutourism.tn.gov.in/destinations/parsons-valley-reservoir",
+    "notes": "Entry needs Forest Department permission. The guided Parsons Valley Trekking Shed to Mukurthi Hut trek (about 20 km there and back, rated tough, about 8 hours) is booked through Trek Tamil Nadu. No bathing in the streams.",
+    "mapQuery": "Parsons Valley Reservoir, Nilgiris",
+    "nearby": [
+     "mukurthi-national-park",
+     "upper-bhavani-lake",
+     "wenlock-downs-ooty"
+    ],
+    "officialUrl": "https://trektamilnadu.com/trail/parsonvalley-trekking-shed-to-mukurthi-hut"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parsons_Valley_Reservoir_-_Copy.JPG",
+     "caption": "Parsons Valley Reservoir under monsoon clouds"
+    }
+   ]
+  },
+  {
+   "id": "mukurthi-national-park",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Mukurthi National Park & Peak",
+    "area": "Western Nilgiris, about 30–45 km from Ooty",
+    "circuit": "Mukurthi & Upper Bhavani",
+    "tags": [
+     "National park",
+     "Wildlife",
+     "Trekking",
+     "Permit needed",
+     "UNESCO"
+    ],
+    "crowd": "Very quiet; guided treks only",
+    "duration": "Full day",
+    "overview": "A high national park of rolling montane grassland and shola forest along the Kerala border, crowned by the pointed Mukurthi Peak (2,554 m). It was set up to protect the Nilgiri tahr, and tigers and elephants also live here. There is no casual tourism: you visit only on Forest Department guided treks.",
+    "whyFamous": "Some of the last wild Nilgiri grassland, home to the endangered Nilgiri tahr and part of the Western Ghats World Heritage Site.",
+    "bestTime": "February to May and September to November.",
+    "history": "Toda and other hill communities grazed buffalo and gathered firewood here for centuries, but sholas were cut heavily once British settlements grew in the early 19th century, and wattle, eucalyptus and pine were planted between 1840 and 1856. The whole area was declared reserve forest in 1886, a wildlife sanctuary on 3 August 1982 and a national park on 15 October 1990. It covers 78.46 km², is part of the Nilgiri Biosphere Reserve, and has been part of the Western Ghats UNESCO World Heritage Site since 1 July 2012. At its south-west end, Bangitappal was a halt on the old Sispara ghat road to Kozhikode, built in 1832. Mukurthi Peak is the fifth-highest peak in South India. The Forest Department has run guided treks in the park since November 2007.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mukurthi_National_Park",
+    "notes": "Entry only on guided treks booked in advance through Trek Tamil Nadu or the Nilgiris forest office; permits are not issued at the gate, and there is no self-driving or camping inside. Weather changes fast: carry rain gear and warm layers.",
+    "mapQuery": "Mukurthi National Park, Nilgiris",
+    "nearby": [
+     "parsons-valley-reservoir",
+     "upper-bhavani-lake",
+     "avalanche-lake-ooty"
+    ],
+    "officialUrl": "https://trektamilnadu.com/"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mukurthi_Peak_Ooty_Nilgiris_India_Jan18_D72_5119.jpg",
+     "caption": "The pointed Mukurthi Peak on the skyline"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_scenic_view_of_Mukurthy_NP,_21st_March_2019,_AJT_Johnsingh._DSCN3222.jpg",
+     "caption": "Grassland and shola in Mukurthi National Park"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hedyotis_Maduppumalai.jpg",
+     "caption": "Wildflowers in the Mukurthi grasslands"
+    }
+   ]
+  },
+  {
+   "id": "lovedale-ooty",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Lovedale & The Lawrence School",
+    "area": "Lovedale, about 6 km from Ooty",
+    "circuit": "Lovedale & Ketti",
+    "tags": [
+     "Heritage",
+     "Architecture",
+     "Toy train",
+     "Drive-by"
+    ],
+    "crowd": "Quiet",
+    "duration": "20–30 min",
+    "overview": "A leafy settlement on the Ooty–Coonoor side of town, best known for The Lawrence School and its Italian Gothic main building with a tall bell tower. Lovedale is also a station on the Nilgiri Mountain Railway.",
+    "whyFamous": "The landmark campus of one of India's oldest boarding schools, and a pretty halt on the toy-train line.",
+    "bestTime": "October to June; April–May is peak season and very crowded, October–March is quieter and clearer.",
+    "history": "The Lawrence School grew out of Sir Henry Lawrence's plan for military-style boarding schools at Indian hill stations for the children of British Indian Army soldiers. Lawrence was killed at Lucknow in 1857, but the schools went ahead, and the Lovedale school opened in 1858, after Sanawar (1847) and Mount Abu (1856). Its campus spreads over about 700 acres at around 7,200 ft. In 1988 India Post issued a stamp showing the bell tower of the main building to mark the school's 130 years.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Lawrence_School,_Lovedale",
+    "notes": "The school is a working private campus and is not open to casual visitors; see it from the road or from the toy train.",
+    "mapQuery": "Lawrence School Lovedale, Ooty",
+    "nearby": [
+     "ketti-valley-viewpoint",
+     "nilgiri-mountain-railway",
+     "ooty-tea-factory-museum"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lslmain.jpg",
+     "caption": "The Lawrence School's main building and bell tower"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:LawrenceChapel1.jpg",
+     "caption": "The school chapel"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nilgiri_Mountain_Railway-Lovedale_railway_station-WUS05928.jpg",
+     "caption": "Track at Lovedale station on the Nilgiri Mountain Railway"
+    }
+   ]
+  },
+  {
+   "id": "ketti-valley-viewpoint",
+   "destinationId": "ooty",
+   "fields": {
+    "name": "Ketti Valley View Point",
+    "area": "Ooty–Coonoor road, about 4 km from Ooty",
+    "circuit": "Lovedale & Ketti",
+    "tags": [
+     "Viewpoint",
+     "Valley",
+     "Photography",
+     "Quick stop"
+    ],
+    "crowd": "Busy at peak times",
+    "duration": "15–30 min",
+    "overview": "A roadside viewpoint on the Ooty–Coonoor road looking over Ketti valley, a wide green bowl of farm terraces, hamlets and hills, with the toy-train line running through it.",
+    "whyFamous": "One of the broadest valley views in the Nilgiris, sometimes called the 'Switzerland of South India'.",
+    "bestTime": "October to May for clear views; early morning or late afternoon light is best. Mist often hides the valley in the monsoon.",
+    "history": "Ketti is a small town in a large valley of the same name, the last big valley on the road from Coonoor to Ooty. Its people are mostly Badaga and Tamil, and Christian missionaries lived here in the early 1900s. The town has a station on the Nilgiri Mountain Railway. On 8 November 2009 Ketti recorded 82 cm of rain in 24 hours, the highest one-day rainfall registered in Tamil Nadu.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ketti",
+    "notes": "A quick roadside stop; parking on the highway shoulder is tight in season.",
+    "mapQuery": "Ketti Valley View Point, Ooty",
+    "nearby": [
+     "lovedale-ooty",
+     "ooty-tea-factory-museum",
+     "doddabetta-peak"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:SW_Ketti_Valley_Nilgiris_Jul25_A7CR_06125.jpg",
+     "caption": "Ketti valley's farms and hamlets"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manthada_Ketti_Valley_Nilgiris_Jul25_A7CR_06129.jpg",
+     "caption": "A village on the valley slopes"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ketti_Station,_Nilgiri_Mountain_Railways,_India.jpg",
+     "caption": "Ketti station on the toy-train line"
+    }
+   ]
+  },
+  {
+   "id": "ooty-botanical-garden",
+   "fields": {
+    "nearby": [
+     "ooty-rose-garden",
+     "stone-house-ooty",
+     "st-stephens-church-ooty",
+     "doddabetta-peak",
+     "ooty-tea-factory-museum"
+    ]
+   }
+  },
+  {
+   "id": "ooty-lake",
+   "fields": {
+    "nearby": [
+     "nilgiri-mountain-railway",
+     "stone-house-ooty",
+     "thread-garden-ooty",
+     "karnataka-siri-horticulture-garden",
+     "thunder-world-ooty"
+    ]
+   }
+  },
+  {
+   "id": "ooty-rose-garden",
+   "fields": {
+    "nearby": [
+     "ooty-botanical-garden",
+     "ooty-lake",
+     "elk-hill-murugan-temple",
+     "charring-cross-ooty"
+    ]
+   }
+  },
+  {
+   "id": "stone-house-ooty",
+   "fields": {
+    "nearby": [
+     "ooty-lake",
+     "st-stephens-church-ooty",
+     "ooty-botanical-garden",
+     "government-museum-ooty",
+     "charring-cross-ooty"
+    ]
+   }
+  },
+  {
+   "id": "st-stephens-church-ooty",
+   "fields": {
+    "nearby": [
+     "stone-house-ooty",
+     "ooty-botanical-garden",
+     "charring-cross-ooty",
+     "government-museum-ooty"
+    ]
+   }
+  },
+  {
+   "id": "nilgiri-mountain-railway",
+   "fields": {
+    "nearby": [
+     "ooty-lake",
+     "lovedale-ooty",
+     "ketti-valley-viewpoint"
+    ]
+   }
+  },
+  {
+   "id": "doddabetta-peak",
+   "fields": {
+    "nearby": [
+     "ooty-botanical-garden",
+     "ooty-tea-factory-museum",
+     "ketti-valley-viewpoint"
+    ]
+   }
+  },
+  {
+   "id": "kamaraj-sagar-dam",
+   "fields": {
+    "nearby": [
+     "pykara-falls-lake",
+     "ooty-pine-forest",
+     "wenlock-downs-ooty"
+    ]
+   }
+  },
+  {
+   "id": "pykara-falls-lake",
+   "fields": {
+    "nearby": [
+     "kamaraj-sagar-dam",
+     "wenlock-downs-ooty",
+     "ooty-pine-forest"
+    ]
+   }
+  },
+  {
+   "id": "avalanche-lake-ooty",
+   "fields": {
+    "nearby": [
+     "emerald-lake-ooty",
+     "cairn-hill-ooty",
+     "upper-bhavani-lake",
+     "mukurthi-national-park"
+    ]
+   }
+  },
+  {
+   "id": "emerald-lake-ooty",
+   "fields": {
+    "nearby": [
+     "avalanche-lake-ooty",
+     "cairn-hill-ooty",
+     "upper-bhavani-lake"
+    ]
+   }
+  }
+ ]
+}
