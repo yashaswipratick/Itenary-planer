@@ -1,0 +1,193 @@
+{
+ "destinations": [
+  {
+   "id": "kotagiri",
+   "fields": {
+    "name": "Kotagiri",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "tagline": "The quiet hill town of the eastern Nilgiris, with shola walks and wide views",
+    "summary": "Kotagiri, the 'mountains of the Kotas', is the least crowded of the Nilgiris hill stations, set among tea estates on the eastern side of the range on the Mettupalayam road. It is a base for walks and drives: Longwood Shola on the edge of town, the Sullivan memorial at Kannerimukku, Catherine and Elk falls down the Mettupalayam road, and the long road out to Kodanad viewpoint, with the sacred Rangaswamy peak and pillar beyond.",
+    "bestTime": "December to May is dry and clear; June to November brings rain and fuller waterfalls. Vehicles registered outside the Nilgiris need a Nilgiris e-pass (epass.tnega.org) to enter the district; daily vehicle caps apply in busy periods.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kotagiri"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kotagiri_view.jpg",
+    "caption": "Kotagiri town among tea gardens and trees"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "kodanad-viewpoint",
+   "destinationId": "kotagiri",
+   "fields": {
+    "circuit": "Kodanad & Rangaswamy",
+    "nearby": [
+     "rangaswamy-peak-pillar",
+     "catherine-falls"
+    ]
+   }
+  },
+  {
+   "id": "catherine-falls",
+   "destinationId": "kotagiri",
+   "fields": {
+    "circuit": "Waterfalls on the Mettupalayam Road",
+    "nearby": [
+     "elk-falls-kotagiri",
+     "kodanad-viewpoint",
+     "sullivan-memorial-kotagiri"
+    ]
+   }
+  },
+  {
+   "id": "longwood-shola-kotagiri",
+   "destinationId": "kotagiri",
+   "fields": {
+    "name": "Longwood Shola",
+    "area": "Edge of Kotagiri town",
+    "circuit": "Kotagiri Town & Longwood",
+    "tags": [
+     "Forest",
+     "Nature walk",
+     "Birdwatching",
+     "Ramsar site"
+    ],
+    "crowd": "Very quiet; entry is controlled",
+    "duration": "1–2 hours",
+    "overview": "A 116-hectare patch of native shola forest on the edge of Kotagiri, with moss- and orchid-laden trees, streams and a swamp at its centre; a walk here feels far from the tea estates all around.",
+    "whyFamous": "One of the last big patches of natural shola near Kotagiri, saved by local residents and now a Ramsar wetland of international importance.",
+    "bestTime": "October to May; early mornings for birds.",
+    "history": "Longwood is a reserved forest of 116 ha and the source of three perennial streams that supply drinking water to Kerbetta, Hosatti, Aravenu and nearby hamlets. By the early 1980s it was being cut for fuelwood and timber; in 1984 the researcher Michel Danino petitioned the forest department, and through the 1990s villagers began patrolling it themselves. In May 1998 the Longwood Shola Watchdog Committee was formed with the forest department, and within a year illegal felling had fallen sharply. Longwood Shola Reserve Forest was later listed as a Ramsar site, announced in January 2024.",
+    "historySourceUrl": "https://kalpavriksh.org/longwood-shola/",
+    "notes": "Entry needs prior permission from the Forest Department (Nilgiris North Division); ask locally before you go. Keep to the paths and carry no plastic.",
+    "mapQuery": "Longwood Shola, Kotagiri",
+    "nearby": [
+     "sullivan-memorial-kotagiri",
+     "elk-falls-kotagiri"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Longwood_Shola_Reserve_Forest,_Kotagiri,_Tamil_Nadu.jpg",
+     "caption": "A track through the trees of Longwood Shola"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:PhilautusLongwood2.jpg",
+     "caption": "A bush frog (Philautus) from Longwood Shola"
+    }
+   ]
+  },
+  {
+   "id": "sullivan-memorial-kotagiri",
+   "destinationId": "kotagiri",
+   "fields": {
+    "name": "John Sullivan Memorial (Kannerimukku)",
+    "area": "Kannerimukku, about 2 km from Kotagiri",
+    "circuit": "Kotagiri Town & Longwood",
+    "tags": [
+     "Museum",
+     "Heritage",
+     "History"
+    ],
+    "crowd": "Quiet",
+    "duration": "45–60 min",
+    "overview": "The restored bungalow of John Sullivan, the founder of British Ooty, now a small museum with photographs, documents and objects about the Nilgiris' tribes and early European settlement.",
+    "whyFamous": "The first house Sullivan built in the Nilgiris, and the main memorial to the man who opened up the hills.",
+    "bestTime": "All year; October to May is driest.",
+    "history": "John Sullivan (1788–1855), Collector of Coimbatore from 1817, set out on an expedition into the Nilgiris in January 1819, arriving at Dhimbatty, a village north of Kotagiri. He went on to found the British settlement at Ootacamund and introduced potatoes and other European vegetables to the hills. The first house he built, near Kotagiri at Kannerimukku, is known as Sullivan's Bungalow and is the only memorial to him left in the Nilgiris apart from a font given in his name to St. Stephen's Church in 1872.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/John_Sullivan_(colonial_administrator)",
+    "notes": "Small entry fee; hours and closing days vary, so check locally.",
+    "mapQuery": "John Sullivan Memorial, Kannerimukku, Kotagiri",
+    "nearby": [
+     "longwood-shola-kotagiri",
+     "elk-falls-kotagiri",
+     "catherine-falls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:JohnSullivanMemorial,_Kotagiri.jpg",
+     "caption": "The restored Sullivan memorial bungalow"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_John_Sullivan.jpg",
+     "caption": "The bust of John Sullivan at the memorial"
+    }
+   ]
+  },
+  {
+   "id": "elk-falls-kotagiri",
+   "destinationId": "kotagiri",
+   "fields": {
+    "name": "Elk Falls (Uyilatty Falls)",
+    "area": "Uyilatty, off the Kotagiri–Mettupalayam road",
+    "circuit": "Waterfalls on the Mettupalayam Road",
+    "tags": [
+     "Waterfall",
+     "Nature"
+    ],
+    "crowd": "Quiet",
+    "duration": "45–60 min",
+    "overview": "A modest waterfall in a wooded valley near Uyilatty village, a short drive down the Mettupalayam road from Kotagiri.",
+    "whyFamous": "An easy, little-visited waterfall close to town; despite the name there are no elk.",
+    "bestTime": "June to November, during and after the rains, when the falls are fullest; often thin in the dry months.",
+    "notes": "No facilities; the approach can be slippery. Don't climb on the rocks at the top.",
+    "mapQuery": "Elk Falls, Kotagiri",
+    "nearby": [
+     "catherine-falls",
+     "sullivan-memorial-kotagiri",
+     "longwood-shola-kotagiri"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "rangaswamy-peak-pillar",
+   "destinationId": "kotagiri",
+   "fields": {
+    "name": "Rangaswamy Peak & Pillar",
+    "area": "About 20 km from Kotagiri",
+    "circuit": "Kodanad & Rangaswamy",
+    "tags": [
+     "Trek",
+     "Sacred site",
+     "Viewpoint",
+     "Nature"
+    ],
+    "crowd": "Quiet; permit-only trek",
+    "duration": "Half day (4-hour trek)",
+    "overview": "A sacred peak on the eastern edge of the Nilgiris with a sheer rock column on its flank, reached by a guided forest trek from Karikaiyur.",
+    "whyFamous": "The holiest place of the Irula people and a striking landmark seen from Kodanad, with a sheer pillar about 400 feet high.",
+    "bestTime": "October to April; the trek is closed or unsafe in heavy rain.",
+    "history": "The peak, also called Rangabottu, rises to about 1,794 m. The Irulas hold it as the home of the deity Rangaswamy, and the Badagas hold their Giri Habba rituals here; an annual harvest-fertility festival is held at the temple. The pillar stands on the north-west side of the peak. On 13 December 1950 an Air India DC-3 carrying the statistician Abraham Wald and his wife crashed near the Rangaswamy Pillar, killing them.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Rangaswamy_Peak_and_Pillar",
+    "notes": "Trekking is only with a Trek Tamil Nadu booking: an 8 km out-and-back moderate trail of about 4 hours from the Karikaiyur trekking shed, groups of up to 15. Carry water; there is none on the trail. This is elephant country.",
+    "mapQuery": "Rangaswamy Peak, Kotagiri",
+    "nearby": [
+     "kodanad-viewpoint"
+    ],
+    "officialUrl": "https://www.trektamilnadu.com/trail/karikayur-to-rangasamy-peak"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rangasamy_Peak_seen_from_Kodanad.jpg",
+     "caption": "Rangaswamy peak and pillar from Kodanad"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rangasamy_Pillar.jpg",
+     "caption": "The pillar rising above the forest"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rangaswamy_peak,Nilgiris1.jpg",
+     "caption": "The peak above the Moyar valley under a passing storm"
+    }
+   ]
+  }
+ ]
+}
