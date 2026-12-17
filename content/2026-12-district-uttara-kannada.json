@@ -1,0 +1,2345 @@
+{
+  "destinations": [
+    {
+      "id": "murudeshwar",
+      "fields": {
+        "name": "Murudeshwar, Honnavar & Bhatkal",
+        "country": "India",
+        "state": "Karnataka",
+        "district": "Uttara Kannada",
+        "tagline": "A giant Shiva statue, island forts and Jain ruins on the central Uttara Kannada coast",
+        "summary": "This stretch of the Uttara Kannada coast between Bhatkal and Honnavar is built around Murudeshwar, where a huge Shiva statue and a very tall gopura stand on a headland washed by the Arabian Sea on three sides. Boats run from here to Netrani, a coral island popular with divers. North at Honnavar are the Sharavathi estuary with a mangrove boardwalk and a Blue Flag beach, an island fort at Basavaraj Durga, and the Idagunji Ganesha temple. Inland and in Bhatkal lie quieter Jain basadis and old temples, and the Gerusoppa ruins sit on the road towards Jog Falls.",
+        "bestTime": "October to February is the main season: dry, clear and 20-32 C, best for beaches, boats and temple visits. March to May is hot and humid. The monsoon (June to September) brings heavy rain and rough seas; boat trips to Netrani and the islands normally pause, and waterfalls such as Jog run strongest from July to October. Check locally for boat and dive operator schedules.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Murdeshwar"
+      },
+      "heroPhoto": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murudeshwara_Temple_13.jpg",
+        "caption": "The Murudeshwar Shiva statue and Raja Gopura on the headland"
+      }
+    },
+    {
+      "id": "karwar",
+      "fields": {
+        "name": "Karwar & Ankola",
+        "country": "India",
+        "state": "Karnataka",
+        "district": "Uttara Kannada",
+        "tagline": "A naval port, river-mouth fort and quiet beaches near the Goa border",
+        "summary": "Karwar is the headquarters of Uttara Kannada, at the mouth of the Kali River near the Goa border, with the Sadashivgad fort, a warship museum and a lively beach on Tagore's name. Offshore are small islands including Kurumgad and Oyster Rock with its 19th-century lighthouse. South of Karwar the Ankola coast has uncrowded beaches and the black-sand Tilmati, while inland the Kali's dams and tall Devakar Falls lie in forested hills. Gokarna is about an hour and a half away.",
+        "bestTime": "October to March for cooler weather and calm seas; boats to Kurumgad and the islands are weather-dependent. April and May are hot and humid. The monsoon (June to September) is heavy and rough, with beach and island access curtailed. Check locally for boat timings and any naval-area restrictions.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Karwar"
+      },
+      "heroPhoto": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glazing_Rays_on_Rabindranath_Tagore_Beach,_Karwar.jpg",
+        "caption": "Sunset on Rabindranath Tagore Beach, Karwar"
+      }
+    },
+    {
+      "id": "dandeli",
+      "fields": {
+        "name": "Dandeli & Kali Valley",
+        "country": "India",
+        "state": "Karnataka",
+        "district": "Uttara Kannada",
+        "tagline": "Hornbill forests, white-water rafting and Tibetan settlements on the Kali River",
+        "summary": "Dandeli sits in the forested Kali River valley of the Western Ghats, in the heart of the Kali Tiger Reserve. Visitors come for the wildlife sanctuary, white-water rafting from Ganeshgudi, rocks and viewpoints such as Syntheri and Sykes Point, and the Kavala caves. Inland to the east, Mundgod holds a big Tibetan settlement and Attiveri's bird sanctuary, and Ulavi is a Lingayat pilgrimage site. The Kali dams at Supa, Kodasalli and Kadra are scenic stops along the river.",
+        "bestTime": "October to May is the main window: cool mornings, steady river flow for rafting and good birding (November to March at Attiveri). Summers are hot. The monsoon (June to September) brings heavy rain, with forest and safari closures; rafting rules change, so check with operators and the forest department before booking.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Kali_Tiger_Reserve"
+      },
+      "heroPhoto": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dandeli_river_rafting.jpg",
+        "caption": "Rafting on the Kali River near Dandeli"
+      }
+    },
+    {
+      "id": "sirsi",
+      "fields": {
+        "name": "Sirsi & the Ghat Falls",
+        "country": "India",
+        "state": "Karnataka",
+        "district": "Uttara Kannada",
+        "tagline": "Kadamba heritage, a goddess temple and some of the Western Ghats' finest waterfalls",
+        "summary": "Sirsi is the hill town hub of the Malnad side of Uttara Kannada, with its Marikamba temple, the ancient Kadamba capital of Banavasi, the Sonda maths and the Sahasralinga riverbed. Around it, the Ghats hold a ring of waterfalls: Unchalli, Benne Hole, Shivaganga and Burude near Siddapur, and Magod, Sathodi and Lalguli near Yellapur. Heritage ruins at Bilagi and the viewpoint of Jog Falls on the Uttara Kannada side complete the area.",
+        "bestTime": "August to January suits waterfalls: they are full after the monsoon and the roads, though wet, are open. October to February is the most comfortable for temples and heritage. March to May is hot and many falls dwindle. During peak monsoon some trails are slippery or closed; check locally.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Sirsi,_Karnataka"
+      },
+      "heroPhoto": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magod_Falls_Karnataka.JPG",
+        "caption": "Magod Falls in monsoon flow"
+      }
+    }
+  ],
+  "places": [
+    {
+      "id": "vibhuti-falls",
+      "destinationId": "gokarna",
+      "fields": {
+        "name": "Vibhuti Falls",
+        "area": "Near Yana, Ankola taluk",
+        "circuit": "Day Trips: Mirjan & Yana",
+        "tags": [
+          "Waterfall",
+          "Nature",
+          "Monsoon",
+          "Day trip"
+        ],
+        "crowd": "Quiet; busier on monsoon weekends",
+        "duration": "1-2 hours",
+        "overview": "A forest waterfall in the Achave area, fed by water that has passed over the limestone around Yana. It sits off the Sirsi-Kumta road (SH 143) in the Western Ghats foothills.",
+        "whyFamous": "The name comes from vibhuti, the sacred ash, because the stream runs past the pale limestone near Yana. It is an easy add-on for anyone visiting the Yana rocks.",
+        "bestTime": "The falls are fullest during and just after the monsoon (roughly July to November) and shrink by late winter. Go in daylight; the approach can be slippery.",
+        "notes": "Check locally before going: the last stretch is by foot and conditions change with rain. Facilities are minimal, so carry water. Pair it with Yana Rocks, which is nearby, and with a Kumta or Sirsi base. Swimming is not advised in monsoon flow.",
+        "mapQuery": "Vibhuti Falls, Yana, Uttara Kannada, Karnataka",
+        "nearby": [
+          "yana-caves",
+          "mirjan-fort"
+        ],
+        "history": "Wikipedia places Vibhuthi Falls in Achave gram panchayat, Ankola taluk, and says the name means limestone because the water comes past the limestone rocks near Yana. The falls lie in the Karavali region and can be reached by road from SH 143; the nearest railway station is Kumta, about 40 km away. The nearest towns it lists are Sirsi, Kumta, Ankola and Gokarna.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Vibhuthi_Falls"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vibhuti_Falls.jpg",
+          "caption": "Vibhuti Falls in the Western Ghats forest"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vibhooti_Falls_-_Ankola.jpg",
+          "caption": "The upper cascade of Vibhuti Falls"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:VIBHUTI_FALLS.jpg",
+          "caption": "Visitors at the pool below Vibhuti Falls"
+        }
+      ]
+    },
+    {
+      "id": "murudeshwar-shiva-statue",
+      "destinationId": "murudeshwar",
+      "fields": {
+        "name": "Murudeshwar Shiva Statue and Raja Gopura",
+        "area": "Murudeshwar, Bhatkal taluk",
+        "circuit": "Murudeshwar & Bhatkal Coast",
+        "tags": [
+          "Famous",
+          "Landmark",
+          "Temple complex",
+          "Sea views"
+        ],
+        "crowd": "Busy daily; heavy at weekends and festivals",
+        "duration": "1-2 hours",
+        "overview": "The huge Shiva statue and the tall Raja Gopura that stand within the Murudeshwar temple complex on Kanduka Hill, which is washed by the sea on three sides. Wikipedia also mentions a museum called Bhukailasa Cave under the statue.",
+        "whyFamous": "Wikipedia gives the Shiva statue as 123 ft (37 m) tall, the third tallest Shiva statue in the world, and the 20-storey Raja Gopura, built in 2008, at 249.5 ft, called the tallest gopura in the world. The statue is angled to catch sunlight, so it shines on clear days.",
+        "bestTime": "October to February for comfortable weather. Early morning or late afternoon avoids the harshest light and heat; the monsoon (June to September) brings rough seas.",
+        "notes": "The Murudeshwar temple itself is already listed under Gokarna (Murudeshwar Temple); this entry covers the statue and gopura. Confirm entry, timings and any ticketed parts (gopura, cave museum) on site. Temple dress customs apply. Dimensions are as given by Wikipedia and quoted figures vary.",
+        "mapQuery": "Murudeshwar Shiva Statue, Murudeshwar, Karnataka",
+        "nearby": [
+          "murudeshwar-beach",
+          "netrani-island",
+          "chitrapur-math-shirali"
+        ],
+        "history": "Murudeshwar is tied to the Atmalinga story: Ravana's atmalinga was set down at Gokarna by Ganesha, and Murudeshwar is believed to mark where the cloth wrapping the linga fell. The statue was sculpted by Shivamogga's Kashinath with other sculptors, financed by R. N. Shetty at a cost of about Rs 50 million, and took about two years to build.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Murdeshwar"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murudeshwara_Temple_13.jpg",
+          "caption": "The Shiva statue and Raja Gopura at Murudeshwar"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murudeshwara_Temple_001.jpg",
+          "caption": "The Shiva statue above the temple complex"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murdeshwar_Temple.jpg",
+          "caption": "The Shiva statue beside the temple's gold-topped shrine"
+        }
+      ]
+    },
+    {
+      "id": "murudeshwar-beach",
+      "destinationId": "murudeshwar",
+      "fields": {
+        "name": "Murudeshwar Beach",
+        "area": "Murudeshwar",
+        "circuit": "Murudeshwar & Bhatkal Coast",
+        "tags": [
+          "Beach",
+          "Sunset",
+          "Boat departures",
+          "Family"
+        ],
+        "crowd": "Busy in the evenings and on holidays",
+        "duration": "1-2 hours",
+        "overview": "The town beach alongside the temple promontory, with the Shiva statue rising behind it. It is also the jumping-off point for boat trips to Netrani Island.",
+        "whyFamous": "It is the easiest place to take in the temple, statue and sea together, and the sunset view over the Arabian Sea draws crowds.",
+        "bestTime": "October to February; calm, clear evenings. The sea is rough during the monsoon.",
+        "notes": "Swimming conditions change quickly; follow lifeguard and local warnings, and avoid the water in rough weather. Boats for Netrani leave from the beach area, so book through a licensed operator. Check locally for current rules.",
+        "mapQuery": "Murudeshwar Beach, Karnataka",
+        "nearby": [
+          "murudeshwar-shiva-statue",
+          "netrani-island"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murdeshwar_beach_from_the_rajagopuram_of_the_Murdeshwar_temple.jpg",
+          "caption": "Murudeshwar beach seen from the Raja Gopura"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murudeshwara_Temple_51.jpg",
+          "caption": "Visitors on the beach below the temple promontory"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "netrani-island",
+      "destinationId": "murudeshwar",
+      "fields": {
+        "name": "Netrani Island",
+        "area": "19 km off Murudeshwar",
+        "circuit": "Murudeshwar & Bhatkal Coast",
+        "tags": [
+          "Island",
+          "Scuba",
+          "Snorkelling",
+          "Coral reef"
+        ],
+        "crowd": "Quiet; a few boats a day in season",
+        "duration": "Half day (about 7 hours with the boat)",
+        "overview": "A small uninhabited, heart-shaped island off Bhatkal taluk, also called Pigeon Island, surrounded by coral reef. Boats run out from Murudeshwar for snorkelling and scuba diving. Cliffs and sharp rocks make it hard to climb the island itself.",
+        "whyFamous": "It is one of the few coral-reef dive sites on this stretch of the Indian west coast; a study recorded 89 varieties of coral fish. The island also has a small Hanuman temple.",
+        "bestTime": "Dive operators choose days by sea state, so conditions drive the season. Calm weather outside the monsoon is the practical time; ask operators.",
+        "notes": "Reported boat time is roughly 1 to 1.5 hours each way. Dive centres in Murudeshwar arrange boats, gear and any paperwork; confirm prices, age limits and rules with the operator. There is no accommodation, and camping and littering are prohibited. Tourism boats may be stopped in rough weather. Check locally.",
+        "mapQuery": "Netrani Island, Karnataka",
+        "nearby": [
+          "murudeshwar-beach",
+          "murudeshwar-shiva-statue"
+        ],
+        "history": "Wikipedia says Netrani lies about 10 nautical miles (19 km) from Murudeshwar in Bhatkal taluk, is known locally as Nitra Gudo, and can be seen from the mainland from over 15 km away. Indian Navy target practice on a rock there led to a Karnataka High Court stay in 2012. The island has a Hanuman (Bajrangbali) temple.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Netrani_Island"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NETRANI_ISLAND(Arabian_sea).jpg",
+          "caption": "Netrani Island seen from a boat in the Arabian Sea"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:SUB_2186a.jpg",
+          "caption": "Fishing boats and the island's scrub-covered slope"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:SUB_2130a.jpg",
+          "caption": "Flower offerings at a shrine on Netrani"
+        }
+      ]
+    },
+    {
+      "id": "chitrapur-math-shirali",
+      "destinationId": "murudeshwar",
+      "fields": {
+        "name": "Shri Chitrapur Math, Shirali",
+        "area": "Shirali, Bhatkal taluk",
+        "circuit": "Murudeshwar & Bhatkal Coast",
+        "tags": [
+          "Math",
+          "Temple",
+          "Heritage",
+          "Quiet"
+        ],
+        "crowd": "Quiet except festivals",
+        "duration": "30-60 min",
+        "overview": "The central math of the Chitrapur Saraswat Brahmin community, at Shirali near Bhatkal. The main shrine is Bhavanishankar, a form of Shiva, and six more sanctums hold the samadhis of earlier gurus.",
+        "whyFamous": "It is the community's head math and a calm stop for travellers on NH 66 between Murudeshwar and Bhatkal.",
+        "bestTime": "October to February; festival days draw large crowds.",
+        "notes": "Dress modestly and ask before photographing inside. Visiting hours and meal arrangements vary, so check locally.",
+        "mapQuery": "Shri Chitrapur Math, Shirali, Karnataka",
+        "nearby": [
+          "murudeshwar-shiva-statue",
+          "hadavalli-basadis"
+        ],
+        "history": "Wikipedia says the math was founded in 1708 and has stood at Shirali in Bhatkal taluk since 1757. Its leaders trace the lineage from 1708; as of 2023 the head was the eleventh guru of that line.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Chitrapur_Math"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shirali_Math.jpg",
+          "caption": "Shri Chitrapur Math at Shirali"
+        }
+      ]
+    },
+    {
+      "id": "hadavalli-basadis",
+      "destinationId": "murudeshwar",
+      "fields": {
+        "name": "Hadavalli Jain Basadis",
+        "area": "Hadavalli, near Bhatkal",
+        "circuit": "Murudeshwar & Bhatkal Coast",
+        "tags": [
+          "Jain heritage",
+          "Vijayanagara",
+          "Quiet",
+          "Offbeat"
+        ],
+        "crowd": "Very quiet",
+        "duration": "45-90 min",
+        "overview": "A village of Jain basadis, about 17 km from Bhatkal, set between the Chandragiri and Indragiri hills. The best-known is the Chandranatha basadi, a Vijayanagara-style hall with 24 pillars carved in detail.",
+        "whyFamous": "Hadavalli, once called Sangeetapura, was a centre of art and architecture and a capital of the Saluva dynasty. The Archaeological Survey of India protects the Chandranatha Basti here.",
+        "bestTime": "October to February; early morning.",
+        "notes": "Small rural site; no big facilities. Ask locally for whoever keeps the keys. Dress modestly.",
+        "mapQuery": "Chandranatha Basadi, Hadavalli, Bhatkal, Karnataka",
+        "nearby": [
+          "chitrapur-math-shirali",
+          "bhatkal-temples-basadis"
+        ],
+        "history": "Wikipedia says Hadavalli was believed to be a centre for musicians and art, and the Chandranatha basadi dates to the 14th century, when the place was said to be the Saluva capital. It has 24 pillars with detailed carvings. Other basadis nearby include Parshwanath and Neminath, and a Padmavati temple that keeps statues of the 24 tirthankaras.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Hadavalli"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_of_Chandranatha_Basti.jpg",
+          "caption": "Carved pillars at the Chandranatha Basadi entrance, Hadavalli"
+        }
+      ]
+    },
+    {
+      "id": "bhatkal-temples-basadis",
+      "destinationId": "murudeshwar",
+      "fields": {
+        "name": "Bhatkal Temples and Basadis (ASI group)",
+        "area": "Bhatkal town",
+        "circuit": "Murudeshwar & Bhatkal Coast",
+        "tags": [
+          "Heritage",
+          "Jain",
+          "Vijayanagara",
+          "Offbeat"
+        ],
+        "crowd": "Very quiet",
+        "duration": "1-2 hours",
+        "overview": "A scatter of protected old shrines inside Bhatkal town, including the Chandranatheshvara and Parsvanatha Jain bastis and several Narayana and Narasimha devasthanas.",
+        "whyFamous": "The Archaeological Survey of India lists them among the Monuments of National Importance in Uttara Kannada. Bhatkal was a trading port and a Jain centre.",
+        "bestTime": "October to February.",
+        "notes": "Several are active temples with local customs; some are tucked in lanes and signposting is thin. Ask locally. Dress modestly.",
+        "mapQuery": "Chandranatha Basti, Bhatkal, Karnataka",
+        "nearby": [
+          "bhatkal-jamia-masjid",
+          "hadavalli-basadis"
+        ],
+        "history": "The Wikipedia list of Monuments of National Importance in Uttara Kannada district names these Bhatkal monuments: Adike Narayana Devasthana with Virupaksha devasthana, Jettappa Naikana Chandranathesvara Basti, Joshi Shankaranarayana, Ketpai Narayana, Lakar Kamati Narayana, Narasimha Devasthana, Parsvanatha Basti, Raghunatha Devasthana, Shantappa Naik Tirumala Devasthana and three European graves. Wikipedia's Bhatkal article says the town was named for the Jain grammarian Bhattakalanka.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/List_of_Monuments_of_National_Importance_in_Uttara_Kannada_district"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "bhatkal-jamia-masjid",
+      "destinationId": "murudeshwar",
+      "fields": {
+        "name": "Bhatkal Jamia Masjid",
+        "area": "Bhatkal town",
+        "circuit": "Murudeshwar & Bhatkal Coast",
+        "tags": [
+          "Mosque",
+          "Heritage",
+          "Offbeat"
+        ],
+        "crowd": "Quiet",
+        "duration": "20-30 min",
+        "overview": "The main mosque of Bhatkal, known locally as the Golden Mosque (Chinnada Palli) for the golden finial on its dome.",
+        "whyFamous": "It reflects Bhatkal's long Nawayath Muslim and trading history.",
+        "bestTime": "Any time outside prayer hours.",
+        "notes": "An active place of worship: follow dress rules, remove footwear, and avoid prayer times (Friday midday especially). Ask before photographing. Non-worshipper access varies, so check locally.",
+        "mapQuery": "Jamia Masjid, Bhatkal, Karnataka",
+        "nearby": [
+          "bhatkal-temples-basadis"
+        ],
+        "history": "Wikipedia says the golden kalasa on the dome of Bhatkal Jamia Masjid, called Chinnada Palli or Golden Mosque, is believed to be a gift from the Keladi rulers.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Bhatkal"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "hog-island-bhatkal",
+      "destinationId": "murudeshwar",
+      "fields": {
+        "name": "Hog Island (Jallikund Gudda)",
+        "area": "Off Bhatkal coast",
+        "circuit": "Murudeshwar & Bhatkal Coast",
+        "tags": [
+          "Island",
+          "Offbeat",
+          "Seascape"
+        ],
+        "crowd": "Almost no visitors",
+        "duration": "Boat trip, ask locally",
+        "overview": "An uninhabited island about 6.7 km off Bhatkal in the Arabian Sea, also called Jallikund Gudda.",
+        "whyFamous": "Small, remote and seldom visited; it is a seascape landmark rather than an organised attraction.",
+        "bestTime": "Only in calm weather outside the monsoon.",
+        "notes": "No organised tourism is confirmed. Landing may be restricted; ask fishermen and local authorities before planning anything. Listed for completeness.",
+        "mapQuery": "Bhatkal Beach, Bhatkal, Karnataka",
+        "nearby": [
+          "netrani-island"
+        ],
+        "history": "Wikipedia's Bhatkal article says Hog Island is uninhabited, about 6.68 km off the coast and covers about 1.77 square km.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Bhatkal"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "honnavar-eco-beach",
+      "destinationId": "murudeshwar",
+      "fields": {
+        "name": "Kasarkod Eco Beach, Honnavar",
+        "area": "Kasarkod, Honnavar",
+        "circuit": "Honnavar & Sharavathi",
+        "tags": [
+          "Beach",
+          "Blue Flag",
+          "Family",
+          "Picnic"
+        ],
+        "crowd": "Busy on weekends",
+        "duration": "1-2 hours",
+        "overview": "A long beach at Kasarkod, about 3 km from Honnavar town, certified as a Blue Flag beach. It is a family picnic spot with play areas for children.",
+        "whyFamous": "Karnataka Tourism describes it as a certified Blue Flag beach, formerly called Kasarkod Beach, opposite the Kandla mangrove boardwalk.",
+        "bestTime": "October to February; avoid the monsoon sea.",
+        "notes": "Blue Flag status and facilities can change from year to year; check locally. Karnataka Tourism puts it about 20 km from Murudeshwar. Heed lifeguard flags.",
+        "mapQuery": "Eco Beach Kasarkod, Honnavar, Karnataka",
+        "nearby": [
+          "kandla-mangrove-boardwalk",
+          "honnavar-lighthouse",
+          "basavaraj-durga-island"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kasrkod-beach-park-Honnavar.jpg",
+          "caption": "A pavilion in the beach park at Kasarkod, Honnavar"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "kandla-mangrove-boardwalk",
+      "destinationId": "murudeshwar",
+      "fields": {
+        "name": "Kandla Mangrove Boardwalk",
+        "area": "Kasarkod, Honnavar",
+        "circuit": "Honnavar & Sharavathi",
+        "tags": [
+          "Mangroves",
+          "Walk",
+          "Nature",
+          "Family"
+        ],
+        "crowd": "Quiet to moderate",
+        "duration": "30-60 min",
+        "overview": "A forest-department boardwalk through mangroves by the Sharavathi estuary, with signboards on local plants and wildlife. It sits about 3 km from Honnavar, opposite Eco Beach.",
+        "whyFamous": "It lets you walk through the estuary mangroves without wading.",
+        "bestTime": "October to February.",
+        "notes": "Opening hours and entry rules vary; check locally. Wear insect repellent. Backwater boating is also offered around Honnavar.",
+        "mapQuery": "Kandla Mangrove Boardwalk, Honnavar, Karnataka",
+        "nearby": [
+          "honnavar-eco-beach",
+          "basavaraj-durga-island"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_09.jpg",
+          "caption": "Mangrove-lined Sharavathi backwaters at Honnavar"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_02.jpg",
+          "caption": "The Sharavathi estuary near Honnavar"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "basavaraj-durga-island",
+      "destinationId": "murudeshwar",
+      "fields": {
+        "name": "Basavaraj Durga Island",
+        "area": "Sharavathi estuary, Honnavar",
+        "circuit": "Honnavar & Sharavathi",
+        "tags": [
+          "Island",
+          "Fort",
+          "Boat trip",
+          "Offbeat"
+        ],
+        "crowd": "Quiet; busy on Makara Sankranti",
+        "duration": "2-3 hours with the boat",
+        "overview": "A 19-hectare island with the ruins of a 16th-century fort and a small Hindu temple at the top, reached by boat from Honnavar. Laterite walls still stand and a few old guns remain.",
+        "whyFamous": "The island fort was a Vijayanagara foundation that later passed to the Keladi rulers.",
+        "bestTime": "October to February, in calm weather.",
+        "notes": "Boat takes about 30 to 45 minutes from Honnavar (5 to 10 from Taribagilu village). Canoes are not recommended for visitors. Hire a local boatman, confirm return timing and check the sea before going.",
+        "mapQuery": "Basavaraj Durga Island, Honnavar, Karnataka",
+        "nearby": [
+          "honnavar-eco-beach",
+          "kandla-mangrove-boardwalk",
+          "honnavar-lighthouse"
+        ],
+        "history": "Wikipedia says the fort was built during Vijayanagara rule in 1590, and the Keladi ruler Shivappa Nayaka captured it and named it Basavaraj Durga after the Keladi prince Basavaraja. It has gigantic laterite walls and eight ruined mounted guns. The island has a temple built between the 16th and 17th centuries, and fishermen visit it on Makara Sankranti.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Basavaraj_Durga_Island"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:BASAVARAJ_DURGA_IMAGE_2.jpg",
+          "caption": "Basavaraj Durga island seen from the water"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:BASAVARAJ_DURGA_IMAGE_1.jpg",
+          "caption": "The island's low, scrub-covered profile"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Island_surface.jpg",
+          "caption": "Grassland on top of the island"
+        }
+      ]
+    },
+    {
+      "id": "honnavar-lighthouse",
+      "destinationId": "murudeshwar",
+      "fields": {
+        "name": "Honnavar Lighthouse",
+        "area": "Honnavar harbour",
+        "circuit": "Honnavar & Sharavathi",
+        "tags": [
+          "Lighthouse",
+          "Viewpoint",
+          "Small stop"
+        ],
+        "crowd": "Very quiet",
+        "duration": "20-30 min",
+        "overview": "A lighthouse on a hill by the fishing harbour, inside the government hospital compound.",
+        "whyFamous": "A short stop for a view over the harbour and estuary.",
+        "bestTime": "Clear mornings.",
+        "notes": "It is in a compound with limited access; check locally whether it is open to visitors.",
+        "mapQuery": "Honnavar Lighthouse, Honnavar, Karnataka",
+        "nearby": [
+          "honnavar-eco-beach",
+          "basavaraj-durga-island"
+        ],
+        "history": "Wikipedia says the lighthouse was first built in 1891 as a brick structure.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Honnavar_Lighthouse"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "idagunji-ganapati-temple",
+      "destinationId": "murudeshwar",
+      "fields": {
+        "name": "Idagunji Mahaganapati Temple",
+        "area": "Idagunji, Honnavar taluk",
+        "circuit": "Honnavar & Sharavathi",
+        "tags": [
+          "Temple",
+          "Pilgrimage",
+          "Ganesha"
+        ],
+        "crowd": "Busy; very crowded on Chaturthi",
+        "duration": "45-90 min",
+        "overview": "A Ganesha temple at Idagunji, about 14 km from Honnavar and 19 km from Murudeshwar, one of the six well-known Ganesha temples on the west coast.",
+        "whyFamous": "It is called one of the six Ganesha temples of the 'Ganesha Coast', and Wikipedia says about one million devotees visit each year. The nearby village of Gunavante hosts a Yakshagana organisation accredited by UNESCO.",
+        "bestTime": "October to February; festival days (Ganesh Chaturthi) are extremely crowded.",
+        "notes": "Temple dress customs apply. Darshan hours and special-day schedules vary; check locally or on the temple site before going.",
+        "mapQuery": "Idagunji Mahaganapathi Temple, Karnataka",
+        "nearby": [
+          "kodlamane-vishnumurthy-temple",
+          "karikaanamma-temple"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Idagunji_Ganesh_Temple's_Entrance_-_panoramio.jpg",
+          "caption": "The entrance of the Idagunji Ganesha temple"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "kodlamane-vishnumurthy-temple",
+      "destinationId": "murudeshwar",
+      "fields": {
+        "name": "Kodlamane Vishnumurthy Temple",
+        "area": "Kodlamane, Honnavar taluk",
+        "circuit": "Honnavar & Sharavathi",
+        "tags": [
+          "Temple",
+          "Forest",
+          "Offbeat",
+          "Pilgrimage"
+        ],
+        "crowd": "Quiet",
+        "duration": "1 hour",
+        "overview": "A Vishnu temple in a forest setting in Honnavar taluk, known for Vedic-style architecture and a Garuda stambha at the main gate. Karnataka Tourism notes it is reached by a short trek.",
+        "whyFamous": "A tranquil pilgrimage stop away from the coast crowds.",
+        "bestTime": "October to February; avoid heavy rain.",
+        "notes": "Check locally for directions and timings; mobile signal in the forest may be poor.",
+        "mapQuery": "Kodlamane Vishnumurthy Temple, Honnavar, Karnataka",
+        "nearby": [
+          "idagunji-ganapati-temple",
+          "karikaanamma-temple"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "HISTORY",
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "karikaanamma-temple",
+      "destinationId": "murudeshwar",
+      "fields": {
+        "name": "Karikaanamma (Karikana Parameshwari) Temple",
+        "area": "Honnavar taluk",
+        "circuit": "Honnavar & Sharavathi",
+        "tags": [
+          "Temple",
+          "Goddess",
+          "Pilgrimage"
+        ],
+        "crowd": "Quiet except festivals",
+        "duration": "30-45 min",
+        "overview": "A temple to the goddess Kali in Honnavar taluk, listed among the taluk's places of interest.",
+        "whyFamous": "A local pilgrimage site; a short stop on a temple loop with Idagunji.",
+        "bestTime": "October to February.",
+        "notes": "Wikipedia lists it in the Honnavar taluk article with little detail. Ask locally for timings and exact location.",
+        "mapQuery": "Karikana Parameshwari Temple, Honnavar, Karnataka",
+        "nearby": [
+          "idagunji-ganapati-temple",
+          "kodlamane-vishnumurthy-temple"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "HISTORY",
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "gerusoppa-chaturmukha-basadi",
+      "destinationId": "murudeshwar",
+      "fields": {
+        "name": "Gerusoppa Chaturmukha Basadi and Ruins",
+        "area": "Gerusoppa (Nagarbastikere), Honnavar taluk",
+        "circuit": "Gerusoppa",
+        "tags": [
+          "Jain heritage",
+          "Ruins",
+          "Offbeat",
+          "Photography"
+        ],
+        "crowd": "Very quiet",
+        "duration": "1-2 hours",
+        "overview": "The ruined former capital of the Saluva rulers, with a symmetrical 16th-century Chaturmukha (four-faced) Jain basadi, a Varhamanaswamy temple and a Virabhadra temple, all in the Gerusoppa area below Jog Falls.",
+        "whyFamous": "Chaturmukha Basadi is a rare symmetrical four-faced Jain temple and is protected by the Archaeological Survey of India.",
+        "bestTime": "October to February; the surrounding forest is dense in monsoon.",
+        "notes": "Remote; carry water and ask locally for the way. Footwear off inside the basadi; dress modestly.",
+        "mapQuery": "Chaturmukha Basadi, Gerusoppa, Karnataka",
+        "nearby": [],
+        "history": "Wikipedia says Gerusoppa (also Nagarbastikeri) was the capital of the Salva dynasty in the 14th and 15th centuries under Queen Rani Chennabhairadevi, and describes Chaturmukha Basadi as a 16th-century symmetrical Jain temple. The ASI list of Monuments of National Importance in Uttara Kannada names Chaturmukha Basadi, inscriptions, a Varhamanaswamy temple and a Virabhadra temple at Nagarbastikere (Gerusoppa).",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Gerusoppa"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaturmukha_basadi,_Gerusoppa_-_2.jpg",
+          "caption": "Chaturmukha Basadi at Gerusoppa"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaturmukha_basadi.jpg",
+          "caption": "The four-faced basadi among lawns and forest"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaturmukha_basadi,_Gerusoppa.jpg",
+          "caption": "Front of the Chaturmukha Basadi"
+        }
+      ]
+    },
+    {
+      "id": "karwar-beach-tagore",
+      "destinationId": "karwar",
+      "fields": {
+        "name": "Karwar Beach (Rabindranath Tagore Beach)",
+        "area": "Karwar town",
+        "circuit": "Karwar Town & Forts",
+        "tags": [
+          "Beach",
+          "Sunset",
+          "Promenade",
+          "Family"
+        ],
+        "crowd": "Busy at sunset and weekends",
+        "duration": "1-2 hours",
+        "overview": "Karwar's town beach, named for Rabindranath Tagore, with a promenade and the warship museum alongside. It faces the Arabian Sea with the Western Ghats behind the town.",
+        "whyFamous": "Wikipedia's Karwar article quotes Tagore's praise of Karwar's sea beach, and the annual Karavali Utsav, a three or four day cultural festival organised by the district administration, is held here.",
+        "bestTime": "October to March; evenings are pleasant. The sea is rough in the monsoon.",
+        "notes": "Swimming is not advised in rough weather; heed local warnings. The beach is about 1.4 km from the Karwar bus stand. Check locally for festival dates.",
+        "mapQuery": "Rabindranath Tagore Beach, Karwar, Karnataka",
+        "nearby": [
+          "ins-chapal-warship-museum",
+          "sadashivgad-fort",
+          "devbagh-beach"
+        ],
+        "history": "Wikipedia says the beach is named after Rabindranath Tagore and hosts the annual Karavali Utsav, organised by the Uttara Kannada district administration.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Karwar"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glazing_Rays_on_Rabindranath_Tagore_Beach,_Karwar.jpg",
+          "caption": "Sunset on Rabindranath Tagore Beach, Karwar"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karwar_Pictures_-_Yogesa_10.JPG",
+          "caption": "Boats and visitors on the Karwar beach"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karwar_Pictures_-_Yogesa_08.JPG",
+          "caption": "View over Karwar's beach and bay"
+        }
+      ]
+    },
+    {
+      "id": "ins-chapal-warship-museum",
+      "destinationId": "karwar",
+      "fields": {
+        "name": "INS Chapal Warship Museum",
+        "area": "Tagore Beach, Karwar",
+        "circuit": "Karwar Town & Forts",
+        "tags": [
+          "Museum",
+          "Navy",
+          "Family",
+          "Short stop"
+        ],
+        "crowd": "Moderate; busy on holidays",
+        "duration": "30-45 min",
+        "overview": "A decommissioned Indian Navy missile boat, INS Chapal (K94), kept on Tagore Beach as a museum. Visitors can step aboard and see the bridge and weapons.",
+        "whyFamous": "It is Karwar's best-known indoor-style sight and a quick, cheap stop for families.",
+        "bestTime": "Open in the morning and late afternoon; October to March is pleasant.",
+        "notes": "Reported hours are roughly 10:00-13:00 and 16:30-18:00 with a small ticket (around Rs 15 for adults), but sources differ and a recent visitor found it under renovation: check locally before going.",
+        "mapQuery": "INS Chapal Warship Museum, Karwar, Karnataka",
+        "nearby": [
+          "karwar-beach-tagore",
+          "sadashivgad-fort"
+        ],
+        "history": "Search sources say INS Chapal was a Chamak class missile boat commissioned on 4 November 1976 and decommissioned on 5 May 2005, and was moved to Karwar beach as a museum after a 2006 decision.",
+        "historySourceUrl": "https://www.wikipedia.com/wiki/INS_Chapal_(K94)"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:INS_Chapal_(K94).jpg",
+          "caption": "INS Chapal (K94) on display at Karwar beach"
+        }
+      ]
+    },
+    {
+      "id": "sadashivgad-fort",
+      "destinationId": "karwar",
+      "fields": {
+        "name": "Sadashivgad Fort",
+        "area": "Sadashivgad, Karwar",
+        "circuit": "Karwar Town & Forts",
+        "tags": [
+          "Fort",
+          "Heritage",
+          "River mouth",
+          "Viewpoint"
+        ],
+        "crowd": "Quiet to moderate",
+        "duration": "1 hour",
+        "overview": "A hill fort where the Kali River meets the sea, visible from the Kali Bridge. The ramparts, a gateway and an outwork called Pani Killa survive, with the Shah Karamuddin dargah nearby.",
+        "whyFamous": "The fort commands the river mouth and gave the small port its name. Its Portuguese-era predecessor was called Fort Pir after the dargah.",
+        "bestTime": "October to March.",
+        "notes": "The older Pir Fort site is the same locality and is merged into this entry. Boats to Kurumgad leave from the nearby jetty. Check locally for access to the ruins.",
+        "mapQuery": "Sadashivgad Fort, Karwar, Karnataka",
+        "nearby": [
+          "karwar-beach-tagore",
+          "kurumgad-island",
+          "devbagh-beach"
+        ],
+        "history": "Wikipedia says Sadashivgad was named by Basavlingraj in 1715 after his father Sadashivlingraj, chieftains of Sonda. A fort at the site, known to the Portuguese as Pir fort after the dargah of Shah Karamuddin, was captured and burnt by them in 1510. The ramparts were about 8 m high; the citadel had a single arched gateway and an outwork called Pani Killa.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Sadashivgad"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kali_river_bridge.jpg",
+          "caption": "The Kali River Bridge near Sadashivgad"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arabian_sea_from_Sadashivgarh_fort.JPG",
+          "caption": "The Arabian Sea from Sadashivgad fort"
+        }
+      ]
+    },
+    {
+      "id": "devbagh-beach",
+      "destinationId": "karwar",
+      "fields": {
+        "name": "Devbagh Beach",
+        "area": "Devbagh, Karwar",
+        "circuit": "Karwar Beaches & Islands",
+        "tags": [
+          "Beach",
+          "Casuarina",
+          "Quiet",
+          "Family"
+        ],
+        "crowd": "Moderate; busy weekends",
+        "duration": "2-3 hours",
+        "overview": "A beach where the Kali River meets the Arabian Sea, about 9 km from Karwar, with a Jungle Lodges resort. It is a usual starting point for boats to Kurumgad Island.",
+        "whyFamous": "It is Karwar's most scenic beach, with river on one side and sea on the other, and good for sunsets and walks.",
+        "bestTime": "October to March (sources give this as the ideal season).",
+        "notes": "Sources report about 9 km from Karwar city centre by auto or taxi. A Jungle Lodges resort operates here. Watch currents when swimming.",
+        "mapQuery": "Devbagh Beach, Karwar, Karnataka",
+        "nearby": [
+          "kurumgad-island",
+          "oyster-rock-lighthouse",
+          "karwar-beach-tagore"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Devbagh.jpg",
+          "caption": "Casuarina trees and a boat off Devbagh"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sangam_at_devbagh_photo_by_Rahul_kharade_(bhandup)_-_panoramio.jpg",
+          "caption": "Sunset at the river-sea confluence, Devbagh"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "binaga-beach",
+      "destinationId": "karwar",
+      "fields": {
+        "name": "Binaga Beach",
+        "area": "Binaga, Karwar",
+        "circuit": "Karwar Beaches & Islands",
+        "tags": [
+          "Beach",
+          "Quiet",
+          "Offbeat"
+        ],
+        "crowd": "Quiet",
+        "duration": "1-2 hours",
+        "overview": "A quiet beach at Binaga, in Karwar taluk, listed in Wikipedia among Karwar's seaside places.",
+        "whyFamous": "A calmer alternative to the town beach.",
+        "bestTime": "October to March.",
+        "notes": "Little visitor information exists. The industrial township at Binaga is nearby; ask locally about access.",
+        "mapQuery": "Binaga Beach, Karwar, Karnataka",
+        "nearby": [
+          "majali-beach",
+          "devbagh-beach"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "HISTORY",
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "majali-beach",
+      "destinationId": "karwar",
+      "fields": {
+        "name": "Majali Beach",
+        "area": "Majali, Karwar",
+        "circuit": "Karwar Beaches & Islands",
+        "tags": [
+          "Beach",
+          "Quiet",
+          "Offbeat"
+        ],
+        "crowd": "Quiet",
+        "duration": "1-2 hours",
+        "overview": "A quieter stretch of sand at Majali, in Karwar taluk, listed in Wikipedia among Karwar's seaside places.",
+        "whyFamous": "Peace and space away from the busier beaches.",
+        "bestTime": "October to March.",
+        "notes": "Facilities are limited; ask locally for conditions and swimming safety.",
+        "mapQuery": "Majali Beach, Karwar, Karnataka",
+        "nearby": [
+          "binaga-beach",
+          "devbagh-beach"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Majali_Beach,_Devabhaga,_Karwar.jpg",
+          "caption": "Majali Beach near Devbag, Karwar"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "kurumgad-island",
+      "destinationId": "karwar",
+      "fields": {
+        "name": "Kurumgad Island",
+        "area": "Off Devbagh, Karwar",
+        "circuit": "Karwar Beaches & Islands",
+        "tags": [
+          "Island",
+          "Temple",
+          "Boat trip",
+          "Offbeat"
+        ],
+        "crowd": "Quiet except at the annual jatra",
+        "duration": "Half day",
+        "overview": "A small tortoise-shaped island off Karwar with a Narasimha temple and the ruins of an old bastion. It is reached by boat from Devbagh or the Sadashivgad jetty, about 30 minutes each way.",
+        "whyFamous": "It is the most easily visited of Karwar's islands and has a yearly jatra at the temple.",
+        "bestTime": "October to March, in calm sea.",
+        "notes": "Sources say there are no stay facilities, and boats back to Karwar stop around 5 pm, so plan to return early. Boat availability and fares vary by season and weather; check locally. Some Karwar islands (for example Anjediva) are naval-controlled and not open to visitors.",
+        "mapQuery": "Kurumgad Island, Karwar, Karnataka",
+        "nearby": [
+          "devbagh-beach",
+          "sadashivgad-fort",
+          "oyster-rock-lighthouse"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "HISTORY",
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "oyster-rock-lighthouse",
+      "destinationId": "karwar",
+      "fields": {
+        "name": "Oyster Rock Lighthouse (Devgad Island)",
+        "area": "Off Karwar",
+        "circuit": "Karwar Beaches & Islands",
+        "tags": [
+          "Lighthouse",
+          "Island",
+          "Heritage",
+          "Boat trip"
+        ],
+        "crowd": "Almost no visitors",
+        "duration": "Half day with boat",
+        "overview": "A white round masonry lighthouse on Devgad island (Oyster Rock) in the Kali estuary, reached by motor boat from Karwar Port. Its lantern is painted white.",
+        "whyFamous": "It has marked the rocks off Karwar since the 1860s.",
+        "bestTime": "October to March, calm weather.",
+        "notes": "Access depends on boat operators and any naval or port restrictions; check locally.",
+        "mapQuery": "Oyster Rock Lighthouse, Karwar, Karnataka",
+        "nearby": [
+          "kurumgad-island",
+          "devbagh-beach"
+        ],
+        "history": "Wikipedia says the lighthouse was built by the British in the 1860s and became functional on 25 March 1864. The lantern is white rather than orange or red so that sunrise and sunset stand out.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Oyster_Rock_Lighthouse"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "tilmati-beach",
+      "destinationId": "karwar",
+      "fields": {
+        "name": "Tilmati Beach",
+        "area": "Near Ankola",
+        "circuit": "Ankola Coast",
+        "tags": [
+          "Beach",
+          "Black sand",
+          "Offbeat"
+        ],
+        "crowd": "Very quiet",
+        "duration": "2-3 hours",
+        "overview": "A black-sand beach whose dark grains are said to resemble sesame seeds, reached on foot.",
+        "whyFamous": "The dark sand is the draw.",
+        "bestTime": "October to March.",
+        "notes": "Access is by a hike or rough track; carry water and go in a group. Facilities are almost nonexistent. Check locally.",
+        "mapQuery": "Tilmati Beach, Ankola, Karnataka",
+        "nearby": [
+          "belekeri-beach",
+          "belambar-beach"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "HISTORY",
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "belekeri-beach",
+      "destinationId": "karwar",
+      "fields": {
+        "name": "Belekeri Beach",
+        "area": "Belekeri, Ankola",
+        "circuit": "Ankola Coast",
+        "tags": [
+          "Beach",
+          "Port",
+          "Quiet"
+        ],
+        "crowd": "Quiet",
+        "duration": "1-2 hours",
+        "overview": "A quiet beach by Belekeri, a natural port in Ankola taluk where iron ore is shipped.",
+        "whyFamous": "A peaceful stretch beside a working port.",
+        "bestTime": "October to March.",
+        "notes": "Port activity and access change; ask locally. Wikipedia lists Belekeri among Ankola's beaches.",
+        "mapQuery": "Belekeri Beach, Ankola, Karnataka",
+        "nearby": [
+          "nadibag-beach",
+          "tilmati-beach"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "HISTORY",
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "nadibag-beach",
+      "destinationId": "karwar",
+      "fields": {
+        "name": "Nadibag Beach",
+        "area": "Nadibag, Ankola",
+        "circuit": "Ankola Coast",
+        "tags": [
+          "Beach",
+          "River mouth",
+          "Quiet"
+        ],
+        "crowd": "Quiet",
+        "duration": "1-2 hours",
+        "overview": "A beach at Nadibag, listed by Wikipedia among Ankola's beaches.",
+        "whyFamous": "A secluded spot close to Ankola town.",
+        "bestTime": "October to March.",
+        "notes": "Little visitor information is available; ask locally for access and safety.",
+        "mapQuery": "Nadibag Beach, Ankola, Karnataka",
+        "nearby": [
+          "belekeri-beach",
+          "belambar-beach"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nadibag_Beach.jpg",
+          "caption": "Nadibag Beach, Ankola"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nadibaga.JPG",
+          "caption": "Surf and rocks on the Ankola coast"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "belambar-beach",
+      "destinationId": "karwar",
+      "fields": {
+        "name": "Belambar and Keni Beaches",
+        "area": "Belambar and Keni, Ankola",
+        "circuit": "Ankola Coast",
+        "tags": [
+          "Beach",
+          "Sunrise",
+          "Offbeat"
+        ],
+        "crowd": "Very quiet",
+        "duration": "2 hours",
+        "overview": "Two neighbouring beaches south of Ankola; sources put Keni about 3 km and Belambar about 7 km from Ankola town and suggest pairing them for sunrise.",
+        "whyFamous": "Quiet, uncrowded sand close to town.",
+        "bestTime": "October to March.",
+        "notes": "Facilities are minimal. Keni Beach is merged here. Check locally for access and swimming safety.",
+        "mapQuery": "Belambar Beach, Ankola, Karnataka",
+        "nearby": [
+          "honey-beach-ankola",
+          "nadibag-beach"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "HISTORY",
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "honey-beach-ankola",
+      "destinationId": "karwar",
+      "fields": {
+        "name": "Honey Beach",
+        "area": "Near Ankola",
+        "circuit": "Ankola Coast",
+        "tags": [
+          "Beach",
+          "Quiet",
+          "Offbeat"
+        ],
+        "crowd": "Quiet",
+        "duration": "1-2 hours",
+        "overview": "A quiet beach about 10 km from Ankola bus stand, listed by Wikipedia among Ankola's beaches.",
+        "whyFamous": "A remote stretch for those who want space.",
+        "bestTime": "October to March.",
+        "notes": "Facilities are minimal; confirm access locally.",
+        "mapQuery": "Honey Beach, Ankola, Karnataka",
+        "nearby": [
+          "belambar-beach"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "HISTORY",
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "ankola-shantadurga-temple",
+      "destinationId": "karwar",
+      "fields": {
+        "name": "Ankola Shantadurga Temple",
+        "area": "Ankola town",
+        "circuit": "Ankola Coast",
+        "tags": [
+          "Temple",
+          "Festival",
+          "Local culture"
+        ],
+        "crowd": "Quiet except Bandihabba",
+        "duration": "30 min",
+        "overview": "Ankola's Shantadurga (Bhumidevathe) temple, a Konkani Goan-derived shrine in the town. The nine-day Bandihabba festival in May ends with a mela near it.",
+        "whyFamous": "Many Konkani Saraswat families migrated from Goa and set up kuladevata temples in Ankola.",
+        "bestTime": "May for Bandihabba (Buddha Purnima); otherwise any time.",
+        "notes": "Dress modestly; check festival dates locally.",
+        "mapQuery": "Shantadurga Temple, Ankola, Karnataka",
+        "nearby": [
+          "belekeri-beach",
+          "nadibag-beach"
+        ],
+        "history": "Wikipedia's Ankola article says Konkani Gaud Saraswat Brahmins who migrated from Goa after the Portuguese conquest established kuladevata temples at Ankola, and that Bandihabba is held on Buddha Poornima in May with the ninth-day mela near the Shantadurga temple.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Ankola"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "dandeli-wildlife-sanctuary",
+      "destinationId": "dandeli",
+      "fields": {
+        "name": "Dandeli Wildlife Sanctuary (Kali Tiger Reserve)",
+        "area": "Dandeli and Joida",
+        "circuit": "Dandeli & Kali River",
+        "tags": [
+          "Wildlife",
+          "Forest",
+          "Birding",
+          "Famous"
+        ],
+        "crowd": "Moderate; busy in holidays and weekends",
+        "duration": "Half day to 2 days",
+        "overview": "A large forest reserve along the Kali River in the Western Ghats, now part of the Kali Tiger Reserve with Anshi National Park. It is known for hornbills, elephants and black panther sightings, and for forest-department and Jungle Lodges jungle stays and safaris.",
+        "whyFamous": "Wikipedia says it is home to nearly 270 bird species including the great hornbill and Malabar pied hornbill, and is the only tiger reserve in India to report frequent black panther sightings. It also hosts elephants, sloth bear, dhole, king cobra and mugger crocodile. The Dandeli Elephant Reserve under Project Elephant was notified on 4 June 2015.",
+        "bestTime": "October to May is the usual visiting season; summer afternoons are hot. Check locally for monsoon access and safari closures.",
+        "notes": "Safaris and treks are controlled by the forest department and approved operators; book in advance and check current rules, quotas and monsoon closures locally. Many Dandeli resorts sell packages, so confirm that safari permits are official.",
+        "mapQuery": "Dandeli Wildlife Sanctuary, Karnataka",
+        "nearby": [
+          "kali-river-rafting",
+          "syntheri-rocks",
+          "sykes-point",
+          "kavala-caves"
+        ],
+        "history": "Wikipedia's Kali Tiger Reserve article says the forest was declared the Dandeli Wildlife Sanctuary on 10 May 1956, was combined with Anshi National Park as a tiger reserve (about 2006-07; the dates given in sources differ) and was renamed Kali Tiger Reserve in December 2015. Kulgi Nature Camp, run by the forest department, offers treks and jeep safaris here and is merged into this entry.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Kali_Tiger_Reserve"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kali_river_habitat_shot.jpg",
+          "caption": "The Kali River in the forest at Dandeli"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dandeli_(3996113256).jpg",
+          "caption": "Forested hills near Dandeli"
+        }
+      ]
+    },
+    {
+      "id": "kali-river-rafting",
+      "destinationId": "dandeli",
+      "fields": {
+        "name": "Kali River White-Water Rafting",
+        "area": "Ganeshgudi, near Dandeli",
+        "circuit": "Dandeli & Kali River",
+        "tags": [
+          "Adventure",
+          "River",
+          "Activity",
+          "Family"
+        ],
+        "crowd": "Busy at weekends and holidays",
+        "duration": "2-4 hours",
+        "overview": "White-water rafting on the Kali River, with Class 2 and 3 rapids through forest, starting at Ganeshgudi below Supa Dam. Wikipedia mentions the Virnoli Rapids.",
+        "whyFamous": "It is the signature adventure of Dandeli, plus kayaking, coracle rides and canyoning offered by the same operators.",
+        "bestTime": "Mostly October to May, when flow is steady; monsoon operation is disputed, so ask. A 2026 guide lists short (30-45 min), mid (1.5-2 h) and long (3-4 h, 9-11 km) routes.",
+        "notes": "Rafting reliability depends on water release from the dam and safety rules: confirm that your operator is licensed and use life jackets. Suspensions occur; check current status with operators or Jungle Lodges & Resorts.",
+        "mapQuery": "Ganeshgudi Rafting, Dandeli, Karnataka",
+        "nearby": [
+          "dandeli-wildlife-sanctuary",
+          "supa-dam"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dandeli_river_rafting.jpg",
+          "caption": "A raft on the Kali River rapids"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dandeli_River_Rafting_-_panoramio.jpg",
+          "caption": "Rafting at Dandeli"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_perfect_day_for_Rafting.JPG",
+          "caption": "Rafts waiting by the Kali River"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "syntheri-rocks",
+      "destinationId": "dandeli",
+      "fields": {
+        "name": "Syntheri Rocks",
+        "area": "Near Dandeli (Haliyal side)",
+        "circuit": "Dandeli & Kali River",
+        "tags": [
+          "Geology",
+          "Viewpoint",
+          "Nature",
+          "Trek"
+        ],
+        "crowd": "Moderate",
+        "duration": "1-2 hours",
+        "overview": "A monolithic rock formation rising from the Kali River gorge, with a long flight of steps down to the river. Pigeons and bees nest on the rock.",
+        "whyFamous": "Wikipedia describes Syntheri Rocks as a monolithic granite formation, one of the best-known sights near Dandeli.",
+        "bestTime": "October to February.",
+        "notes": "Sources place it about 31 km from Dandeli. Bees can be aggressive in some seasons; check access and safety locally and follow signs.",
+        "mapQuery": "Syntheri Rocks, Dandeli, Karnataka",
+        "nearby": [
+          "sykes-point",
+          "kavala-caves",
+          "dandeli-wildlife-sanctuary"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Water_Channel_at_Syntheri_Rocks.jpg",
+          "caption": "A water channel at Syntheri Rocks"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Syntheri_Rock_Dandeli.jpg",
+          "caption": "Rocky stream at Syntheri Rock, Dandeli"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "sykes-point",
+      "destinationId": "dandeli",
+      "fields": {
+        "name": "Sykes Point",
+        "area": "Near Dandeli",
+        "circuit": "Dandeli & Kali River",
+        "tags": [
+          "Viewpoint",
+          "Sunset",
+          "Hornbills",
+          "Nature"
+        ],
+        "crowd": "Quiet",
+        "duration": "1 hour",
+        "overview": "A hilltop viewpoint over the Kali River valley, known for sunsets and for hornbill sightings.",
+        "whyFamous": "Wikipedia's Uttara Kannada article describes it as a viewpoint overlooking the Kali River valley.",
+        "bestTime": "October to March.",
+        "notes": "About 24 km from Dandeli bus stand per travel sources; the road can be rough. Check locally for entry rules, as it is inside forest land.",
+        "mapQuery": "Sykes Point, Dandeli, Karnataka",
+        "nearby": [
+          "syntheri-rocks",
+          "kavala-caves"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sykes_point_GaneshGudi.jpg",
+          "caption": "Sunset over the Kali valley from Sykes Point"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Syke's_point.jpg",
+          "caption": "The Kali River winding through forest below Sykes Point"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "kavala-caves",
+      "destinationId": "dandeli",
+      "fields": {
+        "name": "Kavala Caves",
+        "area": "Kavala, Joida taluk (Kali Tiger Reserve)",
+        "circuit": "Dandeli & Kali River",
+        "tags": [
+          "Caves",
+          "Trek",
+          "Forest",
+          "Offbeat"
+        ],
+        "crowd": "Quiet; entry controlled",
+        "duration": "3-4 hours with the trek",
+        "overview": "A set of small limestone caves with stalagmite formations, reached by a long flight of steps through forest inside the tiger reserve.",
+        "whyFamous": "Wikipedia names Kavala Caves among the notable sites near Dandeli.",
+        "bestTime": "October to February.",
+        "notes": "Entry is regulated by the forest department and often needs a booked guide or package; check locally. Sources put it about 24 km from Dandeli.",
+        "mapQuery": "Kavala Caves, Dandeli, Karnataka",
+        "nearby": [
+          "syntheri-rocks",
+          "sykes-point",
+          "dandeli-wildlife-sanctuary"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "HISTORY",
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "ulavi-channabasaveshwara",
+      "destinationId": "dandeli",
+      "fields": {
+        "name": "Ulavi Channabasaveshwara Shrine and Caves",
+        "area": "Ulavi, Joida taluk",
+        "circuit": "Anshi, Ulavi & Kali Dams",
+        "tags": [
+          "Pilgrimage",
+          "Lingayat",
+          "Caves",
+          "Forest"
+        ],
+        "crowd": "Quiet; large crowd at the jatre",
+        "duration": "1-2 hours",
+        "overview": "A forest village that is an important Lingayat pilgrimage centre, holding the samadhi of the saint Channabasavanna. Nearby are caves including the Akka Nagalambike cave, named after his mother.",
+        "whyFamous": "Channabasavanna, the nephew of Basavanna, is among the most revered saints of the faith, and pilgrims gather here for the annual Ulavi jathre.",
+        "bestTime": "October to February; the jathre draws crowds.",
+        "notes": "Dress modestly. Access roads pass through forest; check bus and road conditions locally. Wikipedia places Ulavi about 75 km from Karwar and sources about 47 km from Dandeli.",
+        "mapQuery": "Ulavi Channabasaveshwara Temple, Joida, Karnataka",
+        "nearby": [
+          "anshi-national-park",
+          "supa-dam"
+        ],
+        "history": "Wikipedia says the samadhi of Channabasavanna lies at Ulavi; in the 12th century he travelled from Kalyana to Ulavi before he died. The Akka Nagalambike cave, named for his mother and Basavanna's sister Nagalambike, is very near the samadhi. The temple has been run by the Kittur family's trust for over 200 years.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Ulavi"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "anshi-national-park",
+      "destinationId": "dandeli",
+      "fields": {
+        "name": "Anshi National Park and Anshi Falls",
+        "area": "Anshi, Joida and Karwar taluks",
+        "circuit": "Anshi, Ulavi & Kali Dams",
+        "tags": [
+          "Wildlife",
+          "Forest",
+          "Waterfall",
+          "Tiger reserve"
+        ],
+        "crowd": "Quiet; entry controlled",
+        "duration": "Half day",
+        "overview": "A protected forest of about 340 sq km adjoining the Dandeli sanctuary, forming the western side of the Kali Tiger Reserve. A waterfall near Anshi village is also a draw.",
+        "whyFamous": "Together with Dandeli it is a stretch of connected forest of over 2,200 sq km with neighbouring protected areas in Goa and Maharashtra.",
+        "bestTime": "October to May; some areas close in monsoon.",
+        "notes": "Entry and safaris are controlled; permits and rules are set by the forest department, so check locally. The Anshi Falls (also called Anashi) lie near Anshi village.",
+        "mapQuery": "Anshi National Park, Karnataka",
+        "nearby": [
+          "ulavi-channabasaveshwara",
+          "kadra-dam",
+          "dandeli-wildlife-sanctuary"
+        ],
+        "history": "Wikipedia says Anshi National Park was proposed from part of the sanctuary and implemented on 2 September 1987, with the final notification in 2002 adding about 90 sq km. It and Dandeli together became a Project Tiger reserve, renamed Kali Tiger Reserve in December 2015.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Kali_Tiger_Reserve"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evergreen_Forests_in_Castlerock,_Kali_Tiger_Reserve_IMG20251202090900_03.jpg",
+          "caption": "Evergreen forest in the Kali Tiger Reserve"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anshi_National_Park_(8880994617).jpg",
+          "caption": "Forest at Anshi National Park"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anshi_National_Park_drive.jpg",
+          "caption": "The forest road through Anshi National Park"
+        }
+      ]
+    },
+    {
+      "id": "supa-dam",
+      "destinationId": "dandeli",
+      "fields": {
+        "name": "Supa Dam (Ganeshgudi)",
+        "area": "Ganeshgudi, Joida taluk",
+        "circuit": "Anshi, Ulavi & Kali Dams",
+        "tags": [
+          "Dam",
+          "Reservoir",
+          "Kayaking",
+          "Viewpoint"
+        ],
+        "crowd": "Quiet",
+        "duration": "1-2 hours",
+        "overview": "The tallest dam in Karnataka, across the Kali River at Ganeshgudi, forming the Supa reservoir that feeds the Kalinadi hydro project. Wikipedia gives it as 101 m high and 332 m long.",
+        "whyFamous": "Its backwaters are used for kayaking and boat trips, and the rafting on the Kali begins downstream.",
+        "bestTime": "October to March for clear skies.",
+        "notes": "Dam premises may have restricted access; check locally. Kayaking and boating are run by operators.",
+        "mapQuery": "Supa Dam, Ganeshgudi, Karnataka",
+        "nearby": [
+          "kali-river-rafting",
+          "ulavi-channabasaveshwara",
+          "kodasalli-dam"
+        ],
+        "history": "Wikipedia says the dam supplies the Kalinadi hydroelectric project of 1,180 MW, including the 810 MW Nagzari power house; the power house at the dam foot was commissioned in 1985, and it is owned and operated by the Karnataka Power Corporation Limited.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Supa_Dam"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:KAD012-Supa_Dam-Kali_River-near_Dandeli.jpg",
+          "caption": "The Kali River at Supa Dam"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bridge_at_Supa_Dam_near_Ganeshgudi.jpg",
+          "caption": "The bridge at Supa Dam near Ganeshgudi"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Supa_Dam.jpg",
+          "caption": "Supa reservoir"
+        }
+      ]
+    },
+    {
+      "id": "kodasalli-dam",
+      "destinationId": "dandeli",
+      "fields": {
+        "name": "Kodasalli Dam",
+        "area": "Kodasalli, Yellapur taluk",
+        "circuit": "Anshi, Ulavi & Kali Dams",
+        "tags": [
+          "Dam",
+          "Reservoir",
+          "Scenic"
+        ],
+        "crowd": "Quiet",
+        "duration": "30-60 min",
+        "overview": "A dam on the Kali River in Yellapur taluk, one of five dams of the Kali hydro project.",
+        "whyFamous": "Its reservoir irrigates farmland, and the river downstream from here to Sadashivgad is designated National Waterway 52 (53 km).",
+        "bestTime": "October to March.",
+        "notes": "Access may be restricted at the dam; check locally.",
+        "mapQuery": "Kodasalli Dam, Karnataka",
+        "nearby": [
+          "kadra-dam",
+          "supa-dam"
+        ],
+        "history": "Wikipedia says the dam was built by the Karnataka Power Corporation Limited, and that Karnataka's Kali Hydro Electric project has five dams and four power houses with an installed capacity of 1,225 MW.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Kodasalli_Dam"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodsallidam_kali.JPG",
+          "caption": "Kodasalli Dam on the Kali River"
+        }
+      ]
+    },
+    {
+      "id": "kadra-dam",
+      "destinationId": "dandeli",
+      "fields": {
+        "name": "Kadra Dam",
+        "area": "Kadra, Karwar taluk",
+        "circuit": "Anshi, Ulavi & Kali Dams",
+        "tags": [
+          "Dam",
+          "Reservoir",
+          "Offbeat"
+        ],
+        "crowd": "Quiet",
+        "duration": "30-60 min",
+        "overview": "A hydroelectric dam on the Kali River near Kadra, which also supplies cooling water to the Kaiga Atomic Power Station.",
+        "whyFamous": "One of the Kali river's chain of dams, in a forested valley.",
+        "bestTime": "October to March.",
+        "notes": "Access is controlled near Kaiga; check locally before going.",
+        "mapQuery": "Kadra Dam, Karwar, Karnataka",
+        "nearby": [
+          "kodasalli-dam",
+          "devakar-falls"
+        ],
+        "history": "Wikipedia says the dam was built for hydroelectric power and started generating in 1997, built and operated by KPCL, and supplies cooling water to Kaiga.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Kadra_Dam"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "devakar-falls",
+      "destinationId": "dandeli",
+      "fields": {
+        "name": "Devakar Falls (Vajra Falls)",
+        "area": "Devakar village, Karwar taluk",
+        "circuit": "Anshi, Ulavi & Kali Dams",
+        "tags": [
+          "Waterfall",
+          "Remote",
+          "Offbeat",
+          "Monsoon"
+        ],
+        "crowd": "Almost no visitors",
+        "duration": "Half day",
+        "overview": "A tall waterfall of about 200 m, also called Vajra or Devamala Falls, visible from Devakar village, whose water ends in the Kadra reservoir.",
+        "whyFamous": "It is one of the district's tallest falls, seen from a distance in a remote setting.",
+        "bestTime": "October, when there is more water than in February; the monsoon makes it unreachable.",
+        "notes": "Wikipedia says there is no well developed road, and it cannot be reached during the rainy season. Take a local guide and check locally.",
+        "mapQuery": "Devakar Falls, Karnataka",
+        "nearby": [
+          "kadra-dam",
+          "kodasalli-dam"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "HISTORY",
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "attiveri-bird-sanctuary",
+      "destinationId": "dandeli",
+      "fields": {
+        "name": "Attiveri Bird Sanctuary",
+        "area": "Attiveri, Mundgod taluk",
+        "circuit": "Mundgod & Attiveri",
+        "tags": [
+          "Birding",
+          "Reservoir",
+          "Nature",
+          "Quiet"
+        ],
+        "crowd": "Very quiet",
+        "duration": "2-3 hours",
+        "overview": "A small bird sanctuary of about 2.2 sq km in and around the Attiveri reservoir, about 15 km from Mundgod.",
+        "whyFamous": "Wikipedia lists cattle egret, cormorants, black-headed ibis, Eurasian spoonbill, kingfishers and grey hornbill among its birds.",
+        "bestTime": "November to March is the best time to visit.",
+        "notes": "Early morning is best; bring binoculars. Check locally for access hours.",
+        "mapQuery": "Attiveri Bird Sanctuary, Mundgod, Karnataka",
+        "nearby": [
+          "bachanaki-dam",
+          "mundgod-tibetan-settlement"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Attiveri_Bird_sanctuary_1.jpg",
+          "caption": "Attiveri reservoir, bird sanctuary and approach road"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "mundgod-tibetan-settlement",
+      "destinationId": "dandeli",
+      "fields": {
+        "name": "Mundgod Tibetan Settlement (Doeguling)",
+        "area": "Mundgod",
+        "circuit": "Mundgod & Attiveri",
+        "tags": [
+          "Tibetan culture",
+          "Monastery",
+          "Cultural",
+          "Offbeat"
+        ],
+        "crowd": "Quiet",
+        "duration": "2-3 hours",
+        "overview": "A large Tibetan refugee settlement near Mundgod, called Mini Tibet, with monasteries, prayer wheels and markets. A Southern India Ganden monastery was founded here in 1966.",
+        "whyFamous": "It is one of India's major Tibetan settlements, and visiting is a window into exile life and Buddhist practice.",
+        "bestTime": "October to March; Losar (Tibetan New Year) is a lively time.",
+        "notes": "Some areas are for residents or monks only; follow signs, dress modestly and ask before photographing. Check locally for the right settlement camp and monastery to visit. The settlement is a living community, not a sightseeing attraction.",
+        "mapQuery": "Doeguling Tibetan Settlement, Mundgod, Karnataka",
+        "nearby": [
+          "attiveri-bird-sanctuary",
+          "bedsgav-chalukya-temple",
+          "bachanaki-dam"
+        ],
+        "history": "Wikipedia's Mundgod article says the Government of India and the Tibetan administration agreed to settle Tibetan refugees on about 4,000 acres of mostly forest land near Taluk village, 1,900 feet above sea level, and that the Doeguling settlement was established in 1966. The Ganden Monastery article says another Ganden monastery was established in southern India in 1966.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Mundgod"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ktoya,_Kagyu_Monastery,_Mundgod_72.jpg",
+          "caption": "Kagyu monastery in the Mundgod Tibetan settlement"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarangib,_Main_Gate,_Drepung_Monastery,_Mundgod.jpg",
+          "caption": "The main gate of Drepung Monastery, Mundgod"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ktoya,_Norbu_Ri_in_Village_4_of_Mundgod_Tibetan_Settlement_75.jpg",
+          "caption": "Prayer flags at a stupa in the settlement"
+        }
+      ]
+    },
+    {
+      "id": "bedsgav-chalukya-temple",
+      "destinationId": "dandeli",
+      "fields": {
+        "name": "Bedsgav Chalukyan Temple",
+        "area": "Bedsgav, Mundgod taluk",
+        "circuit": "Mundgod & Attiveri",
+        "tags": [
+          "Temple",
+          "Chalukya",
+          "Heritage",
+          "Offbeat"
+        ],
+        "crowd": "Very quiet",
+        "duration": "30-60 min",
+        "overview": "A 12th-century Chalukyan temple in Bedsgav village with beautifully carved pillars, alongside many hero stones.",
+        "whyFamous": "The village keeps hero stones, including a 12th-century one for a warrior named Kuppugauga.",
+        "bestTime": "October to February.",
+        "notes": "Small village temple with limited signage; ask locally for the key-holder.",
+        "mapQuery": "Bedsgav, Mundgod, Karnataka",
+        "nearby": [
+          "mundgod-tibetan-settlement",
+          "attiveri-bird-sanctuary"
+        ],
+        "history": "Wikipedia's Mundgod article says the temple was built by Bijjaladeva in 1163 AD and has carved pillars with ornamental designs; one hero stone dated to the 12th century records a warrior, Kuppugauga, who died in battle.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Mundgod"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "bachanaki-dam",
+      "destinationId": "dandeli",
+      "fields": {
+        "name": "Bachanaki Dam",
+        "area": "Bachanaki, Mundgod taluk",
+        "circuit": "Mundgod & Attiveri",
+        "tags": [
+          "Dam",
+          "Reservoir",
+          "Offbeat"
+        ],
+        "crowd": "Quiet",
+        "duration": "30-45 min",
+        "overview": "A reservoir about 6 km from Mundgod and 7 km from Attiveri Bird Sanctuary.",
+        "whyFamous": "A quiet add-on to a Mundgod day.",
+        "bestTime": "October to March.",
+        "notes": "Few visitor details exist; ask locally.",
+        "mapQuery": "Bachanaki Dam, Mundgod, Karnataka",
+        "nearby": [
+          "attiveri-bird-sanctuary",
+          "mundgod-tibetan-settlement"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bachanaki_dam_1.jpg",
+          "caption": "Bachanaki reservoir"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "sirsi-marikamba-temple",
+      "destinationId": "sirsi",
+      "fields": {
+        "name": "Sirsi Marikamba Temple (Marigudi)",
+        "area": "Sirsi town",
+        "circuit": "Sirsi, Banavasi & Sonda",
+        "tags": [
+          "Famous",
+          "Temple",
+          "Goddess",
+          "Festival"
+        ],
+        "crowd": "Busy; huge at the Jaathre",
+        "duration": "45-60 min",
+        "overview": "Sirsi's main temple, dedicated to Marikamba (Durga), with a blue 19th-century facade, a courtyard with cloisters filled with epic images, and rare Kaavi-art murals. About 2.5 km from the Sirsi bus stand.",
+        "whyFamous": "The 7-foot fierce Durga image sits in the sanctum riding a tiger, and the temple holds the biennial Marikamba Jaathre chariot festival.",
+        "bestTime": "Any time; the biennial Jaathre brings enormous crowds, so check the year. October to February is comfortable.",
+        "notes": "Dress modestly. Check the Jaathre dates locally; the temple has its own site (marikamba.com).",
+        "mapQuery": "Marikamba Temple, Sirsi, Karnataka",
+        "nearby": [
+          "sahasralinga",
+          "sonda-vadiraja-math",
+          "banavasi-madhukeshwara-temple"
+        ],
+        "history": "Wikipedia says the temple was built in 1688, the facade is a 19th-century addition, and the 7-foot-tall image is believed to have been retrieved from a pond on the road to Hangal. When Mahatma Gandhi visited Sirsi in 1934 he refused to visit because of animal sacrifice; a local movement then abolished the practice.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Sirsi_Marikamba_Temple"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marikamba_temple_at_Sirsi.JPG",
+          "caption": "The painted facade of the Marikamba Temple, Sirsi"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sirsi_Marikamba_Devi.png",
+          "caption": "A decorated chariot at the Marikamba Jaathre"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marikamba_Temple,_Sirsi_(48029142698).jpg",
+          "caption": "Kaavi-art style murals at the temple"
+        }
+      ]
+    },
+    {
+      "id": "banavasi-madhukeshwara-temple",
+      "destinationId": "sirsi",
+      "fields": {
+        "name": "Banavasi Madhukeshwara Temple",
+        "area": "Banavasi, 24 km from Sirsi",
+        "circuit": "Sirsi, Banavasi & Sonda",
+        "tags": [
+          "Heritage",
+          "Kadamba",
+          "Temple",
+          "Famous"
+        ],
+        "crowd": "Moderate; busier on festival days",
+        "duration": "1-2 hours",
+        "overview": "An ancient Shiva temple in Banavasi, among the oldest towns in Karnataka, ringed by the Varada river and plantations. The ASI protects the temple, its inscriptions and a carved stone bed-stead in the compound.",
+        "whyFamous": "Banavasi was the Kadamba capital, often called the first capital of Karnataka, and the temple grew into the town's centre.",
+        "bestTime": "October to February.",
+        "notes": "About 24 km from Sirsi via SH 77. Dress modestly. Check temple timings locally.",
+        "mapQuery": "Madhukeshwara Temple, Banavasi, Karnataka",
+        "nearby": [
+          "sirsi-marikamba-temple",
+          "sahasralinga"
+        ],
+        "history": "Wikipedia says Banavasi is one of Karnataka's oldest towns, grew around the Madhukeshwara Temple built in the 5th century, was the Kadamba capital established in 345 CE, and yielded a 5th-century copper coin with Kannada script. The poet Pampa wrote his epics here. The ASI list names the Madhukesvara temple, its inscriptions and a carved stone bed-stead.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Banavasi"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banavasi_fragment1inscription5.jpg",
+          "caption": "The Madhukeshwara temple complex at Banavasi"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banavasi_Fragment3_Inscription06.jpg",
+          "caption": "The temple entrance at Banavasi"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Kadamba_Emblem_-_2.jpg",
+          "caption": "A carved Kadamba emblem"
+        }
+      ]
+    },
+    {
+      "id": "sahasralinga",
+      "destinationId": "sirsi",
+      "fields": {
+        "name": "Sahasralinga",
+        "area": "Shalmala river, near Sirsi",
+        "circuit": "Sirsi, Banavasi & Sonda",
+        "tags": [
+          "Riverbed",
+          "Shiva",
+          "Offbeat",
+          "Photography"
+        ],
+        "crowd": "Moderate on weekends",
+        "duration": "1-2 hours",
+        "overview": "A rocky stretch of the Shalmala riverbed carved with thousands of Shiva lingas, best seen when the water is low. A coracle ride is a popular way to see them.",
+        "whyFamous": "Few places pack so many lingas into one riverbed; the carvings are a rare sight.",
+        "bestTime": "Winter and early summer, when water levels are low enough to see the carvings; in the monsoon they are submerged.",
+        "notes": "Sources put it about 14 to 17 km from Sirsi. Rocks are slippery, and river conditions change quickly; do not enter in spate. Check locally for boat timings.",
+        "mapQuery": "Sahasralinga, Sirsi, Karnataka",
+        "nearby": [
+          "sonda-vadiraja-math",
+          "sirsi-marikamba-temple"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sahasralinga_Sirsi.jpg",
+          "caption": "Rocks in the Shalmala river at Sahasralinga"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sahasralinga_-_Rupesh_Sarkar_-_1.jpg",
+          "caption": "The Shalmala river in spate at Sahasralinga"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "sonda-vadiraja-math",
+      "destinationId": "sirsi",
+      "fields": {
+        "name": "Sonda Vadiraja Math",
+        "area": "Sonda, near Sirsi",
+        "circuit": "Sirsi, Banavasi & Sonda",
+        "tags": [
+          "Math",
+          "Pilgrimage",
+          "Madhva",
+          "Heritage"
+        ],
+        "crowd": "Quiet; busy on festival days",
+        "duration": "30-45 min",
+        "overview": "A Madhva math at Sonda, about 15 km from Sirsi, one of the town's best-known pilgrimage sites.",
+        "whyFamous": "Sonda was the seat of local rulers and also holds a Jain math and the Swarnavalli math.",
+        "bestTime": "October to February.",
+        "notes": "Dress modestly. Check access to inner areas locally.",
+        "mapQuery": "Vadiraja Math, Sonda, Karnataka",
+        "nearby": [
+          "sonda-swarnavalli-math",
+          "sonda-jain-math",
+          "sonda-fort-kings-seat"
+        ],
+        "history": "Wikipedia's Sirsi article says Sonda, known for its Sri Vadiraja Matha and Swarnavalli Mutt, is about 15 km (9.3 mi) from Sirsi, and Sadashivgad's article says the chieftains of Sonda assumed the title of Raja after incorporating Chittakula, Simveshwar, Kadra, Kadwada, Ankola and other parts of Canara.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Sirsi,_Karnataka"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "sonda-swarnavalli-math",
+      "destinationId": "sirsi",
+      "fields": {
+        "name": "Swarnavalli Math, Sonda",
+        "area": "Sonda, near Sirsi",
+        "circuit": "Sirsi, Banavasi & Sonda",
+        "tags": [
+          "Math",
+          "Pilgrimage",
+          "Quiet"
+        ],
+        "crowd": "Quiet",
+        "duration": "30-45 min",
+        "overview": "A major math in Sonda, listed with the Vadiraja Math as the area's main religious sites.",
+        "whyFamous": "One of Sonda's two best-known maths.",
+        "bestTime": "October to February.",
+        "notes": "Dress modestly. Check locally for visiting hours.",
+        "mapQuery": "Swarnavalli Math, Sonda, Karnataka",
+        "nearby": [
+          "sonda-vadiraja-math",
+          "sonda-jain-math",
+          "sonda-fort-kings-seat"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "HISTORY",
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "sonda-jain-math",
+      "destinationId": "sirsi",
+      "fields": {
+        "name": "Sonda Jain Math (Swadi Jain Math)",
+        "area": "Sonda, near Sirsi",
+        "circuit": "Sirsi, Banavasi & Sonda",
+        "tags": [
+          "Jain",
+          "Math",
+          "Heritage"
+        ],
+        "crowd": "Quiet",
+        "duration": "30 min",
+        "overview": "A Jain math at Sonda, also known as the Swadi Jain Math, headed by a Bhattaraka.",
+        "whyFamous": "It is the Jain centre of the Sonda area.",
+        "bestTime": "October to February.",
+        "notes": "Dress modestly. Check locally for access.",
+        "mapQuery": "Sonda Jain Math, Sonda, Karnataka",
+        "nearby": [
+          "sonda-vadiraja-math",
+          "sonda-swarnavalli-math"
+        ],
+        "history": "Wikipedia's Sirsi article says a Jain Matha at Sonda, also known as the Swadi Jain Matha, has been headed by Bhattaraka Swasti Sri Bhattakalanka.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Sirsi,_Karnataka"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "sonda-fort-kings-seat",
+      "destinationId": "sirsi",
+      "fields": {
+        "name": "Sonda Fort and King's Seat",
+        "area": "Sonda, near Sirsi",
+        "circuit": "Sirsi, Banavasi & Sonda",
+        "tags": [
+          "Fort",
+          "Heritage",
+          "ASI",
+          "Offbeat"
+        ],
+        "crowd": "Very quiet",
+        "duration": "30-60 min",
+        "overview": "Ruins of the old Sonda capital, including the 'King's seat' structure and a temple beside it, both protected by the ASI.",
+        "whyFamous": "Sonda was the capital of the Sonda rulers, who built Sadashivgad and held much of the coast.",
+        "bestTime": "October to February.",
+        "notes": "Little visitor signage; ask locally for the exact spot.",
+        "mapQuery": "Sonda Fort, Sonda, Sirsi, Karnataka",
+        "nearby": [
+          "sonda-vadiraja-math",
+          "sonda-swarnavalli-math"
+        ],
+        "history": "The ASI's list of Monuments of National Importance in Uttara Kannada names the King's seat at Sonda and a temple close to the King's seat. The Sadashivgad article says the Sonda chieftains took the title Raja.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/List_of_Monuments_of_National_Importance_in_Uttara_Kannada_district"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "manjuguni-venkataramana-temple",
+      "destinationId": "sirsi",
+      "fields": {
+        "name": "Manjuguni Venkataramana Temple",
+        "area": "Manjuguni, Sahyadri hills",
+        "circuit": "Sirsi, Banavasi & Sonda",
+        "tags": [
+          "Temple",
+          "Hill temple",
+          "Pilgrimage"
+        ],
+        "crowd": "Busy on Saturdays and festivals",
+        "duration": "45-60 min",
+        "overview": "A Venkataramana temple (with Goddess Padmavathi) in the Sahyadri hills, nicknamed the Tirupati of Karnataka, about 26 to 28 km from Sirsi.",
+        "whyFamous": "A popular pilgrimage in a green hill setting.",
+        "bestTime": "October to February.",
+        "notes": "Dress modestly. Check temple timings locally.",
+        "mapQuery": "Manjuguni Venkataramana Temple, Sirsi, Karnataka",
+        "nearby": [
+          "sirsi-marikamba-temple",
+          "sahasralinga"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ರಥಬೀದಿ,_ಮಂಜುಗುಣಿ_ದೇವಸ್ಥಾನ.jpg",
+          "caption": "The car street at Manjuguni temple"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "bilagi-jain-basadis",
+      "destinationId": "sirsi",
+      "fields": {
+        "name": "Bilagi Basadis and Temples",
+        "area": "Bilagi, Siddapur taluk",
+        "circuit": "Siddapur Falls & Heritage",
+        "tags": [
+          "Jain heritage",
+          "ASI",
+          "Offbeat",
+          "Temples"
+        ],
+        "crowd": "Very quiet",
+        "duration": "1 hour",
+        "overview": "A cluster of ASI-protected shrines at Bilagi, including the Ratnatraya Basti, a Virupaksha temple and a Shiva temple on the east of the river.",
+        "whyFamous": "The Ratnatraya basadi's inscription is cited in the history of Bhatkal's Jain grammarian Bhattakalanka.",
+        "bestTime": "October to February.",
+        "notes": "Remote village; ask locally. Dress modestly.",
+        "mapQuery": "Ratnatraya Basti, Bilagi, Siddapur, Karnataka",
+        "nearby": [
+          "unchalli-falls",
+          "mavinagundi-falls"
+        ],
+        "history": "The ASI list of Monuments of National Importance in Uttara Kannada names, at Bilagi, inscriptions, the Ratnatraya Basti, a Siva temple on the east of the river and a Virupaksha temple. Wikipedia's Bhatkal article cites the Biligi Ratnatraya Basadi inscription.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/List_of_Monuments_of_National_Importance_in_Uttara_Kannada_district"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "unchalli-falls",
+      "destinationId": "sirsi",
+      "fields": {
+        "name": "Unchalli Falls (Lushington Falls)",
+        "area": "Near Siddapur, 35 km from Sirsi",
+        "circuit": "Siddapur Falls & Heritage",
+        "tags": [
+          "Waterfall",
+          "Famous",
+          "Viewpoint",
+          "Monsoon"
+        ],
+        "crowd": "Busy at weekends in monsoon",
+        "duration": "1-2 hours",
+        "overview": "A 116 m waterfall on the Aghanashini, also called Keppa Joga for its roar. Viewpoints sit across the gorge.",
+        "whyFamous": "Wikipedia says it is one of five waterfalls where moonbows are seen, and the falls are named after J. D. Lushington, the district collector who found them in 1845.",
+        "bestTime": "Late monsoon to winter (August to January) for full flow and clear views.",
+        "notes": "A short walk from the car park to viewpoints; stay behind railings. The trek to Heggarne (about 5 km) goes through dense forest. Check locally for fees and any closures.",
+        "mapQuery": "Unchalli Falls, Karnataka",
+        "nearby": [
+          "burude-falls",
+          "benne-hole-falls",
+          "shivaganga-falls"
+        ],
+        "history": "Wikipedia says the falls are named for J. D. Lushington, a District Collector, who discovered them in 1845, and are 35 km from Sirsi.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Unchalli_Falls"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ಉಂಚಳ್ಳಿ_ಜಲಪಾತ.JPG",
+          "caption": "The Unchalli (Keppa Joga) waterfall"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:..._towards_Unchalli_Falls_(8286225877).jpg",
+          "caption": "The forest track towards Unchalli Falls"
+        }
+      ]
+    },
+    {
+      "id": "burude-falls",
+      "destinationId": "sirsi",
+      "fields": {
+        "name": "Burude Falls",
+        "area": "Near Kyadagi, Siddapur taluk",
+        "circuit": "Siddapur Falls & Heritage",
+        "tags": [
+          "Waterfall",
+          "Offbeat",
+          "Trek",
+          "Monsoon"
+        ],
+        "crowd": "Quiet",
+        "duration": "2-3 hours with the walk",
+        "overview": "A rocky waterfall reached from Kyadagi village on the Kumta-Siddapur road, about 20 km from Siddapur, then by a walk of several kilometres. Karnataka Tourism describes a hidden waterfall experience.",
+        "whyFamous": "Few visitors reach it, and the route through villages and forest is part of the appeal.",
+        "bestTime": "Post-monsoon (October to November), and winter; avoid peak monsoon when the path is slippery.",
+        "notes": "Sources disagree on height, so it is not given here. The creek is usually dry in summer. Check locally for route and safety; avoid going alone.",
+        "mapQuery": "Burude Falls, Siddapur, Karnataka",
+        "nearby": [
+          "unchalli-falls",
+          "benne-hole-falls"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burude_Falls.jpg",
+          "caption": "Burude Falls"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burude_Falls_in_Karnataka.jpg",
+          "caption": "The falls seen through forest"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "benne-hole-falls",
+      "destinationId": "sirsi",
+      "fields": {
+        "name": "Benne Hole Falls",
+        "area": "Kasage, Devimane Ghat",
+        "circuit": "Siddapur Falls & Heritage",
+        "tags": [
+          "Waterfall",
+          "Trek",
+          "Offbeat",
+          "Monsoon"
+        ],
+        "crowd": "Quiet",
+        "duration": "3-4 hours with the walk",
+        "overview": "A creamy waterfall on a tributary of the Aghanashini in the Devimane Ghat, reached from Kasage village; benne means butter in Kannada.",
+        "whyFamous": "The name describes the soft flow that looks like butter.",
+        "bestTime": "Monsoon to winter.",
+        "notes": "Wikipedia puts it 36 km from Sirsi. Roads and trail in monsoon are slippery; check locally.",
+        "mapQuery": "Benne Hole Falls, Kasage, Sirsi, Karnataka",
+        "nearby": [
+          "unchalli-falls",
+          "shivaganga-falls"
+        ],
+        "history": "Wikipedia says Benne Hole is made by a tributary of the Aghanashini in the Devimane Ghat region; from Kasage village the falls are about 5 km, of which the first 3 km can be covered by jeep and the last 2 km on foot.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Benne_Hole_Falls"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "shivaganga-falls",
+      "destinationId": "sirsi",
+      "fields": {
+        "name": "Shivaganga Falls",
+        "area": "Ilehalli, 37 km from Sirsi",
+        "circuit": "Siddapur Falls & Heritage",
+        "tags": [
+          "Waterfall",
+          "Forest",
+          "Trek",
+          "Monsoon"
+        ],
+        "crowd": "Quiet",
+        "duration": "2-3 hours",
+        "overview": "A waterfall in dense Western Ghats forest at Ilehalli, formed by a small river that Wikipedia calls the Sonda river.",
+        "whyFamous": "A tranquil forest cascade away from the main roads.",
+        "bestTime": "Monsoon to winter.",
+        "notes": "Wikipedia gives 37 km from Sirsi; a travel source suggests a height of about 74 m and other sources disagree on the distance, so confirm locally.",
+        "mapQuery": "Shivaganga Falls, Sirsi, Karnataka",
+        "nearby": [
+          "benne-hole-falls",
+          "unchalli-falls"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "HISTORY",
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "mavinagundi-falls",
+      "destinationId": "sirsi",
+      "fields": {
+        "name": "Mavinagundi Falls",
+        "area": "Siddapur taluk",
+        "circuit": "Siddapur Falls & Heritage",
+        "tags": [
+          "Waterfall",
+          "Seasonal",
+          "Viewpoint"
+        ],
+        "crowd": "Quiet",
+        "duration": "1 hour",
+        "overview": "A seasonal waterfall in Siddapur taluk, fed by the Mavinagundi river, visible from Jog Falls between about June and November.",
+        "whyFamous": "Wikipedia says the falls fill only in the monsoon and are visible from Jog Falls from June to November.",
+        "bestTime": "Monsoon (June to November) only.",
+        "notes": "Dry for the rest of the year; check locally for the best approach.",
+        "mapQuery": "Mavinagundi Falls, Siddapur, Karnataka",
+        "nearby": [
+          "unchalli-falls",
+          "bilagi-jain-basadis"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mavinagundi_falls_by_Shashidhara_halady.JPG",
+          "caption": "Mavinagundi Falls seen across the forested valley"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "magod-falls",
+      "destinationId": "sirsi",
+      "fields": {
+        "name": "Magod Falls",
+        "area": "Magod, 16 km from Yellapur",
+        "circuit": "Yellapur Falls",
+        "tags": [
+          "Waterfall",
+          "Famous",
+          "Viewpoint",
+          "Monsoon"
+        ],
+        "crowd": "Busy at weekends in monsoon",
+        "duration": "1-2 hours",
+        "overview": "A group of waterfalls where the Bedti river drops nearly 200 m in two steps, about 16 km from Yellapur and 58 km from Sirsi.",
+        "whyFamous": "Its twin-step drop in a forest valley is among the district's best-known falls.",
+        "bestTime": "Monsoon to winter (July to January) for flow.",
+        "notes": "Wikipedia gives the distances; check locally for fees, viewpoint access and closures. Take care at viewpoints.",
+        "mapQuery": "Magod Falls, Yellapur, Karnataka",
+        "nearby": [
+          "sathodi-falls",
+          "lalguli-falls"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magod_Falls.jpg",
+          "caption": "Magod Falls on the Bedti river"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magod_Falls_Karnataka.JPG",
+          "caption": "Magod Falls in monsoon flow"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magod_Falls_Yellapur.JPG",
+          "caption": "The twin drops of Magod Falls"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "sathodi-falls",
+      "destinationId": "sirsi",
+      "fields": {
+        "name": "Sathodi Falls",
+        "area": "Near Yellapur, 32 km",
+        "circuit": "Yellapur Falls",
+        "tags": [
+          "Waterfall",
+          "Forest",
+          "Swimming pool",
+          "Monsoon"
+        ],
+        "crowd": "Moderate",
+        "duration": "1-2 hours",
+        "overview": "A waterfall about 15 m tall in the Western Ghats, whose stream flows into the Kodasalli Dam backwaters and the Kali River.",
+        "whyFamous": "A natural pool at its foot is a draw in the right season.",
+        "bestTime": "Monsoon to winter; avoid swimming at full flow.",
+        "notes": "Wikipedia gives 32 km from Yellapur and 74 km from Sirsi. Check locally for access and safety.",
+        "mapQuery": "Sathodi Falls, Yellapur, Karnataka",
+        "nearby": [
+          "magod-falls",
+          "lalguli-falls"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sathodi_Falls.jpg",
+          "caption": "Sathodi Falls"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sathodi_Falls-Yellapur_Sirsi.jpg",
+          "caption": "The wide cascade of Sathodi Falls"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sathodi_Falls_-_Yellapur.jpg",
+          "caption": "The plunge pool below Sathodi Falls"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "lalguli-falls",
+      "destinationId": "sirsi",
+      "fields": {
+        "name": "Lalguli Falls",
+        "area": "Lalguli, 13 km from Yellapur",
+        "circuit": "Yellapur Falls",
+        "tags": [
+          "Waterfall",
+          "Forest",
+          "Offbeat"
+        ],
+        "crowd": "Quiet",
+        "duration": "1-2 hours",
+        "overview": "A stepped waterfall of about 250 ft inside forest near Lalguli village, 13 km from Yellapur.",
+        "whyFamous": "A tall, little-visited cascade.",
+        "bestTime": "October to December; it dries up in summer.",
+        "notes": "Wikipedia says the best season is October to December. Check locally for the route.",
+        "mapQuery": "Lalguli Falls, Yellapur, Karnataka",
+        "nearby": [
+          "magod-falls",
+          "sathodi-falls"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "HISTORY",
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "dhareshwar-temple",
+      "destinationId": "gokarna",
+      "fields": {
+        "name": "Dhareshwar Temple",
+        "area": "Dhareshwar, near Kumta",
+        "circuit": "Day Trips: Mirjan & Yana",
+        "tags": [
+          "Temple",
+          "Shiva",
+          "Panchakshetra",
+          "Quiet"
+        ],
+        "crowd": "Quiet except festivals",
+        "duration": "45-60 min",
+        "overview": "A Shiva temple at Dhareshwar village, about 8 km south-east of Kumta on a hill slope, counted among the Panchalinga kshetras linked with Gokarna's Mahabaleshwar.",
+        "whyFamous": "Legend says the cord that wrapped Ravana's Atmalinga fell here and became a linga, which makes it part of the Gokarna story.",
+        "bestTime": "October to February; mid-January has an annual fair.",
+        "notes": "Local sources date the temple to about 800 years old, but no inscription was found to confirm this, so no history is given. Dress modestly; check timings locally.",
+        "mapQuery": "Dhareshwar Temple, Kumta, Karnataka",
+        "nearby": [
+          "mirjan-fort",
+          "yana-caves"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "HISTORY",
+        "PHOTOS"
+      ]
+    }
+  ]
+}
