@@ -1,0 +1,42 @@
+{
+ "destinations": [
+  {
+   "id": "kerala-border",
+   "fields": {
+    "name": "Kannur hills",
+    "tagline": "Waterfalls and hill viewpoints in the Western Ghats foothills of eastern Kannur",
+    "summary": "Hill viewpoints and waterfalls in the Western Ghats foothills of eastern Kannur district, Kerala: Kalanki and the Areekamala viewpoint, and the Ezharakund and Alakapuri falls. The hill roads climb towards the Karnataka border, so the area combines easily with a trip to southern Coorg."
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beauty_of_Pulikurumba_3.jpg",
+    "caption": "Forested ridges of the eastern Kannur hills, seen from Pulikurumba"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "kalanki-queen-of-hills",
+   "fields": {
+    "circuit": "Kannur Hills & Viewpoints"
+   }
+  },
+  {
+   "id": "alakapuri-waterfalls",
+   "fields": {
+    "circuit": "Kannur Waterfalls"
+   }
+  },
+  {
+   "id": "areekamala-viewpoint",
+   "fields": {
+    "circuit": "Kannur Hills & Viewpoints"
+   }
+  },
+  {
+   "id": "ezharakund-waterfalls",
+   "fields": {
+    "circuit": "Kannur Waterfalls"
+   }
+  }
+ ]
+}

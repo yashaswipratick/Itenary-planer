@@ -21,19 +21,19 @@
     },
     {
       "id": "kerala-border",
-      "name": "Kerala border escapes (Kannur hills)",
+      "name": "Kannur hills",
       "country": "India",
       "state": "Kerala",
-      "tagline": "Waterfalls and viewpoints just across the Coorg border",
-      "summary": "A small collection of hill viewpoints and waterfalls in the eastern hills of Kannur district, Kerala, that are easy to combine with a southern Coorg trip. They are in Kerala, not part of Coorg itself.",
+      "tagline": "Waterfalls and hill viewpoints in the Western Ghats foothills of eastern Kannur",
+      "summary": "Hill viewpoints and waterfalls in the Western Ghats foothills of eastern Kannur district, Kerala: Kalanki and the Areekamala viewpoint, and the Ezharakund and Alakapuri falls. The hill roads climb towards the Karnataka border, so the area combines easily with a trip to southern Coorg.",
       "bestTime": "Post-monsoon (September to January) for flowing waterfalls with safer access; avoid heavy-rain days on hill roads.",
       "heroPhoto": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Payyavoor_Village%2C_Near_Taliparamba_City_%2827%29.jpg/960px-Payyavoor_Village%2C_Near_Taliparamba_City_%2827%29.jpg",
-        "caption": "Kannur district, Kerala state, India.",
-        "credit": "Prof tpms",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Beauty_of_Pulikurumba_3.jpg/960px-Beauty_of_Pulikurumba_3.jpg",
+        "caption": "Forested ridges of the eastern Kannur hills, seen from Pulikurumba",
+        "credit": "Nativeplants garden",
         "license": "CC BY-SA 4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Payyavoor_Village,_Near_Taliparamba_City_(27).jpg",
-        "source": "wikipedia-article"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beauty_of_Pulikurumba_3.jpg",
+        "source": "commons-search"
       },
       "historySourceUrl": "https://en.wikipedia.org/wiki/Kannur_district"
     }
@@ -1355,7 +1355,7 @@
       "destinationId": "kerala-border",
       "name": "Kalanki — The Queen of Hills",
       "area": "Ullikkal",
-      "circuit": "Kerala Border Hills & Viewpoints",
+      "circuit": "Kannur Hills & Viewpoints",
       "tags": [
         "OFFBEAT",
         "Hill Viewpoint"
@@ -1371,8 +1371,6 @@
       "mapQuery": "Kalanki The Queen Of Hills Ullikkal Kannur Kerala",
       "officialUrl": "https://landrevenue.kerala.gov.in/core/Office_websites/contactus.php?nm=10131013Vayathurvillageoffice",
       "nearby": [
-        "kabbe-betta-view",
-        "thadiyandamol-peak",
         "alakapuri-waterfalls",
         "areekamala-viewpoint"
       ],
@@ -1392,7 +1390,7 @@
       "destinationId": "kerala-border",
       "name": "Alakapuri Waterfalls",
       "area": "Kanjirakolly",
-      "circuit": "Kerala Border Waterfalls",
+      "circuit": "Kannur Waterfalls",
       "tags": [
         "OFFBEAT",
         "Waterfall"
@@ -1428,7 +1426,7 @@
       "destinationId": "kerala-border",
       "name": "Areekamala Viewpoint (Valiya Areekamala)",
       "area": "Valiya Areekamala",
-      "circuit": "Kerala Border Hills & Viewpoints",
+      "circuit": "Kannur Hills & Viewpoints",
       "tags": [
         "OFFBEAT",
         "Hill Views"
@@ -1455,7 +1453,7 @@
       "destinationId": "kerala-border",
       "name": "Ezharakund Waterfalls",
       "area": "Vellad / Kudianmala",
-      "circuit": "Kerala Border Waterfalls",
+      "circuit": "Kannur Waterfalls",
       "tags": [
         "OFFBEAT",
         "Waterfall"

@@ -323,4 +323,35 @@ class AdminCatalogIT extends IntegrationTest {
         JsonNode unlinked = get("/api/admin/places/" + staysId + "/changes", "Authorization", ADMIN).body();
         assertThat(unlinked.get(0).get("action").asString()).isEqualTo("EDITED");
     }
+
+    @Test
+    void oldNearbyLinksToAnotherDestinationAreDroppedOnSaveButNewOnesAreRefused() {
+        String here = createDestination("Stale Here").get("id").asString();
+        String there = createDestination("Stale There").get("id").asString();
+        JsonNode place = createPlace(here, "Has an old link", "C");
+        String id = place.get("id").asString();
+        String elsewhere = createPlace(there, "Elsewhere", "C").get("id").asString();
+        String alsoElsewhere = createPlace(there, "Also elsewhere", "C").get("id").asString();
+        // older data: a nearby link to a place in another destination
+        Place stored = places.findById(id).orElseThrow();
+        places.save(new Place(stored.id(), stored.destinationId(), stored.name(), stored.area(), stored.circuit(),
+                stored.tags(), stored.crowd(), stored.duration(), stored.overview(), stored.whyFamous(),
+                stored.bestTime(), stored.history(), stored.historySourceUrl(), stored.notes(), stored.mapQuery(),
+                stored.officialUrl(), List.of(elsewhere), stored.photos(), !stored.publiclyVisible(),
+                stored.updatedAt(), stored.updatedBy()));
+
+        Map<String, Object> addsAnother = placeBody(null, null, "Has an old link", "C");
+        addsAnother.put("nearby", List.of(elsewhere, alsoElsewhere));
+        addsAnother.put("expectedUpdatedAt", place.get("updatedAt").asString());
+        assertThat(put("/api/admin/places/" + id, addsAnother, "Authorization", ADMIN).status())
+                .as("a new link to another destination").isEqualTo(400);
+
+        Map<String, Object> edit = placeBody(null, null, "Has an old link", "New circuit");
+        edit.put("nearby", List.of(elsewhere));
+        edit.put("expectedUpdatedAt", place.get("updatedAt").asString());
+        Response r = put("/api/admin/places/" + id, edit, "Authorization", ADMIN);
+        assertThat(r.status()).as("%s", r.body()).isEqualTo(200);
+        assertThat(r.body().get("circuit").asString()).isEqualTo("New circuit");
+        assertThat(r.body().get("nearby")).as("old link dropped").isEmpty();
+    }
 }
