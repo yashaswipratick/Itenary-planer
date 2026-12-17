@@ -107,7 +107,7 @@ public class CatalogAdminService {
         if (places.existsById(id)) {
             throw new ConflictException("A place with id '" + id + "' already exists");
         }
-        Place place = place(id, destinationId, in, List.of(), Boolean.TRUE.equals(in.hidden()), editor);
+        Place place = place(id, destinationId, in, List.of(), Boolean.TRUE.equals(in.hidden()), editor, List.of());
         places.save(place);
         summaries.save(PlaceSummary.of(place));
         log(null, place, Action.CREATED);
@@ -123,7 +123,7 @@ public class CatalogAdminService {
         if (moving) {
             requireDestination(destinationId);
         }
-        Place updated = place(id, destinationId, in, current.photos(), hidden, editor);
+        Place updated = place(id, destinationId, in, current.photos(), hidden, editor, current.nearby());
         Place saved = log(current, replace(current, updated), moving ? Action.MOVED : Action.EDITED);
         if (moving) {
             unlinkFrom(current.destinationId(), id, editor);
@@ -256,14 +256,14 @@ public class CatalogAdminService {
     }
 
     private Place place(String id, String destinationId, PlaceInput in, List<Photo> photos, boolean hidden,
-                        String editor) {
+                        String editor, List<String> previousNearby) {
         String name = text(in.name());
         String mapQuery = text(in.mapQuery());
         return new Place(id, destinationId, name, text(in.area()), text(in.circuit()), list(in.tags()),
                 text(in.crowd()), text(in.duration()), text(in.overview()), text(in.whyFamous()), text(in.bestTime()),
                 text(in.history()), url(in.historySourceUrl(), "historySourceUrl"), text(in.notes()),
                 mapQuery == null ? name : mapQuery, url(in.officialUrl(), "officialUrl"),
-                nearby(id, destinationId, in.nearby()), photos, hidden, now(), editor);
+                nearby(id, destinationId, in.nearby(), previousNearby), photos, hidden, now(), editor);
     }
 
     /** Saves the place and swaps its card (the card's key includes circuit and name, which may have changed). */
@@ -278,8 +278,12 @@ public class CatalogAdminService {
         return updated;
     }
 
-    /** Nearby ids must be other existing places of the same destination; duplicates are dropped. */
-    private List<String> nearby(String placeId, String destinationId, List<String> ids) {
+    /**
+     * Nearby ids must be other existing places of the same destination; duplicates are dropped. Links the place
+     * already had that now point elsewhere (a place that moved, or older data) are dropped instead of refused, so the
+     * place can still be saved; a link newly added must be valid.
+     */
+    private List<String> nearby(String placeId, String destinationId, List<String> ids, List<String> previous) {
         if (ids == null || ids.isEmpty()) {
             return List.of();
         }
@@ -289,6 +293,9 @@ public class CatalogAdminService {
         }
         Map<String, String> found = places.findAllById(wanted).stream()
                 .collect(Collectors.toMap(Place::id, Place::destinationId));
+        Set<String> had = previous == null ? Set.of() : Set.copyOf(previous);
+        List<String> stale = wanted.stream().filter(n -> !destinationId.equals(found.get(n)) && had.contains(n)).toList();
+        wanted.removeAll(stale);
         List<String> invalid = wanted.stream().filter(n -> !destinationId.equals(found.get(n))).toList();
         if (!invalid.isEmpty()) {
             throw new IllegalArgumentException("Nearby places must exist in the same destination: "
