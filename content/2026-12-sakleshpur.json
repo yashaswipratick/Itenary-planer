@@ -1,0 +1,604 @@
+{
+  "destinations": [
+    {
+      "id": "sakleshpur",
+      "fields": {
+        "name": "Sakleshpur",
+        "country": "India",
+        "state": "Karnataka",
+        "tagline": "Coffee estates, a Tipu fort and the Western Ghats railway",
+        "summary": "Sakleshpur is a hill town and taluk in Hassan district, on the Hemavati river in the foothills of the Western Ghats, at about 930 m. It is a coffee, pepper and cardamom country of misty estates and homestays, with Tipu Sultan's star-shaped Manjarabad Fort, forest viewpoints at Bisle, treks such as Jenukallu Gudda and Ettina Bhuja, waterfalls, and the dramatic ghat railway down to the coast.",
+        "bestTime": "October to February is the best window: cool, clear days for forts, viewpoints and treks. June to September is very wet, with fog, leeches, full waterfalls and occasional landslides on ghat roads; Bisle Ghat and trek routes can close. March to May is warm and dry, and fire-season rules may close forest treks.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Sakleshpur"
+      },
+      "heroPhoto": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:JenkalGudda.jpg",
+        "caption": "The green peak of Jenkal Gudda in the Sakleshpur Western Ghats"
+      }
+    }
+  ],
+  "places": [
+    {
+      "id": "manjarabad-fort-sakleshpur",
+      "destinationId": "sakleshpur",
+      "fields": {
+        "name": "Manjarabad Fort",
+        "area": "Sakleshpur outskirts",
+        "circuit": "Sakleshpur Town",
+        "tags": [
+          "Famous",
+          "Heritage",
+          "Fort",
+          "Viewpoint"
+        ],
+        "crowd": "Moderate; busiest on weekends",
+        "duration": "45-60 min",
+        "overview": "A star-shaped hill fort on the south-western edge of Sakleshpur, beside the Bengaluru-Mangaluru highway. Eight pointed bastions, brick-vaulted chambers and a breezy hilltop with long views over the Malnad foothills.",
+        "whyFamous": "One of the few star forts in Karnataka, built to a European design by Tipu Sultan in 1792 to secure the road between Mangalore and Coorg. On a clear day the views are said to stretch as far as the Arabian Sea.",
+        "bestTime": "Early morning or late afternoon, and October to February for clear air. In the monsoon the fort is often wrapped in mist, which suits its name, but the steps get slippery.",
+        "history": "Tipu Sultan, ruler of Mysore, built the fort in 1792, while he was asserting control over the region and the Marathas and the Nizam had joined the British against him. He wanted the Mangalore-Coorg highway secure for his campaigns, and because he was then allied with the French he used French engineers to lay it out as a star fort of the European type, a shape that deflects cannon fire and lets guns cover every approach.\n\nThe outer walls are granite and lime mortar; the inner barracks, armoury and stores are fired brick. Two underground cellars beside a deep well were used to store gunpowder and stay cool in summer. Tradition says Tipu saw the finished fort wrapped in fog and named it Manjarabad, from a Persian word for 'scene'. A hollow entrance in the centre is said to mark a tunnel to Srirangapatna, a local story rather than a proven fact.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Manjarabad_Fort",
+        "notes": "Reported as free to enter and open roughly 8 am to 5-6 pm, but sources disagree on closing time and on whether it is run by the Archaeological Survey or the state archaeology department: check locally. Visitors usually park near the road and climb a flight of steps. Reports say there are no toilets or food stalls on site, so carry water. Take care near unfenced walls and edges.",
+        "mapQuery": "Manjarabad Fort, Sakleshpur",
+        "nearby": [
+          "sakleshwara-swamy-temple-sakleshpur",
+          "sakleshpur-coffee-estates",
+          "shiradi-ghat-railway"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_of_Sakleshpur.jpg",
+          "caption": "A bastion of Manjarabad Fort and the hills beyond"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manjarabad_Fort_bhvrvb2k23_(101).jpg",
+          "caption": "The star-fort's earthworks and walls on the hilltop"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manjarabad_Fort_bhvrvb2k23_(11).jpg",
+          "caption": "Vaulted brick chambers in the fort wall"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manjarabad_Fort_(26427974255).jpg",
+          "caption": "Stepped brick-and-stone angles inside the fort"
+        }
+      ]
+    },
+    {
+      "id": "sakleshwara-swamy-temple-sakleshpur",
+      "destinationId": "sakleshpur",
+      "fields": {
+        "name": "Sakleshwara Swamy Temple",
+        "area": "Sakleshpur town",
+        "circuit": "Sakleshpur Town",
+        "tags": [
+          "Spiritual",
+          "Temple",
+          "Riverside"
+        ],
+        "crowd": "Quiet; large crowds at the annual car festival",
+        "duration": "30 min",
+        "overview": "The town's main Shiva temple, on the bank of the Hemavati river a short way from the bus stand. A calm, local place of worship rather than a major monument.",
+        "whyFamous": "Listed as one of Sakleshpur's main temples; local sources link the town's name with the deity and describe a chariot festival held around the February full moon.",
+        "bestTime": "Mornings for quiet darshan; February if you want to see the chariot festival (dates move: check locally).",
+        "history": "",
+        "historySourceUrl": "",
+        "notes": "A working temple: dress modestly and follow the rules on footwear and photography. Travel sites date the temple loosely to the Hoysala period but give inconsistent dates, so treat any age you read as unconfirmed. Festival dates and opening hours change: check locally.",
+        "mapQuery": "Sakleshwara Swamy Temple, Sakleshpur",
+        "nearby": [
+          "manjarabad-fort-sakleshpur",
+          "sakleshpur-coffee-estates"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "HISTORY",
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "sakleshpur-coffee-estates",
+      "destinationId": "sakleshpur",
+      "fields": {
+        "name": "Coffee & Spice Estates",
+        "area": "Around Sakleshpur",
+        "circuit": "Sakleshpur Town",
+        "tags": [
+          "Nature",
+          "Estate",
+          "Offbeat",
+          "Food"
+        ],
+        "crowd": "Quiet",
+        "duration": "Half day to a full stay",
+        "overview": "The hills around Sakleshpur are planted with coffee, black pepper, cardamom, cinnamon and areca nut, and many estates run homestays with guided plantation walks, jeep rides and Malnad meals.",
+        "whyFamous": "Plantations, more than any single monument, are the character of the taluk: the local economy rests on coffee, pepper, cardamom, cinnamon and areca. Staying on an estate is how most visitors experience it.",
+        "bestTime": "October to February: pepper and coffee ripen in the cooler months and the walks are comfortable. In the monsoon, expect heavy rain and leeches.",
+        "history": "",
+        "historySourceUrl": "",
+        "notes": "Estates are private property: go through a homestay or an organised tour rather than walking in. Activities, prices and processing tours vary by host, so confirm what is included before booking. Pick a stay that arranges permits if you plan forest treks.",
+        "mapQuery": "Sakleshpur coffee estate homestay",
+        "nearby": [
+          "manjarabad-fort-sakleshpur",
+          "magajahalli-falls-abbi",
+          "bisle-view-point"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "HISTORY",
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "shiradi-ghat-railway",
+      "destinationId": "sakleshpur",
+      "fields": {
+        "name": "Shiradi Ghat Railway",
+        "area": "Sakleshpur to Subrahmanya Road",
+        "circuit": "Ghat Railway",
+        "tags": [
+          "Heritage",
+          "Railway",
+          "Scenic",
+          "Famous"
+        ],
+        "crowd": "Quiet for the stretch itself; trains can be full",
+        "duration": "3-4 hours by train through the ghat",
+        "overview": "The railway between Sakleshpur and Subrahmanya Road drops about 55 km down the Western Ghats through dozens of tunnels, over high bridges and past waterfalls and dense forest. Many travellers rate it one of Karnataka's most scenic train rides.",
+        "whyFamous": "A hard piece of railway engineering: a steep forest ghat with tunnels and bridges, finished only after the Hassan-Mangalore line itself had been rebuilt from metre to broad gauge.",
+        "bestTime": "October to February for views; the monsoon is spectacular and green but visibility can be poor and heavy rain can disrupt traffic.",
+        "history": "The Hassan-Mangalore line first opened as a metre-gauge railway in short sections in 1976-77 and was inaugurated for passengers on 20 May 1979. It was closed on 20 September 1996 for conversion to broad gauge, a job handed to a special company, the Hassan Mangalore Rail Development Company, set up by the Karnataka government and the Railway Ministry. Conversion took many years: Hassan to Sakleshpur reopened first, in January 1998, and the last stretch, the Sakleshpur-Subrahmanya ghat section with a gradient of about 1 in 55, opened for freight in May 2006 and for passengers in December 2007.\n\nThe ghat section is about 55 km long and is worked with extra banker locomotives attached at Sakleshpur and Subrahmanya Road. Its tunnels, bridges and sharp curves are counted slightly differently in different sources (the line's Wikipedia article gives 57 tunnels, 258 bridges and 108 curves). Overhead electrification of the section was finished, with a trial electric locomotive run on 28 December 2025.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Mangalore%E2%80%93Hassan%E2%80%93Mysore_line",
+        "notes": "Take a daytime train and a window seat; the best views are on the Sakleshpur to Subrahmanya Road run. Timetables and which trains run in daylight change, so check the current railway timetable. Walking on the railway track itself (the so-called Green Route trek) is reported to be banned and risky because of active trains, tunnels and wild elephants: do not do it, and treat any old blog that recommends it as out of date.",
+        "mapQuery": "Sakleshpur Railway Station",
+        "nearby": [
+          "donigal-railway-village",
+          "yedakumeri",
+          "manjarabad-fort-sakleshpur"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sakleshpur_,_Karnataka_,_India.jpg",
+          "caption": "A train on a curved ghat bridge in the forest near Sakleshpur"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Train_journey.jpg",
+          "caption": "A train crossing a bridge in the forest on the run from Mangalore towards Sakleshpur"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sakleshpur_P1010222.JPG",
+          "caption": "The old metre-gauge track on a ghat bridge, photographed in 2003 before gauge conversion"
+        }
+      ]
+    },
+    {
+      "id": "donigal-railway-village",
+      "destinationId": "sakleshpur",
+      "fields": {
+        "name": "Donigal",
+        "area": "Sakleshpur to Yedakumeri",
+        "circuit": "Ghat Railway",
+        "tags": [
+          "Railway",
+          "Village",
+          "Offbeat"
+        ],
+        "crowd": "Quiet",
+        "duration": "30-60 min",
+        "overview": "A small forest village on the Bengaluru-Mangaluru highway, with a station on the ghat railway. It is the usual starting point mentioned for the Green Route walk down to Yedakumeri, which is no longer permitted.",
+        "whyFamous": "A stop on the Shiradi ghat railway and the highway; known to travellers mostly as the gateway to the Yedakumeri railway stretch.",
+        "bestTime": "October to February.",
+        "history": "",
+        "historySourceUrl": "",
+        "notes": "Little to see for visitors beyond the forest setting. The track walk from Donigal towards Yedakumeri is reported as banned and dangerous (active trains, tunnels, elephants); stay off the line and check locally before any plan here.",
+        "mapQuery": "Donigal railway station, Hassan",
+        "nearby": [
+          "shiradi-ghat-railway",
+          "yedakumeri"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "HISTORY",
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "yedakumeri",
+      "destinationId": "sakleshpur",
+      "fields": {
+        "name": "Yedakumeri",
+        "area": "Shiradi Ghat",
+        "circuit": "Ghat Railway",
+        "tags": [
+          "Railway",
+          "Forest",
+          "Offbeat"
+        ],
+        "crowd": "Quiet",
+        "duration": "1-2 hours (by permitted route)",
+        "overview": "A remote railway halt deep in the Western Ghats forest between Sakleshpur and Subrahmanya, at about 576 m above sea level, famous for tunnels and long viaducts around it. The name is said to mean 'above the hill'.",
+        "whyFamous": "Known for the dramatic railway stretch around it, long a favourite with trekkers who walked the line, and for elephants that move along the track.",
+        "bestTime": "October to February; the area is very wet in the monsoon.",
+        "history": "",
+        "historySourceUrl": "",
+        "notes": "Walking the track from Donigal is reported as banned, with sources mentioning legal action and the danger of trains and elephants. Do not enter the railway line. If you want to see the area, ask a local operator or homestay about legal alternatives, and check locally for the current position.",
+        "mapQuery": "Yedakumeri railway station, Hassan",
+        "nearby": [
+          "donigal-railway-village",
+          "shiradi-ghat-railway"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sakleshpur_P1010246.JPG",
+          "caption": "The old Yedakumeri station building, photographed in 2003"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sakleshpur_P1010263.JPG",
+          "caption": "A fare list inside the old Yedakumeri station, 2003"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sakleshpur_P1010209.JPG",
+          "caption": "Metre-gauge track emerging from a tunnel mouth in the ghat, 2003"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "bisle-view-point",
+      "destinationId": "sakleshpur",
+      "fields": {
+        "name": "Bisle Ghat View Point",
+        "area": "Bisle Ghat",
+        "circuit": "Bisle Ghat & Peaks",
+        "tags": [
+          "Famous",
+          "Viewpoint",
+          "Nature",
+          "Photography"
+        ],
+        "crowd": "Moderate; busy on weekends",
+        "duration": "1-2 hours",
+        "overview": "A forest-department viewing platform in the Bisle Reserve Forest with a sweeping view across a deep forested valley to three districts' peaks, including Kumara Parvatha, Pushpagiri, Dodda Betta, Patta Betta and Enni Kallu.",
+        "whyFamous": "One of the finest Western Ghats panoramas within reach of Sakleshpur, over unbroken rainforest with a river valley below.",
+        "bestTime": "October to February for clear views; mornings before the cloud builds. In the monsoon the view is often lost in mist.",
+        "history": "",
+        "historySourceUrl": "",
+        "notes": "The platform is reported to be about 5 km beyond Bisle village, and distances from Sakleshpur are given as roughly 35 to 60 km depending on the source: check a current map. Some sources say entry is free, others list a small fee: check locally. The Bisle Ghat road has been closed by landslides in past monsoons (for example in August 2018), so ask in Sakleshpur about road status between June and September. Keep to the road and platform; deeper areas of the reserve need forest-department permission. Carry water and fuel.",
+        "mapQuery": "Bisle Ghat View Point, Sakleshpur",
+        "nearby": [
+          "bisle-reserve-forest",
+          "jenukallu-gudda",
+          "agni-gudda"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bisle.jpg",
+          "caption": "Cloud-capped forested peaks seen from the Bisle viewpoint"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clouds_in_Bisle.jpg",
+          "caption": "Mist drifting across the Bisle Ghat ridges"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bisle_2.jpg",
+          "caption": "The Bisle Ghat range under monsoon cloud"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "bisle-reserve-forest",
+      "destinationId": "sakleshpur",
+      "fields": {
+        "name": "Bisle Reserve Forest",
+        "area": "Bisle Ghat",
+        "circuit": "Bisle Ghat & Peaks",
+        "tags": [
+          "Nature",
+          "Wildlife",
+          "Forest",
+          "Offbeat"
+        ],
+        "crowd": "Quiet",
+        "duration": "Half day (roadside) to a full day",
+        "overview": "A large block of montane rainforest in the far west of Hassan district. It adjoins Pushpagiri Wildlife Sanctuary and the Kukke Subramanya forests, and forms part of a wildlife corridor towards Kudremukh National Park.",
+        "whyFamous": "Rare intact dipterocarp forest in a steep, almost unlogged landscape, home to king cobras, sambar, spotted deer, Mahseer and, recently, the Nilgiri marten; tigers occur but are rarely seen.",
+        "bestTime": "October to February; the forest is leech-heavy and often cloaked in cloud from June to September.",
+        "history": "The Bisle Ghat is the pass cut through the Western Ghats by the Kumaradhara river, and the Bisle Ghat road follows it between Hassan district and the Dakshina Kannada coast. The forest's steep slopes have discouraged logging, so it still has tracts of native forest. On 15 December 2012 the Karnataka Wildlife Board recommended adding Bisle, Kaginahare and Kanchankumari reserve forests to Pushpagiri Wildlife Sanctuary, a step that the state government had not taken when conservationists pressed for it in 2014.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Bisle_Reserve_Forest",
+        "notes": "The forest department maintains a check post, a roadside reception, dormitories with a rope bridge and an inspection bungalow, but access beyond the road needs permission, and rules on entry and overnight stays change: check with the forest office in Sakleshpur. Do not leave the road without authorisation; elephants and other wildlife are present.",
+        "mapQuery": "Bisle Reserve Forest, Sakleshpur",
+        "nearby": [
+          "bisle-view-point",
+          "jenukallu-gudda"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bisle-ReserverForest.jpg",
+          "caption": "Dense forest cover in the Bisle Reserve Forest"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_eyed_bush_frog_at_Bisle.jpg",
+          "caption": "A blue-eyed bush frog, one of Bisle's endemic amphibians"
+        }
+      ]
+    },
+    {
+      "id": "jenukallu-gudda",
+      "destinationId": "sakleshpur",
+      "fields": {
+        "name": "Jenukallu Gudda",
+        "area": "Western Ghats ridge",
+        "circuit": "Bisle Ghat & Peaks",
+        "tags": [
+          "Trek",
+          "Peak",
+          "Nature",
+          "Famous"
+        ],
+        "crowd": "Moderate with tour groups",
+        "duration": "Full day (long ridge trek)",
+        "overview": "A grassy ridge and peak in the Western Ghats about 38 km from Sakleshpur, usually given as the highest point in Hassan district at around 1,380 to 1,390 m. Its name means 'honey rock', and the grass slopes offer long views.",
+        "whyFamous": "The district's highest peak and a staple of Sakleshpur trekking, with rolling grass hills above coffee country.",
+        "bestTime": "October to February; avoid the heavy monsoon when the ridge is slippery and often in cloud.",
+        "history": "",
+        "historySourceUrl": "",
+        "notes": "Rules for this trek are unclear and sources disagree: some operators say it needs forest-department permission and that unauthorised entry can be fined, while old blogs say no permit is needed. Karnataka also runs an online trek-booking system (Aranya Vihaara) with seasonal suspensions, for example during the 2026 fire season. Go with a local operator or homestay that arranges permission, and check locally for current rules.",
+        "mapQuery": "Jenukallu Gudda, Sakleshpur",
+        "nearby": [
+          "agni-gudda",
+          "bisle-view-point",
+          "bisle-reserve-forest"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jenkal_gudda.jpg",
+          "caption": "Grassy slopes and forest on Jenkal Gudda"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:JenkalGudda.jpg",
+          "caption": "The green peak of Jenkal Gudda near Sakleshpur"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jenkal_gudda_insect_sampling.jpg",
+          "caption": "The grass ridge of Jenkal Gudda in the Western Ghats"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "agni-gudda",
+      "destinationId": "sakleshpur",
+      "fields": {
+        "name": "Agni Gudda",
+        "area": "Western Ghats ridge",
+        "circuit": "Bisle Ghat & Peaks",
+        "tags": [
+          "Trek",
+          "Peak",
+          "Viewpoint"
+        ],
+        "crowd": "Quiet to moderate",
+        "duration": "3-5 hours",
+        "overview": "A hill about 35 km from Sakleshpur, listed alongside Jenukallu Gudda and Ombattu Gudda among the area's main trekking trails, with open grass slopes and views over the ghat forests.",
+        "whyFamous": "A lesser-known trek in the same Western Ghats ridge system as Jenukallu Gudda, popular with homestay-led day treks.",
+        "bestTime": "October to February.",
+        "history": "",
+        "historySourceUrl": "",
+        "notes": "Details on this hill are thin: access rules and trail lengths are not well documented, so go with a local guide and check locally whether forest-department permission is needed. Photos tagged 'Agani peak, Sakleshpur' on Commons are probably this hill but the name is not confirmed.",
+        "mapQuery": "Agni Gudda, Sakleshpur",
+        "nearby": [
+          "jenukallu-gudda",
+          "bisle-view-point"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_Agani_peak,_sakleshpur_(3).jpg",
+          "caption": "Hill ridges and forest seen from the Agani peak"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "ettina-bhuja-trek",
+      "destinationId": "sakleshpur",
+      "fields": {
+        "name": "Ettina Bhuja",
+        "area": "Mudigere side",
+        "circuit": "Bisle Ghat & Peaks",
+        "tags": [
+          "Trek",
+          "Peak",
+          "Famous",
+          "Photography"
+        ],
+        "crowd": "Busy on weekends",
+        "duration": "3-4 hours round trip",
+        "overview": "A ox-hump-shaped rocky peak in the Western Ghats, about 25 km from Mudigere in Chikkamagaluru district and reachable from the Sakleshpur side. It is an easy, popular trek: the last two kilometres lead to a point near the summit, with open grass slopes and ridge views.",
+        "whyFamous": "One of the most popular short treks near Sakleshpur, with an unmistakable summit and wide views.",
+        "bestTime": "October to February; the monsoon is wet and slippery, and the trek is restricted during the dry-season fire period.",
+        "history": "",
+        "historySourceUrl": "",
+        "notes": "Booking and a guide are reported to be mandatory: slots are sold on the state's Aranya Vihaara portal (up to about 30 days ahead), and a Deccan Herald report of 13 April 2026 said trek booking was disabled during the fire season. Fees, daily limits and guide rules vary between sources and change often: check the official portal and locally before travelling. The peak lies in Chikkamagaluru district, so you may also see it listed under Chikmagalur.",
+        "mapQuery": "Ettina Bhuja, Mudigere",
+        "nearby": [
+          "jenukallu-gudda",
+          "agni-gudda"
+        ],
+        "officialUrl": "https://aranyavihaara.karnataka.gov.in"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ettina_Bhuja_1.jpg",
+          "caption": "The rocky summit of Ettina Bhuja above its grass ridge"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ettina_Bhuja.jpg",
+          "caption": "Ettina Bhuja peak and the trail along the ridge"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ettina_Bhuja_from_far.jpg",
+          "caption": "Ettina Bhuja seen from across the valley"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "magajahalli-falls-abbi",
+      "destinationId": "sakleshpur",
+      "fields": {
+        "name": "Magajahalli (Abbi) Falls",
+        "area": "Magajahalli",
+        "circuit": "Waterfalls",
+        "tags": [
+          "Waterfall",
+          "Nature",
+          "Family"
+        ],
+        "crowd": "Moderate; busy on monsoon weekends",
+        "duration": "1-2 hours",
+        "overview": "A waterfall set among coffee estates and forest at Magajahalli village, roughly 18 to 21 km from Sakleshpur and also known as Abbi Falls. It is reached by a short walk from the road.",
+        "whyFamous": "The best-known waterfall near Sakleshpur and a staple of weekend trips from Bengaluru.",
+        "bestTime": "July to October when the falls are full; dry months show only a trickle.",
+        "history": "",
+        "historySourceUrl": "",
+        "notes": "Sources give 18 to 21 km from Sakleshpur and a walk of roughly 100 m to 1.5 km, so confirm on a map. Visitors are said to sign a register at the entrance. Rocks are slippery and the stream rises fast in rain: do not swim after heavy rain, and follow forest staff advice. Fees, hours and any seasonal closure: check locally.",
+        "mapQuery": "Magajahalli Falls, Sakleshpur",
+        "nearby": [
+          "hadlu-falls-sakleshpur",
+          "sakleshpur-coffee-estates"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "HISTORY",
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "hadlu-falls-sakleshpur",
+      "destinationId": "sakleshpur",
+      "fields": {
+        "name": "Hadlu Falls",
+        "area": "Hadlu",
+        "circuit": "Waterfalls",
+        "tags": [
+          "Waterfall",
+          "Nature",
+          "Offbeat"
+        ],
+        "crowd": "Quiet",
+        "duration": "2-3 hours",
+        "overview": "A modest waterfall reached by a walk through plantation tracks, listed among Sakleshpur's main falls alongside Magajahalli and Abbimane.",
+        "whyFamous": "One of the lesser-visited falls of the taluk, usually flowing well only in and just after the monsoon.",
+        "bestTime": "July to October.",
+        "history": "",
+        "historySourceUrl": "",
+        "notes": "Distance estimates from Sakleshpur range widely (about 16 to 20 km, with a walk of roughly 1.5 km): confirm locally or ask a homestay for a guide. Trails cross private estates and become slippery in rain. Take care and do not go alone in the monsoon.",
+        "mapQuery": "Hadlu Falls, Sakleshpur",
+        "nearby": [
+          "magajahalli-falls-abbi",
+          "sakleshpur-coffee-estates"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "HISTORY",
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "hemavathi-reservoir-gorur",
+      "destinationId": "sakleshpur",
+      "fields": {
+        "name": "Hemavathi Reservoir (Gorur Dam)",
+        "area": "Gorur",
+        "circuit": "Hemavathi Backwaters",
+        "tags": [
+          "Dam",
+          "Lake",
+          "Scenic",
+          "Offbeat"
+        ],
+        "crowd": "Quiet to moderate",
+        "duration": "1-2 hours",
+        "overview": "The large reservoir behind the Gorur dam on the Hemavati river, on the Hassan side of the district, with water spread over thousands of hectares and the river banks above Gorur.",
+        "whyFamous": "The reservoir irrigates much of Hassan and Mandya districts and supplies drinking water as far as Tumkur district.",
+        "bestTime": "Post-monsoon (September to November) when it is full; the water drops by summer.",
+        "history": "The Gorur dam across the Hemavati was completed in 1979, below the point where the Yagachi river joins. It is a masonry dam with a central spillway of six radial gates, about 4.7 km long, with a live storage of 35.7 TMC. Sources disagree on its height, so none is given here.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Hemavati_River",
+        "notes": "The dam and reservoir are near Gorur in Hassan taluk, much closer to Hassan town than to Sakleshpur, so combine it with a Hassan trip. Access to the dam body and gardens may be restricted: check locally. A few sources date the dam to 1979 and a few to 1981; the Wikipedia articles used here give 1979.",
+        "mapQuery": "Hemavathi Dam, Gorur, Hassan",
+        "nearby": [
+          "shettihalli-rosary-church"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hemavati_dam_gorur.jpg",
+          "caption": "The radial gates of the Hemavathi dam at Gorur"
+        }
+      ]
+    },
+    {
+      "id": "shettihalli-rosary-church",
+      "destinationId": "sakleshpur",
+      "fields": {
+        "name": "Shettihalli Rosary Church",
+        "area": "Shettihalli, near Hassan",
+        "circuit": "Hemavathi Backwaters",
+        "tags": [
+          "Heritage",
+          "Photography",
+          "Church",
+          "Offbeat"
+        ],
+        "crowd": "Moderate; busiest at sunrise and sunset",
+        "duration": "1 hour",
+        "overview": "The ruined Gothic church of Shettihalli, half-drowned by the Hemavathi reservoir. It is under water in the monsoon and emerges as a ghostly ruin as the water falls; at low levels coracles can take visitors inside.",
+        "whyFamous": "One of Karnataka's most photographed ruins: a 19th-century French-built church that appears and disappears with the reservoir level.",
+        "bestTime": "October to January for a half-submerged view; the church is fully submerged in July to October and the water is low by summer. Sunrise and sunset are best.",
+        "history": "The church was built in the Gothic style by French missionaries in the 1860s. It was abandoned around 1960, when the government decided to build the Hemavathi dam, and was submerged when the reservoir filled; it can be seen only when the water level is low, in the summer months.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Hemavati_River",
+        "notes": "Water level decides what you see, and boats or coracles are run by locals: confirm conditions and prices before going. No large vehicles can reach the backwaters, so a walk of several hundred metres from the road is likely. Do not climb on the structure.",
+        "mapQuery": "Shettihalli Rosary Church, Hassan",
+        "nearby": [
+          "hemavathi-reservoir-gorur"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shettihalli_Rosary_Church.jpg",
+          "caption": "The ruined church of Shettihalli on the shore of the reservoir"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Floating_Church.jpg",
+          "caption": "The church rising from the water of the Hemavathi reservoir"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shettihalli_Church_(lateral_view).jpg",
+          "caption": "A side view of the Gothic ruin"
+        }
+      ]
+    }
+  ]
+}
