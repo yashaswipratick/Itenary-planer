@@ -1,0 +1,610 @@
+{
+ "destinations": [
+  {
+   "id": "gokarna",
+   "fields": {
+    "name": "Gokarna",
+    "country": "India",
+    "state": "Karnataka",
+    "tagline": "A pilgrim town and its cliff-backed beaches on the Arabian Sea",
+    "summary": "Gokarna is an old temple town in Uttara Kannada district, between the Gangavali and Aghanashini rivers on the Arabian Sea. It is known for the Mahabaleshwar Temple, said to date from the 4th century and dedicated to Shiva, and the Bhadrakali and Maha Ganapati temples. It is also one of India's best-known beach destinations: the town beach and Kudle face west, while Om, Half Moon and Paradise face south and are linked by cliff paths. Mirjan Fort and the limestone rocks at Yana make day trips; Murudeshwar and Apsarakonda are longer outings.",
+    "bestTime": "October to February is the main season: roughly 20-30 C, calmer seas, and the busiest time for beaches and temples. March to May is hot and humid, and the sea gets rougher toward May. In the monsoon (June to September) rains are heavy and the sea is rough; swimming and water sports are usually off, and authorities have suspended coastal tourism during weather alerts. Maha Shivaratri (February or March) draws very large crowds to the temple.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gokarna,_Karnataka"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PXL_20260103_101009613_People_and_Beach_Om_Beach_Gokarna,_Karnataka_31.jpg",
+    "caption": "Om Beach at sunset, with the headland that gives the beach its curve"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "mahabaleshwar-temple-gokarna",
+   "destinationId": "gokarna",
+   "fields": {
+    "name": "Mahabaleshwar Temple",
+    "area": "Gokarna town",
+    "circuit": "Gokarna Town & Temples",
+    "tags": [
+     "Famous",
+     "Spiritual",
+     "Pilgrimage",
+     "Heritage"
+    ],
+    "crowd": "Busy at weekends and festivals; very crowded at Maha Shivaratri",
+    "duration": "45-90 min",
+    "overview": "The main shrine of Gokarna, a Shiva temple in the Dravidian style that faces the sea at the end of the town's Car Street. It houses the Atmalinga, a lingam in the shape of a cow's ear, and is one of the seven Muktikshetras of Karnataka.",
+    "whyFamous": "Tradition says Ravana brought Shiva's Atmalinga here and Ganesha tricked him into setting it down, so it stayed rooted at Gokarna. Many Hindus come to perform death rites for their departed here, and the town is sometimes called the Kashi of the South.",
+    "bestTime": "October to February is the most comfortable; early morning and the evening session are quieter. Maha Shivaratri (February or March) brings very large crowds and a chariot procession.",
+    "history": "Gokarna is mentioned in the Mahabharata and by the poet Kalidasa (4th century), who refers to the Lord of Gokarna. The temple is described as a 4th-century foundation; the earliest structural temple is attributed to Mayurasharma, founder of the Kadamba dynasty. Much of the present complex belongs to the Vijayanagara period (1336-1646), when rulers such as Harihara I and Bukka Raya I made grants. In 1676 the English traveller Fryer visited during Maha Shivaratri and described the festival in detail. The temple is built of granite, and the lingam stands on a square pedestal with a small hole through which devotees see the top of the lingam.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mahabaleshwar_Temple,_Gokarna",
+    "notes": "Free entry. Karnataka Tourism gives darshan hours of about 6:00-12:30 and 17:00-20:00 daily (the shrine closes in the afternoon), but hours shift on festival days. Dress code is strictly enforced: men in a dhoti or pancha, usually bare-chested; women in a saree or salwar suit; no jeans or shorts. Sources disagree on photography inside and on non-Hindu access to the sanctum, so ask at the temple office and follow signs. Keep belongings safe and expect macaques nearby. Check locally before travelling.",
+    "mapQuery": "Mahabaleshwar Temple, Gokarna, Karnataka",
+    "nearby": [
+     "maha-ganapati-temple-gokarna",
+     "koti-teertha-gokarna",
+     "bhadrakali-temple-gokarna",
+     "gokarna-main-beach"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_to_Gokarna_Mahabaleshwar_Temple_-_panoramio.jpg",
+     "caption": "The entrance signboard of the Mahabaleshwar Devasthana"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ratha_or_Chariot_at_Gokkarna.jpg",
+     "caption": "A festival chariot on Car Street, Gokarna"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stone_carving_in_a_Gokarna_Temple_-_panoramio.jpg",
+     "caption": "Carved stone panel on a Gokarna temple"
+    }
+   ]
+  },
+  {
+   "id": "maha-ganapati-temple-gokarna",
+   "destinationId": "gokarna",
+   "fields": {
+    "name": "Maha Ganapati Temple",
+    "area": "Gokarna town",
+    "circuit": "Gokarna Town & Temples",
+    "tags": [
+     "Spiritual",
+     "Pilgrimage",
+     "Temple"
+    ],
+    "crowd": "Busy at weekends and festivals",
+    "duration": "20-30 min",
+    "overview": "A Ganesha temple at the end of the main market street, a short walk from the Mahabaleshwar Temple. Pilgrims traditionally visit it first.",
+    "whyFamous": "By tradition this is the Ganesha who, disguised as a boy, tricked Ravana into placing the Atmalinga on the ground at Gokarna. The temple is where the Maha Shivaratri chariot procession begins.",
+    "bestTime": "October to February is the most comfortable; early morning and the evening session are quieter. Maha Shivaratri (February or March) brings very large crowds and a chariot procession.",
+    "history": "",
+    "notes": "Dress modestly and remove footwear; ask locally about dress rules, which at the main temple are strict. Hours and rules on touching the idol change, so check locally. The temple stands at the end of Car Street, which is lined with shops.",
+    "mapQuery": "Maha Ganapati Temple, Gokarna, Karnataka",
+    "nearby": [
+     "mahabaleshwar-temple-gokarna",
+     "koti-teertha-gokarna",
+     "bhadrakali-temple-gokarna"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "koti-teertha-gokarna",
+   "destinationId": "gokarna",
+   "fields": {
+    "name": "Koti Teertha",
+    "area": "Gokarna town",
+    "circuit": "Gokarna Town & Temples",
+    "tags": [
+     "Spiritual",
+     "Pilgrimage",
+     "Water"
+    ],
+    "crowd": "Busiest at festivals and early mornings",
+    "duration": "15-30 min",
+    "overview": "A sacred tank in the middle of the town, a few steps from the Mahabaleshwar Temple, ringed by small shrines and steps.",
+    "whyFamous": "Pilgrims bathe or take a purification dip here before darshan; the Panchalinga yatra around Gokarna's shrines begins at the tank.",
+    "bestTime": "Early morning, before temple darshan; October to February is most comfortable.",
+    "history": "",
+    "notes": "Treat it as a sacred site: modest dress, no soaps or littering, and follow priests' guidance if bathing. Water quality and access can vary, so check locally.",
+    "mapQuery": "Koti Teertha, Gokarna, Karnataka",
+    "nearby": [
+     "mahabaleshwar-temple-gokarna",
+     "maha-ganapati-temple-gokarna",
+     "gokarna-main-beach"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gokarna,_February,_2018-7.jpg",
+     "caption": "A temple tank at Gokarna with steps and reflections"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_holy_Pushkarani_at_Gokarna.jpg",
+     "caption": "The holy pushkarani (temple tank) at Gokarna"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "bhadrakali-temple-gokarna",
+   "destinationId": "gokarna",
+   "fields": {
+    "name": "Bhadrakali Temple",
+    "area": "Gokarna town",
+    "circuit": "Gokarna Town & Temples",
+    "tags": [
+     "Spiritual",
+     "Temple"
+    ],
+    "crowd": "Quiet apart from festivals",
+    "duration": "20-30 min",
+    "overview": "A temple of the goddess Parvati as Bhadrakali, one of Gokarna's three best-known temples alongside Mahabaleshwar and Maha Ganapati.",
+    "whyFamous": "Legend links Ravana to both the Mahabaleshwar lingam and the Bhadrakali Temple, and the temple is on the Panchalinga yatra route of Gokarna shrines.",
+    "bestTime": "October to February is the most comfortable; early morning and the evening session are quieter. Maha Shivaratri (February or March) brings very large crowds and a chariot procession.",
+    "history": "",
+    "notes": "Practical details such as hours and dress rules were not confirmed from a reliable source: assume the same modest dress as the other Gokarna temples and check locally.",
+    "mapQuery": "Bhadrakali Temple, Gokarna, Karnataka",
+    "nearby": [
+     "mahabaleshwar-temple-gokarna",
+     "maha-ganapati-temple-gokarna",
+     "koti-teertha-gokarna"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "gokarna-main-beach",
+   "destinationId": "gokarna",
+   "fields": {
+    "name": "Gokarna Main Beach",
+    "area": "Gokarna town",
+    "circuit": "Gokarna Town & Temples",
+    "tags": [
+     "Beach",
+     "Famous",
+     "Sunset",
+     "Safety"
+    ],
+    "crowd": "Pilgrims and day visitors; livelier at sunset",
+    "duration": "1-2 hours",
+    "overview": "The long town beach beside the Mahabaleshwar Temple, where pilgrims bathe and where the river and sea meet.",
+    "whyFamous": "It is the beach of the pilgrim town, popular for sunsets and for rituals rather than for swimming.",
+    "bestTime": "October to February; avoid the sea in the monsoon.",
+    "history": "",
+    "notes": "Sea safety: this coast has drownings. A medical student was reported drowned after being swept away by strong waves at Gokarna Beach in January 2026 (lifeguards were present), and three Bengaluru visitors drowned at Dubbanshashi Beach near Gokarna on 1 November 2026. Tourism pages describe the town beach as unsuitable for swimming because of strong currents. Obey flags, warning signs and lifeguards, stay in designated areas, and stay out of the water in rough conditions or during monsoon alerts. Check locally for current advice.",
+    "mapQuery": "Gokarna Beach, Karnataka",
+    "nearby": [
+     "mahabaleshwar-temple-gokarna",
+     "koti-teertha-gokarna",
+     "kudle-beach"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gokarna_Main_Beach_in_January_2023.jpg",
+     "caption": "Gokarna Main Beach and the headland, seen from above"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gokarna_main_beach,_February,_2018.jpg",
+     "caption": "Visitors on the sand at Gokarna Beach"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kudle-beach",
+   "destinationId": "gokarna",
+   "fields": {
+    "name": "Kudle Beach",
+    "area": "South of Gokarna town",
+    "circuit": "Southern Beaches",
+    "tags": [
+     "Beach",
+     "Famous",
+     "Sunset",
+     "Cafes"
+    ],
+    "crowd": "Busy in season, especially at sunset",
+    "duration": "2-4 hours",
+    "overview": "A long, C-shaped west-facing beach ringed by hills, a short distance south of town with beach cafes, huts and yoga spots.",
+    "whyFamous": "The most accessible of Gokarna's beaches for a first visit, and the usual start of the cliff walk to Om, Half Moon and Paradise beaches.",
+    "bestTime": "November to February is ideal; April to June is quieter but very hot; the sea is rough in the monsoon.",
+    "history": "",
+    "notes": "Vehicles cannot reach the sand, so the last stretch is on foot (autos run from town). One tourism page says there are no lifeguards. Sea safety: this coast has drownings. A medical student was reported drowned after being swept away by strong waves at Gokarna Beach in January 2026 (lifeguards were present), and three Bengaluru visitors drowned at Dubbanshashi Beach near Gokarna on 1 November 2026. Tourism pages describe the town beach as unsuitable for swimming because of strong currents. Obey flags, warning signs and lifeguards, stay in designated areas, and stay out of the water in rough conditions or during monsoon alerts. Check locally for current advice.",
+    "mapQuery": "Kudle Beach, Gokarna, Karnataka",
+    "nearby": [
+     "gokarna-main-beach",
+     "om-beach-gokarna",
+     "gokarna-beach-trek"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kudle_beach_gokarna.jpg",
+     "caption": "Kudle Beach and its hills"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_in_the_Arabian_sea,_Kudle_Beach,_Gokarna,_Karnataka.jpg",
+     "caption": "Sunset over the Arabian Sea at Kudle Beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dhaba_at_kudle_beach.jpg",
+     "caption": "Cafes above the sand at Kudle Beach"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "om-beach-gokarna",
+   "destinationId": "gokarna",
+   "fields": {
+    "name": "Om Beach",
+    "area": "South of Gokarna town",
+    "circuit": "Southern Beaches",
+    "tags": [
+     "Beach",
+     "Famous",
+     "Water sports"
+    ],
+    "crowd": "Busy in season",
+    "duration": "2-4 hours",
+    "overview": "A south-facing beach about 6 km from town, named for its Om-shaped curve, with cafes and boat or water-sport operators at the busier end.",
+    "whyFamous": "Its curved shape makes the scenery distinctive, and the semi-enclosed pool is calmer than the open coast. Dolphin-spotting boat rides and water sports are on offer.",
+    "bestTime": "October to February; sea conditions worsen from May and the beach is unsafe in the monsoon.",
+    "history": "",
+    "notes": "Rocky coves and coastal paths link it to Half Moon Beach (a short trek or boat ride). Tourism pages advise swimming with caution because water conditions can be rough. Sea safety: this coast has drownings. A medical student was reported drowned after being swept away by strong waves at Gokarna Beach in January 2026 (lifeguards were present), and three Bengaluru visitors drowned at Dubbanshashi Beach near Gokarna on 1 November 2026. Tourism pages describe the town beach as unsuitable for swimming because of strong currents. Obey flags, warning signs and lifeguards, stay in designated areas, and stay out of the water in rough conditions or during monsoon alerts. Check locally for current advice.",
+    "mapQuery": "Om Beach, Gokarna, Karnataka",
+    "nearby": [
+     "kudle-beach",
+     "half-moon-beach-gokarna",
+     "paradise-beach-gokarna",
+     "gokarna-beach-trek"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:PXL_20260103_101009613_People_and_Beach_Om_Beach_Gokarna,_Karnataka_02.jpg",
+     "caption": "Rocks and sand at Om Beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:PXL_20260103_101009613_People_and_Beach_Om_Beach_Gokarna,_Karnataka_06.jpg",
+     "caption": "Evening on Om Beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:PXL_20260103_101009613_People_and_Beach_Om_Beach_Gokarna,_Karnataka_31.jpg",
+     "caption": "Sunset on Om Beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:PXL_20260103_101009613_People_and_Beach_Om_Beach_Gokarna,_Karnataka_41.jpg",
+     "caption": "Visitors at the water's edge, Om Beach"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "half-moon-beach-gokarna",
+   "destinationId": "gokarna",
+   "fields": {
+    "name": "Half Moon Beach",
+    "area": "South of Om Beach",
+    "circuit": "Southern Beaches",
+    "tags": [
+     "Beach",
+     "Trek",
+     "Quiet"
+    ],
+    "crowd": "Quiet apart from peak weekends",
+    "duration": "1-3 hours",
+    "overview": "A small crescent beach reached by a cliffside walk from Om Beach (roughly 20-30 minutes per one trekking guide) or by boat, with few facilities.",
+    "whyFamous": "A quieter stop on the Gokarna beach walk, popular with campers and people seeking solitude.",
+    "bestTime": "November to February; the sea is rough in the monsoon; check trail conditions locally.",
+    "history": "",
+    "notes": "Carry water and snacks as facilities are minimal; wear sturdy shoes and stay clear of cliff edges. Sea safety: this coast has drownings. A medical student was reported drowned after being swept away by strong waves at Gokarna Beach in January 2026 (lifeguards were present), and three Bengaluru visitors drowned at Dubbanshashi Beach near Gokarna on 1 November 2026. Tourism pages describe the town beach as unsuitable for swimming because of strong currents. Obey flags, warning signs and lifeguards, stay in designated areas, and stay out of the water in rough conditions or during monsoon alerts. Check locally for current advice.",
+    "mapQuery": "Half Moon Beach, Gokarna, Karnataka",
+    "nearby": [
+     "om-beach-gokarna",
+     "paradise-beach-gokarna",
+     "gokarna-beach-trek"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Half_Moon_beach,_Gokarna.jpg",
+     "caption": "Palms above the sea at Half Moon Beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:PXL_20260103_091848995.MP_Half_Moon_Beach_Gokarna_Karnatak_01.jpg",
+     "caption": "The sand and rocks of Half Moon Beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:1-Halfmoon_beach_Gokarna_Karnatak_India.jpg",
+     "caption": "Surf at the water's edge, Half Moon Beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:5-Halfmoon_beach_Gokarna_Karnatak_India.jpg",
+     "caption": "Half Moon Beach seen from the sea"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "paradise-beach-gokarna",
+   "destinationId": "gokarna",
+   "fields": {
+    "name": "Paradise Beach (Full Moon Beach)",
+    "area": "South of Half Moon Beach",
+    "circuit": "Southern Beaches",
+    "tags": [
+     "Beach",
+     "Trek",
+     "Camping",
+     "Remote"
+    ],
+    "crowd": "Quiet; camping crowds at weekends",
+    "duration": "2-4 hours",
+    "overview": "The most remote of the southern beaches, reached by trekking past Half Moon Beach or by boat from Om, with rocky shore and limited facilities.",
+    "whyFamous": "Also called Full Moon Beach, it is the far end of the Gokarna beach walk and a popular place to camp.",
+    "bestTime": "November to February; avoid the sea in the monsoon.",
+    "history": "",
+    "notes": "Facilities are very limited, so carry water and plan your return before dark. Tourism pages treat it as a camping spot; check locally on current rules. Drownings have been reported here in past years. Sea safety: this coast has drownings. A medical student was reported drowned after being swept away by strong waves at Gokarna Beach in January 2026 (lifeguards were present), and three Bengaluru visitors drowned at Dubbanshashi Beach near Gokarna on 1 November 2026. Tourism pages describe the town beach as unsuitable for swimming because of strong currents. Obey flags, warning signs and lifeguards, stay in designated areas, and stay out of the water in rough conditions or during monsoon alerts. Check locally for current advice.",
+    "mapQuery": "Paradise Beach, Gokarna, Karnataka",
+    "nearby": [
+     "half-moon-beach-gokarna",
+     "om-beach-gokarna",
+     "gokarna-beach-trek"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:PXL_20260103_051305830.MP_Belekan_Beach_Paradise_Beach_Huts,_Belekan,_Karnataka_581326_01.jpg",
+     "caption": "The headland above Paradise Beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:PXL_20260103_054657562.MP_Paradise_beach_gokarna_Paradise_Beach_Trail,_Gokarna,_Karnataka_581326_15.jpg",
+     "caption": "A boat off the rocky coast near Paradise Beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:PXL_20260103_054657562.MP_Paradise_beach_gokarna_Paradise_Beach_Trail,_Gokarna,_Karnataka_581326_25.jpg",
+     "caption": "Wooded cliffs and rocks along the Paradise Beach trail"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "gokarna-beach-trek",
+   "destinationId": "gokarna",
+   "fields": {
+    "name": "Gokarna Beach Trek",
+    "area": "Kudle to Paradise",
+    "circuit": "Southern Beaches",
+    "tags": [
+     "Trek",
+     "Beach",
+     "Scenic"
+    ],
+    "crowd": "Busy on weekends in season",
+    "duration": "Half day to full day",
+    "overview": "A coastal walk linking Kudle, Om, Half Moon and Paradise beaches over headlands and cliff paths, with short stretches along the sand.",
+    "whyFamous": "The classic way to see the southern beaches: each cove is different, and the walk avoids the road.",
+    "bestTime": "Cooler months, October to February; start early to avoid the midday heat.",
+    "history": "",
+    "notes": "Published times vary widely (about 2-4 hours up to a half day), so allow extra. Carry water, sun protection and sturdy shoes, and do not walk the cliffs at night or in the monsoon. Boats connect Om to the farther beaches. Check locally for trail conditions.",
+    "mapQuery": "Kudle Beach, Gokarna, Karnataka",
+    "nearby": [
+     "kudle-beach",
+     "om-beach-gokarna",
+     "half-moon-beach-gokarna",
+     "paradise-beach-gokarna"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:PXL_20260103_091848995.MP_Half_Moon_Beach_Gokarna_Karnatak_06.jpg",
+     "caption": "A steep dry trail on the cliffs near Half Moon Beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2-Halfmoon_beach_Gokarna_Karnatak_India.jpg",
+     "caption": "A hand-painted sign pointing to Half Moon and Paradise Beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:PXL_20260103_054657562.MP_Paradise_beach_gokarna_Paradise_Beach_Trail,_Gokarna,_Karnataka_581326_31.jpg",
+     "caption": "Walkers on the rocks along the Paradise Beach route"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "mirjan-fort",
+   "destinationId": "gokarna",
+   "fields": {
+    "name": "Mirjan Fort",
+    "area": "Mirjan, near Kumta",
+    "circuit": "Day Trips: Mirjan & Yana",
+    "tags": [
+     "Heritage",
+     "Fort",
+     "Day trip"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A ruined laterite fort on the bank of the Aghanashini river, about 21 km from Gokarna and half a kilometre off the national highway, reached by wide steps and set in green grounds.",
+    "whyFamous": "One of the best-kept historic sites on the coast: a double-walled fort covering about 4 hectares, with four entrances, bastions, a moat and interlinked wells, now being restored by the Archaeological Survey of India.",
+    "bestTime": "Best in and just after the monsoon when the fort is green, but any time from September to February is fine.",
+    "history": "Accounts of who built Mirjan Fort differ. One tradition credits Rani Chennabhairadevi of Gersoppa, the Pepper Queen, in the 16th century; others credit the Bijapur governor Sharif-ul-Mulk, and the Archaeological Survey of India describes building over 1608-1640. The Marathas captured it in 1757 and the British under Major Torriano took it between 1783 and 1784. The Mirjan port was used to ship pepper, saltpetre and betel nut. ASI excavations in 2000-01 found laterite structures, a water tank, cannonballs and a Portuguese gold coin dated 1652.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mirjan_Fort",
+    "notes": "Entry is free; published opening hours disagree (8-18 or 9-17 in different listings), so check locally. Wear grippy shoes on wet steps and watch for snakes in vegetation.",
+    "mapQuery": "Mirjan Fort, Kumta, Karnataka",
+    "nearby": [
+     "yana-caves"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mirjan_fort_-_Main_entrance.jpg",
+     "caption": "The round bastion and entrance of Mirjan Fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mirjan_fort_(11).jpg",
+     "caption": "A bastion of the moss-covered laterite fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mirjan_fort_(7).jpg",
+     "caption": "The fort wall and bastion above the green court"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mirjan_fort(16).jpg",
+     "caption": "Interior structures and walls of Mirjan Fort"
+    }
+   ]
+  },
+  {
+   "id": "yana-caves",
+   "destinationId": "gokarna",
+   "fields": {
+    "name": "Yana Rocks and Caves",
+    "area": "Yana, Kumta taluk",
+    "circuit": "Day Trips: Mirjan & Yana",
+    "tags": [
+     "Nature",
+     "Geology",
+     "Trek",
+     "Day trip"
+    ],
+    "crowd": "Crowded at Maha Shivaratri and weekends",
+    "duration": "2-3 hours",
+    "overview": "Two black limestone rock outcrops, the Bhairaveshvara Shikhara (about 120 m) and the Mohini Shikhara (about 90 m), rising from forest in the Western Ghats, with a cave temple at the foot of the first.",
+    "whyFamous": "The jagged karst towers are unlike anything else on the coast. A natural lingam made of stalactites and stalagmites sits in the cave, with water dripping over a self-manifested idol.",
+    "bestTime": "October to March is recommended for easier trails; the monsoon brings mist and green forest but slippery paths and leeches.",
+    "history": "Local lore ties the site to the demon Bhasmasura, who could burn anyone he touched on the head; Shiva hid in the rocks and Vishnu, as Mohini, tricked the demon into burning himself, and the heat is said to have blackened the stone. Geologists describe about 61 karst formations within 3 km of the village, formed by weathering of Precambrian dolomite and limestone about 2.7 billion years ago. In 2026 the Geological Survey of India recognised Yana as a site of national geological heritage.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Yana,_India",
+    "notes": "About 50 km from Gokarna by road. Karnataka Tourism lists 8:00-18:00 daily with a small Forest Department fee and a plastic deposit; verify. Remove footwear for the cave passage, keep silent in the temple, do not touch the formations, and avoid bright torches near bats. Approach routes differ by source (a short paved walk from one side, a forest trail from the other), so confirm the route and current road condition locally. Allow 2-3 hours.",
+    "mapQuery": "Yana Caves, Uttara Kannada, Karnataka",
+    "nearby": [
+     "mirjan-fort"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yana,_Uttara_Kannada_Dist,_Karnataka.jpg",
+     "caption": "The Bhairaveshvara Shikhara, Yana"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yana_Rocks_-_7.jpg",
+     "caption": "A stairway into the cave passage at Yana"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Shiva_Rock,_Yana.jpg",
+     "caption": "The great rock at Yana, with visitors below"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohini_Betta.jpg",
+     "caption": "Limestone rock formations at Yana"
+    }
+   ]
+  },
+  {
+   "id": "murudeshwar-temple",
+   "destinationId": "gokarna",
+   "fields": {
+    "name": "Murudeshwar Temple",
+    "area": "Murudeshwar",
+    "circuit": "Day Trips: Honnavar & Murudeshwar",
+    "tags": [
+     "Famous",
+     "Temple",
+     "Beach",
+     "Day trip"
+    ],
+    "crowd": "Busy; peaks on weekends and festivals",
+    "duration": "2-3 hours",
+    "overview": "A hill-top Shiva temple on Kanduka Hill, surrounded on three sides by the sea, with a very tall Shiva statue and a modern gopura. A long day trip, about 80 km from Gokarna.",
+    "whyFamous": "The 123 ft (37 m) Shiva statue, described as the third tallest in the world, and a 20-storey Raja Gopura built in 2008 (249.5 ft) make it one of the most photographed sights on the coast.",
+    "bestTime": "October to February; the sea is rough in the monsoon.",
+    "history": "According to regional legend, Murudeshwar marks the spot where the cloth covering Shiva's Atmalinga fell when Ravana threw it away in anger after Ganesha had set the Atmalinga down at Gokarna. The statue took about two years to build and cost about 50 million rupees.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Murdeshwar",
+    "notes": "There is a dress code for the temple; confirm it and the hours locally. A lift to the top of the gopura gives a view of the statue. Check current road and train options before planning it as a day trip from Gokarna; an overnight stay nearby may suit better.",
+    "mapQuery": "Murudeshwar Temple, Karnataka",
+    "nearby": [
+     "apsarakonda-honnavar"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murudeshwar_temple,_Karnataka,_Sea_View.jpg",
+     "caption": "Fishing boats on the sea at Murudeshwar"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rainy_Day_during_the_Monsoon_in_Murudeshwar.jpg",
+     "caption": "Surf and mist at the shore beside the temple during the monsoon"
+    }
+   ]
+  },
+  {
+   "id": "apsarakonda-honnavar",
+   "destinationId": "gokarna",
+   "fields": {
+    "name": "Apsarakonda",
+    "area": "Honnavar",
+    "circuit": "Day Trips: Honnavar & Murudeshwar",
+    "tags": [
+     "Beach",
+     "Waterfall",
+     "Day trip"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A small village beach near Honnavar with a temple, a pond that gives the place its name ('pond of angels'), a lagoon and waterfalls behind the Maha Ganapati and Ugra Narasimha temple.",
+    "whyFamous": "A little-visited stop with a mix of beach, falls and a Pandava cave, about 8 km from Honnavar bus stand.",
+    "bestTime": "The falls are best after the rains; the sea is rough in the monsoon. Check locally whether they are flowing.",
+    "history": "",
+    "notes": "Honnavar lies south of Gokarna and the trip is a long add-on rather than a short hop; check distances and transport before you go. Facilities are basic.",
+    "mapQuery": "Apsarakonda, Honnavar, Karnataka",
+    "nearby": [
+     "murudeshwar-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ApsarakondaTemple.JPG",
+     "caption": "The temple at Apsarakonda"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ApsarakondaBeachFarView.JPG",
+     "caption": "A pond with the sea beyond, Apsarakonda"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ApsarakondaBeachNearView.JPG",
+     "caption": "Apsarakonda beach"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  }
+ ]
+}
