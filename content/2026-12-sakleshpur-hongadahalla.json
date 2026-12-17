@@ -1,0 +1,38 @@
+{
+  "destinations": [],
+  "places": [
+    {
+      "id": "hongadahalla",
+      "destinationId": "sakleshpur",
+      "fields": {
+        "name": "Hongadahalla",
+        "area": "Near Yedakumeri",
+        "circuit": "Bisle Ghat & Peaks",
+        "tags": [
+          "Village",
+          "Homestay",
+          "Offbeat",
+          "Western Ghats"
+        ],
+        "crowd": "Quiet, rural and low-key",
+        "duration": "Half day, or a night at a homestay",
+        "overview": "A quiet Malnad village in Sakleshpur taluk, Hassan district, in Western Ghats country near Yedakumeri. It has a gram panchayat of its own, and the 2011 Census recorded about 894 residents in 253 households. Visitors mostly come for the scenery, village homestays and as a base for the viewpoints and waterfalls around it.",
+        "whyFamous": "Known as a peaceful base in the Western Ghats rather than for any single sight: homestays, forest views, and a reach of viewpoints, hills and falls nearby. Yedakumeri railway station is the nearest station, and Mangalore International Airport is the nearest airport.",
+        "bestTime": "October to February for clear views and easier walking. June to September is very wet, and rough hill approaches and ghat roads can become difficult.",
+        "history": "",
+        "historySourceUrl": "",
+        "notes": "Expect limited shops, and banks and ATMs are generally outside the village, so carry cash. Rough hill approaches are usually done by local jeep; ask your homestay to arrange it. Places listed as nearby in local summaries, not individually checked here: Kaginahare viewpoint and fort, Patla Betta, Hosahalli Gudda, Hethur Gudda, Mookanamane Abbi Falls, Mallalli Falls, Donigal small falls and Mankanahalli lake. Confirm distances, access and any forest-department permission locally before you go. The post office for PIN 573123 is reported under Hethur.",
+        "mapQuery": "Hongadahalla, Sakleshpur, Hassan, Karnataka",
+        "nearby": [
+          "yedakumeri",
+          "bisle-view-point"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    }
+  ]
+}
