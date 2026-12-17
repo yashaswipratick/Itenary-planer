@@ -1,0 +1,751 @@
+{
+ "destinations": [
+  {
+   "id": "kodaikanal",
+   "fields": {
+    "name": "Kodaikanal",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "tagline": "Lakeside hill station of cliffs, pine forests and shola grassland",
+    "summary": "Kodaikanal sits at about 2,225 m on the southern Palani Hills, in Dindigul district. Founded in 1845 as a refuge from the heat of the plains, it grew around an artificial lake made in 1863, and is known as the Princess of Hill Stations. Visitors come for the lake, Coaker's Walk, the Pillar Rocks and pine woods, waterfalls and high shola grasslands. Check the current e-pass and entry rules before you travel.",
+    "bestTime": "Cool and dry from October to March is fine for views, but nights are cold. April to June is the busiest season, with flower shows and the heaviest traffic. The monsoon brings mist, rain and full waterfalls, and views are often hidden. A vehicle e-pass has been in force; check locally for 2026 rules and fees.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kodaikanal"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodai_lake.jpg",
+    "caption": "Kodaikanal Lake and the town among the Palani Hills"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "kodaikanal-lake",
+   "destinationId": "kodaikanal",
+   "fields": {
+    "name": "Kodaikanal Lake",
+    "area": "Town centre",
+    "circuit": "Town & Lake",
+    "tags": [
+     "Famous",
+     "Lake",
+     "Boating",
+     "Family"
+    ],
+    "crowd": "Very busy in April to June and on holidays",
+    "duration": "1.5-3 hours",
+    "overview": "A star-shaped artificial lake in the middle of the town, about 45 hectares, ringed by a shore about 5 km round. Rowboats and pedal boats can be hired at the Boat Club.",
+    "whyFamous": "The heart of Kodaikanal: the hill station was built around this lake, and almost every visit starts with a boat ride or a walk round the shore.",
+    "bestTime": "Year-round; mornings are quietest and misty. April to June is the crowded season, with boat pageants and flower shows. Heavy rain months (October to December) bring grey, wet days.",
+    "notes": "Tamil Nadu has required an e-pass for tourist vehicles entering Kodaikanal (apply on the official state portal; it should be free, so treat any site charging for it as unofficial). The Madras High Court set daily vehicle caps for the 2025 summer season (4,000 on weekdays, 6,000 at weekends, as reported). Whether the pass and caps apply in 2026 and at what rate: check locally before you go. Boat hire prices and timings change; ask at the Boat Club. Take a rain layer at any time of year.",
+    "mapQuery": "Kodaikanal Lake, Tamil Nadu",
+    "nearby": [
+     "bryant-park-kodaikanal",
+     "coakers-walk",
+     "silver-cascade-kodaikanal",
+     "kurinji-andavar-temple"
+    ],
+    "history": "The lake was made in 1863 under Sir Vere Levinge, then Collector of Madurai, by damming three streams in a marshy hollow. The Kodaikanal Boat Club dates from 1890. The overflow leaves the lake and drops as the Silver Cascade, a few kilometres down the ghat road.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kodaikanal_Lake",
+    "officialUrl": "https://www.tamilnadutourism.tn.gov.in/destinations/kodaikanal-lake"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boating_in_Kodaikanal_Lake_with_Mist.jpg",
+     "caption": "Pedal boats on Kodaikanal Lake on a misty day"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodai_lake.jpg",
+     "caption": "The lake and town seen from above"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:'Kodaikanal'_Upper_Lake_View_Rural_Tamil_Nadu_India_November_2013.jpg",
+     "caption": "A view over the lake from the hillside"
+    }
+   ]
+  },
+  {
+   "id": "bryant-park-kodaikanal",
+   "destinationId": "kodaikanal",
+   "fields": {
+    "name": "Bryant Park",
+    "area": "Lake east shore",
+    "circuit": "Town & Lake",
+    "tags": [
+     "Garden",
+     "Flowers",
+     "Family"
+    ],
+    "crowd": "Busy in May during the flower show",
+    "duration": "45-90 min",
+    "overview": "A landscaped botanical-style park on the eastern side of the lake, with rose beds, hydrangea hedges and shaded lawns.",
+    "whyFamous": "Known for its annual flower show, held in May, when the beds are planted for the summer crowds.",
+    "bestTime": "May for the flower show; otherwise any dry morning. Hydrangeas flower in the cooler months.",
+    "notes": "Check opening hours and entry fee on the day. Flower-show dates are set each year by the horticulture department: check locally.",
+    "mapQuery": "Bryant Park, Kodaikanal",
+    "nearby": [
+     "kodaikanal-lake",
+     "coakers-walk"
+    ],
+    "history": "The park is named after the British officer who laid it out.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kodaikanal"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flower_Show_in_Bryant_Park,_Kodaikanal.jpg",
+     "caption": "Beds in bloom at the Bryant Park flower show"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowers_at_Bryant_Park_Kodaikanal,_India.jpg",
+     "caption": "Hydrangeas in the park"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birds_of_paradise_(Crane_flower)_at_Bryant_park,_Kodaikanal.jpg",
+     "caption": "Bird of paradise flower in the park"
+    }
+   ]
+  },
+  {
+   "id": "coakers-walk",
+   "destinationId": "kodaikanal",
+   "fields": {
+    "name": "Coaker's Walk",
+    "area": "South-east ridge",
+    "circuit": "Town & Lake",
+    "tags": [
+     "Famous",
+     "Viewpoint",
+     "Walk",
+     "Sunrise"
+    ],
+    "crowd": "Busy by mid-morning; quiet at sunrise",
+    "duration": "45-60 min",
+    "overview": "A paved walkway of about 1 km along the edge of the steep south-east slopes, with clear views of the valley and the plains far below when the cloud lifts.",
+    "whyFamous": "The classic first walk in Kodaikanal: an easy path with big drops and long views, and the best place in town to watch the sun rise over the plains.",
+    "bestTime": "Early morning for sunrise and clear air; cloud often fills the valley by late morning, which can be beautiful or a total whiteout.",
+    "notes": "La Saleth Church stands near the walk. Keep to the railings; the drop is steep. Entry rules and fees: check locally.",
+    "mapQuery": "Coaker's Walk, Kodaikanal",
+    "nearby": [
+     "kodaikanal-lake",
+     "bryant-park-kodaikanal",
+     "kurinji-andavar-temple"
+    ],
+    "history": "The path was cut in 1872 by Lieutenant Coaker along the steep ridge, who also drew up a descriptive map of the area.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kodaikanal"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_Coaker's_Walk_in_Kodaikanal.jpg",
+     "caption": "Valley and hillside houses seen from the walk"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hillview_of_Kodaikanal_from_Coaker's_Walk.jpg",
+     "caption": "Green ridges below the path"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodaikanal_Wildlife_Sanctuary-Coaker's_Walk-WUS04976.jpg",
+     "caption": "Sunrise over the plains from Coaker's Walk"
+    }
+   ]
+  },
+  {
+   "id": "kurinji-andavar-temple",
+   "destinationId": "kodaikanal",
+   "fields": {
+    "name": "Kurinji Andavar Temple",
+    "area": "Town edge",
+    "circuit": "Town & Lake",
+    "tags": [
+     "Temple",
+     "Spiritual",
+     "Murugan"
+    ],
+    "crowd": "Quiet except festival days",
+    "duration": "30-45 min",
+    "overview": "A hill temple to Murugan on the edge of town with a colourful gopura and a view across the valley.",
+    "whyFamous": "Named for the kurinji flower, which blooms in the hills only once in about twelve years.",
+    "bestTime": "Year-round; early morning is calm. Check the temple's own opening hours, which have a midday break.",
+    "notes": "A working temple: dress modestly and leave footwear outside. Follow the temple's photography rules.",
+    "mapQuery": "Kurinji Andavar Temple, Kodaikanal",
+    "nearby": [
+     "coakers-walk",
+     "kodaikanal-lake"
+    ],
+    "history": "The temple was built in 1924 and is dedicated to Lord Murugan; its name comes from the kurinji flower of the hills.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kodaikanal"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kurinji_Andavar_Temple_02.jpg",
+     "caption": "The temple entrance and gopura"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kurinji_Andavar_Temple_01.jpg",
+     "caption": "The temple wall and complex"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kurinji_Andavar_Temple_03.jpg",
+     "caption": "The gopura against the sky"
+    }
+   ]
+  },
+  {
+   "id": "shembaganur-museum",
+   "destinationId": "kodaikanal",
+   "fields": {
+    "name": "Shembaganur Museum of Natural History",
+    "area": "Shembaganur",
+    "circuit": "Town & Lake",
+    "tags": [
+     "Museum",
+     "Nature",
+     "Family",
+     "Wildlife"
+    ],
+    "crowd": "Small and quiet; short opening window",
+    "duration": "45-60 min",
+    "overview": "A small natural history museum with preserved animals, birds, reptiles, plant specimens and a section of coins and artefacts, run by the Sacred Heart College campus.",
+    "whyFamous": "A rainy-day stop that shows the plants and animals of the Palani Hills, with a large herbarium collection.",
+    "bestTime": "Any time, but it opens only for short windows; Wikipedia lists 10-11 am and 3-5 pm. Check locally.",
+    "notes": "Opening hours are short and may differ from the listed times; confirm before the 5 km trip from the lake. An orchidarium is attached, according to the main Kodaikanal article.",
+    "mapQuery": "Museum of Natural History, Shembaganur, Kodaikanal",
+    "nearby": [
+     "kodaikanal-lake",
+     "bear-shola-falls"
+    ],
+    "history": "The museum was founded in 1895 and revived in 1951 by Father Ugarthe, a Spanish missionary. It holds a collection of about 2,500 plant species and more than 500 kinds of animals.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Shembaganur_Museum_of_Natural_History"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodaikanal-Sacred_Heart_Convent-Museum_of_Natural_History-04752.jpg",
+     "caption": "Museum building and its carved wall"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodaikanal-Sacred_Heart_Convent-Museum_of_Natural_History-04734.jpg",
+     "caption": "Birds displayed in the bird gallery"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodaikanal-Sacred_Heart_Convent-Museum_of_Natural_History-04739.jpg",
+     "caption": "Coin collection"
+    }
+   ]
+  },
+  {
+   "id": "solar-observatory-kodaikanal",
+   "destinationId": "kodaikanal",
+   "fields": {
+    "name": "Kodaikanal Solar Observatory",
+    "area": "Observatory Road",
+    "circuit": "Town & Lake",
+    "tags": [
+     "Science",
+     "Heritage",
+     "Astronomy"
+    ],
+    "crowd": "Few visitors; limited visiting windows",
+    "duration": "1-2 hours",
+    "overview": "A historic solar observatory run by the Indian Institute of Astrophysics at about 2,343 m, with a small museum, domes and an old telescope.",
+    "whyFamous": "India's oldest continuous record of daily sun observations; the Evershed effect in sunspots was first detected here in January 1909.",
+    "bestTime": "Clear mornings; night-sky viewing is only on organised dates. Check with the institute.",
+    "notes": "Public tours, museum visits and night sky viewing are offered by the institute at set times; hours change, so check its website or ask locally. Photography rules may apply.",
+    "mapQuery": "Kodaikanal Solar Observatory",
+    "nearby": [
+     "pine-forest-kodaikanal",
+     "pillar-rocks-kodaikanal"
+    ],
+    "history": "After the famine in Madras Presidency, a committee chaired by Lord Kelvin decided on 20 July 1893 to set up a solar physics observatory at Kodaikanal for its dust-free southern high-altitude site. Charles Michie Smith was named superintendent, and the observatory was founded on 1 April 1899. Observations began in 1901, and the Evershed effect was detected here in 1909. A 12 m solar tower was built in 1960. Photographs from about 117 years are being digitised.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kodaikanal_Solar_Observatory"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodaikanal_Solar_Observatory-WUS05240.jpg",
+     "caption": "Telescope houses and domes"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodaikanal_Solar_Observatory-05245.jpg",
+     "caption": "The observatory museum"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodaikanal_Solar_Observatory-05250.jpg",
+     "caption": "Entrance to the observatory campus"
+    }
+   ]
+  },
+  {
+   "id": "pillar-rocks-kodaikanal",
+   "destinationId": "kodaikanal",
+   "fields": {
+    "name": "Pillar Rocks",
+    "area": "Pillar Rocks Road",
+    "circuit": "Pillar Rocks & Viewpoints",
+    "tags": [
+     "Famous",
+     "Viewpoint",
+     "Cliffs",
+     "Photography"
+    ],
+    "crowd": "Very busy midday; foggy mornings are quieter",
+    "duration": "45-75 min",
+    "overview": "Three granite rock faces of about 400 ft (122 m) that rise from the valley, with a railed viewpoint and a stall area. On clear days you look down into deep green gorges; on misty days the rocks appear and disappear.",
+    "whyFamous": "The best-known sight outside the town centre, and the starting point for the Guna Caves and Pine Forest stops, which are close by.",
+    "bestTime": "Early morning and late afternoon for clear views; fog and cloud can hide the rocks entirely, especially from June to September and in the wet months.",
+    "notes": "The state tourism page gives the formations as 400 ft with a gap known as Devil's Kitchen. Entry is ticketed. In September 2025 one report mentioned a single combined ticket at the Pillar Rocks area covering Pillar Rocks, Guna Caves and the Pine Forest (Rs 30 adult, Rs 20 child, Rs 1,000 foreigner; parking Rs 50 car, Rs 20 two-wheeler); this is unconfirmed for 2026, so check locally. Timings listed online run from about 9 am to 4 or 5 pm.",
+    "mapQuery": "Pillar Rocks, Kodaikanal",
+    "nearby": [
+     "guna-caves-kodaikanal",
+     "pine-forest-kodaikanal",
+     "green-valley-view"
+    ],
+    "officialUrl": "https://www.tamilnadutourism.tn.gov.in/destinations/pillar-rocks"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pillar_Rocks,_Kodaikanal_Hills.jpg",
+     "caption": "The Pillar Rocks cliff face"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pillar_Rocks_with_forest_2017.jpg",
+     "caption": "Rock pinnacles rising from the forest"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodaikanal_Wildlife_Sanctuary-_Pillar_Rocks-WUS05113.jpg",
+     "caption": "The viewpoint terrace below the cliffs"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "guna-caves-kodaikanal",
+   "destinationId": "kodaikanal",
+   "fields": {
+    "name": "Guna Caves",
+    "area": "Pillar Rocks Road",
+    "circuit": "Pillar Rocks & Viewpoints",
+    "tags": [
+     "Famous",
+     "Caves",
+     "Film",
+     "Safety"
+    ],
+    "crowd": "Very busy; many visitors come only to look",
+    "duration": "20-40 min",
+    "overview": "Deep, narrow crevices between giant boulders, once called Devil's Kitchen. The entry to the cave itself remains closed for safety; visitors view the area from fenced viewing points.",
+    "whyFamous": "Made famous by the 1991 Tamil film Gunaa, and again by the 2024 Malayalam film Manjummel Boys, which retold a 2006 rescue here.",
+    "bestTime": "Dry mornings; paths are slippery in rain.",
+    "notes": "Do not climb the fences or enter the crevices; people have died. Entry fees and the single-ticket arrangement at Pillar Rocks may have changed: check locally.",
+    "mapQuery": "Guna Caves, Kodaikanal",
+    "nearby": [
+     "pillar-rocks-kodaikanal",
+     "pine-forest-kodaikanal"
+    ],
+    "history": "The caves were allegedly first recorded in 1821 by the British officer B. S. Ward, who called them Devil's Kitchen. They stayed little known until the 1991 film Gunaa, shot here, gave them their present name. Several people have died or disappeared in the crevices. Police recorded 16 such disappearances by 2016. The cave was shut to the public from the early 2000s to 2016, and its entrance stays closed. In 2006 a Kerala painter, Subhash Chandran, fell into a crevice and was rescued by his friend Siju David, the story behind Manjummel Boys. After the 2024 film, the approach road was reopened.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Guna_Caves"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guna_Caves,_Pillar_Rocks,_Kodaikanal,_Tamil_Nadu_-_vrtmrtn2k26_(9).jpg",
+     "caption": "The wooded rocky area at the Guna Caves viewpoint"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guna_Caves,_Pillar_Rocks,_Kodaikanal,_Tamil_Nadu_-_vrtmrtn2k26_(7).jpg",
+     "caption": "Visitors on the fenced ground near the caves"
+    }
+   ]
+  },
+  {
+   "id": "pine-forest-kodaikanal",
+   "destinationId": "kodaikanal",
+   "fields": {
+    "name": "Pine Forest",
+    "area": "Pillar Rocks Road",
+    "circuit": "Pillar Rocks & Viewpoints",
+    "tags": [
+     "Forest",
+     "Walk",
+     "Photography",
+     "Family"
+    ],
+    "crowd": "Crowded at weekends; peaceful on weekday mornings",
+    "duration": "30-60 min",
+    "overview": "A plantation of tall pines on the slope near Pillar Rocks, with a wide, root-strewn floor and a quiet, filtered light.",
+    "whyFamous": "A cool, scented walk and a favourite spot for films and photographs.",
+    "bestTime": "Mornings, when mist threads through the trunks. Avoid wet-day crowds.",
+    "notes": "Ticket arrangement may be combined with Pillar Rocks; check locally. Stay on paths and keep litter out of the plantation.",
+    "mapQuery": "Pine Forest, Kodaikanal",
+    "nearby": [
+     "pillar-rocks-kodaikanal",
+     "guna-caves-kodaikanal"
+    ],
+    "history": "In 1906 H. D. Bryant began planting pines in the south-west of Kodaikanal to grow valuable timber. The pine woods have since become a tourist attraction.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kodaikanal"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_forest,_Kodaikanal,_Tamil_Nadu.jpg",
+     "caption": "Rows of pines on the hillside"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_Forest_in_Kodaikanal.jpg",
+     "caption": "Visitors walking among the trunks"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_trees,_Kodaikanal.jpg",
+     "caption": "Pine trunks and a floor of needles"
+    }
+   ]
+  },
+  {
+   "id": "green-valley-view",
+   "destinationId": "kodaikanal",
+   "fields": {
+    "name": "Green Valley View",
+    "area": "South-west ridge",
+    "circuit": "Pillar Rocks & Viewpoints",
+    "tags": [
+     "Viewpoint",
+     "Valley",
+     "Sunset"
+    ],
+    "crowd": "Moderate; foggy by midday",
+    "duration": "30-45 min",
+    "overview": "A cliff-edge viewpoint about 5 km from the lake, looking over a deep valley and, below, the Vaigai dam.",
+    "whyFamous": "A big drop and long view into the valley, easy to combine with Pillar Rocks and Pine Forest.",
+    "bestTime": "Early morning or late afternoon; fog is common.",
+    "notes": "The spot is also known as Suicide Point; the cliff edge is steep, so stay behind the railing.",
+    "mapQuery": "Green Valley View, Kodaikanal",
+    "nearby": [
+     "pillar-rocks-kodaikanal",
+     "pine-forest-kodaikanal",
+     "dolphins-nose-kodaikanal"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_Sucide_Point,_Kodikanal.jpg",
+     "caption": "The valley seen from the viewpoint"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodaikanal_Suicide_Point.JPG",
+     "caption": "A misty cliff edge at Green Valley View"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monkey_at_suicide_point.JPG",
+     "caption": "A macaque at the viewpoint"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "dolphins-nose-kodaikanal",
+   "destinationId": "kodaikanal",
+   "fields": {
+    "name": "Dolphin's Nose",
+    "area": "Outskirts",
+    "circuit": "Pillar Rocks & Viewpoints",
+    "tags": [
+     "Trek",
+     "Viewpoint",
+     "Adventure"
+    ],
+    "crowd": "Few visitors",
+    "duration": "2-3 hours return",
+    "overview": "A flat rock ledge that juts out over a steep valley, reached by a walk of about 3 km along a narrow path.",
+    "whyFamous": "A panoramic view of the valley from a ledge over the drop.",
+    "bestTime": "Dry, clear mornings; never in rain or mist.",
+    "notes": "The path is unguarded and narrow, and the ledge has a sheer drop. Go with a local guide, in daylight, and check with the forest department whether the route is open.",
+    "mapQuery": "Dolphin's Nose, Kodaikanal",
+    "nearby": [
+     "green-valley-view",
+     "pillar-rocks-kodaikanal"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dolphin_Nose,_Kodaikanal.jpg",
+     "caption": "The rock ledge of Dolphin's Nose"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wandern_in_den_Palanis.jpg",
+     "caption": "The ledge above the valley seen from the trail"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "silver-cascade-kodaikanal",
+   "destinationId": "kodaikanal",
+   "fields": {
+    "name": "Silver Cascade",
+    "area": "Ghat road",
+    "circuit": "Waterfalls",
+    "tags": [
+     "Waterfall",
+     "Family",
+     "Photography"
+    ],
+    "crowd": "Busy on weekends; best with monsoon flow",
+    "duration": "20-40 min",
+    "overview": "A tall waterfall right beside the ghat road, about 8 km from the town, formed by the overflow from Kodaikanal Lake. A railed viewing area faces the falls.",
+    "whyFamous": "The easiest waterfall to see in the hills: you stop on the road and walk a few steps.",
+    "bestTime": "After rain (June to December), when the flow is full; it can thin to a trickle in dry months.",
+    "notes": "Heights are given variously by different sources, so none is quoted here. Stay off the wet rocks near the stream.",
+    "mapQuery": "Silver Cascade, Kodaikanal",
+    "nearby": [
+     "kodaikanal-lake",
+     "bear-shola-falls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silver_Cascade_Falls_04.jpg",
+     "caption": "The falls from the roadside"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silver_Cascade_Waterfall.jpg",
+     "caption": "The viewing area in front of the cascade"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silver_cascade1.jpg",
+     "caption": "A close view of the cascade"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "bear-shola-falls",
+   "destinationId": "kodaikanal",
+   "fields": {
+    "name": "Bear Shola Falls",
+    "area": "Near the town",
+    "circuit": "Waterfalls",
+    "tags": [
+     "Waterfall",
+     "Walk",
+     "Forest"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-1.5 hours",
+    "overview": "A small forest waterfall a short distance from town, reached on a woodland path.",
+    "whyFamous": "A quick walk to a cascade inside the forest, close enough to see on a half day.",
+    "bestTime": "Right after the monsoon; the flow varies with the season.",
+    "notes": "The Kodaikanal and Palani Hills articles give different distances (2 to 3 km), so ask locally. The area falls under the forest department; check whether a ticket or pass is needed.",
+    "mapQuery": "Bear Shola Falls, Kodaikanal",
+    "nearby": [
+     "shembaganur-museum",
+     "silver-cascade-kodaikanal",
+     "pambar-falls-kodaikanal"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bear_Shola_Fall_(124168751).jpeg",
+     "caption": "Water tumbling over the rocks at Bear Shola"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:BearSholaFalls,Kodaikanal.JPG",
+     "caption": "The falls in the forest"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "pambar-falls-kodaikanal",
+   "destinationId": "kodaikanal",
+   "fields": {
+    "name": "Pambar Falls",
+    "area": "South-east of town",
+    "circuit": "Waterfalls",
+    "tags": [
+     "Waterfall",
+     "Shola",
+     "Nature"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-60 min",
+    "overview": "A waterfall on the stream leaving the Pambar Shola, about 3 km south-east of town at an elevation of around 2,120 m. It is also known as Liril Falls or Vatakanal Falls.",
+    "whyFamous": "Tied to the rare Pambar Shola forest, home to several plants found nowhere else.",
+    "bestTime": "After rain, when the stream runs full.",
+    "notes": "The surrounding shola is a protected, fragile forest. Check locally about access, as the stream and shola may need forest permission.",
+    "mapQuery": "Pambar Falls, Kodaikanal",
+    "nearby": [
+     "bear-shola-falls",
+     "kodaikanal-lake"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "berijam-lake",
+   "destinationId": "kodaikanal",
+   "fields": {
+    "name": "Berijam Lake",
+    "area": "Berijam road",
+    "circuit": "Berijam & Far Plateau",
+    "tags": [
+     "Lake",
+     "Forest",
+     "Wildlife",
+     "Permit"
+    ],
+    "crowd": "Limited daily entry; quiet",
+    "duration": "Half day",
+    "overview": "A quiet reservoir inside the forest reserve about 21 km from the lake, ringed by shola and grassland, with an eco-education centre and a viewpoint tower on the way.",
+    "whyFamous": "A peaceful forest lake where gaur, deer and birds are often seen; far quieter than the town.",
+    "bestTime": "Dry months, November to May, for clear weather. Entry is by day only.",
+    "notes": "Entry is controlled by the Tamil Nadu Forest Department: a permit is needed from the Forest Office in Kodaikanal, numbers are limited, and a check-post blocks unauthorised entry. An older report gives entry hours of 9.30 am to 3 pm, but current permit rules, fees and closures for 2026 could not be confirmed: check locally (the Forest Office in Kodaikanal) before planning. Visitors must bring their own food.",
+    "mapQuery": "Berijam Lake, Kodaikanal",
+    "nearby": [
+     "pillar-rocks-kodaikanal",
+     "mannavanur"
+    ],
+    "history": "Berijam was a swamp, and the earlier existence of a huge lake was first recorded in 1864 by Colonel Douglas Hamilton, who thought the area suitable for a military sanatorium. A dam built in 1867 under Sir Vere Levinge made the present lake, and it was later enlarged. A pipeline to supply Periyakulam was finished in 1912. A WWII transit camp building stands here, one of several on the old escape route to Kochi.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Berijam_Lake"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodaikanal_Wildlife_Sanctuary-Kodaikanal-Silent_Berijam_Lake-WUS05177.jpg",
+     "caption": "The lake and forested shores"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodaikanal_Wildlife_Sanctuary-Kodaikanal-Silent_Berijam_Lake-WUS05180.jpg",
+     "caption": "Water and shola at Berijam"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berijam_lake's_view.jpg",
+     "caption": "Forested hills near Berijam"
+    }
+   ]
+  },
+  {
+   "id": "mannavanur",
+   "destinationId": "kodaikanal",
+   "fields": {
+    "name": "Mannavanur",
+    "area": "Far plateau",
+    "circuit": "Berijam & Far Plateau",
+    "tags": [
+     "Village",
+     "Lake",
+     "Grassland",
+     "Day trip"
+    ],
+    "crowd": "Quiet",
+    "duration": "Half day",
+    "overview": "A farming village about 35 km west of Kodaikanal at roughly 1,880 m, set among grassy hills, with a small lake, a sheep research centre and terraced vegetable fields.",
+    "whyFamous": "Open meadow and lake scenery quite unlike the town, with bison, sambar and many butterflies in the surrounding forest.",
+    "bestTime": "October to March for clear weather; mornings and evenings for wildlife.",
+    "notes": "Allow about an hour by road from Kodaikanal. Forest-department permission is needed for treks in the surrounding forest. Accommodation is very limited.",
+    "mapQuery": "Mannavanur, Kodaikanal",
+    "nearby": [
+     "kukkal-caves",
+     "berijam-lake",
+     "poombarai"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sheep_Research_Center_(Mannavanur),_India.jpg",
+     "caption": "Sheep grazing on the research centre meadow"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mannavanur_Valley_2017.jpg",
+     "caption": "The valley and lake from a hillside"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manavannur_lake_kodaikanal.jpg",
+     "caption": "The lake in the grassland"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kukkal-caves",
+   "destinationId": "kodaikanal",
+   "fields": {
+    "name": "Kukkal Caves and Village",
+    "area": "Far plateau",
+    "circuit": "Berijam & Far Plateau",
+    "tags": [
+     "Village",
+     "Caves",
+     "Trek",
+     "Remote"
+    ],
+    "crowd": "Very few visitors",
+    "duration": "Full day",
+    "overview": "A remote village in the Palani Hills known for rock shelters said to have been lived in long ago, and for waterfalls and forest walks nearby.",
+    "whyFamous": "A rare off-beat trek: the Kavunji to Kukkal route crosses meadow and sholas to caves and falls.",
+    "bestTime": "Dry months; forest routes need a guide and permission.",
+    "notes": "Forest-department permission is required for treks (a forest rest house at Kukkal can be reserved through the District Forest Officer). The Kavunji-Kukkal route is described as fairly difficult; go with a guide. Nearby falls include Kudiraiyar Falls, about a 4 km walk from the village.",
+    "mapQuery": "Kukkal, Kodaikanal, Tamil Nadu",
+    "nearby": [
+     "mannavanur",
+     "poombarai"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "poombarai",
+   "destinationId": "kodaikanal",
+   "fields": {
+    "name": "Poombarai",
+    "area": "Palani Hills village",
+    "circuit": "Berijam & Far Plateau",
+    "tags": [
+     "Village",
+     "Terraces",
+     "Temple",
+     "Photography"
+    ],
+    "crowd": "Quiet",
+    "duration": "2-3 hours",
+    "overview": "A hill village about 18 km from Kodaikanal, famous for its stepped vegetable terraces on the slope below the road, and for an old Murugan temple.",
+    "whyFamous": "One of the most photographed farm landscapes in the hills, especially in mist.",
+    "bestTime": "Cool months, when the terraces are green; early morning for mist.",
+    "notes": "Keep to the road and path edges, since the terraces are working farmland. The village has a forest department rest house.",
+    "mapQuery": "Poombarai, Kodaikanal",
+    "nearby": [
+     "mannavanur",
+     "kukkal-caves"
+    ],
+    "history": "The village is known for the Kuzhanthai Velappar Temple, a Murugan temple that tradition says was set up by the Tamil siddha Bhogar. A chariot festival in honour of Murugan is held each year, in Thai or Maasi (January to March), according to Wikipedia. Sources disagree on the temple's age.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Poombarai"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terraced_farming-_Kodaikanal.jpg",
+     "caption": "Terraced fields above the village"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poombarai_village_(1).jpg",
+     "caption": "Poombarai village among the hills"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poombarai_village_women.jpg",
+     "caption": "Women sowing on a terraced field"
+    }
+   ]
+  }
+ ]
+}
