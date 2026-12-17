@@ -1,0 +1,278 @@
+{
+ "destinations": [
+  {
+   "id": "coonoor",
+   "fields": {
+    "name": "Coonoor",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "tagline": "Tea-estate slopes, valley viewpoints and the toy train's halfway halt",
+    "summary": "Coonoor is the second largest hill station of the Nilgiris, at about 1,850 m at the head of the Coonoor ghat, 19 km below Ooty. It is quieter and milder than Ooty and wrapped in tea estates. Spend a day on the viewpoint road to Lamb's Rock, Lady Canning's Seat and Dolphin's Nose, walk Sim's Park, watch tea being made, and ride the Nilgiri Mountain Railway, whose rack climb ends here. Down the ghat road are Law's Falls, and a walk through a tea estate leads to the ruined Droog fort.",
+    "bestTime": "October to March is clear and pleasant. April–June is the busy summer season, with the fruit show at Sim's Park in late May. The monsoon brings mist and occasional landslides on the ghat roads. Vehicles registered outside the Nilgiris need a Nilgiris e-pass (epass.tnega.org) to enter the district; daily vehicle caps apply in busy periods.",
+    "historySourceUrl": "https://www.cleancoonoor.org/about/the-history-of-coonoor"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gandhipuram_Tea_Estate_Coonoor_Nilgiris_Jun25_A7CR_05879.jpg",
+    "caption": "Coonoor's houses spilling down a hill below a tea estate"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "sims-park-coonoor",
+   "destinationId": "coonoor",
+   "fields": {
+    "circuit": "Coonoor Town & Wellington",
+    "area": "Upper Coonoor",
+    "nearby": [
+     "coonoor-railway-station",
+     "highfield-tea-factory-coonoor",
+     "wellington-cantonment",
+     "lambs-rock-coonoor"
+    ]
+   }
+  },
+  {
+   "id": "lambs-rock-coonoor",
+   "destinationId": "coonoor",
+   "fields": {
+    "circuit": "Dolphin's Nose Road Viewpoints",
+    "nearby": [
+     "lady-cannings-seat-coonoor",
+     "dolphins-nose-coonoor",
+     "sims-park-coonoor"
+    ]
+   }
+  },
+  {
+   "id": "dolphins-nose-coonoor",
+   "destinationId": "coonoor",
+   "fields": {
+    "circuit": "Dolphin's Nose Road Viewpoints",
+    "nearby": [
+     "lady-cannings-seat-coonoor",
+     "lambs-rock-coonoor",
+     "droog-fort-coonoor"
+    ]
+   }
+  },
+  {
+   "id": "coonoor-railway-station",
+   "destinationId": "coonoor",
+   "fields": {
+    "name": "Coonoor Railway Station (Nilgiri Mountain Railway)",
+    "area": "Coonoor town",
+    "circuit": "Coonoor Town & Wellington",
+    "tags": [
+     "Heritage",
+     "Railway",
+     "Family activity"
+    ],
+    "crowd": "Busy when the toy train arrives; quiet between trains",
+    "duration": "30–45 min (or a ride to Ooty)",
+    "overview": "The main halfway station of the Nilgiri toy train, where the rack-and-pinion climb from Mettupalayam ends and the locomotive sheds stand beside the platforms.",
+    "whyFamous": "The best place to see the steam rack engines up close, and the start of the shorter, easier-to-book Coonoor–Ooty run.",
+    "bestTime": "October to March for clear views from the train; book early for April–June and holidays. The line is sometimes suspended after heavy monsoon landslides.",
+    "history": "The metre-gauge line from Mettupalayam reached Coonoor and opened for traffic in June 1899; it was extended to Fernhill in September 1908 and to Udhagamandalam on 15 October 1908. Between Kallar and Coonoor trains climb on an Abt rack-and-pinion track, the only rack railway in India, and Coonoor sits at the top end of the rack. Steam 'X' class rack locomotives work this section, while diesel engines can only run between Coonoor and Udhagamandalam. The locomotive repair shed is at Coonoor. UNESCO added the Nilgiri Mountain Railway to the Mountain Railways of India World Heritage Site in July 2005.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Nilgiri_Mountain_Railway",
+    "notes": "Seats on the through train from Mettupalayam sell out weeks ahead; the several daily Coonoor–Ooty trains are easier to book. Check the train is running after heavy rain.",
+    "mapQuery": "Coonoor Railway Station",
+    "nearby": [
+     "sims-park-coonoor",
+     "highfield-tea-factory-coonoor",
+     "wellington-cantonment"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nilgiri_Mountain_Railway-NMR_X_37396_(Neela_Kurinji)-Coonoor_Railway_Station-WUS05877.jpg",
+     "caption": "An X-class steam rack engine at Coonoor station"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coonoor-Niligiri_Mountain_Railways-India-03.jpg",
+     "caption": "A steam train arriving at Coonoor"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coonoor_Railway_Station_02.jpg",
+     "caption": "The station building above the yard"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coonoor_railway_station-Tamil_Nadu.jpg",
+     "caption": "The Coonoor station board with a preserved engine behind"
+    }
+   ]
+  },
+  {
+   "id": "highfield-tea-factory-coonoor",
+   "destinationId": "coonoor",
+   "fields": {
+    "name": "Highfield Tea Factory",
+    "area": "Upper Coonoor",
+    "circuit": "Coonoor Town & Wellington",
+    "tags": [
+     "Tea estate",
+     "Factory tour",
+     "Shopping",
+     "Family activity"
+    ],
+    "crowd": "Steady stream of tour groups; busy in season",
+    "duration": "45–90 min",
+    "overview": "A working tea factory set in its own estate on the hillside above Coonoor, where visitors can walk through the withering, rolling, drying and sorting stages and taste the tea.",
+    "whyFamous": "One of the few working Nilgiri tea factories that lets visitors see production, with estate rows right outside the door.",
+    "bestTime": "October to March; the factory runs year-round, but hours vary and it has been reported closed on Mondays.",
+    "notes": "Guides offer a quick tour and then steer you to the shop; you can look around at your own pace. Entry fees and hours differ between sources, so check locally.",
+    "mapQuery": "Highfield Tea Factory, Coonoor",
+    "nearby": [
+     "sims-park-coonoor",
+     "coonoor-railway-station",
+     "wellington-cantonment"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Highfield_Tea_Estate,_Coonoor.jpg",
+     "caption": "The Highfield factory behind its tea rows"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tea_Factory_-_%E0%B4%A4%E0%B5%87%E0%B4%AF%E0%B4%BF%E0%B4%B2_%E0%B4%AB%E0%B4%BE%E0%B4%95%E0%B5%8D%E0%B4%9F%E0%B4%B1%E0%B4%BF_01.jpg",
+     "caption": "The Highfield Tea Factory building"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "wellington-cantonment",
+   "destinationId": "coonoor",
+   "fields": {
+    "name": "Wellington Cantonment",
+    "area": "Wellington, 3 km north of Coonoor",
+    "circuit": "Coonoor Town & Wellington",
+    "tags": [
+     "Heritage",
+     "Military history",
+     "Scenic drive"
+    ],
+    "crowd": "Quiet; it is a working army station",
+    "duration": "30–60 min drive-through",
+    "overview": "An old army station just north of Coonoor on the Ooty road, home to the Madras Regimental Centre and the Defence Services Staff College, with 19th-century barracks and parade grounds among the hills.",
+    "whyFamous": "Home of the Madras Regimental Centre (the Madras Regiment is the Indian Army's oldest infantry regiment) and the Defence Services Staff College.",
+    "bestTime": "Any time of year; October to March is clearest.",
+    "history": "The station grew up beside the Badaga village of Jakkatalla. Barracks were built here from 1852 to 1860, and in 1860 the station was renamed Wellington after the Duke of Wellington. The Madras Regimental Centre has occupied the old Wellington Barracks, now Srinagesh Barracks, since February 1942. After Partition the Indian part of the Staff College at Quetta moved here, and the first course began in April 1948; it became the Defence Services Staff College once its naval and air wings were added. The town has its own stop on the Nilgiri Mountain Railway.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Wellington,_Tamil_Nadu",
+    "notes": "Wellington is an active military area: stay on public roads, follow sentries' instructions and do not photograph military buildings or personnel. The Madras Regiment museum opens to visitors only at set times, with ID and subject to army rules; the golf course belongs to the Wellington Gymkhana Club, so ask the club about playing as a visitor.",
+    "mapQuery": "Wellington Cantonment, Coonoor",
+    "nearby": [
+     "sims-park-coonoor",
+     "coonoor-railway-station",
+     "highfield-tea-factory-coonoor"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wellington_Military_Hospital_in_Coonoor,_Tamil_Nadu_-_1860's.jpg",
+     "caption": "Wellington's military hospital in the 1860s"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wellington_Railway_Station.JPG",
+     "caption": "Wellington station on the toy-train line"
+    }
+   ]
+  },
+  {
+   "id": "lady-cannings-seat-coonoor",
+   "destinationId": "coonoor",
+   "fields": {
+    "name": "Lady Canning's Seat",
+    "area": "About 9 km from Coonoor",
+    "circuit": "Dolphin's Nose Road Viewpoints",
+    "tags": [
+     "Viewpoint",
+     "Scenic",
+     "Heritage"
+    ],
+    "crowd": "Usually quiet",
+    "duration": "20–30 min",
+    "overview": "A small viewpoint in the hills about 9 km from Coonoor, looking out over tea estates and the valleys falling towards the plains.",
+    "whyFamous": "Named after Charlotte, Lady Canning, wife of the first Viceroy of India, who stayed in these hills in 1858 and painted the view.",
+    "bestTime": "October to March for clear mornings; mist often hides the view in the monsoon.",
+    "history": "The viewpoint takes its name from Charlotte Canning, wife of Charles Canning, Governor-General and first Viceroy of India. After Lord Canning moved the government temporarily to Allahabad, she spent April to June 1858 at Coonoor and Ootacamund. A watercolour of hers in the British Library, 'View of the hills near Coonoor', is inscribed as painted from the coffee plantation at Cartery on 19 April 1858.",
+    "historySourceUrl": "https://searcharchives.bl.uk/catalog/040-003280809",
+    "notes": "Combine it with Lamb's Rock and Dolphin's Nose in the same direction from town. There are few facilities.",
+    "mapQuery": "Lady Canning's Seat, Coonoor",
+    "nearby": [
+     "lambs-rock-coonoor",
+     "dolphins-nose-coonoor"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "laws-falls-coonoor",
+   "destinationId": "coonoor",
+   "fields": {
+    "name": "Law's Falls",
+    "area": "Coonoor–Mettupalayam ghat road",
+    "circuit": "Ghat Road & Droog",
+    "tags": [
+     "Waterfall",
+     "Heritage",
+     "Scenic"
+    ],
+    "crowd": "Quiet; roadside stop",
+    "duration": "20–30 min",
+    "overview": "A waterfall on the Coonoor River a few kilometres below the town, beside the main ghat road down to Mettupalayam.",
+    "whyFamous": "Named after the engineer who laid out the Coonoor ghat road that most visitors still drive up.",
+    "bestTime": "July to December, after the rains, when the river is full.",
+    "history": "Before 1871 the climb from Mettupalayam used Lt. LeHardy's old road of the 1830s, so steep at the top that a cartload needed eight pairs of oxen. The present Coonoor–Mettupalayam road, traced and laid mainly by Lieutenant (later Colonel) G. V. Law with many zigzags to ease the gradient, opened to the public in 1871. The falls on the lower Coonoor River, just above the bridge named after Lord Wenlock where his road crosses the stream, carry his name.",
+    "historySourceUrl": "https://www.cleancoonoor.org/?p=5847",
+    "notes": "Do not bathe or climb on the wet rocks; the river is badly polluted below the town. The ghat road is sometimes closed after landslides.",
+    "mapQuery": "Law's Falls, Coonoor",
+    "nearby": [
+     "droog-fort-coonoor",
+     "sims-park-coonoor"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "droog-fort-coonoor",
+   "destinationId": "coonoor",
+   "fields": {
+    "name": "Droog Fort (Bakasura Malai)",
+    "area": "Nonsuch estate, about 15 km from Coonoor",
+    "circuit": "Ghat Road & Droog",
+    "tags": [
+     "Fort",
+     "Trek",
+     "Heritage",
+     "Viewpoint"
+    ],
+    "crowd": "Quiet",
+    "duration": "3–4 hours including the walk",
+    "overview": "The ruins of a hilltop outpost on a sheer bluff above the plains, reached by a walk through the Nonsuch tea estate, with sweeping views over the ghat and Coimbatore plains.",
+    "whyFamous": "Tipu Sultan's 18th-century hill outpost, now a single ruined wall on a cliff edge high above the plains.",
+    "bestTime": "October to May; avoid the monsoon, when the path is slippery and the views are clouded.",
+    "history": "The fort, also called Bakasura Malai after a local legend of a demon who lived here, was used by Tipu Sultan as an outpost in the 18th century. Only one wall still stands. In 2023 the Tamil Nadu Tourism Development Corporation announced plans for a viewing point, food court and toilets near the ruins.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Droog_Fort,_Coonoor",
+    "notes": "There is no public transport to the start of the walk; hire a taxi. The path is steep in places and not suited to small children or the unfit. Start early and be back before dark.",
+    "mapQuery": "Droog Fort, Coonoor",
+    "nearby": [
+     "laws-falls-coonoor",
+     "dolphins-nose-coonoor"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  }
+ ]
+}
