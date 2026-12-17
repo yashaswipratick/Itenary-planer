@@ -1,0 +1,3316 @@
+{
+ "destinations": [
+  {
+   "id": "kerala-border",
+   "fields": {
+    "name": "Kannur",
+    "country": "India",
+    "state": "Kerala",
+    "tagline": "Forts, theyyam and drive-in beaches on the north Malabar coast, rising to Western Ghats hills",
+    "summary": "Kannur, the old Cannanore, is Kerala's northern district between the Arabian Sea and the Western Ghats, which form its eastern border with Karnataka's Kodagu. The coast holds the Portuguese-built St. Angelo Fort, the Arakkal palace of Kerala's only Muslim royal family and the British fort town of Thalassery, while Muzhappilangad is billed as the longest drive-in beach in Asia. Kannur is the main centre of theyyam, the ritual dance worship performed at shrines, family houses and sacred groves, and is known for handloom weaving. Inland, the ground climbs through Taliparamba and Iritty to forested hills, viewpoints and waterfalls; Paithalmala, at about 1,370 m, is among its highest hills.",
+    "bestTime": "November to February is the most comfortable: temperatures around 24 °C in December–January, calm seas and the heart of the theyyam season, which runs from about October to May (dates vary by shrine). April and May are hot, with daytime highs near 35 °C. The southwest monsoon (June to September) brings very heavy rain, about two-thirds of Kannur's roughly 3,400 mm a year; the hill waterfalls are at their fullest then, but landslides are common in the hills and the sea is rough.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kannur_district"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muzhappilangad_Beach_by_Shahil_Kannur.jpg",
+    "caption": "Cars on the sand at Muzhappilangad drive-in beach"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "paithalmala",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Paithalmala (Vaithalmala)",
+    "area": "Pottenplave / Kudianmala, near Alakode",
+    "circuit": "Eastern Hills & Viewpoints",
+    "tags": [
+     "Hill station",
+     "Trekking",
+     "Viewpoint",
+     "Shola forest",
+     "Butterflies",
+     "Kerala–Karnataka border"
+    ],
+    "duration": "Full day",
+    "crowd": "Busy at weekends and holidays; quiet on weekday mornings",
+    "overview": "A grassy, forest-ringed summit at about 1,372 m on the Kerala–Karnataka border, among the highest points in Kannur district. It lies about 40 km from Taliparamba and 65 km from Kannur, next to the Kodagu forests.",
+    "whyFamous": "The walk climbs through dense semi-evergreen shola forest to open grassland and a tourism-department observation tower, from which a large part of Kannur district is visible on a clear day. Kerala Tourism records more than 100 kinds of butterflies here, and Ezharakund waterfalls lie on the way up.",
+    "bestTime": "Most people trek between January and March. After the monsoon the grass grows above head height and is burned off in December, which leaves soot on the trail for a couple of weeks. The monsoon brings mist but also leeches and slippery paths.",
+    "history": "Kerala Tourism notes ruins on the hill attributed to the palace of the Vaithalkon king, which is why the hill is also called Vaithalmala.",
+    "historySourceUrl": "https://www.keralatourism.org/destination/pythal-mala-kannur/92/",
+    "notes": "The observation tower is about a 45-minute walk from the Paithal valley; another trail comes up from Kappimala. Expect rain, leeches and occasional wild elephants; only BSNL has mobile signal. The tower area has suffered from littering and drinking, so carry all waste back down. Trails are forest paths with no lighting: start early and come down well before dark.",
+    "mapQuery": "Paithalmala, Pottenplave, Kannur, Kerala",
+    "officialUrl": "https://www.keralatourism.org/destination/pythal-mala-kannur/92/",
+    "nearby": [
+     "palakkayam-thattu",
+     "kappimala-waterfalls",
+     "ezharakund-waterfalls",
+     "areekamala-viewpoint"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paithalmala_11.jpg",
+     "caption": "Clouds filling the valleys below the Paithalmala grassland"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paithalmala_(51372776042).jpg",
+     "caption": "The grassy ridges of Paithalmala"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paithal_hill04_kannur.jpg",
+     "caption": "Trail over the summit ridge in the monsoon"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paithal_Hills_on_sunny_day.jpg",
+     "caption": "The summit grassland on a clear day"
+    }
+   ]
+  },
+  {
+   "id": "palakkayam-thattu",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Palakkayam Thattu",
+    "area": "Naduvil, near Vellad",
+    "circuit": "Eastern Hills & Viewpoints",
+    "tags": [
+     "Hilltop",
+     "Viewpoint",
+     "Sunset",
+     "Camping",
+     "Adventure",
+     "Zipline"
+    ],
+    "duration": "Half day",
+    "crowd": "Popular at sunset and at weekends",
+    "overview": "A grassy hilltop in Naduvil panchayat, a neighbour of Paithalmala, known for wide views over the Kannur hills and for sunsets.",
+    "whyFamous": "Kerala Tourism lists benches for the views, camping on cemented platforms inside fenced areas, and adventure activities such as ziplining, rope crossing, zorbing and archery. The walk to the top is moderately challenging.",
+    "bestTime": "Late afternoon for the sunset; clear post-monsoon and winter days give the longest views.",
+    "notes": "Activity prices and opening hours change; confirm with the operators before you go. The top is exposed to wind and lightning in storms.",
+    "mapQuery": "Palakkayam Thattu, Naduvil, Kannur, Kerala",
+    "officialUrl": "https://www.keralatourism.org/destination/palakkayam-thattu-hill-station-kannur-2024/694/",
+    "nearby": [
+     "paithalmala",
+     "kappimala-waterfalls",
+     "ezharakund-waterfalls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palakayamthattu.jpg",
+     "caption": "Hills and drifting cloud seen from Palakkayam Thattu"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palakkayam_thatt_04.jpg",
+     "caption": "The hilltop with the viewing area"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palakkayam_thatt_05.jpg",
+     "caption": "Visitors at the railed viewpoint"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palakkayamthattu_views_(12).jpg",
+     "caption": "Green ridges below Palakkayam Thattu in the monsoon"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "sasippara-viewpoint",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Sasippara Viewpoint",
+    "area": "Kanjirakolly",
+    "circuit": "Eastern Hills & Viewpoints",
+    "tags": [
+     "Viewpoint",
+     "Trekking",
+     "Kerala–Karnataka border",
+     "Mist"
+    ],
+    "duration": "2–3 hours",
+    "crowd": "Quiet on weekdays",
+    "overview": "A high rock viewpoint at Kanjirakolly, next to Alakapuri Waterfalls, looking over the forests of Kodagu across the Karnataka border.",
+    "whyFamous": "The District Tourism Promotion Council lists it beside Alakapuri falls, so the two are usually seen together; nearby peaks include Kanmadappara, Kaimuttippara and Hanumanpara.",
+    "bestTime": "Early morning, when mist fills the valleys, from after the monsoon into winter.",
+    "notes": "The last stretch is a walk over open rock; keep back from the edges, especially when wet or misty.",
+    "mapQuery": "Sasippara Viewpoint, Kanjirakolly, Kannur, Kerala",
+    "nearby": [
+     "alakapuri-waterfalls",
+     "kanmadappara"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Views_of_Kanhirakkolly_and_surroundings_from_Sasippara_(30).jpg",
+     "caption": "The rock viewpoint at Sasippara"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Views_of_Kanhirakkolly_and_surroundings_from_Sasippara_(26).jpg",
+     "caption": "Western Ghats ridges seen from Sasippara"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Views_of_Kanhirakkolly_and_surroundings_from_Sasippara_(44).jpg",
+     "caption": "Forest and valleys below the viewpoint"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Views_of_Kanhirakkolly_and_surroundings_from_Sasippara_(100).jpg",
+     "caption": "Kanjirakolly's hills from Sasippara"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kanmadappara",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Kanmadappara (Kanmath Para)",
+    "area": "Kanjirakolly",
+    "circuit": "Eastern Hills & Viewpoints",
+    "tags": [
+     "Hilltop",
+     "Viewpoint",
+     "Trekking"
+    ],
+    "duration": "2–3 hours",
+    "overview": "One of the rocky peaks around Sasippara at Kanjirakolly, near the Karnataka border, listed with Kaimuttippara and Hanumanpara as the peaks surrounding Sasippara.",
+    "notes": "Little-known spot with no facilities; go with someone local who knows the path, and avoid it in heavy rain or mist.",
+    "mapQuery": "Kanmadappara, Kanjirakolly, Kannur, Kerala",
+    "nearby": [
+     "sasippara-viewpoint",
+     "alakapuri-waterfalls"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kottathalachi-mala",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Kottathalachi Mala",
+    "area": "Pulingome, Cherupuzha",
+    "circuit": "Eastern Hills & Viewpoints",
+    "tags": [
+     "Hilltop",
+     "Pilgrimage",
+     "Christian",
+     "Trekking",
+     "Sunrise",
+     "Camping",
+     "Viewpoint"
+    ],
+    "duration": "Half day",
+    "crowd": "Very crowded in Lent, on Good Friday and on the first Sunday after Easter",
+    "overview": "A hill of about 2,500–2,800 ft near Pulingome in Cherupuzha panchayat, close to the Kasaragod border, with a pilgrim chapel at the top and 360-degree views over the Western Ghats.",
+    "whyFamous": "Called the \"Malayattoor of Malabar\", it draws thousands of pilgrims who walk up during Lent, on Good Friday for the Way of the Cross and on the first Sunday after Easter. Others come for the trek, sunrise and sunset, and the mist.",
+    "bestTime": "Early morning for sunrise and mist. Avoid the pilgrimage days if you want a quiet climb.",
+    "history": "A holy cross was installed at the summit on Good Friday in 1958 by Fr. Mathew Mannuramparambil. The small chapel there is dedicated to St. Thomas, locally revered as Kurisumala Muthappan.",
+    "historySourceUrl": "https://cherupuzhapanchayat.lsgkerala.gov.in/en/node/85",
+    "notes": "From Cherupuzha go about 7 km to Pulingome, then take the Vazhakundam–Choorappadavu road. A jeep track runs to Anakuzhi, about halfway; walk the rest. The Kottathalachi Development Society can arrange tents and guides for an overnight stay.",
+    "mapQuery": "Kottathalachi Mala, Pulingome, Cherupuzha, Kannur, Kerala",
+    "officialUrl": "https://cherupuzhapanchayat.lsgkerala.gov.in/en/node/85",
+    "nearby": [
+     "thirunettikallu",
+     "chathamangalam-hills"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kottathalachi_mala_19.jpg",
+     "caption": "The hilltop chapel on Kottathalachi Mala"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kottathalachi_mala_18.jpg",
+     "caption": "View over the hills from Kottathalachi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kottathalachi_mala_13.jpg",
+     "caption": "Rocks and grass near the summit"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kottathalachi_mala_10.jpg",
+     "caption": "Mist over Kottathalachi Mala"
+    }
+   ]
+  },
+  {
+   "id": "thirunettikallu",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Thirunettikallu",
+    "area": "Josegiri, Cherupuzha / Udayagiri",
+    "circuit": "Eastern Hills & Viewpoints",
+    "tags": [
+     "Hilltop",
+     "Viewpoint",
+     "Trekking",
+     "Rock",
+     "Kerala–Karnataka border"
+    ],
+    "duration": "Half day",
+    "overview": "A hilltop of about 19 acres of rock and grassland on the Cherupuzha–Udayagiri panchayat border, near Josegiri town, nicknamed the \"Kashmir of Kannur\" for its mist and layered ridges.",
+    "whyFamous": "A large rock at the top, held sacred by the local Christian community, gives the place its name (\"holy forehead stone\"). An iron ladder leads onto it, and on clear days the view reaches across Kannur and Kasaragod into the Bhagamandala area of Kodagu.",
+    "bestTime": "From about November, when the slopes are green and mist moves across the hills.",
+    "notes": "Reach Josegiri via Taliparamba–Alakode or via Payyanur–Cherupuzha, then climb the rocky track (about 2.5 km) on foot, by jeep or two-wheeler. There are a few homestays and tented stays nearby. Take care on the ladder and wet rock.",
+    "mapQuery": "Thirunettikallu, Josegiri, Kannur, Kerala",
+    "officialUrl": "https://www.keralatourism.org/destination/thirunettikkallu-kannur-unexplored/756/",
+    "nearby": [
+     "kottathalachi-mala",
+     "chathamangalam-hills"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "chathamangalam-hills",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Chathamangalam Hills (Theruvamala)",
+    "area": "Chathamangalam, Cherupuzha / Alakode / Udayagiri",
+    "circuit": "Eastern Hills & Viewpoints",
+    "tags": [
+     "Hilltop",
+     "Viewpoint",
+     "Mist",
+     "Night view"
+    ],
+    "duration": "2–3 hours",
+    "overview": "A misty hill on the meeting point of the Alakode, Cherupuzha and Udayagiri panchayats, listed by Cherupuzha panchayat as a tourist spot.",
+    "whyFamous": "In the mornings the view runs east to the Kodagu ranges; at night the lights of Thirumeni, Udayagiri and Alakode spread below. The village of Chathamangalam just below has been largely abandoned by its settlers.",
+    "bestTime": "Early morning for the Kodagu view, or after dusk for the village lights.",
+    "notes": "Very few people live here now and there are no facilities; go in daylight with local help.",
+    "mapQuery": "Theruvamala, Chathamangalam, Kannur, Kerala",
+    "nearby": [
+     "thirunettikallu",
+     "kottathalachi-mala"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "palukachi-mala",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Palukachi Mala",
+    "area": "Kottiyoor / Kelakam",
+    "circuit": "Iritty, Aralam & Kottiyoor",
+    "tags": [
+     "Hilltop",
+     "Trekking",
+     "Ecotourism",
+     "Grassland",
+     "Sunrise"
+    ],
+    "duration": "Half day",
+    "overview": "The highest hill of Kottiyoor, about 2,347 ft, topped with lemongrass meadows and reached by a forest trek under a joint ecotourism project.",
+    "whyFamous": "The Palukachi Eco-Tourism Project of the Kottiyoor and Kelakam panchayats and the Forest Department runs a base camp at St. Thomas Mount with a ticket counter, parking, toilets and forest guards; from there about 2 km of dense jungle leads to the open summit.",
+    "bestTime": "Before dawn, to reach the top for sunrise, outside the heaviest monsoon weeks.",
+    "history": "The Kottiyoor panchayat notes that local tradition ties the names Palukachi, Palchuram, Neendunokki and Mandamcheri to myths of Shiva and Parvati connected with the Kottiyoor temple.",
+    "historySourceUrl": "https://kottiyoorpanchayat.lsgkerala.gov.in/en/report/tourist-destinations",
+    "notes": "Reach St. Thomas Mount from Kottiyoor via Neendunokki or Chungakkunnu, or via Kelakam. Treks are in forest with guards on duty; follow their timings and do not leave the trail.",
+    "mapQuery": "Palukachi Mala, Kottiyoor, Kannur, Kerala",
+    "officialUrl": "https://kottiyoorpanchayat.lsgkerala.gov.in/en/report/tourist-destinations",
+    "nearby": [
+     "palchuram-waterfalls",
+     "ambalappara"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "ambalappara",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Ambalappara (Aralam)",
+    "area": "Aralam Wildlife Sanctuary",
+    "circuit": "Iritty, Aralam & Kottiyoor",
+    "tags": [
+     "Peak",
+     "Wildlife sanctuary",
+     "Trekking",
+     "Forest"
+    ],
+    "duration": "Full day",
+    "overview": "A high peak inside Aralam Wildlife Sanctuary. Onmanorama calls it the sanctuary's highest point, while Kerala Tourism gives that title to Katti Betta.",
+    "notes": "It lies inside a wildlife sanctuary, so entry is only with Forest Department permission and treks. Ask at the sanctuary office at Valayamchal whether a trek towards Ambalappara is being run.",
+    "mapQuery": "Aralam Wildlife Sanctuary, Valayamchal, Kannur, Kerala",
+    "nearby": [
+     "palukachi-mala",
+     "aralam-wildlife-sanctuary"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "vazhamala",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Vazhamala",
+    "area": "Near Panoor, Kuthuparamba block",
+    "circuit": "Thalassery & Muzhappilangad",
+    "tags": [
+     "Hills",
+     "Viewpoint",
+     "Waterfall",
+     "Rock formation"
+    ],
+    "duration": "Half day",
+    "overview": "A little-visited hill area listed by Kerala Tourism for its misty hills, waterfalls and green cover.",
+    "whyFamous": "Its best-known feature is \"Vimanapara\", a rock balanced so that it looks like an aeroplane about to land.",
+    "notes": "Tourist facilities are minimal; ask locally for the path to Vimanapara and avoid the slopes in heavy rain.",
+    "mapQuery": "Vazhamala, Kuthuparamba, Kannur, Kerala"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "ezhimala-hill",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Ezhimala Hill",
+    "area": "Ezhimala, near Payyanur",
+    "circuit": "Payyanur, Ezhimala & Madayi",
+    "tags": [
+     "Hill",
+     "Viewpoint",
+     "History",
+     "Coast",
+     "Naval Academy",
+     "Lighthouse"
+    ],
+    "duration": "Half day",
+    "overview": "An isolated 286 m hill on the coast near Payyanur, the seven-peaked landmark that sailors once used to find the Malabar coast.",
+    "whyFamous": "From the top you can see the Mount Dilli lighthouse, the ruins of an old fort and a Hanuman temple with what Kerala Tourism calls the tallest Hanuman statue in South India, as well as Payyanur town. Below is the Indian Naval Academy and Ettikulam bay, where dolphins are sometimes seen.",
+    "bestTime": "October to March, in the morning or late afternoon.",
+    "history": "Ezhimala was the seat of the Ezhimala kings of the Sangam period and later of the Mushika (Kolathunadu) kings, and a trading port in early centuries CE. Arab sailors knew the hill as Hili, the Portuguese as Monte d'Eli and the British as Mount Delly.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ezhimala_(hill,_Kannur)",
+    "notes": "The Indian Naval Academy covers much of the area and needs prior permission to visit; respect signs on the restricted naval land. Payyanur railway station is about 12 km away.",
+    "mapQuery": "Ezhimala Hill, Payyanur, Kannur, Kerala",
+    "officialUrl": "https://www.keralatourism.org/kerala-article/2021/ezhimala/1141",
+    "nearby": [
+     "madayipara",
+     "ettikulam-beach",
+     "kavvayi-backwaters"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ezhimala_Hills_July2025_02.jpg",
+     "caption": "View towards the coast from Ezhimala"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ezhimala_Hills_July2025_07.jpg",
+     "caption": "Coconut palms and the plain below Ezhimala"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ezhimala_Hills_July2025_05.jpg",
+     "caption": "The road up Ezhimala hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_746_Mulki_to_Mount_Dilli,_Published_1858.jpg",
+     "caption": "An 1858 Admiralty chart of the coast down to Mount Dilli (Ezhimala)"
+    }
+   ]
+  },
+  {
+   "id": "madayipara",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Madayipara",
+    "area": "Madayi, Pazhayangadi",
+    "circuit": "Payyanur, Ezhimala & Madayi",
+    "tags": [
+     "Laterite plateau",
+     "Biodiversity",
+     "Butterflies",
+     "Birdwatching",
+     "Monsoon flowers",
+     "History"
+    ],
+    "duration": "2–3 hours",
+    "crowd": "Busy during the Madayi Kavu Pooram in March",
+    "overview": "A flat laterite tableland of roughly 700 acres above Pazhayangadi, about 21 km north of Kannur, at 40–47 m above the Kuppam river.",
+    "whyFamous": "The plateau turns into a carpet of wildflowers in the monsoon and is known for its butterflies, birds and seasonal pools. The Vadukunda Shiva temple and its perennial pond lie on the west side, and Madayi Kavu on the northeast slope.",
+    "bestTime": "June to October for flowers and green pools; early morning for birds.",
+    "history": "The southeastern edge has remains of a fort of the Kolathiris, later held by Tipu Sultan, at a spot called Kottakunnu. Logan's Malabar Manual (1887) describes the Kuppam river passing under the guns of this old ruined fort. The Madayi mosque on the eastern slope is traditionally dated to 1124 and linked to Malik ibn Dinar.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Madayipara",
+    "notes": "There is little shade on the plateau: carry water and a hat, and keep to the tracks so the plant life is not trampled.",
+    "mapQuery": "Madayipara, Pazhayangadi, Kannur, Kerala",
+    "nearby": [
+     "ezhimala-hill",
+     "vadukunda-shiva-temple",
+     "madayi-kavu",
+     "madayi-palli",
+     "vayalapra-floating-park"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madayipara_0343.jpg",
+     "caption": "The flat laterite tableland of Madayipara"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madayi_para.jpg",
+     "caption": "Wildflowers on the plateau"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joothakkulam.jpg",
+     "caption": "Joothakkulam, the 'Jews' pond', cut into the laterite"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madayi_para_in_feb.JPG",
+     "caption": "Dry golden grass on Madayipara in February"
+    }
+   ]
+  },
+  {
+   "id": "kappimala-waterfalls",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Kappimala (Vaithalkundu) Waterfalls",
+    "area": "Kappimala, Alakode",
+    "circuit": "Hill Waterfalls",
+    "tags": [
+     "Waterfall",
+     "Monsoon",
+     "Trekking"
+    ],
+    "duration": "2–3 hours",
+    "overview": "A waterfall at Kappimala near Alakode, fed by streams from the Paithalmala hills, about 32 km from Taliparamba. Locals call it Vaithalkundu.",
+    "bestTime": "During and just after the monsoon, when the flow is strongest; take extra care on the rocks then.",
+    "notes": "Onmanorama advises against the risky climb to the top of the falls. A 2024 travel account describes a roughly 20-minute walk and a small entry fee, as the falls are on private land. Rocks are slippery when wet.",
+    "mapQuery": "Kappimala Waterfalls, Alakode, Kannur, Kerala",
+    "nearby": [
+     "paithalmala",
+     "palakkayam-thattu",
+     "ezharakund-waterfalls"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "palchuram-waterfalls",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Palchuram Waterfalls",
+    "area": "Palchuram, Kottiyoor",
+    "circuit": "Hill Waterfalls",
+    "tags": [
+     "Waterfall",
+     "Forest",
+     "Ghat road",
+     "Trekking",
+     "Bavali river"
+    ],
+    "duration": "Half day",
+    "overview": "A four-tier cascade of the Bavali river, nearly 300 ft high, in evergreen forest below Chekuthan Thodu on the Kannur–Wayanad border, about 6 km from Kottiyoor.",
+    "whyFamous": "The river comes down from the Wayanad hills through the Palchuram ghat and forms a natural pool at the foot of the falls, where visitors cool off even in summer.",
+    "bestTime": "Most beautiful in the monsoon; visitors also come in summer, when the pool is easier to reach.",
+    "notes": "The path starts near Ashramam Junction, about halfway up the Palchuram ghat (a narrow road with five hairpin bends): about 1.5 km of steep mud road through farms, an old iron bridge, then a climb over slippery rock. Wild animals use the area and there are no strict controls, so the panchayat discourages trekking after 5 pm.",
+    "mapQuery": "Palchuram Waterfalls, Kottiyoor, Kannur, Kerala",
+    "officialUrl": "https://kottiyoorpanchayat.lsgkerala.gov.in/en/report/tourist-destinations",
+    "nearby": [
+     "palukachi-mala",
+     "kottiyoor-temple",
+     "kottiyoor-wildlife-sanctuary"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "soochimukhi-waterfalls",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Soochimukhi Waterfalls",
+    "area": "Ayyankunnu",
+    "circuit": "Hill Waterfalls",
+    "tags": [
+     "Waterfall",
+     "Monsoon",
+     "Western Ghats"
+    ],
+    "duration": "2–3 hours",
+    "overview": "A waterfall in the Western Ghats foothills that Ayyankunnu panchayat lists as one of its most popular natural spots; water spills over rocky cliffs and is most dramatic in the monsoon.",
+    "notes": "Little information is published on access. Ask locally before going in heavy rain, and stay off wet rock near the edge.",
+    "mapQuery": "Soochimukhi Waterfalls, Ayyankunnu, Kannur, Kerala",
+    "officialUrl": "https://ayyankunnupanchayat.lsgkerala.gov.in/en/node/83",
+    "nearby": [
+     "chettayipara-waterfalls"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "chettayipara-waterfalls",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Chettayipara Waterfalls",
+    "area": "Ayyankunnu",
+    "circuit": "Hill Waterfalls",
+    "tags": [
+     "Waterfall",
+     "Forest",
+     "Monsoon"
+    ],
+    "duration": "2–3 hours",
+    "overview": "A waterfall among forest and rock formations in Ayyankunnu panchayat, at its best during and after the monsoon.",
+    "notes": "Little information is published on access. Ask locally before going in heavy rain, and stay off wet rock near the edge.",
+    "mapQuery": "Chettayipara Waterfalls, Ayyankunnu, Kannur, Kerala",
+    "officialUrl": "https://ayyankunnupanchayat.lsgkerala.gov.in/en/node/83",
+    "nearby": [
+     "soochimukhi-waterfalls"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "areekkayam-manikkundu-waterfall",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Areekkayam Manikkundu Waterfall",
+    "area": "Kannavam forest",
+    "circuit": "Hill Waterfalls",
+    "tags": [
+     "Waterfall",
+     "Forest",
+     "Butterflies",
+     "Trekking"
+    ],
+    "duration": "Half day",
+    "overview": "A waterfall deep in the Kannavam forest, which Kerala Tourism describes for its butterflies, including the Malabar tree nymph, and its links with Pazhassi Raja's guerrilla war.",
+    "notes": "The falls are inside forest; go with a local guide and check with the Forest Department before entering, especially in the monsoon.",
+    "mapQuery": "Areekkayam Manikkundu waterfall, Kannavam, Kannur, Kerala",
+    "nearby": [
+     "peruva-waterfall"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "peruva-waterfall",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Peruva Forest Waterfall",
+    "area": "Peruva, Kannavam reserve forest",
+    "circuit": "Hill Waterfalls",
+    "tags": [
+     "Waterfall",
+     "Forest",
+     "Trekking"
+    ],
+    "duration": "Half day",
+    "overview": "A tall waterfall reached by a short walk on the Thetummal–Kolappa route inside the Kannavam reserve forest, in the Peruva area that Onmanorama describes as new to the tourism map.",
+    "notes": "Forest area: go with a local guide, check entry rules with the Forest Department and avoid bathing when the stream is in spate.",
+    "mapQuery": "Peruva, Kannavam, Kannur, Kerala",
+    "nearby": [
+     "areekkayam-manikkundu-waterfall"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kanayi-kanam",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Kanayi Kanam",
+    "area": "Kanayi, near Payyanur",
+    "circuit": "Payyanur, Ezhimala & Madayi",
+    "tags": [
+     "Sacred grove",
+     "Forest pond",
+     "Waterfall",
+     "Plastic-free"
+    ],
+    "duration": "1–2 hours",
+    "overview": "A small evergreen grove (kanam) at Kanayi, about 12 km from Payyanur, where a little waterfall drops into a forest pond whose water flows on to the Vannathipuzha.",
+    "bestTime": "During and after the monsoon; the stream now nearly dries up in summer.",
+    "notes": "Reportedly open to visitors only from 9 am to 2 pm and kept plastic-free by a local protection committee; confirm timings locally.",
+    "mapQuery": "Kanayi Kanam, Kanayi, Payyanur, Kannur, Kerala"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kalanki-queen-of-hills",
+   "destinationId": "kerala-border",
+   "fields": {
+    "circuit": "Eastern Hills & Viewpoints",
+    "nearby": [
+     "areekamala-viewpoint",
+     "paithalmala"
+    ]
+   }
+  },
+  {
+   "id": "areekamala-viewpoint",
+   "destinationId": "kerala-border",
+   "fields": {
+    "circuit": "Eastern Hills & Viewpoints",
+    "nearby": [
+     "paithalmala",
+     "ezharakund-waterfalls",
+     "kalanki-queen-of-hills"
+    ]
+   }
+  },
+  {
+   "id": "alakapuri-waterfalls",
+   "destinationId": "kerala-border",
+   "fields": {
+    "circuit": "Hill Waterfalls",
+    "nearby": [
+     "sasippara-viewpoint",
+     "kanmadappara"
+    ],
+    "notes": "DTPC Kannur lists entry at ₹20 for adults and ₹10 for children, 9 am–5 pm daily (tickets at the site only). A road with parking leads to the start, then about a 10-minute walk to the falls. Sasippara viewpoint is next door."
+   }
+  },
+  {
+   "id": "ezharakund-waterfalls",
+   "destinationId": "kerala-border",
+   "fields": {
+    "circuit": "Hill Waterfalls",
+    "nearby": [
+     "paithalmala",
+     "palakkayam-thattu",
+     "kappimala-waterfalls",
+     "areekamala-viewpoint"
+    ],
+    "notes": "The walk of about 2 km starts at the Chathamala Facility Centre. DTPC Kannur lists entry at ₹100 per person, 9 am–6 pm daily (tickets at the site only), with safety rails, lifeguards, life jackets and helmets, changing rooms and a tea stall; the top cascade is a long climb, so carry water."
+   }
+  },
+  {
+   "id": "muzhappilangad-drive-in-beach",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Muzhappilangad Drive-In Beach",
+    "area": "Muzhappilangad, between Kannur and Thalassery",
+    "circuit": "Thalassery & Muzhappilangad",
+    "tags": [
+     "Beach",
+     "Drive-in beach",
+     "Sunset",
+     "Birdwatching",
+     "Popular"
+    ],
+    "crowd": "Busy in the evenings and on weekends; very busy in the winter season",
+    "duration": "1–2 hours",
+    "overview": "A long, firm-sand beach beside NH 66 where cars and bikes can be driven along the shore for about 4 km, with black rocks at the ends and Dharmadam Island just offshore.",
+    "whyFamous": "Known as Kerala's drive-in beach and often called the longest drive-in beach in Asia; the BBC featured it among the six best beaches for driving in 2016.",
+    "bestTime": "October to March; drive at low tide in the late afternoon and stay for the sunset. Avoid the monsoon months.",
+    "notes": "Drive only on firm sand and only at low tide; a parked car sinks on wet sand, and high tide covers the shore. In October 2026 Onmanorama reported jagged granite stones left from an unfinished walkway lying on and just under the sand, which have damaged and overturned vehicles; check the current state before driving, and walk instead if in doubt. A vehicle entry fee is collected. Kannur's beaches have strong rip currents, especially after the monsoon, and several visitors have drowned at Payyambalam in 2025 and 2026; swim only where lifeguards are on duty and stay out of the sea in rough weather and during the monsoon (June–September).",
+    "mapQuery": "Muzhappilangad Drive In Beach, Kannur",
+    "nearby": [
+     "dharmadam-island",
+     "dharmadam-beach",
+     "thalassery-sea-view-park",
+     "andalur-kavu"
+    ],
+    "history": "The beach is about 3.8 km long, running parallel to National Highway 66 between Kannur and Thalassery, with the Anjarakandi river at its southern end. Black rock formations along the shore hold beds of blue mussels, which local fishermen harvest, and more than thirty species of migratory birds visit in winter. A 1.3 km walkway has been built along the northern section, and in February 2026 the state sanctioned a ₹238-crore tourism project covering Muzhappilangad, Dharmadam beach and Dharmadam Island.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Muzhappilangad_Beach",
+    "officialUrl": "https://www.keralatourism.org/destination/muzhapilangad-beach/85"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_view_from_Muzhappilangad_Drive-in_Beach_of_Kerala_02.jpeg",
+     "caption": "Cars on the sand at Muzhappilangad at sunset"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muzhappilangad_beach_(11).JPG",
+     "caption": "The wide drive-in shore lined with casuarinas"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muzhappilangad_beach_(6).JPG",
+     "caption": "Low tide on Muzhappilangad beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muzhappilangad_beach_(8).JPG",
+     "caption": "Firm sand along the beach"
+    }
+   ]
+  },
+  {
+   "id": "dharmadam-island",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Dharmadam Island (Pacha Thuruthu)",
+    "area": "Dharmadam, near Thalassery",
+    "circuit": "Thalassery & Muzhappilangad",
+    "tags": [
+     "Island",
+     "Birdwatching",
+     "Scenic",
+     "Offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "30–60 min (viewing from the shore)",
+    "overview": "A small green island about 100 m off Dharmadam beach, covered in coconut palms and bushes, best seen from the shore or from Muzhappilangad beach.",
+    "whyFamous": "The 'Green Island' (Pacha Thuruthu) is the classic view from Muzhappilangad and Dharmadam, and it attracts migratory birds.",
+    "bestTime": "October to March, at low tide in the late afternoon.",
+    "notes": "The island is private: Kerala Tourism says entry needs prior permission, so do not land without it. At low tide a sandbar from Dharmadam beach can be walked, but the rising tide can cut you off; check a tide table and turn back early.",
+    "mapQuery": "Dharmadam Island, Thalassery, Kannur",
+    "nearby": [
+     "dharmadam-beach",
+     "muzhappilangad-drive-in-beach",
+     "andalur-kavu"
+    ],
+    "history": "Dharmadam Island is a privately owned island of about 2 hectares. In the 18th century the island of Dharmapattanam was claimed by the Kolathiri and Kottayam Rajas and by the Arakkal Bibi before it was ceded to the English East India Company in 1734 together with Thalassery. A tourist centre opened in 2013 was later neglected; in 2026 the state sanctioned a tourism project that includes a nature hub and an elevated nature walk on the island.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Dharmadam_Island",
+    "officialUrl": "https://www.keralatourism.org/destination/dharmadam-island-kannur/89"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dharmadam_Thuruth_(Island).jpg",
+     "caption": "Dharmadam Island from the shore"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%B4%A7%E0%B5%BC%E0%B4%AE%E0%B5%8D%E0%B4%AE%E0%B4%9F%E0%B4%82_%E0%B4%A4%E0%B5%81%E0%B4%B0%E0%B5%81%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B5%8D.jpg",
+     "caption": "The island at low tide"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dharmadom_island.jpg",
+     "caption": "Dharmadam Island from the rocks of the river mouth"
+    }
+   ]
+  },
+  {
+   "id": "dharmadam-beach",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Dharmadam Beach",
+    "area": "Dharmadam, near Thalassery",
+    "circuit": "Thalassery & Muzhappilangad",
+    "tags": [
+     "Beach",
+     "Sunset",
+     "Quiet"
+    ],
+    "crowd": "Usually quiet; local crowd in the evenings",
+    "duration": "45–60 min",
+    "overview": "A quiet beach at Dharmadam facing Dharmadam Island, at the southern end of the Muzhappilangad shore beyond the Anjarakandi river mouth.",
+    "whyFamous": "The closest point to Dharmadam Island, which can be reached across a sandbar at low tide.",
+    "bestTime": "October to March, late afternoon.",
+    "notes": "Kannur's beaches have strong rip currents, especially after the monsoon, and several visitors have drowned at Payyambalam in 2025 and 2026; swim only where lifeguards are on duty and stay out of the sea in rough weather and during the monsoon (June–September). Watch the tide if you walk towards the island.",
+    "mapQuery": "Dharmadam Beach, Thalassery, Kannur",
+    "nearby": [
+     "dharmadam-island",
+     "muzhappilangad-drive-in-beach",
+     "thalassery-sea-view-park",
+     "andalur-kavu"
+    ],
+    "history": "Dharmadam, earlier known as Dharmapattanam, lies between the Anjarakandi and Ummanchira rivers and was an active Buddhist area in ancient times. It is home to the century-old Government Brennen College and the Andalur Kavu temple.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Dharmadom",
+    "officialUrl": "https://dtpckannur.com/destination/dharmadam-beach"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clash_of_the_waves_at_Dharmadom_beach.jpg",
+     "caption": "Waves on the rocks at Dharmadam beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swaying_coconuts_and_splash_of_sea_water_at_Dharmadam_beach.jpg",
+     "caption": "Coconut palms and laterite rocks on Dharmadam beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_at_Dharmadam_beach.jpg",
+     "caption": "Sunset at Dharmadam beach"
+    }
+   ]
+  },
+  {
+   "id": "thalassery-sea-view-park",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Thalassery Sea View Park",
+    "area": "Thalassery town",
+    "circuit": "Thalassery & Muzhappilangad",
+    "tags": [
+     "Park",
+     "Seafront",
+     "Sunset",
+     "Family activity"
+    ],
+    "crowd": "Busy in the evenings",
+    "duration": "30–60 min",
+    "overview": "A small seafront park in Thalassery where waves break against the sea walls, with a children's play area; it is separate from the nearby Overbury's Folly park.",
+    "whyFamous": "A close view of the sea crashing on the walls, popular with families in the evening.",
+    "bestTime": "Evenings, October to May.",
+    "notes": "Keep children back from the sea wall when the waves are high, especially in the monsoon. Facilities and upkeep vary; check locally.",
+    "mapQuery": "Sea View Park, Thalassery, Kannur",
+    "nearby": [
+     "dharmadam-beach",
+     "muzhappilangad-drive-in-beach",
+     "tellicherry-fort",
+     "thalassery-pier",
+     "overburys-folly-thalassery",
+     "odathil-palli-thalassery",
+     "gundert-bungalow-thalassery"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "payyambalam-beach",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Payyambalam Beach",
+    "area": "Kannur city",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Beach",
+     "Sunset",
+     "Park",
+     "Popular"
+    ],
+    "crowd": "Busy in the evenings and on weekends",
+    "duration": "1–2 hours",
+    "overview": "Kannur city's main beach, a long sandy shore with a beach park and the sculpture 'Amma' by Kanayi Kunhiraman, a short ride from the town centre.",
+    "whyFamous": "The city beach for evening walks and sunsets; it also holds the memorials of several of Kerala's best-known political and social leaders.",
+    "bestTime": "October to March, in the evening. Keep out of the water during and just after the monsoon.",
+    "notes": "Payyambalam has strong rip currents: three students drowned here in November 2025 and visitors were swept away in June 2026. Do not swim; paddle only where lifeguards are watching, and leave the water when they ask.",
+    "mapQuery": "Payyambalam Beach, Kannur",
+    "nearby": [
+     "baby-beach-kannur",
+     "palliyamoola-beach",
+     "mappila-bay-fishing-harbour",
+     "meenkunnu-beach",
+     "st-angelo-fort-kannur",
+     "arakkal-museum-kannur",
+     "kannur-lighthouse",
+     "kannur-sea-pathway"
+    ],
+    "history": "Payyambalam is one of the five beaches that make up Kannur Beach on the western side of the city. Leaders including former Chief Minister E. K. Nayanar, A. K. Gopalan, Swadeshabhimani Ramakrishna Pillai and the writer Sukumar Azhikode are laid to rest near the beach. Films such as Mani Ratnam's Alai Payuthey have been shot here.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kannur_Beach",
+    "officialUrl": "https://www.keralatourism.org/destination/payyambalam-beach-kannur/82"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_view_of_Payyambalam_beach.jpg",
+     "caption": "Payyambalam beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Payyambalam_beach_park.jpg",
+     "caption": "The beach park at Payyambalam"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Payyaambalam_beach.JPG",
+     "caption": "Evening calm at Payyambalam"
+    }
+   ]
+  },
+  {
+   "id": "baby-beach-kannur",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Baby Beach",
+    "area": "Burnassery, Kannur Cantonment",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Beach",
+     "Quiet",
+     "Rocky shore"
+    ],
+    "crowd": "Usually quiet",
+    "duration": "30–45 min",
+    "overview": "A small, rocky beach inside the Kannur Cantonment area next to Payyambalam, named for being the smaller neighbour of the main beach.",
+    "whyFamous": "A quieter spot near St. Angelo Fort and the lighthouse, easy to add to a walk along the city's seafront.",
+    "bestTime": "October to March, evenings.",
+    "notes": "The shore is rocky and not suitable for swimming. It is inside the cantonment, so follow any army instructions and photography restrictions.",
+    "mapQuery": "Baby Beach, Burnassery, Kannur",
+    "nearby": [
+     "payyambalam-beach",
+     "mappila-bay-fishing-harbour",
+     "st-angelo-fort-kannur",
+     "arakkal-museum-kannur",
+     "kannur-lighthouse",
+     "kannur-sea-pathway"
+    ],
+    "officialUrl": "https://www.keralatourism.org/destination/baby-beach-kannur/792"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "mappila-bay-fishing-harbour",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Mappila Bay Fishing Harbour",
+    "area": "Ayikkara, Kannur city",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Harbour",
+     "Fishing",
+     "Heritage",
+     "Photography"
+    ],
+    "crowd": "Busy early morning with fishing boats",
+    "duration": "30–45 min",
+    "overview": "A natural harbour at Ayikkara, between St. Angelo Fort and the Arakkal palace, now a working fishing harbour with boats landing their catch.",
+    "whyFamous": "An old trading bay of the Kolathiri kingdom and a lively place to watch the morning fish landing beside the fort.",
+    "bestTime": "Early morning for the fish landing; October to March.",
+    "notes": "A working harbour: keep clear of boats, vehicles and nets, and ask before photographing people. It can be dirty and smelly around the auction area.",
+    "mapQuery": "Mappila Bay Fishing Harbour, Ayikkara, Kannur",
+    "nearby": [
+     "payyambalam-beach",
+     "baby-beach-kannur",
+     "st-angelo-fort-kannur",
+     "arakkal-museum-kannur",
+     "kannur-lighthouse",
+     "kannur-sea-pathway"
+    ],
+    "history": "Mappila Bay was a commercial harbour in the time of the Kolathiri rulers, linking Kolathunadu with Lakshadweep and with foreign ports. St. Angelo Fort, built by the Portuguese, stands on one side of the bay and the Arakkal palace on the other.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mappila_Bay"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ayikkara_Harbour_View.jpg",
+     "caption": "Fishing boats in the Ayikkara harbour"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ayikkara_29.11.2015_06.JPG",
+     "caption": "A fishing boat in Mappila Bay"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ayikkara_29.11.2015_12.JPG",
+     "caption": "Boats crowded at the Ayikkara fishing harbour"
+    }
+   ]
+  },
+  {
+   "id": "palliyamoola-beach",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Palliyamoola Beach",
+    "area": "Palliyamoola, north of Payyambalam",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Beach",
+     "Quiet",
+     "Sunset"
+    ],
+    "crowd": "Usually quiet",
+    "duration": "30–45 min",
+    "overview": "A quiet stretch of the coastal road beaches between Payyambalam and Chal beach, north of Kannur city.",
+    "whyFamous": "A less crowded beach on the coast road from Kannur to Azhikode.",
+    "bestTime": "October to March, evenings.",
+    "notes": "Kannur's beaches have strong rip currents, especially after the monsoon, and several visitors have drowned at Payyambalam in 2025 and 2026; swim only where lifeguards are on duty and stay out of the sea in rough weather and during the monsoon (June–September).",
+    "mapQuery": "Palliyamoola Beach, Kannur",
+    "nearby": [
+     "payyambalam-beach",
+     "chal-beach-azhikode",
+     "meenkunnu-beach"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "chal-beach-azhikode",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Chal Beach & Park",
+    "area": "Azhikode, about 10 km north of Kannur",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Beach",
+     "Blue Flag",
+     "Swimming",
+     "Family activity"
+    ],
+    "crowd": "Moderate; busy at weekends",
+    "duration": "1–2 hours",
+    "overview": "A clean beach with a park at Azhikode that holds the international Blue Flag eco-label, with a marked swimming zone watched by lifeguards.",
+    "whyFamous": "One of two Kerala beaches awarded the Blue Flag certification in 2025 (with Kappad), for its environmental and safety standards.",
+    "bestTime": "October to May; evenings for the sunset.",
+    "notes": "Swim only inside the marked zone while lifeguards are on duty. Blue Flag status is reviewed every year, so the flag may not always be flying.",
+    "mapQuery": "Chal Beach, Azhikode, Kannur",
+    "nearby": [
+     "meenkunnu-beach",
+     "palliyamoola-beach",
+     "valapattanam-backwaters"
+    ],
+    "history": "Chal beach (Chalil Beach and Gardens) lies in Azhikode North, on the coastal road that runs from Payyambalam through Palliyamoola and Azhikode to the Azhikkal estuary. In 2025 the Foundation for Environmental Education awarded it the Blue Flag certification.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Azhikode_and_Azhikkal",
+    "officialUrl": "https://www.keralatourism.org/destination/chal-beach-kannur-serenity-by-the-sea/704"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "meenkunnu-beach",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Meenkunnu Beach",
+    "area": "Azhikode South",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Beach",
+     "Cliffs",
+     "Quiet",
+     "Sunset"
+    ],
+    "crowd": "Usually quiet",
+    "duration": "45–60 min",
+    "overview": "A long, quiet beach backed by low laterite cliffs and coconut palms at Azhikode South, with a fishing hamlet nearby.",
+    "whyFamous": "Its 'picture-postcard' looks and sunsets; the name means 'fish hill' in Malayalam.",
+    "bestTime": "October to March, late afternoon.",
+    "notes": "No facilities: carry water and snacks. Kannur's beaches have strong rip currents, especially after the monsoon, and several visitors have drowned at Payyambalam in 2025 and 2026; swim only where lifeguards are on duty and stay out of the sea in rough weather and during the monsoon (June–September).",
+    "mapQuery": "Meenkunnu Beach, Azhikode, Kannur",
+    "nearby": [
+     "chal-beach-azhikode",
+     "palliyamoola-beach",
+     "payyambalam-beach"
+    ],
+    "history": "Meenkunnu is one of the five beaches grouped as Kannur Beach and lies in Azhikode South on the road to Azhikode. There are no tourist facilities on the beach.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kannur_Beach",
+    "officialUrl": "https://dtpckannur.com/destination/meenukunnu-chal-beach"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meenkunnu_Beach_2.JPG",
+     "caption": "Meenkunnu beach below the cliffs"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meenkunnu_Beach.JPG",
+     "caption": "The long sandy shore of Meenkunnu"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meenkunnu_Beach_(5437302359).jpg",
+     "caption": "Laterite cliff above Meenkunnu beach"
+    }
+   ]
+  },
+  {
+   "id": "valapattanam-backwaters",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Valapattanam River & Backwaters",
+    "area": "Valapattanam and Azhikkal",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Backwaters",
+     "River",
+     "Boat ride",
+     "Scenic"
+    ],
+    "crowd": "Quiet",
+    "duration": "1–3 hours by boat",
+    "overview": "The lower reaches of Kannur's longest river, the Valapattanam, which winds past islands and mangroves to meet the sea at the Azhikkal estuary.",
+    "whyFamous": "The main waterway of the Malabar River Cruise project, with boat trips through quiet village backwaters.",
+    "bestTime": "October to March.",
+    "notes": "Kerala Tourism says motorboat and houseboat cruises are arranged on request; boat services often start from Parassinikkadavu. Routes, fares and timings change, so book through Kerala Tourism or DTPC Kannur. Wear a life jacket.",
+    "mapQuery": "Valapattanam River, Kannur",
+    "nearby": [
+     "chal-beach-azhikode",
+     "kalarivathukkal-bhagavathi-temple",
+     "kerala-folklore-academy-chirakkal"
+    ],
+    "history": "The Valapattanam River rises in the Brahmagiri hills of the Western Ghats in Karnataka and runs about 110 km through Kannur district, the longest river in the district, before entering the Arabian Sea at Azhikkal. The state's Malabar River Cruise project, launched in 2021, includes routes on the Valapattanam.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Valapattanam_River",
+    "officialUrl": "https://www.keralatourism.org/destination/valapattanam-kannur/1"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valapattanam_river_view_from_Valapattanam_bridge.jpg",
+     "caption": "The Valapattanam river from the Valapattanam bridge"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ValapattanamRiver.JPG",
+     "caption": "Mangrove islet on the Valapattanam river"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valapattanam_River.jpg",
+     "caption": "A bridge over the Valapattanam river"
+    }
+   ]
+  },
+  {
+   "id": "thottada-beach",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Thottada Beach",
+    "area": "Thottada, about 7 km south of Kannur",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Beach",
+     "Quiet",
+     "Sunset"
+    ],
+    "crowd": "Quiet",
+    "duration": "45–60 min",
+    "overview": "A secluded 800 m beach where the small Thottada river meets the sea, framed by laterite cliffs, with beach houses and homestays nearby.",
+    "whyFamous": "A quiet sunbathing beach a short ride from Kannur, the northernmost of the Thottada–Kizhunna–Ezhara chain.",
+    "bestTime": "October to May; avoid the monsoon.",
+    "notes": "Kannur's beaches have strong rip currents, especially after the monsoon, and several visitors have drowned at Payyambalam in 2025 and 2026; swim only where lifeguards are on duty and stay out of the sea in rough weather and during the monsoon (June–September).",
+    "mapQuery": "Thottada Beach, Kannur",
+    "nearby": [
+     "kizhunna-beach",
+     "ezhara-beach",
+     "aadikadalayi-beach"
+    ],
+    "history": "Thottada beach lies about 2.5 km off NH 66 between Kannur and Thalassery. The 4.5 km Thottada river flows into the sea at one end, and a bund built across it about three decades ago keeps fresh water from salt water, creating swamps used by birds and fish.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Thottada"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thottada_Beach.jpg",
+     "caption": "Thottada beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thottada_swamps.jpg",
+     "caption": "The Thottada river swamps behind the beach"
+    }
+   ]
+  },
+  {
+   "id": "kizhunna-beach",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Kizhunna Beach",
+    "area": "Edakkad, about 11 km south of Kannur",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Beach",
+     "Quiet",
+     "Cliffs"
+    ],
+    "crowd": "Quiet",
+    "duration": "45–60 min",
+    "overview": "A crescent-shaped, secluded beach between two red laterite cliffs, part of the twin Kizhunna–Ezhara beaches near Edakkad.",
+    "whyFamous": "One of Kannur's most secluded beaches, prized for its calm and its cliffs.",
+    "bestTime": "October to May, evenings for the sunset.",
+    "notes": "Facilities are minimal; most visitors stay in Kannur. Kannur's beaches have strong rip currents, especially after the monsoon, and several visitors have drowned at Payyambalam in 2025 and 2026; swim only where lifeguards are on duty and stay out of the sea in rough weather and during the monsoon (June–September).",
+    "mapQuery": "Kizhunna Beach, Edakkad, Kannur",
+    "nearby": [
+     "ezhara-beach",
+     "thottada-beach",
+     "aadikadalayi-beach"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kizhunna_Beach.jpg",
+     "caption": "The curving shore of Kizhunna beach"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "ezhara-beach",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Ezhara Beach",
+    "area": "Edakkad, south of Kizhunna",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Beach",
+     "Quiet",
+     "Rocky shore"
+    ],
+    "crowd": "Quiet",
+    "duration": "30–45 min",
+    "overview": "The southern twin of Kizhunna beach, separated from it by rocky outcrops, with a calm sea and few visitors.",
+    "whyFamous": "A quiet extension of Kizhunna for a beach walk along the cliffs.",
+    "bestTime": "October to May.",
+    "notes": "No facilities. Kannur's beaches have strong rip currents, especially after the monsoon, and several visitors have drowned at Payyambalam in 2025 and 2026; swim only where lifeguards are on duty and stay out of the sea in rough weather and during the monsoon (June–September).",
+    "mapQuery": "Ezhara Beach, Edakkad, Kannur",
+    "nearby": [
+     "kizhunna-beach",
+     "thottada-beach"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_at_Ezhara_Beach_6.jpg",
+     "caption": "Sunset over Ezhara beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_at_Ezhara_Beach_7.jpg",
+     "caption": "Rocks and tide pools at Ezhara"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_at_Ezhara_Beach_5.jpg",
+     "caption": "Evening light at Ezhara beach"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "aadikadalayi-beach",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Aadikadalayi Beach",
+    "area": "Adikadalayi, about 6 km south of Kannur",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Beach",
+     "Quiet",
+     "Temple"
+    ],
+    "crowd": "Quiet",
+    "duration": "30–45 min",
+    "overview": "A quiet village beach at Adikadalayi near Edakkad, close to the well-known Kadalayi Sree Krishna Temple.",
+    "whyFamous": "One of the five beaches grouped as Kannur Beach, combined easily with a temple visit.",
+    "bestTime": "October to March, evenings.",
+    "notes": "Kannur's beaches have strong rip currents, especially after the monsoon, and several visitors have drowned at Payyambalam in 2025 and 2026; swim only where lifeguards are on duty and stay out of the sea in rough weather and during the monsoon (June–September).",
+    "mapQuery": "Adikadalayi Beach, Kannur",
+    "nearby": [
+     "thottada-beach",
+     "kizhunna-beach"
+    ],
+    "history": "Adikadalayi is a village about 6 km from Kannur town near Edakkad. Its Kadalayi Sree Krishna Temple draws thousands of devotees; the deity was originally installed at Kadalayi Kotta in the south-east of present-day Kannur town.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Adikadalayi"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "sadhoo-merry-kingdom",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Sadhoo Merry Kingdom",
+    "area": "Chala Hills, about 8 km from Kannur",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Amusement park",
+     "Water park",
+     "Family activity",
+     "Kids"
+    ],
+    "crowd": "Busy on weekends and school holidays",
+    "duration": "Half day",
+    "overview": "A privately run water and amusement park on a hillock at Chala, with water slides, dry rides and children's rides.",
+    "whyFamous": "A long-running family fun park near Kannur town.",
+    "bestTime": "Weekdays outside the monsoon; school holidays are crowded.",
+    "notes": "Privately run and ticketed; prices and hours change, so check with the park before going. Reviews are mixed on upkeep.",
+    "mapQuery": "Sadhoo Merry Kingdom, Chala, Kannur",
+    "nearby": []
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "choottad-beach",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Choottad Beach Park",
+    "area": "Puthiyangadi, about 5 km west of Pazhayangadi",
+    "circuit": "Payyanur, Ezhimala & Madayi",
+    "tags": [
+     "Beach",
+     "Backwaters",
+     "Park",
+     "Boating",
+     "Family activity"
+    ],
+    "crowd": "Busy in the evenings",
+    "duration": "1–2 hours",
+    "overview": "A beach where the backwaters meet the sea, lined with casuarina trees and looking across to the Ezhimala hills, with a DTPC beach park, children's rides and boating.",
+    "whyFamous": "Sea on one side and backwaters on the other, with sunsets behind Ezhimala.",
+    "bestTime": "Evenings, October to May.",
+    "notes": "The park is run by DTPC Kannur; entry, parking and boating may be ticketed, and fees change. Kannur's beaches have strong rip currents, especially after the monsoon, and several visitors have drowned at Payyambalam in 2025 and 2026; swim only where lifeguards are on duty and stay out of the sea in rough weather and during the monsoon (June–September).",
+    "mapQuery": "Choottad Beach Park, Puthiyangadi, Kannur",
+    "nearby": [
+     "ettikulam-beach",
+     "vayalapra-floating-park"
+    ],
+    "officialUrl": "https://dtpckannur.com/destination/puthiyangadi-choottad-beach-park"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "ettikulam-beach",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Ettikulam Beach",
+    "area": "Ettikulam, at the foot of Ezhimala",
+    "circuit": "Payyanur, Ezhimala & Madayi",
+    "tags": [
+     "Beach",
+     "Quiet",
+     "Scenic",
+     "Dolphins"
+    ],
+    "crowd": "Quiet",
+    "duration": "45–60 min",
+    "overview": "A quiet bay beside the Ezhimala hills, near the Indian Naval Academy, with clean sand and a green backdrop.",
+    "whyFamous": "Its setting under Ezhimala; dolphins are sometimes seen in the bay.",
+    "bestTime": "October to March, morning or late afternoon.",
+    "notes": "The Indian Naval Academy is next door: respect restricted areas and do not photograph naval installations. Dolphin sightings are not guaranteed. Kannur's beaches have strong rip currents, especially after the monsoon, and several visitors have drowned at Payyambalam in 2025 and 2026; swim only where lifeguards are on duty and stay out of the sea in rough weather and during the monsoon (June–September).",
+    "mapQuery": "Ettikulam Beach, Ezhimala, Kannur",
+    "nearby": [
+     "choottad-beach",
+     "kavvayi-backwaters",
+     "ezhimala-hill"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kavvayi-backwaters",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Kavvayi Backwaters & Islands",
+    "area": "Kavvayi, near Payyanur",
+    "circuit": "Payyanur, Ezhimala & Madayi",
+    "tags": [
+     "Backwaters",
+     "Kayaking",
+     "Islands",
+     "Mangroves",
+     "Offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "2–4 hours",
+    "overview": "North Kerala's largest backwater, dotted with islands and coconut groves, best explored by kayak or country boat, including the coconut islands near Payyanur.",
+    "whyFamous": "The third-largest backwater in Kerala and the largest in the north, and a growing kayaking destination.",
+    "bestTime": "October to March; mornings and late afternoons are calmest.",
+    "notes": "Kayak trips to the islands and mangroves are run by local operators and take about 2–4 hours; book ahead, especially at weekends, and wear a life jacket. Island camping is offered by some operators; check their permits and safety.",
+    "mapQuery": "Kavvayi Backwaters, Payyanur, Kannur",
+    "nearby": [
+     "mangrove-trail-of-malabar",
+     "thanal-eco-park-payyanur",
+     "kunhimangalam-craft-village",
+     "ezhimala-hill",
+     "ettikulam-beach"
+    ],
+    "history": "The Kavvayi backwaters, named after the Kavvayi islands near Payyanur, are fed by the Kavvayi river and several streams and cover about 37 km², the largest wetland ecosystem in north Kerala. Kavvayi was an inland port and administrative centre in past centuries and under the East India Company. The northern part is known as the Valiyaparamba backwaters, and Valiyaparamba is the largest island in the group.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kavvayi_Backwaters",
+    "officialUrl": "https://www.keralatourism.org/destination/kavvayi-backwater-payyanur/376"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photos_taken_from_a_boat_ride_along_the_Kavvayi_backwaters,_Payyannur,_Kannur_(131).jpg",
+     "caption": "An island in the Kavvayi backwaters"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photos_taken_from_a_boat_ride_along_the_Kavvayi_backwaters,_Payyannur,_Kannur_(124).jpg",
+     "caption": "A palm-lined bank of the Kavvayi backwaters"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photos_taken_from_a_boat_ride_along_the_Kavvayi_backwaters,_Payyannur,_Kannur_(132).jpg",
+     "caption": "Islands and palms along the Kavvayi backwaters"
+    }
+   ]
+  },
+  {
+   "id": "vayalapra-floating-park",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Vayalapra Floating Park",
+    "area": "Vayalapra Parappu, near Pazhayangadi",
+    "circuit": "Payyanur, Ezhimala & Madayi",
+    "tags": [
+     "Park",
+     "Backwaters",
+     "Boating",
+     "Kayaking",
+     "Family activity"
+    ],
+    "crowd": "Busy in the evenings and on weekends",
+    "duration": "1–2 hours",
+    "overview": "A DTPC backwater park on the Chemballikundu river with a floating walkway, pedal boats and kayaks, a children's park and a bird-watching point.",
+    "whyFamous": "Its floating walkway and sunsets over the water against the Ezhimala hills.",
+    "bestTime": "Late afternoon to sunset, October to May.",
+    "notes": "Run by DTPC Kannur; entry and boating are ticketed and booked at the counter. Wear life jackets on the water.",
+    "mapQuery": "Vayalapra Floating Park, Pazhayangadi, Kannur",
+    "nearby": [
+     "choottad-beach",
+     "ettikulam-beach",
+     "madayipara",
+     "vadukunda-shiva-temple",
+     "madayi-kavu",
+     "madayi-palli"
+    ],
+    "officialUrl": "https://dtpckannur.com/destination/vayalapra-park"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "mangrove-trail-of-malabar",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Mangrove Trail of Malabar",
+    "area": "Kizhakke Kandankali, near Payyanur",
+    "circuit": "Payyanur, Ezhimala & Madayi",
+    "tags": [
+     "Mangroves",
+     "Canoeing",
+     "Birdwatching",
+     "Eco-tourism"
+    ],
+    "crowd": "Small groups by reservation",
+    "duration": "About 1.5 hours",
+    "overview": "A guided canoe and walking trail through mangrove forest near Payyanur, for birdwatching and a close look at the mangrove ecosystem.",
+    "whyFamous": "An early community mangrove eco-tourism trail in Kerala, run by Malabar Ecotourism.",
+    "bestTime": "October to March, early morning.",
+    "notes": "Visits are by advance reservation only, according to Kerala Tourism's 2011 description; check that the trail is still operating before travelling. No accommodation on site.",
+    "mapQuery": "Mangrove Trail, Kandankali, Payyanur, Kannur",
+    "nearby": [
+     "kavvayi-backwaters",
+     "kunhimangalam-craft-village"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kunhimangalam-craft-village",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Kunhimangalam Craft & Mangrove Village",
+    "area": "Kunhimangalam, about 8 km from Payyanur",
+    "circuit": "Payyanur, Ezhimala & Madayi",
+    "tags": [
+     "Heritage",
+     "Craft village",
+     "Bell metal",
+     "Mangroves",
+     "Village life"
+    ],
+    "crowd": "Quiet",
+    "duration": "Half day",
+    "overview": "A heritage village of bronze and bell-metal craftsmen (moosaris) who still cast lamps and idols by hand, with mangroves and village trails around it.",
+    "whyFamous": "Declared a heritage village by the Government of Kerala in 2018 for its bell-metal casting tradition.",
+    "bestTime": "October to April; theyyam is performed in the area between about January and April.",
+    "notes": "Workshops are family homes: visit through a responsible-tourism package or ask before entering, and buy directly from the artisans.",
+    "mapQuery": "Kunhimangalam, Payyanur, Kannur",
+    "nearby": [
+     "kavvayi-backwaters",
+     "mangrove-trail-of-malabar",
+     "thanal-eco-park-payyanur"
+    ],
+    "history": "Kunhimangalam is known for its centuries-old tradition of moosari craftsmen, who make bronze and bell-metal lamps and sculptures using single-use clay moulds. The state government declared it a heritage village in 2018. Kerala Tourism's responsible-tourism mission runs village experience packages here.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kunhimangalam",
+    "officialUrl": "https://www.keralatourism.org/destination/kunhimangalam-heritage-village-kannur-unique/706"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "thanal-eco-park-payyanur",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Thanal Eco Park",
+    "area": "Kappad backwaters, Payyanur",
+    "circuit": "Payyanur, Ezhimala & Madayi",
+    "tags": [
+     "Park",
+     "Backwaters",
+     "Boating",
+     "Kayaking"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A small backwater park at Kappad near Payyanur, part of the Kappad Backwater Tourism project, with pedal boats and kayaks.",
+    "whyFamous": "A calm riverside spot for a short boat ride near Payyanur town.",
+    "bestTime": "Late afternoon, October to May.",
+    "notes": "Visitors report that boating and stalls are sometimes closed and that upkeep is uneven; check before making a special trip.",
+    "mapQuery": "Thanal Eco Park, Kappad, Payyanur, Kannur",
+    "nearby": [
+     "kavvayi-backwaters",
+     "kunhimangalam-craft-village"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "parassinikkadavu-snake-park",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Parassinikkadavu Snake Park",
+    "area": "Parassinikkadavu, about 16 km from Kannur",
+    "circuit": "Taliparamba & Parassinikkadavu",
+    "tags": [
+     "Wildlife",
+     "Snakes",
+     "Family activity",
+     "Education"
+    ],
+    "crowd": "Busy at weekends",
+    "duration": "1–1.5 hours",
+    "overview": "A reptile conservation and education centre with cobras, king cobras, vipers and pythons, plus crocodiles and other animals, and live snake demonstrations.",
+    "whyFamous": "One of Kerala's best-known snake parks, near the Parassinikkadavu Muthappan temple.",
+    "bestTime": "Any time of year; mornings are cooler.",
+    "notes": "Ticketed, with a camera fee; usually open about 9 am to 5:30 pm. Stay behind barriers during the snake shows.",
+    "mapQuery": "Parassinikkadavu Snake Park, Kannur",
+    "nearby": [
+     "vismaya-water-park",
+     "vellikkeel-eco-park",
+     "parassinikkadavu-muthappan-temple"
+    ],
+    "history": "The park was established in 1982 as an offshoot of the Pappinisseri Visha Chikitsa Kendra, a snakebite treatment centre started in 1964. In 1993 it was vandalised and set on fire during a political dispute, and many animals died; it was later rebuilt.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Parassinikkadavu_Snake_Park"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parassinikadavu_Snake_Park(Entrance).jpg",
+     "caption": "Entrance of Parassinikkadavu Snake Park"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parassini_SnakePark_KingKobra.JPG",
+     "caption": "The king cobra house at the snake park"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snake_Park_Parassinikadav.JPG",
+     "caption": "Eagle-and-cobra sculpture inside the park"
+    }
+   ]
+  },
+  {
+   "id": "vismaya-water-park",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Vismaya Water Park",
+    "area": "Parassinikkadavu, near Taliparamba",
+    "circuit": "Taliparamba & Parassinikkadavu",
+    "tags": [
+     "Water park",
+     "Amusement park",
+     "Family activity",
+     "Kids"
+    ],
+    "crowd": "Busy on weekends and holidays",
+    "duration": "Half day to a full day",
+    "overview": "A large water and amusement park at Parassinikkadavu with dozens of water and dry rides, run by a cooperative society.",
+    "whyFamous": "The best-known amusement park in north Kerala.",
+    "bestTime": "November to May; weekdays are quieter.",
+    "notes": "Ticketed; hours are about 10 am to 6 pm, with dry rides in the morning and water rides from early afternoon. Check prices and timings before going.",
+    "mapQuery": "Vismaya Water Park, Parassinikkadavu, Kannur",
+    "nearby": [
+     "parassinikkadavu-snake-park",
+     "vellikkeel-eco-park",
+     "parassinikkadavu-muthappan-temple"
+    ],
+    "history": "Vismaya opened in 2008 and is developed and run by the Malabar Tourism Development Co-operative. Rainwater harvested in a two-acre reservoir supplies the park's water.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Vismaya",
+    "officialUrl": "https://vismayakerala.com"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vismaya_Park_(4236282321).jpg",
+     "caption": "Wave pool at Vismaya water park"
+    }
+   ]
+  },
+  {
+   "id": "vellikkeel-eco-park",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Vellikkeel Eco Tourism Park",
+    "area": "Chera-Vellikkeel, Morazha",
+    "circuit": "Taliparamba & Parassinikkadavu",
+    "tags": [
+     "Eco-tourism",
+     "Mangroves",
+     "Boating",
+     "Lake"
+    ],
+    "crowd": "Quiet",
+    "duration": "1–2 hours",
+    "overview": "A DTPC eco-park around the freshwater Vellikkeel lake, with boat rides through long stretches of mangrove forest.",
+    "whyFamous": "Its mangrove boat cruise close to Parassinikkadavu.",
+    "bestTime": "October to February.",
+    "notes": "Run by DTPC Kannur; hours and fees are not published online, so check with DTPC before visiting.",
+    "mapQuery": "Vellikkeel Eco Tourism Park, Morazha, Kannur",
+    "nearby": [
+     "parassinikkadavu-snake-park",
+     "vismaya-water-park"
+    ],
+    "officialUrl": "https://dtpckannur.com/destination/vellikkeel-park"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "aralam-wildlife-sanctuary",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Aralam Butterfly Sanctuary (Aralam Wildlife Sanctuary)",
+    "area": "Valayamchal, near Iritty",
+    "circuit": "Iritty, Aralam & Kottiyoor",
+    "tags": [
+     "Wildlife",
+     "Butterflies",
+     "Forest",
+     "Trekking",
+     "Safari"
+    ],
+    "crowd": "Busy at weekends in season",
+    "duration": "Half day; treks up to a full day",
+    "overview": "Kerala's northernmost sanctuary, 55 km² of forest on the Western Ghats slopes bordering Coorg, known for its butterflies and for treks to Meenmutty falls and Ambalappara.",
+    "whyFamous": "More than 266 butterfly species, including mass butterfly migrations; it was renamed Aralam Butterfly Sanctuary in July 2025.",
+    "bestTime": "October to March; the butterfly season peaks after the monsoon.",
+    "notes": "Entry is at Valayamchal. In September 2026 Onmanorama reported the safari running from 8 am to 3 pm with a Forest Department guide. Treks to Meenmutty and Ambalappara need booking with the Wildlife Warden's office at Iritty; confirm they are running. Fees differ between sources, so check at the gate.",
+    "mapQuery": "Aralam Wildlife Sanctuary, Valayamchal, Kannur",
+    "nearby": [
+     "kottiyoor-wildlife-sanctuary",
+     "pazhassi-dam",
+     "ambalappara"
+    ],
+    "history": "Aralam was established in 1984 as Aralam Wildlife Sanctuary, formed from a former private forest and part of the Kottiyoor reserved forest. It became an independent wildlife division in 1998 and was renamed Aralam Butterfly Sanctuary in July 2025. Its forests adjoin those of Kodagu in Karnataka.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Aralam_Butterfly_Sanctuary",
+    "officialUrl": "https://www.keralatourism.org/destination/aralam-wildlife-sanctuary-kannur/140"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aralam_Wildlife_Sanctuary_during_Annual_Butterfly_Survey_2022_(1).jpg",
+     "caption": "A hanging bridge over the stream at Aralam"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aralam_Wildlife_Sanctuary_during_Annual_Butterfly_Survey_2022_(103).jpg",
+     "caption": "A Forest Department building and jeep at Aralam"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aralam_Wildlife_Sanctuary_during_Annual_Butterfly_Survey_2022_(105).jpg",
+     "caption": "A forest stream inside Aralam"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aralam_Wildlife_Sanctuary_during_Annual_Butterfly_Survey_2022_(112).jpg",
+     "caption": "A forest trail in Aralam"
+    }
+   ]
+  },
+  {
+   "id": "kottiyoor-wildlife-sanctuary",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Kottiyoor Wildlife Sanctuary",
+    "area": "Kottiyoor, eastern Kannur",
+    "circuit": "Iritty, Aralam & Kottiyoor",
+    "tags": [
+     "Wildlife",
+     "Forest",
+     "Birdwatching",
+     "Nature"
+    ],
+    "crowd": "Quiet",
+    "duration": "Half day",
+    "overview": "A forest sanctuary in the eastern hills of Kannur linking the district with Wayanad, with evergreen and deciduous forest and grassland.",
+    "whyFamous": "Rich wildlife, including elephants, tigers, lion-tailed macaques and 179 recorded bird species, next to Aralam and Wayanad.",
+    "bestTime": "November to March.",
+    "notes": "There are no formal visitor facilities; entering the forest needs Forest Department permission. Elephants are common on the hill roads, so do not drive after dark.",
+    "mapQuery": "Kottiyoor Wildlife Sanctuary, Kannur",
+    "nearby": [
+     "aralam-wildlife-sanctuary",
+     "pazhassi-dam",
+     "kottiyoor-temple",
+     "palchuram-waterfalls"
+    ],
+    "history": "The Kottiyoor reserved forest, part of the Nilgiri Biosphere Reserve, was declared a wildlife sanctuary on 1 March 2011. It lies close to the Aralam and Wayanad sanctuaries in Kerala and the Brahmagiri sanctuary in Karnataka, and the Bavali river runs along its boundary. A gecko, Cnemaspis kottiyoorensis, is named after the area.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kottiyoor_Wildlife_Sanctuary"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kottiyoor_Wildlife_Sanctuary_01.jpg",
+     "caption": "Kottiyoor Wildlife Sanctuary sign board"
+    }
+   ]
+  },
+  {
+   "id": "pazhassi-dam",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Pazhassi Dam & Reservoir",
+    "area": "Kuyiloor, near Mattannur and Iritty",
+    "circuit": "Iritty, Aralam & Kottiyoor",
+    "tags": [
+     "Dam",
+     "Reservoir",
+     "Garden",
+     "Boating",
+     "Picnic"
+    ],
+    "crowd": "Busy on weekends",
+    "duration": "1–2 hours",
+    "overview": "A stone masonry barrage across the Bavali river with a wide reservoir, a garden and a children's park, popular for picnics and evening views.",
+    "whyFamous": "Scenic reservoir views and a garden park named after the Kerala king Pazhassi Raja.",
+    "bestTime": "October to February; the monsoon brings dramatic overflows but closures are possible.",
+    "notes": "The garden is ticketed. DTPC boating has been offered on the reservoir, but reports conflict on whether it is currently running; check locally. Do not swim in the reservoir.",
+    "mapQuery": "Pazhassi Dam, Kuyiloor, Kannur",
+    "nearby": [
+     "aralam-wildlife-sanctuary",
+     "kottiyoor-wildlife-sanctuary"
+    ],
+    "history": "The barrage at Kuyiloor across the Bavali river, also called the Kuyilur Barrage, was commissioned in 1979 by Prime Minister Morarji Desai and is named after Pazhassi Raja. It is 18.99 m high and 245 m long, irrigates about 11,525 ha in Iritty and Taliparamba taluks and supplies drinking water to Kannur district. In August 2012 some gates failed to open and floodwater overflowed the barrage for 20 hours.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Pazhassi_Dam",
+    "officialUrl": "https://www.keralatourism.org/destination/pazhassi-dam-kannur/18"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pazhassi_Dam_surroundings_(12).jpg",
+     "caption": "Pazhassi barrage across the Bavali river"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pazhassi_Dam_surroundings_(20).jpg",
+     "caption": "The Pazhassi reservoir and barrage"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pazhassi_Dam_surroundings_(16).jpg",
+     "caption": "The reservoir and wooded hills near Pazhassi Dam"
+    }
+   ]
+  },
+  {
+   "id": "st-angelo-fort-kannur",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "St. Angelo Fort (Kannur Fort)",
+    "area": "Kannur Cantonment, by Moppila Bay",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Fort",
+     "Heritage",
+     "Portuguese",
+     "Sea view",
+     "ASI monument"
+    ],
+    "crowd": "Busy on weekend evenings; quieter in the morning",
+    "duration": "1–2 hours",
+    "overview": "A laterite fort on a headland about 3 km from Kannur town, looking over the Arabian Sea and the fishing harbour of Moppila Bay. Visitors walk the ramparts, bastions and moat, see old cannon and vaulted barracks, and watch the sea from the walls.",
+    "whyFamous": "Built by the Portuguese in 1505 as their first fort on this coast, it passed to the Dutch, the Arakkal rulers and finally the British, who kept their main Malabar garrison here. It is protected by the Archaeological Survey of India.",
+    "bestTime": "October to March; late afternoon for the sea views and sunset light.",
+    "notes": "ASI site with a small entry fee; part of the area is within the cantonment, so follow signs and staff instructions. The ramparts have unfenced drops and are slippery in rain; keep children close. Combine with Arakkal Museum and Payyambalam.",
+    "mapQuery": "St. Angelo Fort, Kannur Cantonment, Kannur, Kerala",
+    "nearby": [
+     "arakkal-museum-kannur",
+     "kannur-lighthouse",
+     "kannur-sea-pathway",
+     "kerala-folklore-academy-chirakkal",
+     "mappila-bay-fishing-harbour",
+     "payyambalam-beach",
+     "baby-beach-kannur"
+    ],
+    "history": "The Kolathiri Raja gave the Portuguese permission to build in October 1505, and a wooden fort was put up within days; Francisco de Almeida began a stone fort in 1507, the year it withstood a siege. The Dutch captured it on 15 February 1663, rebuilt it and added the bastions Hollandia, Zeelandia and Frieslandia. In 1772 they sold it to Ali Raja of the Arakkal family. The British seized it in 1790 and used it as their chief military station in Malabar until Indian independence in 1947. Thousands of cannonballs were found during work at the fort in 2015.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/St._Angelo_Fort",
+    "officialUrl": "https://www.keralatourism.org/destination/st-angelo-fort-kannur/83"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kannur-Fort-and-Arabian-Sea.jpg",
+     "caption": "The fort walls above the Arabian Sea"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kannur_Fort_4.jpg",
+     "caption": "A laterite bastion of St. Angelo Fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kannur-Fort-13.jpg",
+     "caption": "Vaulted corridor inside the fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Angelo_Fort_Cannon.jpg",
+     "caption": "Old cannon on the ramparts"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "arakkal-museum-kannur",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Arakkal Museum (Arakkal Kettu)",
+    "area": "Ayikkara, Kannur City",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Museum",
+     "Palace",
+     "Heritage",
+     "Arakkal dynasty"
+    ],
+    "crowd": "Usually quiet",
+    "duration": "45 minutes–1 hour",
+    "overview": "The durbar hall of the Arakkalkettu, the palace of the Arakkal family, turned into a museum of the dynasty's furniture, weapons, household objects and documents. It sits in Ayikkara, about 2–3 km from Kannur town, close to the fort and the fishing harbour.",
+    "whyFamous": "The Arakkal family were Kerala's only Muslim royal house, holding Kannur and, in the late medieval period, rights over the Laccadive (Lakshadweep) islands.",
+    "bestTime": "Any time of year; combine with St. Angelo Fort.",
+    "notes": "Generally closed on Mondays; opening hours vary by source (roughly 10 am to 5 pm), so check before going. Small entry fee.",
+    "mapQuery": "Arakkal Museum, Ayikkara, Kannur, Kerala",
+    "nearby": [
+     "st-angelo-fort-kannur",
+     "kannur-lighthouse",
+     "kannur-sea-pathway",
+     "mappila-bay-fishing-harbour",
+     "payyambalam-beach",
+     "baby-beach-kannur"
+    ],
+    "history": "The Government of Kerala renovated the durbar hall section of the palace for about Rs 90 lakh and opened it as a museum in July 2005. The building still belongs to the Arakkal Royal Trust, not the Archaeological Survey of India, and the trust charges a nominal entry fee.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Arakkal_Museum",
+    "officialUrl": "https://www.keralatourism.org/destination/arakkal-kettu-museum-kannur/84"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arakkal_Kettu_museum-_kannur.jpg",
+     "caption": "Entrance of the Arakkal Kettu museum"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arakkal_Museum_Kannur_(1).jpg",
+     "caption": "The museum building on the Ayikkara road"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arakkal_Museum_Kannur_(117).jpg",
+     "caption": "Upstairs corridor with wooden ceiling"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arakkal_Museum_Kannur_(106).jpg",
+     "caption": "Navigational instruments on display"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "kannur-lighthouse",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Kannur Lighthouse",
+    "area": "Payyambalam, Kannur",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Lighthouse",
+     "Viewpoint",
+     "Sea view",
+     "Heritage"
+    ],
+    "crowd": "Light; school groups at times",
+    "duration": "45 minutes",
+    "overview": "A red-and-white lighthouse near Payyambalam Beach, beside Sea View Park and the Government Guest House, with a museum, garden and play area. Visitors climb the spiral stair for a view along the Kannur coast.",
+    "whyFamous": "A climbable lighthouse with a sweeping view of the town's beaches and the sea.",
+    "bestTime": "October to March; clear late afternoons give the best views.",
+    "notes": "Visiting hours vary (roughly 10 am to 5 pm with a lunch break) and the weekly closing day is not consistent between sources; tickets (about Rs 20) can be booked on the Lighthouse Directorate portal. The climb is steep and narrow.",
+    "mapQuery": "Kannur Lighthouse, Payyambalam, Kannur, Kerala",
+    "nearby": [
+     "kannur-sea-pathway",
+     "st-angelo-fort-kannur",
+     "arakkal-museum-kannur",
+     "mappila-bay-fishing-harbour",
+     "payyambalam-beach",
+     "baby-beach-kannur"
+    ],
+    "history": "A lighthouse tower built on St. Angelo Fort in 1903 was later lost to the sea. In 1939 the light moved to a 16 m steel trestle on the fort's northern bastion. The present tower near Payyambalam was built in 1975–76 and commissioned on 25 July 1976.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kannur_Lighthouse",
+    "officialUrl": "https://lighthouse.nic.in/lighthouses/cochin/kannur-lighthouse"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannanore_Lighthouse.JPG",
+     "caption": "The present lighthouse, in service since 1976"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kannur_Lighthouse_in_2015.jpg",
+     "caption": "The tower among coconut palms"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beautiful_view_from_The_top_of_Kannur_Lighthouse,_Kerala.jpg",
+     "caption": "The Kannur coast seen from the top"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_Saint_Angelo_and_the_old_light_house..jpg",
+     "caption": "St. Angelo Fort with the old steel light tower"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "kannur-sea-pathway",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Cliff Walkway / Sea View Park",
+    "area": "Payyambalam, Kannur",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Walkway",
+     "Sea view",
+     "Park",
+     "Sunset",
+     "Family"
+    ],
+    "crowd": "Busy at sunset and on weekends",
+    "duration": "30–60 minutes",
+    "overview": "A wide, elevated walkway about 1 km long running along the cliff above the Arabian Sea at Payyambalam, about 2 km from Kannur town, with seating, a children's play area and an ice-cream stall. It is next to the lighthouse.",
+    "whyFamous": "A favourite spot in Kannur for morning and evening walks with waves breaking below the cliff.",
+    "bestTime": "October to March; mornings and evenings. Avoid stormy monsoon days.",
+    "notes": "DTPC lists it as open daily 8 am to 8 pm, entry Rs 10 for adults and Rs 5 for children, offline tickets only. Keep to the railings; the cliff edge is unfenced in places.",
+    "mapQuery": "Sea View Park, Payyambalam, Kannur, Kerala",
+    "nearby": [
+     "kannur-lighthouse",
+     "st-angelo-fort-kannur",
+     "arakkal-museum-kannur",
+     "mappila-bay-fishing-harbour",
+     "payyambalam-beach",
+     "baby-beach-kannur"
+    ],
+    "officialUrl": "https://www.dtpckannur.com/destination/sea-pathway-or-seaview-park"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Kannur_Cliff_(4271351948).jpg",
+     "caption": "The laterite cliff above the sea at Payyambalam"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Payyambalam_(4271355158).jpg",
+     "caption": "Cliff-top scrub over the sea at Payyambalam"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kerala-folklore-academy-chirakkal",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Kerala Folklore Academy & Folklore Museum",
+    "area": "Chirakkal, Kannur",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Museum",
+     "Theyyam",
+     "Folk arts",
+     "Palace",
+     "Culture"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "The state's folklore academy and museum in the old waterside palace of the Chirakkal royal family, beside Chirakkal chira (pond). The museum shows life-size theyyam and padayani figures, masks, costumes and headgear, tribal farm tools and percussion instruments, and objects of the royal family.",
+    "whyFamous": "The best place to see theyyam costumes and face paint up close outside the season, and to learn about Kerala's folk arts.",
+    "bestTime": "Any time of year; a good rainy-day stop.",
+    "notes": "Check opening hours before going.",
+    "mapQuery": "Kerala Folklore Academy, Chirakkal, Kannur, Kerala",
+    "nearby": [
+     "st-angelo-fort-kannur",
+     "arakkal-museum-kannur",
+     "madayi-palli",
+     "kalarivathukkal-bhagavathi-temple",
+     "valapattanam-backwaters"
+    ],
+    "history": "The Kerala Folklore Academy was set up by the Government of Kerala on 28 June 1995 and began work on 20 January 1996 to train, promote and research folk arts. In 2003 the state handed over the Chirakkal kings' waterside palace at Chirakkal as its headquarters. It publishes a quarterly and more than 25 books on Kerala folklore.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kerala_Folklore_Academy",
+    "officialUrl": "https://www.keralatourism.org/thalassery/tourist-circuits/culture/chirakkal-folklore-museum"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Folklore_Academy_and_Museum_at_Chirakkal_kannur_uploads_by_Vijayanrajapuram_03.jpg",
+     "caption": "Entrance of the Kerala Folklore Academy"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theyyam_3D_models_at_Chirakkal_Folklore_Museum_uploaded_by_Vijayan_Rajapuram_13.jpg",
+     "caption": "Theyyam figures in the museum"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theyyam_3D_models_at_Chirakkal_Folklore_Museum_uploaded_by_Vijayan_Rajapuram_03.jpg",
+     "caption": "Life-size theyyam model"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Folklore_Academy_and_Museum_at_Chirakkal_kannur_uploads_by_Vijayanrajapuram_06.jpg",
+     "caption": "Chirakkal chira beside the academy"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "tellicherry-fort",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Tellicherry Fort (Thalassery Fort)",
+    "area": "Thalassery town",
+    "circuit": "Thalassery & Muzhappilangad",
+    "tags": [
+     "Fort",
+     "Heritage",
+     "British",
+     "ASI monument"
+    ],
+    "crowd": "Light",
+    "duration": "45 minutes–1 hour",
+    "overview": "A square laterite fort on a low hill above the sea in the middle of Thalassery, about 10 m high, with massive walls, flanking bastions, a large carved gateway and passages said to lead to the sea. A lighthouse nearby marks the site of an old outlying redoubt.",
+    "whyFamous": "The English East India Company's stronghold on the Malabar Coast, the core around which Thalassery grew. It is protected by the Archaeological Survey of India.",
+    "bestTime": "October to March; mornings are cooler.",
+    "notes": "Small ASI entry fee. Combine with the pier, Overbury's Folly and Odathil Palli on a walk through the old town.",
+    "mapQuery": "Thalassery Fort, Thalassery, Kannur, Kerala",
+    "nearby": [
+     "thalassery-pier",
+     "overburys-folly-thalassery",
+     "odathil-palli-thalassery",
+     "gundert-bungalow-thalassery",
+     "thalassery-sea-view-park"
+    ],
+    "history": "The English set up a trading factory at Tellicherry in 1708 on land obtained from the Kolathunad ruling family, and after attacks by local chiefs they fortified the hills around it with the support of the Kolathiri Raja. The French settlement at Mahé, 5 km south, pushed them to strengthen it; they took Dharmadam island in 1736. Hyder Ali of Mysore tried and failed to capture the fort in 1781.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Tellicherry_Fort"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:TellicherryFort-Thalassery-Kerala-DSC03970.jpg",
+     "caption": "Laterite walls of Tellicherry Fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thalasserry_twel2k21_(8).jpg",
+     "caption": "Steps up to the fort gateway"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thalasserry_twel2k21_(2).jpg",
+     "caption": "The fort wall with the lighthouse behind"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thalassery_Fort_and_around_2025_(14).jpg",
+     "caption": "Steps leading down to a passage in the fort"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "thalassery-pier",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Thalassery Pier (Kadalpalam)",
+    "area": "Thalassery beach front",
+    "circuit": "Thalassery & Muzhappilangad",
+    "tags": [
+     "Pier",
+     "Heritage",
+     "Sunset",
+     "Sea view"
+    ],
+    "crowd": "Locals gather on the beach in the evening",
+    "duration": "30 minutes",
+    "overview": "An old pier reaching out into the Arabian Sea from the Thalassery shore, known locally as Kadalpalam. It is now seen from the beach and promenade, especially at sunset.",
+    "whyFamous": "Built in 1910 for loading goods at a port with shallow water and rocks, it is a reminder of Thalassery's days as a busy trading port.",
+    "bestTime": "October to March, around sunset.",
+    "notes": "The pier is closed to visitors: its structure has deteriorated and entry has been walled off for safety. View it only from the shore; renovation was raised in the Kerala Assembly in 2026 but no reopening date is known.",
+    "mapQuery": "Thalassery Pier, Thalassery, Kannur, Kerala",
+    "nearby": [
+     "tellicherry-fort",
+     "overburys-folly-thalassery",
+     "odathil-palli-thalassery",
+     "thalassery-sea-view-park",
+     "gundert-bungalow-thalassery"
+    ],
+    "history": "The British built the pier in 1910 so that goods could be moved easily between the town and ships, since shallow water and large rocks had caused shipwrecks. Kerala Tourism gives its length as about 500 feet. The port declined as other harbours grew.",
+    "historySourceUrl": "https://www.keralatourism.org/thalassery/tourist-circuits/harbour-town/seabridge",
+    "officialUrl": "https://www.keralatourism.org/thalassery/tourist-circuits/harbour-town/seabridge"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thalassery_Pier,_Kerala.jpg",
+     "caption": "The pier at sunset"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thalasserry_twel2k21_(35).jpg",
+     "caption": "Thalassery Pier from the rocks"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pier_tly.jpg",
+     "caption": "Aerial view of the pier and the town"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ThalasseryPier.JPG",
+     "caption": "Visitors on the beach beside the pier"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "overburys-folly-thalassery",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Overbury's Folly",
+    "area": "Near the Municipal Stadium, Thalassery",
+    "circuit": "Thalassery & Muzhappilangad",
+    "tags": [
+     "Park",
+     "Sea view",
+     "Sunset",
+     "Heritage"
+    ],
+    "crowd": "Busy with locals in the evening",
+    "duration": "30–60 minutes",
+    "overview": "A cliff-top seaside park less than 1 km from Thalassery town centre, with paved terraces, a watch tower and an open-air coffee shop looking over the Arabian Sea.",
+    "whyFamous": "Named after the judge who began it as a picnic spot in 1879 and never finished it, it is now one of Thalassery's favourite sunset points.",
+    "bestTime": "October to March, late afternoon to sunset.",
+    "notes": "Kerala Tourism lists visiting hours of 9 am to 6 pm.",
+    "mapQuery": "Overbury's Folly, Thalassery, Kannur, Kerala",
+    "nearby": [
+     "tellicherry-fort",
+     "thalassery-pier",
+     "odathil-palli-thalassery",
+     "thalassery-sea-view-park",
+     "gundert-bungalow-thalassery"
+    ],
+    "history": "E. N. Overbury, a judge at the Thalassery court, wanted to build a picnic spot on the cliff and began work in 1879, but could not complete it, hence the name. The park has since been renovated.",
+    "historySourceUrl": "https://www.keralatourism.org/thalassery/tourist-circuits/harbour-town/overbury-folly",
+    "officialUrl": "https://www.keralatourism.org/destination/overburys-folly/593"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Overbury's_folly.jpg",
+     "caption": "View over the park and the sea from the top"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Overbury's_foly.jpg",
+     "caption": "Paved terraces above the sea"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Overbury1.JPG",
+     "caption": "The coast seen from Overbury's Folly"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Overbury's_folly_3_thalassery_kerala.jpg",
+     "caption": "Sea view from the park"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "odathil-palli-thalassery",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Odathil Palli (Odathil Mosque)",
+    "area": "Near the old bus stand, Thalassery",
+    "circuit": "Thalassery & Muzhappilangad",
+    "tags": [
+     "Mosque",
+     "Heritage",
+     "Architecture"
+    ],
+    "crowd": "A working mosque; quiet outside prayer times",
+    "duration": "20–30 minutes",
+    "overview": "A three-storey mosque in the centre of Thalassery built in the Kerala temple style, with no domes or minarets, a copper-plate roof, plenty of teak and golden finials (thazhikakkudam).",
+    "whyFamous": "One of Thalassery's best-known mosques, a landmark of the town's Mappila heritage.",
+    "bestTime": "Any time of year; avoid Friday midday prayers if visiting as a tourist.",
+    "notes": "An active place of worship: dress modestly, ask before entering or taking photos, and note that access for non-Muslims and women may be limited.",
+    "mapQuery": "Odathil Mosque, Thalassery, Kannur, Kerala",
+    "nearby": [
+     "tellicherry-fort",
+     "thalassery-pier",
+     "overburys-folly-thalassery",
+     "thalassery-sea-view-park",
+     "gundert-bungalow-thalassery"
+    ],
+    "history": "Kerala Tourism says Moosa Kakka of the Keyi family built the mosque in 1806 on land obtained from the Dutch East India Company that had been a sugarcane garden, known as Karimbin Odam, which gave the mosque its name. Its graveyard is used only for members of the Keyi family.",
+    "historySourceUrl": "https://www.keralatourism.org/thalassery/harbour-town/odathil-mosque",
+    "officialUrl": "https://www.keralatourism.org/thalassery/harbour-town/odathil-mosque"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odathil_Mosque_Thalasserry.jpg",
+     "caption": "Inside Odathil Mosque"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "gundert-bungalow-thalassery",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Gundert Bungalow (Gundert Museum)",
+    "area": "Illikkunnu, near Thalassery",
+    "circuit": "Thalassery & Muzhappilangad",
+    "tags": [
+     "Museum",
+     "Heritage",
+     "Malayalam",
+     "Bungalow"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes–1 hour",
+    "overview": "The bungalow on Illikkunnu, about 4 km from Thalassery, where the German missionary and scholar Hermann Gundert lived for about two decades. It has been restored as a museum on his life and on Malayalam language and printing.",
+    "whyFamous": "Gundert compiled a pioneering Malayalam–English dictionary and grammar, and the first Malayalam newspapers, Rajyasamacharam and Paschimodayam, were printed at a litho press here.",
+    "bestTime": "Any time of year.",
+    "notes": "Small entry fee; check opening hours before visiting. The CSI Gundert Memorial Church is nearby.",
+    "mapQuery": "Gundert Bungalow, Illikkunnu, Thalassery, Kannur, Kerala",
+    "nearby": [
+     "tellicherry-fort",
+     "malayala-kalagramam",
+     "peralassery-hanging-bridge",
+     "thalassery-pier",
+     "overburys-folly-thalassery",
+     "odathil-palli-thalassery",
+     "thalassery-sea-view-park"
+    ],
+    "history": "Gundert settled here in 1839 and opened a Malayalam school on the bungalow's veranda. In 1847 the first Malayalam newspapers, Rajyasamacharam and Paschimodayam, came from the litho press set up at the bungalow; it also offered English education and tailoring classes for women. Gundert left India in 1859. The bungalow reopened as the Gundert Museum in May 2022 after restoration under the Thalassery Heritage Project.",
+    "historySourceUrl": "https://www.keralatourism.org/thalassery/culture/gundert-bungalow",
+    "officialUrl": "https://www.keralatourism.org/thalassery/culture/gundert-bungalow"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hermann_Gundert_bungalow.jpg",
+     "caption": "Hermann Gundert bungalow on Illikkunnu"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "malayala-kalagramam",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Malayala Kalagramam",
+    "area": "New Mahe, near Thalassery",
+    "circuit": "Thalassery & Muzhappilangad",
+    "tags": [
+     "Arts centre",
+     "Culture",
+     "Gallery",
+     "Sculpture"
+    ],
+    "crowd": "Quiet; a working school",
+    "duration": "1 hour",
+    "overview": "An arts and culture centre in New Mahe, about 7 km from Thalassery and 29 km from Kannur, teaching painting, sculpture, music, dance and pottery, with an art gallery, exhibition hall, sculpture garden and library.",
+    "whyFamous": "A leading arts learning centre of north Malabar, set up to keep the region's cultural heritage alive.",
+    "bestTime": "Any time of year; visit on a weekday to see classes and exhibitions.",
+    "notes": "It is primarily a teaching institution: call ahead, as visitors may need permission to see classes.",
+    "mapQuery": "Malayala Kalagramam, New Mahe, Kannur, Kerala",
+    "nearby": [
+     "gundert-bungalow-thalassery",
+     "tellicherry-fort"
+    ],
+    "history": "Malayala Kalagramam (MAKAM) was established in 2003 by the A. P. Kunhikannan Trust. Besides its courses it runs seminars and lectures on the arts and humanities.",
+    "historySourceUrl": "https://www.keralatourism.org/destination/malayala-kalagramam-new-mahe/136",
+    "officialUrl": "https://www.keralatourism.org/destination/malayala-kalagramam-new-mahe/136"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "peralassery-hanging-bridge",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Peralassery Hanging Bridge",
+    "area": "Peralassery–Keezhathur, Anjarakandy river",
+    "circuit": "Thalassery & Muzhappilangad",
+    "tags": [
+     "Bridge",
+     "River",
+     "Photo spot"
+    ],
+    "crowd": "Light; locals in the evening",
+    "duration": "20–30 minutes",
+    "overview": "A suspension footbridge across the Anjarakandy river linking Pallyam in Peralassery with Keezhathur, about 15 km south-east of Kannur. The panchayat promotes it as a photo spot and leisure site.",
+    "whyFamous": "One of the few hanging bridges in Kannur district, with river and coconut-grove views.",
+    "bestTime": "October to March; the river is high and fast during the monsoon.",
+    "notes": "A new concrete road bridge was being built alongside it in 2025. The deck can sway; keep children close and do not crowd the span. Peralassery's Subrahmanya temple with its stepwell and the AKG Museum are nearby.",
+    "mapQuery": "Peralassery Hanging Bridge, Keezhathur, Kannur, Kerala",
+    "nearby": [
+     "gundert-bungalow-thalassery",
+     "tellicherry-fort",
+     "peralassery-subramanya-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peralassery_Hanging_Bridge.jpg",
+     "caption": "On the hanging bridge at Peralassery"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "madayi-palli",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Madayi Palli (Madayi Mosque)",
+    "area": "Pazhayangadi",
+    "circuit": "Payyanur, Ezhimala & Madayi",
+    "tags": [
+     "Mosque",
+     "Heritage",
+     "Pilgrimage"
+    ],
+    "crowd": "Busy on Fridays",
+    "duration": "30 minutes",
+    "overview": "A historic mosque at Pazhayangadi on the Kuppam river, about 25 km from Kannur, rebuilt in 2006 in Indo-Saracenic style on its old foundations. It keeps a block of white marble said to have come from Mecca.",
+    "whyFamous": "Tradition links it to Malik ibn Dinar, the scholar credited with founding Kerala's first mosques, making it one of the oldest Muslim sites in north Malabar.",
+    "bestTime": "Any time of year; combine with Madayipara and Pazhayangadi.",
+    "notes": "An active place of worship: dress modestly and ask before entering or photographing; access for non-Muslims and women may be limited. DTPC lists it as open in the daytime.",
+    "mapQuery": "Madayi Mosque, Pazhayangadi, Kannur, Kerala",
+    "nearby": [
+     "kerala-folklore-academy-chirakkal",
+     "madayipara",
+     "vadukunda-shiva-temple",
+     "madayi-kavu",
+     "vayalapra-floating-park"
+    ],
+    "history": "Tradition says Malik ibn Dinar founded the mosque with the support of the Kolathiri Raja, and a copper-slab inscription dated it to 518 AH (1124 CE). The old building was pulled down in 2006 and rebuilt on the original foundation in Indo-Saracenic style; the old qibla wall, the first pulpit (mimbar) and the graves of two saints were kept. The date marker is now hard to read.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Madayi_Mosque",
+    "officialUrl": "https://www.dtpckannur.com/destination/madayi-mosque"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kunnathoor-padi",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Kunnathoor Padi",
+    "area": "Udumbumala, Payyavoor",
+    "circuit": "Eastern Hills & Viewpoints",
+    "tags": [
+     "Temple",
+     "Theyyam",
+     "Muthappan",
+     "Pilgrimage",
+     "Forest"
+    ],
+    "crowd": "Very crowded during the festival",
+    "duration": "Half day",
+    "overview": "A forest clearing about 3,000 ft up on Udumbumala in the Western Ghats near Payyavoor, revered as the original abode (Aroodam) of Sree Muthappan. There is no permanent temple: a temporary shrine is built each festival season and Muthappan theyyam is performed there.",
+    "whyFamous": "Believed to be where Muthappan first appeared, it is one of the most important Muthappan sites, alongside Parassinikkadavu.",
+    "bestTime": "Only during the annual festival, Dhanu to Makaram (mid-December to mid-January). The 2026–27 festival starts on 18 December 2026 and runs to about mid-January 2027.",
+    "notes": "Public access is largely restricted outside the festival. During it the site is open round the clock; expect a steep climb of about 1 km on foot and large crowds. Wear good footwear and carry water.",
+    "mapQuery": "Kunnathoor Padi Muthappan, Payyavoor, Kannur, Kerala",
+    "nearby": [
+     "kalanki-queen-of-hills",
+     "alakapuri-waterfalls"
+    ],
+    "history": "Rituals are held in the open forest clearing rather than in a built temple. The site's customs are associated with the Mannanar dynasty and, after 1902, the Karakkatidam Nayanars.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kunnathoor_Padi"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kunathoor_Padii.jpg",
+     "caption": "Steps up to the shrine at Kunnathoor Padi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kunnathoor_Padi.jpg",
+     "caption": "The forest clearing at Kunnathoor Padi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kunnathoor_Padi_Muthappan_Temple_Gate.jpg",
+     "caption": "Gateway at the foot of the climb"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kunnathoor_padi_muthappan_vellaattam_(1).jpg",
+     "caption": "Muthappan vellattam at Kunnathoor Padi"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "parassinikkadavu-muthappan-temple",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Parassinikkadavu Sree Muthappan Temple",
+    "area": "Parassinikkadavu, Taliparamba",
+    "circuit": "Taliparamba & Parassinikkadavu",
+    "tags": [
+     "Temple",
+     "Theyyam",
+     "Pilgrimage",
+     "Riverside",
+     "Popular"
+    ],
+    "duration": "1–2 hours",
+    "crowd": "Busy every day, especially at the morning and evening Theyyam and on weekends",
+    "overview": "A riverside shrine (madappura) on the Valapattanam river, about 20 km from Kannur, where Sree Muthappan is worshipped through a Theyyam performed every day rather than through an idol.",
+    "whyFamous": "It is the one temple in Kerala where Theyyam is the daily form of worship: devotees speak directly to the Muthappan Theyyam, whose replies are taken as the deity's own. Boiled gram and tea are given as prasadam, free meals are served to all visitors, and dogs are treated as sacred because Muthappan is, by tradition, always followed by a dog. The temple is known for welcoming visitors regardless of caste or religion.",
+    "bestTime": "Any time of year. Theyyam is usually held early in the morning (around 5:30–6 am) and in the evening (around 5:30–6:30 pm), but times vary, so check locally. The Puthari Thiruvappana harvest festival falls in early December (dates vary by year).",
+    "history": "Muthappan is worshipped as a combination of two deities, Thiruvappana (Valiya Muthappan) and Vellattom (Cheriya Muthappan), and the rites are carried out by the Thiyya community of Malabar. Belief in Muthappan is thought to have begun at Eruvessi in the hills near Kodagu; by tradition Muthappan later moved to Parassini, where the temple now stands. Unlike conventional Kerala temples, Muthappan shrines have no consecrated idol and no flagstaff, and offerings can include toddy and fish.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Muthappan",
+    "notes": "Free meals (lunch and dinner) and simple accommodation are offered to devotees. Photography of the Theyyam may be restricted; follow instructions from staff. Boat rides on the river and the Parassinikkadavu Snake Park are nearby. Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Parassinikkadavu Sree Muthappan Temple, Parassinikkadavu, Kannur",
+    "nearby": [
+     "taliparamba-rajarajeswara-temple",
+     "trichambaram-krishna-temple",
+     "neeliyar-kottam",
+     "kanhirangad-vaidyanatha-temple",
+     "parassinikkadavu-snake-park",
+     "vismaya-water-park"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parassinikkadavu_Muthappan_temple_(4).jpg",
+     "caption": "The Muthappan temple on the bank of the Valapattanam river"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "kottiyoor-temple",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Kottiyoor Temple (Ikkare & Akkare Kottiyoor)",
+    "area": "Kottiyoor, near Kelakam",
+    "circuit": "Iritty, Aralam & Kottiyoor",
+    "tags": [
+     "Temple",
+     "Pilgrimage",
+     "Festival",
+     "Forest",
+     "Riverside",
+     "Shiva"
+    ],
+    "duration": "2–3 hours (longer in festival season)",
+    "crowd": "Very crowded during the Vaisakha festival (May–June); quiet the rest of the year",
+    "overview": "Two Shiva shrines on either bank of the Bavali (Vavali) river in the forested hills of Kottiyoor, about 50 km east of Kannur. Ikkare Kottiyoor, the permanent temple on the west bank, is open through the year; Akkare Kottiyoor on the east bank is a temporary shrine of thatch and river stones that opens only during the Vaisakha festival.",
+    "whyFamous": "The Kottiyoor Vaisakha Mahotsavam, a monsoon pilgrimage of about four weeks that draws very large crowds. At Akkare Kottiyoor there is no sanctum: the self-formed (swayambhu) linga stands on a raised platform of river stones surrounded by a pond, and pilgrims walk around it through the water, often in the rain. By tradition, the site is where Daksha's yaga took place and where Sati gave up her life.",
+    "bestTime": "During the Vaisakha Mahotsavam (May–June; exact dates follow the Malayalam calendar and vary by year — for 2026 the Kottiyoor Devaswom announced about 23 May to 24 June). Women may enter Akkare Kottiyoor only during part of the festival, so check the year's schedule. Outside the festival, only Ikkare Kottiyoor can be visited.",
+    "history": "Ikkare Kottiyoor is also called Thruchherumana or Vadakkeshwaram temple. It is a special-category temple of the Malabar Devaswom Board and stands in a sacred grove of about 80 acres; the area is now part of the Kottiyoor Wildlife Sanctuary. The temple's construction date is not known, but the pilgrimage has taken place for many centuries. Communities across the region still carry out hereditary duties for the festival, such as bringing materials on foot from far away, a system traditionally said to have been assigned by the Kottayam (Pazhassi) royal family. By tradition the present rituals were set down by Sankaracharya, who is said to have prayed from the west bank without crossing the river, a custom that is still kept: Akkare Kottiyoor is not entered outside festival time.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kottiyoor_Temple",
+    "notes": "Akkare Kottiyoor is open only during the Vaisakha festival; Ikkare Kottiyoor is closed during the festival days. Expect heavy monsoon rain, wet ground and walking barefoot through water at Akkare; carry a change of clothes and keep valuables dry. Traffic and parking are very congested on peak festival days. Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Kottiyoor Temple, Kottiyoor, Kannur",
+    "officialUrl": "https://kottiyoordevaswom.com",
+    "nearby": [
+     "mridanga-shaileshwari-temple",
+     "kottiyoor-wildlife-sanctuary",
+     "palchuram-waterfalls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kottiyoor_Vysakha_Mahotsavam,_Kottiyoor_Temple.jpg",
+     "caption": "Thatched shrines at Akkare Kottiyoor during the Vaisakha festival"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kottiyoor_temple_festival_IMG_0030.JPG",
+     "caption": "Pilgrims walking through the water at Akkare Kottiyoor"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kottiyoor_temple_.jpg",
+     "caption": "Akkare Kottiyoor below the forested hills"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ikkare_kottiyoor_temple.jpg",
+     "caption": "Inside Ikkare Kottiyoor, the permanent temple"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "taliparamba-rajarajeswara-temple",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Sree Rajarajeswara Temple",
+    "area": "Taliparamba",
+    "circuit": "Taliparamba & Parassinikkadavu",
+    "tags": [
+     "Temple",
+     "Pilgrimage",
+     "Heritage",
+     "Shiva",
+     "Architecture"
+    ],
+    "duration": "1 hour",
+    "crowd": "Moderate; busier on festival days and Shivaratri",
+    "overview": "An ancient Shiva temple about 2 km from Taliparamba town, counted among the 108 ancient Shiva temples of Kerala and known for its strict traditions.",
+    "whyFamous": "One of Kerala's most revered Shiva shrines. It has no flagstaff (kodimaram), unusual for a Kerala temple, and its quadrangular sanctum has a two-tiered pyramidal roof. Temple problems elsewhere in south India are traditionally referred to an astrological consultation (prasnam) held here.",
+    "bestTime": "October–March for comfortable weather. Women may enter the inner area only in the evening (reported as after about 7–8 pm), so families should plan an evening visit.",
+    "history": "By tradition the temple was founded long ago by Parashurama, and legends tell of a Shiva linga given to King Satasoman of the Mushika dynasty on the advice of the sage Agastya. The present structure and major renovations are dated to the early 11th century, under the Mushika (Kolathiri) rulers. The temple was attacked and partly damaged by the Mysorean army in the late 1700s and was later repaired; the main gopuram still stands in ruins. It is managed together with the Trichambaram and Kanhirangad temples by the Taliparamba–Trichambaram–Kanhirangad (TTK) Devaswom.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Rajarajeshwara_Temple",
+    "notes": "Non-Hindus are not permitted inside the temple. Women are not allowed into the inner enclosure (nalambalam) during the day; reported evening entry times vary between sources. A strict traditional dress code applies: men in mundu/dhoti without a shirt; women in traditional dress. Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Sree Rajarajeswara Temple, Taliparamba, Kannur",
+    "nearby": [
+     "trichambaram-krishna-temple",
+     "kanhirangad-vaidyanatha-temple",
+     "parassinikkadavu-muthappan-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sree_Rajarajeshwara_Temple,_Taliparamba.jpg",
+     "caption": "Sree Rajarajeswara Temple, Taliparamba"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Outer_wall_Rajarajeshwara_Taliparamba.jpg",
+     "caption": "Outer wall of the temple"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "peralassery-subramanya-temple",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Sree Peralassery Subramanya Temple",
+    "area": "Peralassery",
+    "circuit": "Thalassery & Muzhappilangad",
+    "tags": [
+     "Temple",
+     "Pilgrimage",
+     "Heritage",
+     "Stepwell",
+     "Architecture"
+    ],
+    "duration": "45 minutes–1 hour",
+    "crowd": "Moderate; busy during the December festival",
+    "overview": "A Subramanya temple at Peralassery, about 15 km from Kannur, famous for its large rectangular stepped temple pond, with flights of steps going down into the water on all four sides.",
+    "whyFamous": "The stepwell-style temple pond, which was recognised as a National Water Heritage site by the Union Ministry of Jal Shakti in 2023. The temple is also known for snake worship, with hen's eggs as the main offering.",
+    "bestTime": "October–March. The annual Kodiyettam festival usually falls in December (dates vary by year), with temple arts such as Thayambaka, Ottan Thullal and Kathakali.",
+    "history": "Two shrines share the compound, one for Subramanya and one for Ayyappa. By tradition, Rama stopped here on the way to Lanka and consecrated the deity using his own great bangle (peru-vala) — the story behind the name Peruvalassery, later Peralassery. No record of the pond's exact age has been found. Local belief holds that water from the Kaveri reaches the pond on Thulam Sankramam.",
+    "historySourceUrl": "https://www.keralatourism.org/thalassery/culture/peralassery-temple",
+    "notes": "Temple hours (Kerala Tourism): about 4 am–12:30 pm and 4:15–8 pm. Traditional dress is expected. Bathing in the pond is a ritual act; follow temple rules. Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Sree Peralassery Subramanya Temple, Peralassery, Kannur",
+    "nearby": [
+     "chala-bhagavathi-temple",
+     "andalur-kavu",
+     "peralassery-hanging-bridge"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peralassery_Sri_Subrahmanya_Temple_Pond.jpg",
+     "caption": "The stepped temple pond at Peralassery"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "madayi-kavu",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Madayi Kavu (Thiruvarkkadu Bhagavathi Temple)",
+    "area": "Madayi, Pazhayangadi",
+    "circuit": "Payyanur, Ezhimala & Madayi",
+    "tags": [
+     "Temple",
+     "Pilgrimage",
+     "Bhadrakali",
+     "Heritage",
+     "Theyyam"
+    ],
+    "duration": "45 minutes–1 hour",
+    "crowd": "Moderate; busy during Pooram (March–April)",
+    "overview": "A major Bhadrakali shrine at Madayi near Pazhayangadi, on the north-eastern slope of the Madayipara plateau, once the family temple of the Chirakkal royal house.",
+    "whyFamous": "One of the most important Bhagavathi temples of North Malabar, worshipped in the fierce form of Bhadrakali, and closely linked with the Vadukunda Shiva temple on Madayipara.",
+    "bestTime": "October–April. The main festival is Pooram in Meenam (March–April), with further festivals in Thulam, Vrischikam, Makaram, and the Perumkaliyattam in Idavam; dates vary by year.",
+    "history": "The temple is administered by the Malabar Devaswom Board and was earlier under the Chirakkal Devaswom. Its tantri comes from the Kattumadam family. The Shiva shrine here faces east while the Bhadrakali shrine faces west. By tradition, Madayi's goddess is one of three goddesses said to have arrived together from Kashi, with those of Cherukunnu and Kalarivathukkal.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Madayi_Kavu",
+    "notes": "Traditional dress is expected (men usually in mundu/dhoti, often bare-chested inside; no shorts). Photography inside may not be allowed. Combine with Madayipara and the Vadukunda Shiva temple. Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Madayi Kavu Thiruvarkkadu Bhagavathi Temple, Madayi, Pazhayangadi, Kannur",
+    "nearby": [
+     "vadukunda-shiva-temple",
+     "cherukunnu-annapoorneshwari-temple",
+     "thavam-kurumba-bhagavathi-kavu",
+     "madayipara",
+     "madayi-palli",
+     "vayalapra-floating-park"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madayi_Kavu.jpg",
+     "caption": "Front of Madayi Kavu"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madayi_Kavu_Arayal_Thara.jpg",
+     "caption": "The peepal-tree platform (arayal thara) at Madayi Kavu"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "kalarivathukkal-bhagavathi-temple",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Kalarivathukkal Bhagavathi Temple",
+    "area": "Valapattanam, Chirakkal",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Temple",
+     "Theyyam",
+     "Kalaripayattu",
+     "Pilgrimage",
+     "Heritage"
+    ],
+    "duration": "45 minutes",
+    "crowd": "Quiet most days; busy during Pooram and the Theyyam season",
+    "overview": "A Bhadrakali temple near the Valapattanam river, the family shrine of the Kolathiri (Chirakkal) royal family, run by the Malabar Devaswom Board as a Category A temple.",
+    "whyFamous": "The goddess is regarded as the mother of Kalaripayattu, which gives the temple its name (from 'kalari vathil', door of the kalari). The huge headdress of the Kalarivathukkal Amma Theyyam is a highlight of its festival, and its rites mark the start and close of the region's Theyyam season.",
+    "bestTime": "Pooram festival in Meenam (March–April, 9 days, opening with a Kalaripayattu display); the Kalasham in June closes the Theyyam season. Dates vary by year.",
+    "history": "Built in traditional Kerala style, the temple has shrines for Shiva, the Saptamatrikas, Ganapathi, Veerabhadra and Kshetrapalaka around the west-facing main shrine. It was once owned by Vadakke Illam and later taken over by the Chirakkal Kovilakam, after the Kolathiris moved their seat from Ezhimala to Chirakkal. By tradition, its goddess is one of three who came together from Kashi, with those of Cherukunnu and Madayi.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kalarivathukkal_Temple",
+    "notes": "Traditional dress is expected (men usually in mundu/dhoti, often bare-chested inside; no shorts). Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Kalarivathukkal Bhagavathi Temple, Valapattanam, Kannur",
+    "nearby": [
+     "kadalayi-sree-krishna-temple",
+     "neeliyar-kottam",
+     "valapattanam-backwaters",
+     "kerala-folklore-academy-chirakkal"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalarivathukkal_temple.JPG",
+     "caption": "Kalarivathukkal Bhagavathi Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalarivathukkal_Bhagavathi_and_her_children.jpg",
+     "caption": "Kalarivathukkal Bhagavathi Theyyam with its towering headdress"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Devotees_carrying_the_Mudi_of_Kalarivathukkal_Bhagavathi.jpg",
+     "caption": "Devotees carrying the Theyyam's huge headdress (mudi)"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "cherukunnu-annapoorneshwari-temple",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Cherukunnu Sree Annapoorneshwari Temple",
+    "area": "Cherukunnu",
+    "circuit": "Payyanur, Ezhimala & Madayi",
+    "tags": [
+     "Temple",
+     "Pilgrimage",
+     "Annadanam",
+     "Heritage"
+    ],
+    "duration": "45 minutes–1 hour",
+    "crowd": "Steady through the day; busy at meal times and in the April festival",
+    "overview": "One of only two Annapoorneshwari temples in Kerala, where the goddess of food is worshipped alongside Krishna, at Cherukunnu north of Kannur.",
+    "whyFamous": "It is known for feeding everyone who comes: free meals (annadanam) are served to visitors. The temple is built of a single type of polished stone, and its large temple pond covers about 2.5 acres.",
+    "bestTime": "The festival starts on 1 Medam (mid-April) and lasts seven days; dates follow the Malayalam calendar.",
+    "history": "The temple is said to have been a Krishna temple about 1,500 years old before the goddess was installed, and it was built by the Chirakkal royal family. By tradition, Annapoorneshwari arrived from Kashi by boat with the goddesses of Kalarivathukkal and Madayi. The Krishna and Annapoorneshwari shrines are of equal size; the goddess is seen through a small window rather than a direct entrance. The temple was reconsecrated on 23 February 1994 and is under the Malabar Devaswom Board.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Annapurneshwari_Temple,_Cherukunnu",
+    "notes": "Traditional dress is expected (men usually in mundu/dhoti, often bare-chested inside; no shorts). Free meals are served at lunch and dinner time. Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Sree Annapoorneshwari Temple, Cherukunnu, Kannur",
+    "nearby": [
+     "madayi-kavu",
+     "thavam-kurumba-bhagavathi-kavu",
+     "vadukunda-shiva-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Annapoorneswari.jpg",
+     "caption": "Lamp-lit rites at the Annapoorneshwari temple, Cherukunnu"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "trichambaram-krishna-temple",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Trichambaram Sree Krishna Temple",
+    "area": "Taliparamba",
+    "circuit": "Taliparamba & Parassinikkadavu",
+    "tags": [
+     "Temple",
+     "Festival",
+     "Murals",
+     "Heritage",
+     "Krishna"
+    ],
+    "duration": "45 minutes",
+    "crowd": "Quiet most of the year; very busy during the March festival",
+    "overview": "A Krishna temple in Taliparamba where the deity is worshipped in his fierce (raudra) form after slaying Kamsa, known for its 15th–16th-century carvings and murals.",
+    "whyFamous": "The two-week Trichambaram Utsavam in March, when Thidambu Nritham — a dance carrying the images of Krishna and Balarama — is performed at Pookoth Nada, about 1 km from the temple.",
+    "bestTime": "The festival runs from Kumbham 22 to Meenam 6 (usually about 6–20 March; dates vary by year).",
+    "history": "The temple is mentioned in the 11th-century Sanskrit poem Mushikavamsa and is one of the Vaishnava Abhimana Kshetrams. The complex includes a Durga shrine in the middle of a tank, counted among Kerala's 108 Durgalayas, and there are three ponds nearby. It is managed by the TTK Devaswom.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Trichambaram_Temple",
+    "notes": "Darshan (Kerala Tourism): about 5 am–12 noon and 5–8 pm. Traditional dress is expected (men usually in mundu/dhoti, often bare-chested inside; no shorts). Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Trichambaram Sree Krishna Temple, Taliparamba, Kannur",
+    "nearby": [
+     "taliparamba-rajarajeswara-temple",
+     "kanhirangad-vaidyanatha-temple",
+     "parassinikkadavu-muthappan-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trichambaram_temple.jpg",
+     "caption": "Trichambaram Sree Krishna Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thrichambaram-sreekrishna_temple-taliparamba.jpg",
+     "caption": "The temple courtyard"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shri_Krishna_&_Balram_-_Trichambaram.jpg",
+     "caption": "Thidambu Nritham with the images of Krishna and Balarama during the festival"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "mridanga-shaileshwari-temple",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Sree Mridanga Shaileshwari Temple",
+    "area": "Muzhakkunnu, near Iritty",
+    "circuit": "Iritty, Aralam & Kottiyoor",
+    "tags": [
+     "Temple",
+     "Pilgrimage",
+     "Arts",
+     "Heritage"
+    ],
+    "duration": "45 minutes",
+    "crowd": "Moderate; steady stream of visitors",
+    "overview": "A Durga temple at Muzhakkunnu, counted among the 108 Durga temples of ancient Kerala, where the goddess is worshipped as a patron of music and the arts.",
+    "whyFamous": "Mridanga Shaileshwari was the family deity of the Kottayam royal family and is closely linked with the story of Pazhassi Raja. Artists come to seek blessings for their art.",
+    "bestTime": "October–March.",
+    "history": "By tradition the temple was installed by Parashurama. It lay in ruins for a long time and became widely known after a retired Kerala police chief, Alexander Jacob, spoke in a television interview about failed attempts to steal its idol. It is run by the Mridanga Shaileswari Temple Trust.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mridanga_Saileswari_Temple",
+    "notes": "Traditional dress is expected (men usually in mundu/dhoti, often bare-chested inside; no shorts). Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Mridanga Shaileshwari Temple, Muzhakkunnu, Kannur",
+    "nearby": [
+     "kottiyoor-temple",
+     "mundayamparamba-bhagavathi-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mridanga_Saileswari_Kshethram,_Muzhakkunnu_10.jpg",
+     "caption": "Mridanga Shaileshwari Temple, Muzhakkunnu"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "mamanikkunnu-mahadevi-temple",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Mamanikkunnu Sree Mahadevi Temple",
+    "area": "Irikkur",
+    "circuit": "Taliparamba & Parassinikkadavu",
+    "tags": [
+     "Temple",
+     "Pilgrimage",
+     "Bhagavathi"
+    ],
+    "duration": "30–45 minutes",
+    "crowd": "Usually quiet",
+    "overview": "A Bhagavathi temple on the east bank of the Irikkur river, beside the Sreekandapuram–Iritty road. Shiva and Bhadrakali are worshipped here, and breaking coconuts is a popular offering.",
+    "notes": "Traditional dress is expected (men usually in mundu/dhoti, often bare-chested inside; no shorts). Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Mamanikkunnu Mahadevi Temple, Irikkur, Kannur",
+    "nearby": [
+     "mridanga-shaileshwari-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kadalayi-sree-krishna-temple",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Kadalayi Sree Krishna Temple",
+    "area": "Adikadalayi, near Kannur",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Temple",
+     "Pilgrimage",
+     "Krishna"
+    ],
+    "duration": "30–45 minutes",
+    "crowd": "Moderate; busy during the annual festival",
+    "overview": "A well-known Krishna temple at Adikadalayi, about 6 km from Kannur town, that draws devotees from across the district.",
+    "whyFamous": "Sometimes called the 'Guruvayur of North Malabar'.",
+    "history": "The deity was originally installed in a shrine at Kadalayi Kotta, in the south-east of present-day Kannur town, before coming to Adikadalayi.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Adikadalayi",
+    "bestTime": "The annual festival is held around January–February (dates vary by year).",
+    "notes": "Traditional dress is expected (men usually in mundu/dhoti, often bare-chested inside; no shorts). Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Kadalayi Sree Krishna Temple, Adikadalayi, Kannur",
+    "nearby": [
+     "kalarivathukkal-bhagavathi-temple",
+     "thayyil-vayanattu-kulavan-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "vadukunda-shiva-temple",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Madayi Vadukunda Shiva Temple",
+    "area": "Madayipara, Madayi",
+    "circuit": "Payyanur, Ezhimala & Madayi",
+    "tags": [
+     "Temple",
+     "Heritage",
+     "Viewpoint",
+     "Shiva",
+     "Pond"
+    ],
+    "duration": "30–45 minutes (plus time on Madayipara)",
+    "crowd": "Quiet",
+    "overview": "A Shiva temple on the western side of the Madayipara laterite plateau, about 24 km north of Kannur, with a perennial freshwater pond of about 1.5 acres a few yards away.",
+    "whyFamous": "Its setting on top of Madayipara, the open laterite plateau known for seasonal wildflowers, butterflies and views, and its link with Madayi Kavu on the same hill.",
+    "bestTime": "August–October, when Madayipara is green and in flower; early morning or late afternoon for the light. The temple is reported to open mainly in the mornings.",
+    "history": "The temple is believed to have been built in the Middle Ages by the Kolathiri kings, a branch of the Mushika dynasty that settled at Madayi, then a port near Ezhimala, and built forts and temples on the plateau. By local tradition it stands at a spot with a self-formed (swayambhu) linga. It was razed in the 18th century by Tipu Sultan's forces and has since been rebuilt.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Madai_Vadukunda_Shiva_Temple",
+    "notes": "Little shade on the plateau: carry water and a hat. Traditional dress is expected (men usually in mundu/dhoti, often bare-chested inside; no shorts). Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Vadukunda Shiva Temple, Madayipara, Madayi, Kannur",
+    "nearby": [
+     "madayi-kavu",
+     "cherukunnu-annapoorneshwari-temple",
+     "madayipara",
+     "madayi-palli",
+     "vayalapra-floating-park"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madai_Sree_Vadukunda_Siva_Temple.jpg",
+     "caption": "Vadukunda Shiva Temple on Madayipara"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "kanhirangad-vaidyanatha-temple",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Kanhirangad Sree Vaidyanatha Temple",
+    "area": "Kanhirangad, near Taliparamba",
+    "circuit": "Taliparamba & Parassinikkadavu",
+    "tags": [
+     "Temple",
+     "Pilgrimage",
+     "Shiva",
+     "Theyyam"
+    ],
+    "duration": "30–45 minutes",
+    "crowd": "Quiet most days",
+    "overview": "A Shiva temple about 6 km from Taliparamba where the deity is worshipped as Vaidyanatha, the healer of diseases; it is admired for its distinctive architecture.",
+    "whyFamous": "Devotees come to pray for cures. It is one of the three temples managed by the TTK Devaswom, with Rajarajeswara and Trichambaram.",
+    "bestTime": "Dhanu (mid-December–mid-January), when it holds its two annual festivals, Thiruvathira and the Kaliyattam (Theyyam); dates vary by year.",
+    "notes": "Traditional dress is expected (men usually in mundu/dhoti, often bare-chested inside; no shorts). Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Kanhirangad Sree Vaidyanatha Temple, Kanhirangad, Taliparamba, Kannur",
+    "nearby": [
+     "taliparamba-rajarajeswara-temple",
+     "trichambaram-krishna-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "sundareswara-temple-talap",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Sree Sundareswara Temple",
+    "area": "Talap, Kannur",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Temple",
+     "Heritage",
+     "Sree Narayana Guru",
+     "Festival"
+    ],
+    "duration": "30–45 minutes",
+    "crowd": "Moderate; very busy during the Meenam festival",
+    "overview": "A Shiva temple at Talap, about 2 km from Kannur railway station, consecrated by Sree Narayana Guru.",
+    "whyFamous": "One of two temples in Kannur district consecrated by Sree Narayana Guru (the other is the Jagannath Temple in Thalassery), built as part of a social and spiritual reform movement.",
+    "bestTime": "The eight-day festival in Meenam (March–April) ends with an Arattu procession to Payyambalam Beach; dates vary by year.",
+    "history": "Local Thiyya community leaders asked Sree Narayana Guru to consecrate a temple in Malabar. He visited Kannur in 1907 and 1908 and approved the site at Talap, where remains of an older temple were found during construction. The Guru consecrated the temple on 11 April 1916 (some sources give a different date). A statue of the Guru, the flagstaff and lamp post were added in 1938, and the temple pond in 1946.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sree_Sundareswara_Temple",
+    "notes": "Traditional dress is expected (men usually in mundu/dhoti, often bare-chested inside; no shorts). Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Sree Sundareswara Temple, Talap, Kannur",
+    "nearby": [
+     "kanakathur-kurumbakkavu",
+     "karuvalli-kurumba-bhagavathi-kavu",
+     "thayyil-vayanattu-kulavan-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "mundayamparamba-bhagavathi-temple",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Mundayamparamba Bhagavathi Temple",
+    "area": "Mundayamparamba, Ayyankunnu",
+    "circuit": "Iritty, Aralam & Kottiyoor",
+    "tags": [
+     "Temple",
+     "Theyyam",
+     "Festival"
+    ],
+    "duration": "30–45 minutes",
+    "crowd": "Quiet except at festival time",
+    "overview": "A Bhagavathi temple at Mundayamparamba in the Ayyankunnu area east of Iritty, known locally for its annual festival in Medam (around late April).",
+    "bestTime": "The annual festival in Medam (around late April); dates vary by year.",
+    "notes": "Only limited public information is available; ask locally for festival dates. Traditional dress is expected (men usually in mundu/dhoti, often bare-chested inside; no shorts). Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Mundayamparamba Bhagavathi Temple, Ayyankunnu, Kannur",
+    "nearby": [
+     "mridanga-shaileshwari-temple",
+     "kottiyoor-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "chala-bhagavathi-temple",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Chala Bhagavathi Temple",
+    "area": "Chala, south of Kannur",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Temple",
+     "Festival",
+     "Bhagavathi"
+    ],
+    "duration": "30 minutes",
+    "crowd": "Quiet except at festival time",
+    "overview": "A Bhagavathi temple at Chala on the Kannur–Kuthuparamba road, about 8 km south of Kannur, known for its annual Pooram festival in Meenam (March–April).",
+    "bestTime": "Pooram festival in Meenam (March–April); dates vary by year.",
+    "notes": "Traditional dress is expected (men usually in mundu/dhoti, often bare-chested inside; no shorts). Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Chala Bhagavathi Temple, Chala, Kannur",
+    "nearby": [
+     "chala-kalariyadath-kavu",
+     "peralassery-subramanya-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "thavam-kurumba-bhagavathi-kavu",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Thavam Sree Kurumba Bhagavathi Kavu",
+    "area": "Thavam, near Cherukunnu",
+    "circuit": "Payyanur, Ezhimala & Madayi",
+    "tags": [
+     "Temple",
+     "Theyyam",
+     "Kavu",
+     "Festival"
+    ],
+    "duration": "30–45 minutes",
+    "crowd": "Quiet except at festival time",
+    "overview": "A Kurumba Bhagavathi shrine at Thavam, between Cherukunnu and Pazhayangadi, about 8 km from Kannur railway station, that holds a Theyyam kaliyattam and a Thalappoli festival.",
+    "bestTime": "The Thalappoli Mahotsavam is held around early March (listed as 1–4 March in 2026); dates vary by year.",
+    "notes": "Listed here for 'Kuruvakkavu, Thavam' — this is the closest match found, so confirm locally. Traditional dress is expected (men usually in mundu/dhoti, often bare-chested inside; no shorts). Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Thavam Sree Kurumba Bhagavathi Kavu, Thavam, Cherukunnu, Kannur",
+    "nearby": [
+     "cherukunnu-annapoorneshwari-temple",
+     "madayi-kavu"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "neeliyar-kottam",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Neeliyar Kottam (Neeliyar Bhagavathi)",
+    "area": "Mangattuparamba, near Dharmasala",
+    "circuit": "Taliparamba & Parassinikkadavu",
+    "tags": [
+     "Theyyam",
+     "Sacred grove",
+     "Kavu",
+     "Nature"
+    ],
+    "duration": "1 hour",
+    "crowd": "Small crowds at the evening Theyyam",
+    "overview": "A 20-acre sacred grove opposite the Kannur University campus at Mangattuparamba, about 1.5 km off the Dharmasala stop, with an unroofed sanctum to Neeliyar Bhagavathi.",
+    "whyFamous": "Theyyam is performed here through most of the year, not only in the Theyyam season: the Neeliyar Bhagavathi (Ottachira) Theyyam is usually seen in the evening around sunset, except during Karkidakam. The grove itself is a rich midland forest patch with rare orchids and medicinal plants.",
+    "bestTime": "Evenings, when the Theyyam is usually performed (timing and days vary; confirm locally). It pauses during Karkidakam (July–August). The Makara Sankranti festival is in mid-January.",
+    "history": "The grove is looked after by the Cheriya Veedu family of the Kulala community. By tradition, the goddess came with a priest of Kalikattu Illam returning from Kottiyoor and asked to be installed where leopards and cattle were seen living together in peace; a leopard den is still pointed out near the shrine. The Theyyam is performed by artists of the Vannan community.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Neeliyar_Kottam",
+    "notes": "Respect the grove: no plucking, no littering. Stand back from the Theyyam and ask before taking photos. Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Neeliyar Kottam, Mangattuparamba, Dharmasala, Kannur",
+    "nearby": [
+     "parassinikkadavu-muthappan-temple",
+     "kalarivathukkal-bhagavathi-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:നീലിയാർ_കോട്ടം_23.jpg",
+     "caption": "Theyyam at Neeliyar Kottam"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "andalur-kavu",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Andalur Kavu",
+    "area": "Andalur, Dharmadam",
+    "circuit": "Thalassery & Muzhappilangad",
+    "tags": [
+     "Theyyam",
+     "Kavu",
+     "Festival",
+     "Sacred grove",
+     "Heritage"
+    ],
+    "duration": "1 hour (much longer at festival time)",
+    "crowd": "Very busy during the February festival; quiet otherwise",
+    "overview": "An ancient shrine at Andalur in Dharmadam, about 7 km from Thalassery, where Theyyams retell the Ramayana. It has two parts, the Mele Kavu (upper shrine) and the Thazhe Kavu (lower shrine).",
+    "whyFamous": "Its annual festival in Kumbham (February–March) is one of the few where scenes from the Ramayana's war are performed as Theyyam: Daivathar (Rama), Angakkaran (Lakshmana) and Bappuran (Hanuman). The whole village keeps vegetarian during the festival. A small museum on site explains the Theyyams.",
+    "bestTime": "The festival in Kumbham (February–March), lasting about a week; dates vary by year. Temple hours: about 5 am–12 noon and 5–8 pm.",
+    "history": "The shrine is traditionally run by Thiyya ancestral families. When a boy is born in the surrounding areas, a small bow and arrow is offered in his name, giving the shrine the name 'Andalure Aayiram Ville' (the thousand bows of Andalur). By tradition the shrine was founded by Parashurama. The Thazhe Kavu grove holds rare Myristica swamp plants, including the endangered Syzygium travancoricum.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Andalurkavu",
+    "notes": "Festival nights are crowded; plan parking and transport ahead. Traditional dress is expected (men usually in mundu/dhoti, often bare-chested inside; no shorts). Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Andalur Kavu, Andalur, Dharmadam, Thalassery, Kannur",
+    "nearby": [
+     "peralassery-subramanya-temple",
+     "muzhappilangad-drive-in-beach",
+     "dharmadam-island",
+     "dharmadam-beach"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andaloor_temple.jpg",
+     "caption": "Shrine at Andalur Kavu"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thira_festival_of_Dharmadam_Andaloor_Kaavu_40.jpg",
+     "caption": "Theyyams during the Andalur Kavu festival"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daivathaar_of_Andaloorkkaavu_2.jpg",
+     "caption": "The Daivathar Theyyam, representing Rama"
+    }
+   ],
+   "markNoFreeSource": []
+  },
+  {
+   "id": "thayyil-vayanattu-kulavan-temple",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Thayyil Sree Vayanattu Kulavan Temple",
+    "area": "Kuruva, Kannur",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Theyyam",
+     "Temple",
+     "Kavu"
+    ],
+    "duration": "30 minutes",
+    "crowd": "Quiet except at festival time",
+    "overview": "A shrine to the Theyyam deity Vayanattu Kulavan at Kuruva in Kannur, with a square sanctum for the main deity and smaller open shrines for related deities.",
+    "bestTime": "The three-day Theyyam (thira kaliyattam) festival is reported in Dhanu, around the first weekend of January, though another listing gives a different season; dates vary by year, so confirm locally.",
+    "notes": "Only limited public information is available. Traditional dress is expected (men usually in mundu/dhoti, often bare-chested inside; no shorts). Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Thayyil Sree Vayanattu Kulavan Temple, Kuruva, Kannur",
+    "nearby": [
+     "sundareswara-temple-talap",
+     "kanakathur-kurumbakkavu"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kanakathur-kurumbakkavu",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Kanakathur Sree Kurumbakkavu",
+    "area": "Kannur",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Theyyam",
+     "Kavu",
+     "Bhagavathi"
+    ],
+    "duration": "30 minutes",
+    "crowd": "Quiet except at festival time",
+    "overview": "A Kurumba Bhagavathi shrine (kavu) in Kannur that holds an annual Theyyam festival.",
+    "notes": "Only limited public information is available; ask locally for festival dates. Traditional dress is expected (men usually in mundu/dhoti, often bare-chested inside; no shorts). Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Kanakathur Sree Kurumbakkavu, Kannur",
+    "nearby": [
+     "sundareswara-temple-talap",
+     "thayyil-vayanattu-kulavan-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "karuvalli-kurumba-bhagavathi-kavu",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Karuvalli Sree Kurumba Bhagavathi Kavu",
+    "area": "Thana, Kannur",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Theyyam",
+     "Kavu",
+     "Festival",
+     "Bhagavathi"
+    ],
+    "duration": "1 hour (longer during the kaliyattam)",
+    "crowd": "Busy during the March kaliyattam",
+    "overview": "A Kurumba Bhagavathi shrine at Thana on the Kannur–Thalassery route, about 2 km from Kannur railway station, listed in Kerala Tourism's Theyyam calendar.",
+    "whyFamous": "Its kaliyattam brings out a large set of Theyyams, including Koorumba Bhagavathi, Thee Chamundi, Gulikan, Vasurimala and Ghantakarnan. It is counted among the 'eighteen and a half' Kurumba shrines.",
+    "bestTime": "Kaliyattam on Kumbham 21–24 (around early March; 5–8 March in 2024); dates vary by year.",
+    "notes": "Theyyams may go on through the night. Traditional dress is expected (men usually in mundu/dhoti, often bare-chested inside; no shorts). Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Karuvalli Sree Kurumba Bhagavathi Kavu, Thana, Kannur",
+    "nearby": [
+     "sundareswara-temple-talap",
+     "chala-bhagavathi-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "chala-kalariyadath-kavu",
+   "destinationId": "kerala-border",
+   "fields": {
+    "name": "Chala Kalarivattam (Kalariyadath) Kavu",
+    "area": "Chala, south of Kannur",
+    "circuit": "Kannur Town & Coast",
+    "tags": [
+     "Theyyam",
+     "Kavu",
+     "Festival"
+    ],
+    "duration": "1 hour (longer during the festival)",
+    "crowd": "Busy during the February festival",
+    "overview": "A family shrine at the Chala stop on the Kannur–Kuthuparamba road whose annual Theyyam festival, revived in 1951, is listed in Kerala Tourism's Theyyam calendar.",
+    "whyFamous": "A wide range of Theyyams is staged together, including Thamburatti, whose dance is especially popular, Vishnumoorthy, Gulikan and Bappuran.",
+    "bestTime": "Festival on Makaram 26–28 (around early-to-mid February); dates vary by year.",
+    "notes": "Theyyams may go on through the night. Traditional dress is expected (men usually in mundu/dhoti, often bare-chested inside; no shorts). Timings and rules can change: confirm locally before you go.",
+    "mapQuery": "Kalarivattam Chala Temple, Chala East, Kannur",
+    "nearby": [
+     "chala-bhagavathi-temple",
+     "peralassery-subramanya-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  }
+ ]
+}
