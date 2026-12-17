@@ -1,0 +1,225 @@
+{
+ "destinations": [
+  {
+   "id": "bandipur",
+   "fields": {
+    "name": "Bandipur",
+    "country": "India",
+    "state": "Karnataka",
+    "tagline": "One of India's first tiger reserves, between Mysuru and the Nilgiris",
+    "summary": "Bandipur Tiger Reserve covers dry and moist deciduous forest in Chamarajanagar and Mysuru districts, at the junction of Karnataka, Kerala and Tamil Nadu. With Mudumalai, Wayanad and Nagarahole it forms the core of the Nilgiri Biosphere Reserve, home to one of the world's largest populations of wild tigers and Asian elephants. Forest Department safaris leave from the Melukamanahalli campus on the Mysuru–Ooty road, a forest bus climbs to the misty hilltop temple of Himavad Gopalaswamy Betta, and the farmland around Gundlupet turns gold with sunflowers after the monsoon.",
+    "bestTime": "October to May. The dry months (March–May) give good sightings at waterholes but are hot; June–September is green, and the sunflower and marigold fields around Gundlupet bloom from about July to late August. Safaris were suspended from November 2025 after fatal tiger attacks near the reserve and resumed from February 2026; check the current status and book only on the official site (bandipurtr.in). The highways through the reserve (NH 766 to Wayanad and the Ooty road via Mudumalai) are closed to traffic from 9 pm to 6 am; do not stop in the forest stretch.",
+    "historySourceUrl": "https://bandipurtr.in/about"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bandipur_Tiger_Reserve,_Karnataka_DSC00730.JPG",
+    "caption": "Forested hills in Bandipur Tiger Reserve"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "bandipur-national-park",
+   "destinationId": "bandipur",
+   "fields": {
+    "name": "Bandipur National Park & Tiger Reserve",
+    "area": "Melukamanahalli, Mysuru–Ooty road",
+    "circuit": "Bandipur Forest",
+    "tags": [
+     "Wildlife",
+     "Safari",
+     "Tigers",
+     "Elephants",
+     "Forest"
+    ],
+    "crowd": "Safari seats limited; book ahead at weekends",
+    "duration": "Half day",
+    "overview": "A large tiger reserve of teak, rosewood and bamboo forest on the Mysuru–Ooty road, where Forest Department bus and canter safaris leave morning and afternoon from the Melukamanahalli safari campus.",
+    "whyFamous": "One of the original nine Project Tiger reserves (1973), with tigers, Asian elephants, leopards, gaur, dhole and sloth bears, and more than 290 kinds of birds.",
+    "bestTime": "October to May; early-morning safaris are the coolest.",
+    "history": "The reserve began in 1941, when the Maharaja of Mysore created the 90 km² Venugopala Wildlife Park, which was enlarged in 1942 to about 800 km² of surrounding reserved forest. It became one of India's first nine Project Tiger reserves in 1973, was notified as Bandipur National Park in 1974 and is part of the Nilgiri Biosphere Reserve. The tiger reserve now covers about 1,456 km², including 872 km² of core habitat, between the Kabini river to the north and the Moyar to the south; the Nugu river runs through it.",
+    "historySourceUrl": "https://bandipurtr.in/about",
+    "notes": "Safaris are run only by the Forest Department; book on bandipurtr.in (beware of look-alike booking sites) or at the counter, and report early. Sessions are about 6:30–9 am and 3:30–6 pm, but times, fares and capacity have changed since the 2025–26 suspension, so check first. The highways through the reserve (NH 766 to Wayanad and the Ooty road via Mudumalai) are closed to traffic from 9 pm to 6 am; do not stop in the forest stretch.",
+    "mapQuery": "Bandipur Safari Reception, Melukamanahalli",
+    "officialUrl": "https://bandipurtr.in/",
+    "nearby": [
+     "himavad-gopalaswamy-betta",
+     "gundlupet-flower-fields"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prince_in_the_Jungle_crop.jpg",
+     "caption": "A tiger in Bandipur National Park"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephas_Maximus.jpg",
+     "caption": "An elephant with her calf in Bandipur"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Watering_Hole_in_Bandipur_National_Park.jpg",
+     "caption": "A waterhole deep inside the reserve"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leopard_at_Bandipur_Tiger_Reserve.jpg",
+     "caption": "A leopard in the forest at Bandipur"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bandipur_Tiger_Reserve,_Karnataka_DSC00693.JPG",
+     "caption": "The highway through the Bandipur forest"
+    }
+   ]
+  },
+  {
+   "id": "himavad-gopalaswamy-betta",
+   "destinationId": "bandipur",
+   "fields": {
+    "name": "Himavad Gopalaswamy Betta",
+    "area": "Hangala, Gundlupet taluk",
+    "circuit": "Bandipur Forest",
+    "tags": [
+     "Temple",
+     "Hilltop",
+     "Views",
+     "Forest"
+    ],
+    "crowd": "Busy at weekends and festivals; queues for the bus",
+    "duration": "2–3 hours",
+    "overview": "The highest hill in Bandipur, often wrapped in mist, with a temple to Krishna as Venugopala on the summit and views over the forest towards the Nilgiris.",
+    "whyFamous": "'Himavad' refers to the fog that covers the hill for much of the year; wild elephants are often seen on the slopes.",
+    "bestTime": "October to February and the monsoon months for mist and green views.",
+    "history": "The hill rises to about 1,450 m in the core of Bandipur National Park. Its temple is dedicated to Gopalaswamy (Krishna); the idol shows Krishna playing the flute under a tree, flanked by Rukmini and Satyabhama, and the façade carries a Dashavatara panel. The temple is usually dated to the Hoysala period (1315 is the date given), and the Wodeyars of Mysore later improved it. Legend says the sage Agastya did penance here, and the place was once called Hamsatheertha, 'lake of swans'.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gopalaswamy_Hills",
+    "notes": "Private vehicles are not allowed beyond the forest check post at the foot of the hill; park there and take the KSRTC bus to the top (small fare). Buses run from about 8:30 am, the last one up is around 4 pm, and visitors get about 1.5 hours at the top. Only puja items are allowed (no other food or plastic), there is no overnight stay, and leaving the temple premises is an offence under the Wildlife Act.",
+    "mapQuery": "Himavad Gopalaswamy Betta",
+    "nearby": [
+     "bandipur-national-park",
+     "gundlupet-flower-fields"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himada_Gopalswamy_Temple_and_around_(31).jpg",
+     "caption": "The bus that takes visitors up the hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himada_Gopalswamy_Temple_and_around_(42).jpg",
+     "caption": "Grassland near the top of the hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himada_Gopalswamy_Temple_and_around_(18).jpg",
+     "caption": "Farmland around Gundlupet seen from the summit"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himada_Gopalswamy_Temple_and_around_(34).jpg",
+     "caption": "Looking out over the plains from Gopalaswamy Betta"
+    }
+   ]
+  },
+  {
+   "id": "gundlupet-flower-fields",
+   "destinationId": "bandipur",
+   "fields": {
+    "name": "Gundlupet Sunflower Fields",
+    "area": "Around Gundlupet",
+    "circuit": "Gundlupet",
+    "tags": [
+     "Fields",
+     "Photography",
+     "Seasonal",
+     "Countryside"
+    ],
+    "crowd": "Busy at weekends in the bloom season",
+    "duration": "30–60 min",
+    "overview": "Fields of sunflowers and marigolds on the farmland around Gundlupet, along the roads to Ooty, Sultan Bathery and Gopalaswamy Betta, which turn yellow and orange in the season.",
+    "whyFamous": "Gundlupet calls itself 'the flower pot of India'; travellers to Bandipur and Ooty stop for photos in the fields.",
+    "bestTime": "About July to late August for the bloom; dates vary by year and farm.",
+    "history": "Gundlupet is a taluk town on NH 766, about 60 km from Mysuru and 17 km from Bandipur National Park. It lies on the dry, rain-shadow side of the Western Ghats, with about 60 cm of rain a year, and is known as 'the flower pot of India'. The town was once called Vijayapura, after its old Vijayanarayana temple.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gundlupet",
+    "notes": "These are private farms: ask before entering, and expect a small fee for photos in some fields. Do not stop on the forest stretch of the highway, only outside it.",
+    "mapQuery": "Sunflower fields, Gundlupet",
+    "nearby": [
+     "bandipur-national-park",
+     "himavad-gopalaswamy-betta"
+    ]
+   },
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "vijayanarayana-temple-gundlupet",
+   "destinationId": "bandipur",
+   "fields": {
+    "name": "Vijayanarayana Temple",
+    "area": "Gundlupet town",
+    "circuit": "Gundlupet",
+    "tags": [
+     "Temple",
+     "Heritage",
+     "Architecture"
+    ],
+    "crowd": "Usually quiet",
+    "duration": "30–45 min",
+    "overview": "An old stone temple to Vishnu as Vijayanarayana in the middle of Gundlupet, with a row of pillars carved as warriors riding lions (yalis) at its entrance.",
+    "whyFamous": "A protected monument that gave Gundlupet its old name, Vijayapura; tradition links its deity to the Hoysala king Vishnuvardhana.",
+    "bestTime": "Any time of year; mornings are cooler.",
+    "history": "The temple dates back to the 10th-century rule of the Western Ganga dynasty and was supported by later kingdoms up to the Vijayanagara period in the 15th century. Tradition says the Hoysala king Vishnuvardhana consecrated the image of Vijayanarayana, a form of Vishnu. It has a sanctum, a vestibule, a closed hall (navaranga) and an open pillared hall; the outer walls carry slender decorative pilasters, and there are separate sculptures of Anantha, Garuda and Hanuman. It is protected by the Archaeological Survey of India.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Vijayanarayana_Temple,_Gundlupet",
+    "notes": "A working temple: dress modestly and remove footwear. Usually closed in the afternoon.",
+    "mapQuery": "Vijayanarayana Temple, Gundlupet",
+    "nearby": [
+     "gundlupet-flower-fields",
+     "terakanambi-temples"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vijayanarayana_temple_at_Gundlupet.JPG",
+     "caption": "The Vijayanarayana temple at Gundlupet"
+    }
+   ]
+  },
+  {
+   "id": "terakanambi-temples",
+   "destinationId": "bandipur",
+   "fields": {
+    "name": "Terakanambi Temples",
+    "area": "Terakanambi, Gundlupet taluk",
+    "circuit": "Gundlupet",
+    "tags": [
+     "Temple",
+     "Heritage",
+     "Less visited"
+    ],
+    "crowd": "Quiet",
+    "duration": "45–60 min",
+    "overview": "A village of old temples near Gundlupet, the largest being the Lakshmi Varadaraja Swamy temple with its long pillared halls and plain granite walls.",
+    "whyFamous": "The home of the future Mysore king Kanthirava Narasaraja I before he came to the throne in 1638.",
+    "bestTime": "October to March.",
+    "history": "Terakanambi, in Gundlupet taluk, has historic temples to Lakshmi Varadaraja Swamy, Triyambakapura, Hulugana Muradi Venkataramana Swamy and Hande Gopalaswamy, among others. Kanthirava Narasaraja Wodeyar I lived here before he became maharaja of Mysore in 1638; he ruled until his death in 1659 and was the first Mysore ruler to mint coins, named Kanthiraya after him.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Terakanambi",
+    "notes": "A working temple; timings are not posted online, so go in the morning and check locally.",
+    "mapQuery": "Lakshmi Varadaraja Swamy Temple, Terakanambi",
+    "nearby": [
+     "vijayanarayana-temple-gundlupet",
+     "gundlupet-flower-fields"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terakanambi_Lakshmi_Varadaraja_Swami_temple,_Gundlupet_(47).jpg",
+     "caption": "The outer walls of the Lakshmi Varadaraja Swamy temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terakanambi_Lakshmi_Varadaraja_Swami_temple,_Gundlupet_(19).jpg",
+     "caption": "The pillared hall leading to the sanctum"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terakanambi_Lakshmi_Varadaraja_Swami_temple,_Gundlupet_(12).jpg",
+     "caption": "Carved pillars inside the temple"
+    }
+   ]
+  }
+ ]
+}
