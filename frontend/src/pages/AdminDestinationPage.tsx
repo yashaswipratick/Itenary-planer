@@ -11,12 +11,12 @@ import { useAsync, useDocumentTitle } from '../lib/hooks'
 import type { Destination, DestinationInput, Photo, PlaceSummary } from '../lib/types'
 
 const EMPTY: DestinationInput = {
-  id: '', name: '', country: 'India', state: '', tagline: '', summary: '', bestTime: '', historySourceUrl: '',
+  id: '', name: '', country: 'India', state: '', district: '', tagline: '', summary: '', bestTime: '', historySourceUrl: '',
 }
 
 function toInput(d: Destination): DestinationInput {
   return {
-    name: d.name ?? '', country: d.country ?? '', state: d.state ?? '', tagline: d.tagline ?? '',
+    name: d.name ?? '', country: d.country ?? '', state: d.state ?? '', district: d.district ?? '', tagline: d.tagline ?? '',
     summary: d.summary ?? '', bestTime: d.bestTime ?? '', historySourceUrl: d.historySourceUrl ?? '',
     expectedUpdatedAt: d.updatedAt,
   }
@@ -83,6 +83,7 @@ function DestinationEditor() {
           )}
           <Field label="Country" required max={80} value={value.country} onChange={(country) => set({ country })} />
           <Field label="State / region" max={80} value={value.state} onChange={(state) => set({ state })} />
+          <Field label="District" max={120} value={value.district ?? ''} onChange={(district) => set({ district })} />
           <Field label="Tagline" wide max={200} value={value.tagline} onChange={(tagline) => set({ tagline })} />
           <Field label="About" rows={4} max={4000} value={value.summary} onChange={(summary) => set({ summary })} />
           <Field label="Best time to visit" rows={2} max={1000} value={value.bestTime} onChange={(bestTime) => set({ bestTime })} />

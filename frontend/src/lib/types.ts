@@ -11,6 +11,7 @@ export interface Destination {
   name: string
   country: string
   state: string
+  district?: string
   tagline: string
   summary: string
   bestTime: string
@@ -64,6 +65,7 @@ export interface DestinationInput {
   name: string
   country: string
   state: string
+  district?: string
   tagline: string
   summary: string
   bestTime: string

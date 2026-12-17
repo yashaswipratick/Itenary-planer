@@ -93,7 +93,7 @@ public class CatalogAdminService {
     }
 
     private Destination destination(String id, DestinationInput in, Photo heroPhoto, String editor) {
-        return new Destination(id, text(in.name()), text(in.country()), text(in.state()), text(in.tagline()),
+        return new Destination(id, text(in.name()), text(in.country()), text(in.state()), text(in.district()), text(in.tagline()),
                 text(in.summary()), text(in.bestTime()), url(in.historySourceUrl(), "historySourceUrl"), heroPhoto,
                 now(), editor);
     }
@@ -199,7 +199,7 @@ public class CatalogAdminService {
         checkNotStale(d.updatedAt(), expectedUpdatedAt, "destination");
         List<Photo> existing = d.heroPhoto() == null ? List.of() : List.of(d.heroPhoto());
         Photo hero = item == null ? null : resolve(List.of(item), existing).getFirst();
-        Destination saved = destinations.save(new Destination(d.id(), d.name(), d.country(), d.state(), d.tagline(),
+        Destination saved = destinations.save(new Destination(d.id(), d.name(), d.country(), d.state(), d.district(), d.tagline(),
                 d.summary(), d.bestTime(), d.historySourceUrl(), hero, now(), editor));
         log(d, saved, Action.HERO_PHOTO);
         return saved;

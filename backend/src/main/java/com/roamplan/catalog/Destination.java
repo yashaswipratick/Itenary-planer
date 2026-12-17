@@ -12,6 +12,7 @@ public record Destination(
         String name,
         String country,
         String state,
+        String district,
         String tagline,
         String summary,
         @Column("best_time") String bestTime,
@@ -22,6 +23,6 @@ public record Destination(
         @JsonIgnore @Column("updated_by") String updatedBy) {
 
     Destination stamped(Instant at, String by) {
-        return new Destination(id, name, country, state, tagline, summary, bestTime, historySourceUrl, heroPhoto, at, by);
+        return new Destination(id, name, country, state, district, tagline, summary, bestTime, historySourceUrl, heroPhoto, at, by);
     }
 }

@@ -116,6 +116,9 @@ ALTER TABLE destinations ADD updated_by text;
 ALTER TABLE places ADD updated_at timestamp;
 ALTER TABLE places ADD updated_by text;
 
+-- District inside the state (country > state > district > destinations), shown in the browse view.
+ALTER TABLE destinations ADD district text;
+
 -- Q: which version of seed/catalog.json was last applied
 CREATE TABLE IF NOT EXISTS seed_state (
     name       text PRIMARY KEY,

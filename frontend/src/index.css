@@ -108,6 +108,9 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, .btn:focus-vi
 .credit a { color: inherit; }
 
 .intro { padding: 1rem 0 1.5rem; }
+.state-jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; margin: 0 0 1.5rem; }
+.state-title { margin: 2rem 0 0.25rem; }
+.district-title { margin: 1.25rem 0 0.75rem; font-size: 1.05rem; }
 .dest-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 1.25rem; }
 .dest-card, .place-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; }
 .dest-photo img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }

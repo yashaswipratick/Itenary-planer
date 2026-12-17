@@ -27,6 +27,7 @@ public final class AdminCatalogDtos {
             @NotBlank @Size(max = 120) String name,
             @NotBlank @Size(max = 80) String country,
             @Size(max = 80) String state,
+            @Size(max = 120) String district,
             @Size(max = 200) String tagline,
             @Size(max = 4000) String summary,
             @Size(max = 1000) String bestTime,

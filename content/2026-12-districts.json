@@ -1,0 +1,89 @@
+{
+  "destinations": [
+    {
+      "id": "coorg",
+      "fields": {
+        "district": "Kodagu"
+      }
+    },
+    {
+      "id": "mysuru",
+      "fields": {
+        "district": "Mysuru"
+      }
+    },
+    {
+      "id": "hampi",
+      "fields": {
+        "district": "Vijayanagara"
+      }
+    },
+    {
+      "id": "bandipur",
+      "fields": {
+        "district": "Chamarajanagar"
+      }
+    },
+    {
+      "id": "sakleshpur",
+      "fields": {
+        "district": "Hassan"
+      }
+    },
+    {
+      "id": "chikmagalur",
+      "fields": {
+        "district": "Chikkamagaluru"
+      }
+    },
+    {
+      "id": "gokarna",
+      "fields": {
+        "district": "Uttara Kannada"
+      }
+    },
+    {
+      "id": "ooty",
+      "fields": {
+        "district": "The Nilgiris"
+      }
+    },
+    {
+      "id": "coonoor",
+      "fields": {
+        "district": "The Nilgiris"
+      }
+    },
+    {
+      "id": "kotagiri",
+      "fields": {
+        "district": "The Nilgiris"
+      }
+    },
+    {
+      "id": "mudumalai",
+      "fields": {
+        "district": "The Nilgiris"
+      }
+    },
+    {
+      "id": "kodaikanal",
+      "fields": {
+        "district": "Dindigul"
+      }
+    },
+    {
+      "id": "wayanad",
+      "fields": {
+        "district": "Wayanad"
+      }
+    },
+    {
+      "id": "kerala-border",
+      "fields": {
+        "district": "Kannur"
+      }
+    }
+  ],
+  "places": []
+}

@@ -34,6 +34,7 @@ public final class Changes {
         put(s, "name", d.name());
         put(s, "country", d.country());
         put(s, "state", d.state());
+        put(s, "district", d.district());
         put(s, "tagline", d.tagline());
         put(s, "summary", d.summary());
         put(s, "bestTime", d.bestTime());

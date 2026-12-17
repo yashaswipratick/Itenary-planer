@@ -128,6 +128,10 @@ existing ones in the listed fields only (text fields, extra Commons photos, “n
 every change (before and after, photo licences looked up) and applies nothing until you click *Apply*, under your
 own sign-in, so it is recorded in the edit history. Re-applying the same pack changes nothing.
 
+**Districts:** every destination has a *District* (country → state → district → destinations); the home page and
+the destination page use it to browse. A district can hold several destinations. Set it in the destination editor or
+in a pack's destination `fields.district`; destinations without one show under "Other places".
+
 **Moving a place** to another destination keeps its id (so its page link and saved trips still work), photos and
 edit history. In the place editor pick another *Destination*; in a content pack give an existing place a different
 `destinationId`. Places it leaves behind stop listing it as nearby (each such edit is in the history), and its own

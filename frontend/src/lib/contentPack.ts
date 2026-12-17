@@ -27,7 +27,7 @@ export interface PackPlace {
 export const TEXT_FIELDS = ['name', 'area', 'circuit', 'crowd', 'duration', 'overview', 'whyFamous', 'bestTime', 'history',
   'historySourceUrl', 'notes', 'mapQuery', 'officialUrl'] as const
 export type TextField = typeof TEXT_FIELDS[number]
-export const DESTINATION_FIELDS = ['name', 'country', 'state', 'tagline', 'summary', 'bestTime', 'historySourceUrl'] as const
+export const DESTINATION_FIELDS = ['name', 'country', 'state', 'district', 'tagline', 'summary', 'bestTime', 'historySourceUrl'] as const
 export type DestinationField = typeof DESTINATION_FIELDS[number]
 const GAPS: GapKind[] = ['PHOTOS', 'HISTORY']
 const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
@@ -166,7 +166,7 @@ export function placeInput(place: Place | undefined, entry: PackPlace, withNearb
 
 export function destinationInput(d: Destination | undefined, entry: PackDestination): DestinationInput {
   return {
-    name: d?.name ?? '', country: d?.country ?? '', state: d?.state ?? '', tagline: d?.tagline ?? '', summary: d?.summary ?? '',
+    name: d?.name ?? '', country: d?.country ?? '', state: d?.state ?? '', district: d?.district ?? '', tagline: d?.tagline ?? '', summary: d?.summary ?? '',
     bestTime: d?.bestTime ?? '', historySourceUrl: d?.historySourceUrl ?? '',
     ...entry.fields,
     ...(d ? { expectedUpdatedAt: d.updatedAt } : { id: entry.id }),

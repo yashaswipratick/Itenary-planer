@@ -42,7 +42,7 @@ class CatalogSeederTest {
     }
 
     private static Destination destination(String updatedBy) {
-        return new Destination("coorg", "Coorg", "India", "Karnataka", "t", "s", "Oct–Mar", null, null,
+        return new Destination("coorg", "Coorg", "India", "Karnataka", "Kodagu", "t", "s", "Oct–Mar", null, null,
                 updatedBy == null ? null : EARLIER, updatedBy);
     }
 
