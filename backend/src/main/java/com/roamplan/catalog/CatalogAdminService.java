@@ -118,8 +118,34 @@ public class CatalogAdminService {
         Place current = getPlace(id);
         checkNotStale(current.updatedAt(), in.expectedUpdatedAt(), "place");
         boolean hidden = in.hidden() == null ? !current.publiclyVisible() : in.hidden();
-        Place updated = place(id, current.destinationId(), in, current.photos(), hidden, editor);
-        return log(current, replace(current, updated), Action.EDITED);
+        String destinationId = in.destinationId() == null ? current.destinationId() : in.destinationId();
+        boolean moving = !destinationId.equals(current.destinationId());
+        if (moving) {
+            requireDestination(destinationId);
+        }
+        Place updated = place(id, destinationId, in, current.photos(), hidden, editor);
+        Place saved = log(current, replace(current, updated), moving ? Action.MOVED : Action.EDITED);
+        if (moving) {
+            unlinkFrom(current.destinationId(), id, editor);
+        }
+        return saved;
+    }
+
+    /**
+     * After a place moves to another destination, the places it left behind stop listing it as nearby (nearby links
+     * stay within one destination). Each of them gets its own history entry.
+     */
+    private void unlinkFrom(String destinationId, String movedId, String editor) {
+        for (PlaceSummary s : summaries.findByDestinationId(destinationId)) {
+            places.findById(s.id()).filter(p -> p.nearby() != null && p.nearby().contains(movedId)).ifPresent(p -> {
+                List<String> nearby = p.nearby().stream().filter(n -> !n.equals(movedId)).toList();
+                Place unlinked = new Place(p.id(), p.destinationId(), p.name(), p.area(), p.circuit(), p.tags(),
+                        p.crowd(), p.duration(), p.overview(), p.whyFamous(), p.bestTime(), p.history(),
+                        p.historySourceUrl(), p.notes(), p.mapQuery(), p.officialUrl(), nearby, p.photos(),
+                        !p.publiclyVisible(), now(), editor);
+                log(p, replace(p, unlinked), Action.EDITED);
+            });
+        }
     }
 
     public Place setHidden(String id, boolean hidden, Instant expectedUpdatedAt, String editor) {

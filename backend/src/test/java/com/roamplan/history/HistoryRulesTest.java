@@ -32,7 +32,7 @@ class HistoryRulesTest {
     void aNewEntryListsEveryFilledField() {
         List<FieldChange> c = Changes.diff(Map.of(), Changes.snapshot(place("Falls", "North", List.of(A), null, T1, "x")));
         assertThat(c).extracting(FieldChange::field)
-                .containsExactly("name", "circuit", "tags", "overview", "mapQuery", "photos", "visibility");
+                .containsExactly("name", "destination", "circuit", "tags", "overview", "mapQuery", "photos", "visibility");
         assertThat(c).allMatch(f -> f.before() == null);
         assertThat(c).filteredOn(f -> f.field().equals("visibility")).extracting(FieldChange::after)
                 .containsExactly("Visible");

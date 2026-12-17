@@ -9,6 +9,7 @@ import { FIELD_LABELS } from '../lib/fieldLabels'
 const ACTIONS: Record<Change['action'], string> = {
   CREATED: 'created', EDITED: 'edited', HIDDEN: 'hid', SHOWN: 'showed again',
   PHOTOS: 'changed the photos of', HERO_PHOTO: 'changed the hero photo of', GAPS: 'updated the content gaps of',
+  MOVED: 'moved',
 }
 
 const RELATIVE = new Intl.RelativeTimeFormat(undefined, { numeric: 'auto' })

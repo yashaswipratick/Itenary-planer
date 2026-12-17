@@ -199,7 +199,7 @@ class AdminCatalogIT extends IntegrationTest {
         Response r = put("/api/admin/places/" + SEEDED_PLACE_ID, body, "Authorization", ADMIN);
 
         assertThat(r.status()).as("%s", r.body()).isEqualTo(200);
-        assertThat(r.body().get("destinationId").asString()).isEqualTo(SEEDED_DESTINATION_ID); // cannot move
+        assertThat(r.body().get("destinationId").asString()).isEqualTo(SEEDED_DESTINATION_ID); // null keeps it there
         assertThat(r.body().get("photos")).hasSize(original.photos().size());
         assertThat(r.body().get("nearby")).hasSize(1);
         List<PlaceSummary> cards = summaries.findByDestinationId(SEEDED_DESTINATION_ID).stream()
@@ -278,5 +278,49 @@ class AdminCatalogIT extends IntegrationTest {
         assertThat(shown.status()).isEqualTo(200);
         assertThat(get("/api/places/" + id).status()).isEqualTo(200);
         assertThat(ids(get("/api/destinations/" + destinationId + "/places").body())).hasSize(2);
+    }
+
+    @Test
+    void movingAPlaceKeepsItsIdAndPhotosAndUnlinksItFromThePlacesLeftBehind() {
+        String from = createDestination("Move From").get("id").asString();
+        String to = createDestination("Move To").get("id").asString();
+        JsonNode mover = createPlace(from, "Mover", "Old circuit");
+        JsonNode stays = createPlace(from, "Stays behind", "Old circuit");
+        JsonNode there = createPlace(to, "Already there", "New circuit");
+        String moverId = mover.get("id").asString();
+        String staysId = stays.get("id").asString();
+        String thereId = there.get("id").asString();
+
+        Map<String, Object> link = placeBody(null, null, "Stays behind", "Old circuit");
+        link.put("nearby", List.of(moverId));
+        link.put("expectedUpdatedAt", stays.get("updatedAt").asString());
+        assertThat(put("/api/admin/places/" + staysId, link, "Authorization", ADMIN).status()).isEqualTo(200);
+
+        Map<String, Object> wrongNearby = placeBody(null, to, "Mover", "New circuit");
+        wrongNearby.put("nearby", List.of(staysId));
+        wrongNearby.put("expectedUpdatedAt", mover.get("updatedAt").asString());
+        assertThat(put("/api/admin/places/" + moverId, wrongNearby, "Authorization", ADMIN).status())
+                .as("nearby must be in the new destination").isEqualTo(400);
+        Map<String, Object> nowhere = placeBody(null, newId(), "Mover", "New circuit");
+        nowhere.put("expectedUpdatedAt", mover.get("updatedAt").asString());
+        assertThat(put("/api/admin/places/" + moverId, nowhere, "Authorization", ADMIN).status())
+                .as("unknown destination").isEqualTo(404);
+
+        Map<String, Object> move = placeBody(null, to, "Mover", "New circuit");
+        move.put("nearby", List.of(thereId));
+        move.put("expectedUpdatedAt", mover.get("updatedAt").asString());
+        Response r = put("/api/admin/places/" + moverId, move, "Authorization", ADMIN);
+
+        assertThat(r.status()).as("%s", r.body()).isEqualTo(200);
+        assertThat(r.body().get("destinationId").asString()).isEqualTo(to);
+        assertThat(ids(get("/api/destinations/" + from + "/places").body())).containsExactly(staysId);
+        assertThat(ids(get("/api/destinations/" + to + "/places").body())).containsExactlyInAnyOrder(moverId, thereId);
+        assertThat(get("/api/places/" + moverId).body().get("place").get("destinationId").asString()).isEqualTo(to);
+        assertThat(places.findById(staysId).orElseThrow().nearby()).as("unlinked").isEmpty();
+
+        JsonNode moved = get("/api/admin/places/" + moverId + "/changes", "Authorization", ADMIN).body();
+        assertThat(moved.get(0).get("action").asString()).isEqualTo("MOVED");
+        JsonNode unlinked = get("/api/admin/places/" + staysId + "/changes", "Authorization", ADMIN).body();
+        assertThat(unlinked.get(0).get("action").asString()).isEqualTo("EDITED");
     }
 }
