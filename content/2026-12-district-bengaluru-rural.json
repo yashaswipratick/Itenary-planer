@@ -1,0 +1,1000 @@
+{
+ "destinations": [
+  {
+   "id": "devanahalli-avati",
+   "fields": {
+    "name": "Devanahalli and Avati",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Bengaluru Rural",
+    "tagline": "Tipu Sultan's fort town and the hills of the Avati plateau",
+    "summary": "A short drive north of Bengaluru, Devanahalli is a fort town with temples inside its walls and the memorial to Tipu Sultan's birth, beside the airport. Around it, small hills such as Avati Betta and Kundana Betta carry hill temples and fort remains linked to the Gowda chieftains who later gave Bengaluru its founder, Kempegowda.",
+    "bestTime": "October to February for hill walks; early mornings year-round.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Devanahalli"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Devanahalli_Fort,_Bengaluru_Rural_district_in_the_state_of_Karnataka_01.jpg",
+    "caption": "Devanahalli Fort"
+   }
+  },
+  {
+   "id": "doddaballapura-ghati",
+   "fields": {
+    "name": "Doddaballapura and Ghati Subramanya",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Bengaluru Rural",
+    "tagline": "Pilgrim temples, a railway-halt trek and hill shrines north of Bengaluru",
+    "summary": "Doddaballapura taluk combines one of Bengaluru's best-known pilgrimage temples, Ghati Subramanya, with Makalidurga, a hill fort trek that starts from a railway halt, a quiet lake, a Veerabhadra cave temple on a rocky hill, and village traditions such as the Hulikunte hunting ritual.",
+    "bestTime": "October to February; weekdays for the temples.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ghati_Subramanya"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ghati_Subramanya_24.jpg",
+    "caption": "Ghati Subramanya temple"
+   }
+  },
+  {
+   "id": "hoskote-lakes-temples",
+   "fields": {
+    "name": "Hoskote",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Bengaluru Rural",
+    "tagline": "A bird-rich lake and village temples east of Bengaluru",
+    "summary": "Hoskote, east of Bengaluru, is best known to visitors for Hosakote Lake, a wetland that draws resident and migratory birds, and for a handful of village temples including the Chola-period Dharmesvara temple at Kondrahalli and the Jadigenahalli shrines.",
+    "bestTime": "October to March for migratory birds; early mornings.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hoskote"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoskote_lake_(29999696322).jpg",
+    "caption": "Hoskote Lake"
+   }
+  },
+  {
+   "id": "nelamangala-shivagange",
+   "fields": {
+    "name": "Nelamangala and Shivagange",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Bengaluru Rural",
+    "tagline": "Dakshina Kashi, hill forts and old Ganga-era temples on the Tumakuru road",
+    "summary": "Nelamangala taluk, northwest of Bengaluru along the Tumakuru highway, holds Shivagange, the pilgrimage hill known as Dakshina Kashi, the quieter Nijagal fort hill, the former Ganga capital of Manne, and a string of small hill and village temples.",
+    "bestTime": "October to February; start climbs at dawn.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Shivagange"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shivagange_From_Foot_Hills.JPG",
+    "caption": "Shivagange hill"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "devanahalli-fort",
+   "destinationId": "devanahalli-avati",
+   "fields": {
+    "name": "Devanahalli Fort",
+    "area": "Devanahalli town",
+    "circuit": "Devanahalli Fort Town",
+    "tags": [
+     "fort",
+     "heritage",
+     "ASI",
+     "Tipu Sultan"
+    ],
+    "crowd": "Quiet most days; local visitors and heritage walkers",
+    "duration": "1-2 hours",
+    "overview": "A 20-acre oval fort with 12 semicircular bastions and cut-plaster gateways on the east and west, about 35 km north of Bengaluru beside the old highway near the airport. A small town still lives inside the walls, with several old temples.",
+    "whyFamous": "It is where the Mysore sultans Hyder Ali and Tipu Sultan rebuilt a chieftain's mud fort in stone, and Tipu Sultan is said to have been born nearby. The Archaeological Survey of India protects the fort.",
+    "bestTime": "Morning or late afternoon; the monsoon months are greener but the paths can be muddy.",
+    "history": "Malla Byre Gowda of Avati, a Vijayanagara vassal, built a mud fort here around 1501 (the place was then called Devanadoddi). Mysore under Nanja Raja took it in 1747-49, it later passed to Hyder Ali, who rebuilt it in stone, and then to Tipu Sultan, who renamed it Yousafabad without the name sticking. Lord Cornwallis took it in 1791 during the Anglo-Mysore War. Inside are the house said to have been used by Hyder Ali and Tipu, and the house of Dewan Purnaiah.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Devanahalli_Fort",
+    "notes": "The fort is an ASI-protected monument and parts are lived-in streets, so respect residents. Dates for the first mud fort and the sultans' house come from the Wikipedia article; the official district page lists it as 'Devanahalli Fort & Tippu's Birth Place'. Check locally before you go: timings, fees and access rules change.",
+    "mapQuery": "Devanahalli Fort, Devanahalli, Bengaluru Rural, Karnataka",
+    "nearby": [
+     "kote-venugopalaswamy-temple-devanahalli",
+     "tipu-sultan-birthplace-devanahalli",
+     "statue-of-prosperity-kempegowda"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Devanahalli_fort,_near_Bangalore.JPG",
+     "caption": "Bastion and rampart of Devanahalli Fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Devanahalli_Fort,_Bengaluru_Rural_district_in_the_state_of_Karnataka_01.jpg",
+     "caption": "Arched gateway of Devanahalli Fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Devanahalli_Fort,_Bengaluru_Rural_district_in_the_state_of_Karnataka_06.jpg",
+     "caption": "Fort wall and moat-side lawn"
+    }
+   ]
+  },
+  {
+   "id": "kote-venugopalaswamy-temple-devanahalli",
+   "destinationId": "devanahalli-avati",
+   "fields": {
+    "name": "Kote Venugopalaswamy Temple",
+    "area": "Devanahalli town",
+    "circuit": "Devanahalli Fort Town",
+    "tags": [
+     "temple",
+     "Vijayanagara",
+     "ASI",
+     "sculpture"
+    ],
+    "crowd": "Quiet; busier at festival time",
+    "duration": "30-45 minutes",
+    "overview": "The oldest and most visited of the temples inside Devanahalli Fort, facing the main town road. It has a spacious courtyard with a Garuda pillar, a Dravidian-style tower over the shrine, and relief sculpture on the walls and pillars.",
+    "whyFamous": "The walls show scenes from the Ramayana and Krishna's childhood, and the four black-stone pillars of the hall carry fine figures such as Hayagriva, dancing women with musicians and a kinnara. The sculpture is said to compare with Belur and Halebidu. It is a protected monument.",
+    "bestTime": "Morning for darshan; the annual car festival (ratha) is the livelier time.",
+    "history": "The Wikipedia article on Devanahalli describes it as one of the oldest temples in the fort town; the standing Venugopala image is in Vijayanagara style. A big chariot (teru) carries the idol around the town once a year. No firm founding date is given in the source, so none is stated here.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Devanahalli",
+    "notes": "The Wikipedia text also names other fort-town shrines nearby: Siddalingeshwara (next to a Raghavendra matha), Chandramouleshwara (Vijayanagara style, with Ganapati and Parvati cells), Nanjundeshwara (said to be the town's oldest, once called Kashi Vishveshwara) and Sarovaranjaneya beside the Sarovara pond said to have been built by Dewan Purnaiah. Official page: bangalorerural.nic.in lists it as Kote Venugopalaswamy Temple. Check locally before you go: timings, fees and access rules change.",
+    "mapQuery": "Kote Venugopalaswamy Temple, Devanahalli, Karnataka",
+    "nearby": [
+     "devanahalli-fort",
+     "tipu-sultan-birthplace-devanahalli"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Devanahalli_Fort_Venugopalaswamy_temple_6849.jpg",
+     "caption": "Gopuram of the Venugopalaswamy temple, Devanahalli"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venugopalaswamy_Temple_in_Devanahalli_03.jpg",
+     "caption": "Venugopalaswamy temple and its tower"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venugopalaswamy_Temple_in_Devanahalli_07.jpg",
+     "caption": "Relief friezes on the temple wall"
+    }
+   ]
+  },
+  {
+   "id": "tipu-sultan-birthplace-devanahalli",
+   "destinationId": "devanahalli-avati",
+   "fields": {
+    "name": "Tipu Sultan Birthplace Memorial",
+    "area": "Devanahalli town",
+    "circuit": "Devanahalli Fort Town",
+    "tags": [
+     "memorial",
+     "history",
+     "ASI",
+     "Tipu Sultan"
+    ],
+    "crowd": "Quiet",
+    "duration": "20-30 minutes",
+    "overview": "A small memorial with a stone tablet, about 150 m south-west of the fort walls, marking the spot where Tipu Sultan is said to have been born. It stands in the old garden area called Khas Bagh.",
+    "whyFamous": "It is the one place in the Bengaluru region tied directly to the birth of the 'Tiger of Mysore'. The memorial is about six feet tall with a pillared, square-topped enclosure and is an ASI-protected monument.",
+    "bestTime": "Any dry daylight hour; combine with the fort.",
+    "history": "The Wikipedia article on the fort says a plaque at the memorial states Tipu was born here in 1751; the general Wikipedia article on Tipu Sultan gives a different year, so the exact year is disputed. The Khas Bagh, once Tipu's private park, now has tamarind and mango trees and a dried-up stone pond.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Devanahalli_Fort",
+    "notes": "Small and low-key; most people see it with the fort. The birth year differs between sources: treat it as c. 1750-51. Check locally before you go: timings, fees and access rules change.",
+    "mapQuery": "Tipu Sultan Birthplace, Devanahalli, Karnataka",
+    "nearby": [
+     "devanahalli-fort",
+     "kote-venugopalaswamy-temple-devanahalli"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birth_place_of_Tipu_Sultan_,_01.jpg",
+     "caption": "Memorial at Tipu Sultan's birthplace, Devanahalli"
+    }
+   ]
+  },
+  {
+   "id": "statue-of-prosperity-kempegowda",
+   "destinationId": "devanahalli-avati",
+   "fields": {
+    "name": "Statue of Prosperity (Kempegowda Statue)",
+    "area": "Kempegowda Airport grounds, Devanahalli",
+    "circuit": "Devanahalli Fort Town",
+    "tags": [
+     "statue",
+     "landmark",
+     "airport",
+     "Kempegowda"
+    ],
+    "crowd": "Moderate; mostly airport travellers and day visitors",
+    "duration": "1 hour",
+    "overview": "A 108-foot bronze-and-steel statue of Nadaprabhu Kempegowda, founder of Bengaluru, set in a 23-acre theme park beside Terminal 2 of Kempegowda International Airport.",
+    "whyFamous": "It was recorded as the tallest bronze statue of a city's founder. The park around it makes an easy stop before a flight or on the way to Devanahalli's heritage sites.",
+    "bestTime": "Daytime; check the garden hours.",
+    "history": "The statue was sculpted by Ram V. Sutar, the sculptor of the Statue of Unity, and unveiled by Prime Minister Narendra Modi. Per Wikipedia it weighs about 218 tonnes (120 t iron, 98 t bronze) and cost 84 crore.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Statue_of_Prosperity",
+    "notes": "It is inside the airport estate, so access, ticketing and opening hours are set by the airport/park operator. Check locally and online before planning a visit. Nandi Hills, often paired with this area, lies in Chikkaballapur district and is not part of this pack.",
+    "mapQuery": "Statue of Prosperity, Kempegowda International Airport, Devanahalli",
+    "nearby": [
+     "devanahalli-fort"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "avati-betta-hill",
+   "destinationId": "devanahalli-avati",
+   "fields": {
+    "name": "Avati Betta (Avalabetta Hill)",
+    "area": "Avati, Devanahalli taluk",
+    "circuit": "Avati and Kundana Hills",
+    "tags": [
+     "hill",
+     "trek",
+     "viewpoint",
+     "sunrise"
+    ],
+    "crowd": "Moderate on weekends",
+    "duration": "2-3 hours",
+    "overview": "A small hill near Avati village in Devanahalli taluk, listed by the district tourism site as an adventure and scenic spot for trekkers, bikers and photographers. The hill temple of Sri Lakshmi Thimmaraya Swamy and Avati Lake lie close by.",
+    "whyFamous": "A short hill outing on the Nandi side of the Bengaluru plateau, with views over the surrounding countryside.",
+    "bestTime": "Early morning, October to February.",
+    "history": "The district page says Ranabhairegowda and his brothers, ancestors of Nadaprabhu Kempegowda, are said to have settled at the foot of this hill after migrating here toward the end of the 14th century. The Wikipedia article on Devanahalli gives the same family origin (the village then called Ahuti, later Avati).",
+    "historySourceUrl": "https://bangalorerural.nic.in/en/tourist-place/avati-betta/",
+    "notes": "The district site and some travel pages spell this Avati Betta; local and press usage often says Avalabetta. It is not a signed trail everywhere, so go in daylight and ask locally. Check locally before you go: timings, fees and access rules change.",
+    "mapQuery": "Avalabetta, Avati, Devanahalli, Karnataka",
+    "nearby": [
+     "thimmaraya-swamy-temple-avati",
+     "avati-lake",
+     "kundana-betta"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "thimmaraya-swamy-temple-avati",
+   "destinationId": "devanahalli-avati",
+   "fields": {
+    "name": "Sri Lakshmi Thimmaraya Swamy Temple, Avati",
+    "area": "Avati, Devanahalli taluk",
+    "circuit": "Avati and Kundana Hills",
+    "tags": [
+     "temple",
+     "hill temple",
+     "Vishnu",
+     "legend"
+    ],
+    "crowd": "Quiet; busier on festival days",
+    "duration": "1 hour",
+    "overview": "A hill temple on Gautama Giri to Chaturbhuja Sri Lakshmi Thimmaraya Swamy, with a cave behind the shrine believed to be where the sage Gautama Maharshi stayed.",
+    "whyFamous": "The hill is counted as one of the seven hills of Nandi Kshetra (with Divyagiri, Brahmagiri, Nandigiri, Vishnugiri, Skandagiri and Kukkutagiri), and the district page compares the site to Tirumala.",
+    "bestTime": "Morning; weekdays are calmer.",
+    "history": "Local legend credits Gautama Maharshi with establishing the deity. The district page gives no founding date, so none is claimed here.",
+    "historySourceUrl": "https://bangalorerural.nic.in/en/tourist-place/thimmaraya-swamy-temple/",
+    "notes": "Visiting hours and the best approach (road or steps) are not given in the official page. Check locally. Thin entry: single official source.",
+    "mapQuery": "Thimmaraya Swamy Temple, Avati, Devanahalli, Karnataka",
+    "nearby": [
+     "avati-betta-hill",
+     "avati-lake"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "avati-lake",
+   "destinationId": "devanahalli-avati",
+   "fields": {
+    "name": "Avati Lake",
+    "area": "Avati village, Devanahalli taluk",
+    "circuit": "Avati and Kundana Hills",
+    "tags": [
+     "lake",
+     "birds",
+     "photography"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-60 minutes",
+    "overview": "A calm lake among greenery and rocky ground in Avati village, with bird and aquatic life, close to Avati Hill and the Thimmaraya Swamy temple.",
+    "whyFamous": "A restful stop for nature lovers and photographers on the Avati circuit.",
+    "bestTime": "Early morning or evening; water levels depend on the monsoon.",
+    "notes": "The official page gives no size, history or access detail. Thin entry from one district source; water and birds vary by season. Check locally before you go: timings, fees and access rules change.",
+    "mapQuery": "Avati Lake, Avati, Devanahalli, Karnataka",
+    "nearby": [
+     "avati-betta-hill",
+     "thimmaraya-swamy-temple-avati"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kundana-betta",
+   "destinationId": "devanahalli-avati",
+   "fields": {
+    "name": "Kundana Betta",
+    "area": "Kundana village, Devanahalli taluk",
+    "circuit": "Avati and Kundana Hills",
+    "tags": [
+     "hill",
+     "fort ruins",
+     "trek",
+     "history"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A small, flat-topped hill about 61 m high that the district page likens to a squirrel in shape, with a sloping path on the east side and a four-stone pillar at the entrance. The Channakeshava and Anjaneyaswamy temples are nearby.",
+    "whyFamous": "An easy hill with modest remains of a fort and countryside views, away from the main tourist routes.",
+    "bestTime": "Early morning in the cooler months.",
+    "history": "The district page says Kundana was a capital under the Hoysala ruler Ramanatha in the late 13th century and that, when Kempegowda I began building Bangalore in 1537 under Vijayanagara orders, Kundana was given a four-ring fort and made a thana (police) base. The page is unclear in places, so treat dates as the district's account.",
+    "historySourceUrl": "https://bangalorerural.nic.in/en/tourist-place/kundana-betta-2/",
+    "notes": "Single official source with some unclear wording. Reach by road from Devanahalli or Doddaballapura. Check locally before you go: timings, fees and access rules change.",
+    "mapQuery": "Kundana Betta, Kundana, Devanahalli, Karnataka",
+    "nearby": [
+     "avati-betta-hill",
+     "avati-lake"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "shirdi-sai-baba-temple-devanahalli",
+   "destinationId": "devanahalli-avati",
+   "fields": {
+    "name": "Shirdi Sai Baba Temple, Devanahalli",
+    "area": "Devanahalli taluk",
+    "circuit": "Devanahalli Fort Town",
+    "tags": [
+     "temple",
+     "Sai Baba"
+    ],
+    "crowd": "Moderate on Thursdays",
+    "duration": "30 minutes",
+    "overview": "A Sai Baba temple in Devanahalli taluk listed by the district tourism site as one of the major Sai Baba temples of the area and a place of worship for Devanahalli and nearby villages.",
+    "whyFamous": "A local pilgrimage stop for Sai devotees.",
+    "bestTime": "Thursdays are the usual Sai devotion day; mornings are calmer.",
+    "notes": "Thin entry: the official page gives no address, date or founder. Confirm the exact location on a map before travelling. Check locally before you go: timings, fees and access rules change.",
+    "mapQuery": "Shirdi Sai Baba Temple, Devanahalli, Karnataka",
+    "nearby": [
+     "devanahalli-fort"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "vrukshodyana-tree-park-devanahalli",
+   "destinationId": "devanahalli-avati",
+   "fields": {
+    "name": "Vrukshodyana Tree Park, Savukanahalli",
+    "area": "Savukanahalli Gate, Devanahalli taluk",
+    "circuit": "Avati and Kundana Hills",
+    "tags": [
+     "park",
+     "forest",
+     "recreation"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A tree park near the Savukanahalli Gate area in Devanahalli taluk, developed and maintained by the Forest Department for biodiversity, tree planting and recreation.",
+    "whyFamous": "A green, low-key picnic and walking stop in a district otherwise known for forts and temples.",
+    "bestTime": "Morning or late afternoon.",
+    "notes": "Thin entry: the official page (updated July 2025) lists no facilities, hours or fees. Check with the Forest Department or locally before going.",
+    "mapQuery": "Vrukshodyana Tree Park, Savukanahalli, Devanahalli, Karnataka",
+    "nearby": [
+     "avati-lake"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "ghati-subramanya-temple",
+   "destinationId": "doddaballapura-ghati",
+   "fields": {
+    "name": "Ghati Subramanya Temple",
+    "area": "Ghati Subramanya, near Tubagere",
+    "circuit": "Ghati and Makalidurga",
+    "tags": [
+     "temple",
+     "pilgrimage",
+     "Subramanya",
+     "Narasimha"
+    ],
+    "crowd": "Heavy on Sundays and festival days",
+    "duration": "1-2 hours",
+    "overview": "A hill-foot temple about 60 km from Bengaluru near Tubagere in Doddaballapura taluk, where Lord Subramanya (Karthikeya) is worshipped together with Lord Narasimha in a single image.",
+    "whyFamous": "It is one of the best-known pilgrimage temples near Bengaluru, and an important centre in South India for worship related to Kethu. Both idols are believed to have emerged from the earth.",
+    "bestTime": "Weekdays for a quiet visit; the Brahmarathotsava and Narasimha Jayanti are the big festival times.",
+    "history": "The Wikipedia article gives the myth (both idols self-manifested) and festivals: Brahmarathotsava on Pushya Shuddha Shashti and Narasimha Jayanti. It gives no founding date.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ghati_Subramanya",
+    "notes": "Often combined with the Makalidurga trek, which starts nearby. Expect queues on weekends and festival days; check locally for darshan timings and any dress rules.",
+    "mapQuery": "Ghati Subramanya Temple, Tubagere, Doddaballapura, Karnataka",
+    "nearby": [
+     "makalidurga",
+     "gundamagere-lake"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ghati_Subramanya_24.jpg",
+     "caption": "Gopuram of Ghati Subramanya temple with the naga hood"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ghati_Subramanya_Temple_-_panoramio_(1).jpg",
+     "caption": "Temple entrance at Ghati Subramanya"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ghati_Subramanya_16.jpg",
+     "caption": "Naga stones at Ghati Subramanya"
+    }
+   ]
+  },
+  {
+   "id": "makalidurga",
+   "destinationId": "doddaballapura-ghati",
+   "fields": {
+    "name": "Makalidurga Hill Fort",
+    "area": "Makalidurga, near Ghati Subramanya",
+    "circuit": "Ghati and Makalidurga",
+    "tags": [
+     "trek",
+     "fort",
+     "hill",
+     "Shiva"
+    ],
+    "crowd": "Moderate; weekend trekkers",
+    "duration": "3-4 hours",
+    "overview": "A granite hill fort about 60 km north of Bengaluru, 10 km past Doddaballapura on the Gauribidanur road, with fort ruins and an old Shiva temple with a Nandi at the top (about 1,117 m). The trail is roughly 4 km long and takes about three hours.",
+    "whyFamous": "It is billed as the trek nearest to Bengaluru that starts from a railway halt: the walk begins with about 2 km along the railway line from Makalidurga station.",
+    "bestTime": "October to February, starting at opening time.",
+    "history": "Legend says the sage Markandeya did penance here. Wikipedia gives no fort date. The hill falls under the Makali Reserve Forest, supervised by the Doddaballapur forest department.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Makalidurga",
+    "notes": "Trekking is permitted only through the Karnataka Tourism/Forest Department online booking (Wikipedia reports about Rs 250 per adult with a guide, daytime hours only, no night treks). Fees and rules change: check the official booking page and rules locally.",
+    "mapQuery": "Makalidurga Fort, Doddaballapura, Karnataka",
+    "nearby": [
+     "ghati-subramanya-temple",
+     "gundamagere-lake"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trail_to_Makalidurg_Fort.jpg",
+     "caption": "Trail with fort wall, Makalidurga"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Makalidurga_Hill.jpg",
+     "caption": "Makalidurga hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Makalidurga.jpg",
+     "caption": "Makalidurga hill and forest"
+    }
+   ]
+  },
+  {
+   "id": "gundamagere-lake",
+   "destinationId": "doddaballapura-ghati",
+   "fields": {
+    "name": "Gundamagere Lake",
+    "area": "Gundamagere, Doddaballapura taluk",
+    "circuit": "Ghati and Makalidurga",
+    "tags": [
+     "lake",
+     "birds",
+     "scenic"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-60 minutes",
+    "overview": "A freshwater lake near Gundamagere village, close to the Makalidurga hill trail, listed by the district tourism site as scenic with plenty of fish and water birds.",
+    "whyFamous": "A quiet spot to unwind before or after the Makalidurga trek.",
+    "bestTime": "Morning or evening, after the monsoon when the water is fuller.",
+    "notes": "Thin entry from the district listing, which spells the name both Gundumgere and Gundamagere and gives no size or history. Check locally before you go: timings, fees and access rules change.",
+    "mapQuery": "Gundamagere Lake, Doddaballapura, Karnataka",
+    "nearby": [
+     "makalidurga",
+     "ghati-subramanya-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "hullukudi-betta",
+   "destinationId": "doddaballapura-ghati",
+   "fields": {
+    "name": "Hullukudi Betta Veerabhadraswamy Cave Temple",
+    "area": "Sakkaregollahalli, Doddaballapura taluk",
+    "circuit": "Doddaballapura Hills and Temples",
+    "tags": [
+     "hill",
+     "cave temple",
+     "Veerabhadra",
+     "pilgrimage"
+    ],
+    "crowd": "Heavier on Mondays, Fridays and Sundays",
+    "duration": "1-2 hours",
+    "overview": "A rocky hill near Sakkaregollahalli village with a stone cave temple that holds an idol of Veerabhadraswamy. Steps with shaded stretches lead up, and a kalyani (water tank) sits on top.",
+    "whyFamous": "Devotees believe walking around the circular hill equals circumambulating Mount Kailasa. A chariot festival is held every year on Rathasaptami in February.",
+    "bestTime": "Mornings; the February Rathasaptami festival if you want the crowd.",
+    "history": "The district page says the area was under local lords in the Vijayanagara period, the hill has Ganga-Hoysala inscriptions, and the Veerabhadraswamy image dates to the Chola period. This is the district listing's account, not independently checked.",
+    "historySourceUrl": "https://bangalorerural.nic.in/en/tourist-place/hullukudi-betta-2/",
+    "notes": "Special pujas and free meals (annadasoha) are on Mondays, Fridays and Sundays, and a trust offers lodging at the foot of the hill, per the district page. Confirm locally.",
+    "mapQuery": "Hullukudi Betta, Sakkaregollahalli, Doddaballapura, Karnataka",
+    "nearby": [
+     "bete-ranganatha-temple-hulikunte"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "bete-ranganatha-temple-hulikunte",
+   "destinationId": "doddaballapura-ghati",
+   "fields": {
+    "name": "Bete Ranganatha Swamy Temple, Hulikunte",
+    "area": "Hulikunte, between Nelamangala and Doddaballapura",
+    "circuit": "Doddaballapura Hills and Temples",
+    "tags": [
+     "temple",
+     "tradition",
+     "village",
+     "Ranganatha"
+    ],
+    "crowd": "Quiet except at fair time",
+    "duration": "30-45 minutes",
+    "overview": "A village temple whose deity is called Bete (hunting) Ranganatha, which gives Hulikunte the alternate name Bete Hulikunte.",
+    "whyFamous": "The village keeps a symbolic hunting ritual after harvest: residents bring out old family weapons, walk into the forest and then hold a local fair.",
+    "bestTime": "Visit around the harvest-season ritual and fair if you can; ask locally for dates.",
+    "history": "The Wikipedia article on Hulikunte says residents trace the symbolic hunting to the Chola period and that no real hunting takes place today. No temple founding date is given.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hulikunte",
+    "notes": "Thin entry from one encyclopedic source. Timing of the ritual is not stated; check locally.",
+    "mapQuery": "Hulikunte, Doddaballapura taluk, Karnataka",
+    "nearby": [
+     "hullukudi-betta"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "chikka-madhure-shani-mahatma-temple",
+   "destinationId": "doddaballapura-ghati",
+   "fields": {
+    "name": "Sri Shani Mahatma Temple, Chikka Madhure",
+    "area": "Chikka Madhure (Kanaswadi)",
+    "circuit": "Doddaballapura Hills and Temples",
+    "tags": [
+     "temple",
+     "Shani",
+     "pilgrimage"
+    ],
+    "crowd": "Heavy on Saturdays, very heavy in Shravana",
+    "duration": "1 hour",
+    "overview": "A Dravidian-style temple to Shani (Saturn) on the Nelamangala-Doddaballapura road, about 14 km from Nelamangala, beside Madhure lake. The main idol is black, dressed in black cloth and jewellery.",
+    "whyFamous": "A popular Saturday temple: devotees light 'Ellu Batti' lamps of black sesame in cloth soaked in sesame oil. Free meals are served, and a chariot procession is the main annual event.",
+    "bestTime": "Weekday mornings for a calm visit; Saturdays in Shravana (roughly late July to August) are the biggest crowds.",
+    "history": "The district page says a local farmer, Ganga Hanumaiah, is credited with building the temple and calls it one of the oldest Shani temples of the area; it gives no date.",
+    "historySourceUrl": "https://bangalorerural.nic.in/en/tourist-place/sri-shanimahathma-temple-chikka-madhure/",
+    "notes": "The district listing places it in Doddaballapura taluk (an earlier hint said Nelamangala). Timings reported by travel sites are about 6 am to 8 pm: check locally.",
+    "mapQuery": "Shani Mahatma Temple, Chikka Madhure, Karnataka",
+    "nearby": [
+     "hullukudi-betta"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "hosakote-lake",
+   "destinationId": "hoskote-lakes-temples",
+   "fields": {
+    "name": "Hosakote Lake",
+    "area": "Hosakote town",
+    "circuit": "Hoskote Lake and Temples",
+    "tags": [
+     "lake",
+     "birdwatching",
+     "wetland"
+    ],
+    "crowd": "Quiet; weekend birders",
+    "duration": "1-2 hours",
+    "overview": "A freshwater wetland of about 808 acres by Hosakote town, a habitat for resident and migratory birds such as bar-headed geese, painted storks, spot-billed pelicans, ducks, egrets and herons, with flamingos staying a month or two in some years.",
+    "whyFamous": "One of the closest bird-watching lakes to Bengaluru; the district page counts 500 to 1,000 bird lovers a month, mostly on weekends.",
+    "bestTime": "Early morning, October to March for migrants.",
+    "notes": "The district page gives inconsistent bird counts (227 species in one passage, over 266 in another), so numbers are not repeated. Water level varies; the Wikipedia article on Hoskote notes the dry lake-bed has also been used for other activities. Check locally for access points.",
+    "mapQuery": "Hosakote Lake, Hoskote, Karnataka",
+    "nearby": [
+     "kalabhairaveshwara-temple-jadigenahalli",
+     "dharmesvara-temple-kondrahalli"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoskote_lake_(29999696322).jpg",
+     "caption": "Hoskote Lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_peliscape-_spot_billed_pelican.jpg",
+     "caption": "Spot-billed pelican at Hoskote Lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Western_reef_egret_03.JPG",
+     "caption": "Western reef egret at Hoskote Lake"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "dharmesvara-temple-kondrahalli",
+   "destinationId": "hoskote-lakes-temples",
+   "fields": {
+    "name": "Dharmesvara Temple, Kondrahalli",
+    "area": "Kondrahalli, Hoskote taluk",
+    "circuit": "Hoskote Lake and Temples",
+    "tags": [
+     "temple",
+     "Chola",
+     "Shiva",
+     "legend"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 minutes",
+    "overview": "A Shiva temple in Kondrahalli village, Hoskote taluk, dedicated to Dharmesvara. It is listed as a Chola-period temple.",
+    "whyFamous": "Local belief places the Yaksha Prashna episode of the Mahabharata here, at a pond linked to the four Pandava princes.",
+    "bestTime": "Morning; special puja days are busier.",
+    "history": "Wikipedia dates the temple to 1065 CE in the Chola period and cites S. K. Ramachandra Rao's 'Art and Architecture of Indian Temples' (1993). The Yaksha story is local tradition rather than a historical record.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Dharmesvara_Temple",
+    "notes": "The district listing gives no architecture or history detail. One source's claim of a 5,000-year history is unsupported and not used here. Check locally before you go: timings, fees and access rules change.",
+    "mapQuery": "Dharmesvara Temple, Kondrahalli, Hoskote, Karnataka",
+    "nearby": [
+     "hosakote-lake"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kalabhairaveshwara-temple-jadigenahalli",
+   "destinationId": "hoskote-lakes-temples",
+   "fields": {
+    "name": "Sri Kalabhairaveshwara Temple, Jadigenahalli",
+    "area": "Jadigenahalli, Hoskote taluk",
+    "circuit": "Hoskote Lake and Temples",
+    "tags": [
+     "temple",
+     "Bhairava",
+     "village"
+    ],
+    "crowd": "Moderate on special days",
+    "duration": "30 minutes",
+    "overview": "The best-known temple of Jadigenahalli village, about 7 km from Hoskote and 30 km from Bengaluru, listed by the district as a well-known temple for quiet worship.",
+    "whyFamous": "The village is known mainly for this temple; Jadigenahalli is also one of Hoskote's five hoblis.",
+    "bestTime": "Mornings.",
+    "notes": "Thin entry: Wikipedia and the district page confirm the temple but give no history or festival detail. Check locally before you go: timings, fees and access rules change.",
+    "mapQuery": "Kalabhairaveshwara Temple, Jadigenahalli, Hoskote",
+    "nearby": [
+     "sapta-matere-temple-jadigenahalli",
+     "hosakote-lake"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "sapta-matere-temple-jadigenahalli",
+   "destinationId": "hoskote-lakes-temples",
+   "fields": {
+    "name": "Sapta Matere Temple, Jadigenahalli",
+    "area": "Jadigenahalli, Hoskote taluk",
+    "circuit": "Hoskote Lake and Temples",
+    "tags": [
+     "temple",
+     "Saptamatrika",
+     "village"
+    ],
+    "crowd": "Quiet; busy on festival days",
+    "duration": "30 minutes",
+    "overview": "A village temple to the Sapta Mateyaru (seven mother goddesses) in Jadigenahalli, listed by the district as a notable temple of Hoskote taluk.",
+    "whyFamous": "A centre of village worship that draws large crowds at special pujas and festivals.",
+    "bestTime": "Festival days if you want atmosphere; otherwise mornings.",
+    "notes": "Thin entry from one district listing, which gives no history or architecture. Check locally before you go: timings, fees and access rules change.",
+    "mapQuery": "Sapta Mateyara Temple, Jadigenahalli, Hoskote",
+    "nearby": [
+     "kalabhairaveshwara-temple-jadigenahalli"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kalkunte-ranganatha-swamy-temple",
+   "destinationId": "hoskote-lakes-temples",
+   "fields": {
+    "name": "Kalkunte Ranganatha Swamy Temple",
+    "area": "Kalakunte village, Hoskote taluk",
+    "circuit": "Hoskote Lake and Temples",
+    "tags": [
+     "temple",
+     "Vishnu",
+     "Ranganatha"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A Vaishnava temple to Sri Ranganathaswamy in Kalakunte village, Hoskote taluk, described by the district as an ancient and devotional temple.",
+    "whyFamous": "One of the major Vaishnava temples of the taluk, according to the district listing.",
+    "bestTime": "Mornings.",
+    "notes": "Thin entry: the page spells it both Kalkunte and Kalakunte and gives no history. Do not confuse it with the Kalkunte village on Kanakapura Road. Confirm the location on a map. Check locally before you go: timings, fees and access rules change.",
+    "mapQuery": "Ranganathaswamy Temple, Kalakunte, Hoskote, Karnataka",
+    "nearby": [
+     "hosakote-lake"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "shivagange",
+   "destinationId": "nelamangala-shivagange",
+   "fields": {
+    "name": "Shivagange (Dakshina Kashi)",
+    "area": "Shivagange, near Dobbaspet",
+    "circuit": "Shivagange and Hill Temples",
+    "tags": [
+     "hill",
+     "pilgrimage",
+     "trek",
+     "temple",
+     "Jain history"
+    ],
+    "crowd": "Heavy on weekends and Shivaratri",
+    "duration": "3-4 hours",
+    "overview": "A sacred granite hill of 1,368 m near Dobbaspet, 54 km from Bengaluru, shaped like a shivalinga, with temples such as Gangadhareshwara and Honnamma Devi, a spring called Ganga and several teerthas. A marked trail with carved steps makes it a popular beginner trek.",
+    "whyFamous": "It is called Dakshina Kashi (Kashi of the South); climbing it is treated as a pilgrimage. Its outline is said to look like a bull from the east, a Ganesha from the west, a serpent from the north and a linga from the south.",
+    "bestTime": "October to February, starting early.",
+    "history": "Wikipedia notes the hill was an important Jain site before the 12th century and that Hoysala queen Shantala Devi is believed to have performed sallekhana here in 1131 CE, as recorded in an inscription at Chandragiri, Shravanabelagola. Shivappa Nayaka fortified the hill in the 16th century and Kempegowda improved the fortifications. A month-long cattle fair is held around Sankranti.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Shivagange",
+    "notes": "Wikipedia describes it as near Dobbaspet in Bengaluru Rural, 25 km from Tumakuru; locally it is Nelamangala taluk. Weekends are crowded and the rock is slippery in rain. Check locally for temple timings and trek rules.",
+    "mapQuery": "Shivagange Hill, Dobbaspet, Karnataka",
+    "nearby": [
+     "nijagal-siddara-betta"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shivagange_From_Foot_Hills.JPG",
+     "caption": "Shivagange from the foothills"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shivagange_Shiva_Parvathi.JPG",
+     "caption": "Shiva-Parvati statue and Nandi on Shivagange"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shivagange_Architecture_1.JPG",
+     "caption": "Fort gateway on Shivagange hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nandi_mantapa_with_lathe_turned_pillars_inside_the_Gavi_Gangadhareshwara_temple_at_Shivagange_near_Bangalore.jpg",
+     "caption": "Nandi mantapa, Gangadhareshwara temple, Shivagange"
+    }
+   ]
+  },
+  {
+   "id": "nijagal-siddara-betta",
+   "destinationId": "nelamangala-shivagange",
+   "fields": {
+    "name": "Nijagal Siddara Betta",
+    "area": "Nijagal, near Dobbaspet",
+    "circuit": "Shivagange and Hill Temples",
+    "tags": [
+     "hill fort",
+     "trek",
+     "caves",
+     "history"
+    ],
+    "crowd": "Quiet",
+    "duration": "3-4 hours",
+    "overview": "A rocky hill near Dobbaspet with ancient temples, fort ruins, caves and notable rock formations. The cave temples are dedicated to Hanuman and Shiva, and the moderate trek ends in panoramic views.",
+    "whyFamous": "A less crowded alternative to Shivagange for trekkers and history lovers.",
+    "bestTime": "Cooler months, early morning.",
+    "history": "The district page says it is said to have been a battleground between the Marathas and Hyder Ali's forces. A heritage blog notes the earliest inscription is Hoysala, 1288 CE; that is a single non-official source.",
+    "historySourceUrl": "https://bangalorerural.nic.in/en/tourist-place/nijgal-siddara-betta/",
+    "notes": "Fort ruins and steep rock: go in daylight with water and ask locally about current access. Detail beyond the official page is from blogs and press and should be treated as indicative.",
+    "mapQuery": "Nijagal Betta, Nijagal, Dobbaspet, Karnataka",
+    "nearby": [
+     "shivagange"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "manne-manyapura",
+   "destinationId": "nelamangala-shivagange",
+   "fields": {
+    "name": "Manne (Manyapura) Ancient Ganga Capital",
+    "area": "Manne, Nelamangala taluk",
+    "circuit": "Ancient Temples of Nelamangala",
+    "tags": [
+     "heritage",
+     "Ganga dynasty",
+     "temples",
+     "archaeology"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A village the district lists as the historic capital of the Ganga dynasty, with ancient temples. The main attraction is the Sri Someshwaraswamy Temple, and the Akka-Thangiya Gudi is a Ganga-era monument.",
+    "whyFamous": "It is one of the few places near Bengaluru to see temples tied to the Western Ganga rulers.",
+    "bestTime": "Cooler months; mornings.",
+    "history": "The district page calls Manne the capital of the Ganga dynasty. Press and blog accounts describe it as a Western Ganga capital moved from Kolar around the 8th century, later superseded by Talakadu, but sources differ on builders and dates, so only the district's statement is relied on here.",
+    "historySourceUrl": "https://bangalorerural.nic.in/en/tourist-place/manne-maanyapura/",
+    "notes": "Some accounts also mention a Kapileshwara temple and a Jain basadi in the village; these are not confirmed by the district page. Check locally for what is open.",
+    "mapQuery": "Manne Someshwara Temple, Manne, Nelamangala, Karnataka",
+    "nearby": [
+     "uddana-veerabhadra-swamy-temple-nelamangala"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "uddana-veerabhadra-swamy-temple-nelamangala",
+   "destinationId": "nelamangala-shivagange",
+   "fields": {
+    "name": "Uddana Veerabhadra Swamy Temple",
+    "area": "Nelamangala taluk",
+    "circuit": "Ancient Temples of Nelamangala",
+    "tags": [
+     "temple",
+     "Veerabhadra"
+    ],
+    "crowd": "Moderate on festival days",
+    "duration": "30-45 minutes",
+    "overview": "A Veerabhadra temple in Nelamangala taluk known for its large idol of Veerabhadra, with traditional rituals, annual festivals and special pujas.",
+    "whyFamous": "Local devotees come for blessings; the large idol is the main attraction.",
+    "bestTime": "Mornings; festival days are busy.",
+    "notes": "Thin entry: the district listing gives no founding date, village name or history. Confirm the exact location on a map before travel. Check locally before you go: timings, fees and access rules change.",
+    "mapQuery": "Uddana Veerabhadra Swamy Temple, Nelamangala, Karnataka",
+    "nearby": [
+     "manne-manyapura"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "mahima-ranganatha-swamy-temple",
+   "destinationId": "nelamangala-shivagange",
+   "fields": {
+    "name": "Mahima Ranganatha Swamy Temple",
+    "area": "Mahimapura, Nelamangala taluk",
+    "circuit": "Ancient Temples of Nelamangala",
+    "tags": [
+     "temple",
+     "hill temple",
+     "Vishnu",
+     "steps"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-1.5 hours",
+    "overview": "A hill-top temple in Mahimapura village reached by about 300 stone steps, with a calm setting.",
+    "whyFamous": "Local belief says Garuda, Vishnu's mount, did penance on this hill.",
+    "bestTime": "Early morning.",
+    "notes": "Thin entry from one district listing; no history or architecture is given. Check locally before you go: timings, fees and access rules change.",
+    "mapQuery": "Mahima Ranganatha Swamy Temple, Mahimapura, Nelamangala",
+    "nearby": [
+     "uddana-veerabhadra-swamy-temple-nelamangala"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "veerabhadra-temple-devarahosahalli",
+   "destinationId": "nelamangala-shivagange",
+   "fields": {
+    "name": "Veerabhadra Swamy Temple, Devarahosahalli",
+    "area": "Devarahosahalli, Nelamangala taluk",
+    "circuit": "Ancient Temples of Nelamangala",
+    "tags": [
+     "temple",
+     "festival",
+     "Veerabhadra"
+    ],
+    "crowd": "Heavy at the annual festival",
+    "duration": "30 minutes",
+    "overview": "A village temple held in special regard by its devotees. Each year the wedding festival of Sri Veerabhadra Swamy and Bhadrakalamma is celebrated here on a large scale.",
+    "whyFamous": "The marriage festival draws many devotees.",
+    "bestTime": "At the annual festival; dates are not given.",
+    "notes": "Thin entry: the district page spells the village Devarahoshalli and Devahosahalli, gives no history, and no festival date. Check locally before you go: timings, fees and access rules change.",
+    "mapQuery": "Veerabhadra Swamy Temple, Devarahosahalli, Nelamangala",
+    "nearby": [
+     "manne-manyapura"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "ramalingeshwara-temple-baradi-betta",
+   "destinationId": "nelamangala-shivagange",
+   "fields": {
+    "name": "Ramalingeshwara Temple, Baradi Betta",
+    "area": "Baradi Betta, Nelamangala taluk",
+    "circuit": "Shivagange and Hill Temples",
+    "tags": [
+     "temple",
+     "hill",
+     "sunrise",
+     "Shiva"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A hilltop Sri Ramalingeshwara Swamy temple in a peaceful setting with sunrise views and a look over the surrounding countryside.",
+    "whyFamous": "A calm hill-temple stop for sunrise.",
+    "bestTime": "Sunrise.",
+    "notes": "Thin entry: the district page gives no history, address or access details. Confirm the hill location locally and go in daylight.",
+    "mapQuery": "Ramalingeshwara Temple, Baradi Betta, Nelamangala",
+    "nearby": [
+     "shivagange"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  }
+ ]
+}
