@@ -1,0 +1,587 @@
+[
+ {
+  "name": "Seethalayyanagiri",
+  "altNames": [],
+  "taluk": "",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chikkamagaluru.nic.in/places-of-interest/"
+ },
+ {
+  "name": "Kavikal Gandi Viewpoint (Horseshoe Viewpoint)",
+  "altNames": [],
+  "taluk": "",
+  "kind": "viewpoint",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/tour-item/Chikkamagaluru"
+ },
+ {
+  "name": "Coffee Museum, Chikkamagaluru",
+  "altNames": [],
+  "taluk": "",
+  "kind": "museum",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/tour-item/Chikkamagaluru"
+ },
+ {
+  "name": "Kodandarama Temple, Hiremagalur",
+  "altNames": [],
+  "taluk": "",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chikkamagaluru.nic.in/places-of-interest/"
+ },
+ {
+  "name": "Rambhapuri Peetha",
+  "altNames": [],
+  "taluk": "",
+  "kind": "monastery",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chikkamagaluru.nic.in/places-of-interest/"
+ },
+ {
+  "name": "Shanti Falls, Kemmangundi",
+  "altNames": [],
+  "taluk": "",
+  "kind": "waterfall",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kemmangundi"
+ },
+ {
+  "name": "Bhadra Dam (Lakkavalli)",
+  "altNames": [],
+  "taluk": "",
+  "kind": "dam",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bhadra_Dam"
+ },
+ {
+  "name": "Deviramma Betta (Bindiga Deviramma Hill)",
+  "altNames": [],
+  "taluk": "",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Mallikarjuna Temple, Yagati",
+  "altNames": [],
+  "taluk": "",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Sakharayapatna (Sakrepatna)",
+  "altNames": [],
+  "taluk": "",
+  "kind": "village",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sakrepatna"
+ },
+ {
+  "name": "Vidyashankara Temple, Sringeri",
+  "altNames": [],
+  "taluk": "",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chikkamagaluru.nic.in/places-of-interest/"
+ },
+ {
+  "name": "Torana Ganapathi Temple, Sringeri",
+  "altNames": [],
+  "taluk": "",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://traveltriangle.com/blog/best-places-to-visit-in-chikmagalur/"
+ },
+ {
+  "name": "Sirimane Falls",
+  "altNames": [],
+  "taluk": "",
+  "kind": "waterfall",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sirimane_Falls"
+ },
+ {
+  "name": "Hariharapura Sharadamba Matha",
+  "altNames": [],
+  "taluk": "",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hariharapura"
+ },
+ {
+  "name": "Simhanagadde Jwalamalini Kshetra",
+  "altNames": [],
+  "taluk": "",
+  "kind": "Jain",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Narasimharajapura"
+ },
+ {
+  "name": "Kalaseshwara Temple, Kalasa",
+  "altNames": [],
+  "taluk": "",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kalasa"
+ },
+ {
+  "name": "Chandranatha Jain Basadi, Kalasa",
+  "altNames": [],
+  "taluk": "",
+  "kind": "Jain",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kalasa"
+ },
+ {
+  "name": "Kadambi Falls",
+  "altNames": [],
+  "taluk": "",
+  "kind": "waterfall",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Kyatanamakki Hills",
+  "altNames": [],
+  "taluk": "",
+  "kind": "hills",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kalasa"
+ },
+ {
+  "name": "Kudremukh Peak Trek",
+  "altNames": [],
+  "taluk": "",
+  "kind": "trek",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kudremukh"
+ },
+ {
+  "name": "Magundi Bhadra River Stretch",
+  "altNames": [],
+  "taluk": "",
+  "kind": "river",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chikkamagaluru.nic.in/places-of-interest/"
+ },
+ {
+  "name": "Khandya Kudure Abbi",
+  "altNames": [],
+  "taluk": "",
+  "kind": "river",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chikkamagaluru.nic.in/places-of-interest/"
+ },
+ {
+  "name": "Charmadi Ghat",
+  "altNames": [],
+  "taluk": "",
+  "kind": "ghat",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Charmadi_Ghat"
+ },
+ {
+  "name": "Ballalarayana Durga",
+  "altNames": [],
+  "taluk": "",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Charmadi_Ghat"
+ },
+ {
+  "name": "Bandaje Arbi Falls",
+  "altNames": [],
+  "taluk": "",
+  "kind": "waterfall",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Charmadi_Ghat"
+ },
+ {
+  "name": "Angadi (Sosevur)",
+  "altNames": [],
+  "taluk": "",
+  "kind": "Hoysala",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Marle Temples",
+  "altNames": [],
+  "taluk": "",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chikkamagaluru.nic.in/places-of-interest/"
+ },
+ {
+  "name": "Kalabhairaveshwara Temple, Devaramane",
+  "altNames": [],
+  "taluk": "",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Devaramane"
+ },
+ {
+  "name": "Shankar Falls",
+  "altNames": [],
+  "taluk": "",
+  "kind": "waterfall",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mudigere"
+ },
+ {
+  "name": "Mullayanagiri",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "merged-into:mullayanagiri-peak",
+  "reason": "Already live in destination chikmagalur; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Baba Budangiri and Datta Peeta/Dargah",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "merged-into:baba-budangiri-dattatreya-peetha",
+  "reason": "Already live in destination chikmagalur; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Manikyadhara Falls",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "merged-into:manikyadhara-falls",
+  "reason": "Already live in destination chikmagalur; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Kallathigiri Falls",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "merged-into:kallathigiri-falls",
+  "reason": "Already live in destination chikmagalur; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Hebbe Falls",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "merged-into:hebbe-falls",
+  "reason": "Already live in destination chikmagalur; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Kemmangundi",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "merged-into:kemmangundi-hill-station",
+  "reason": "Already live in destination chikmagalur; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Z Point",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "merged-into:z-point-kemmangundi",
+  "reason": "Already live in destination chikmagalur; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Jhari Falls",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "merged-into:jhari-falls-chikmagalur",
+  "reason": "Already live in destination chikmagalur; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Ayyanakere Lake (also Dodda Madagadakere)",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "merged-into:ayyanakere-lake",
+  "reason": "Already live in destination chikmagalur; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Hirekolale Lake",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "merged-into:hirekolale-lake",
+  "reason": "Already live in destination chikmagalur; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Hanumana Gundi Falls",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "merged-into:hanumana-gundi-falls",
+  "reason": "Already live in destination chikmagalur; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Horanadu Annapoorneshwari Temple",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "merged-into:horanadu-annapoorneshwari-temple",
+  "reason": "Already live in destination chikmagalur; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Kigga Rishyashringeshwara Temple",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "merged-into:kigga-rishyashringeshwara-temple",
+  "reason": "Already live in destination chikmagalur; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Kudremukh National Park",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "merged-into:kudremukh-national-park",
+  "reason": "Already live in destination chikmagalur; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Sringeri Sharada Peetham",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "merged-into:sringeri-sharada-peetha",
+  "reason": "Already live in destination chikmagalur; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Belavadi Veeranarayana Temple",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "merged-into:belavadi-veera-narayana-temple",
+  "reason": "Already live in destination chikmagalur; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Amruthapura Amrutheshwara Temple",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "merged-into:amruthapura-amrutheshwara-temple",
+  "reason": "Already live in destination chikmagalur; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Bhadra Wildlife Sanctuary (Muthodi)",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "merged-into:bhadra-wildlife-sanctuary",
+  "reason": "Already live in destination chikmagalur; not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Deviramma Temple Bindiga",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "merged-into:deviramma-betta-bindiga",
+  "reason": "Same site as Deviramma Betta",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Belur and Halebidu",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "left-out",
+  "reason": "Hassan district; the Hassan pack moves them; untouched",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Dabdabe Falls",
+  "altNames": [],
+  "taluk": "Mudigere",
+  "kind": "",
+  "status": "left-out",
+  "reason": "Named only in a Wikipedia list; no location or detail confirmed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Kigga Thoranegundi Falls",
+  "altNames": [],
+  "taluk": "Sringeri",
+  "kind": "",
+  "status": "left-out",
+  "reason": "Single weak source, no map or encyclopaedic confirmation",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Narasimharajapura Kuduremukha Road",
+  "altNames": [],
+  "taluk": "Narasimharajapura",
+  "kind": "",
+  "status": "left-out",
+  "reason": "A road, not a visitable place",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Mahatma Gandhi Park (Ratnagiri Bore)",
+  "altNames": [],
+  "taluk": "Chikkamagaluru",
+  "kind": "",
+  "status": "left-out",
+  "reason": "Ordinary town park, named only on the district page and a listing",
+  "sourceUrl": "https://chikkamagaluru.nic.in/places-of-interest/"
+ },
+ {
+  "name": "Mallandur Mallikarjuna Temple",
+  "altNames": [],
+  "taluk": "Chikkamagaluru",
+  "kind": "",
+  "status": "left-out",
+  "reason": "Wikipedia stub with no text; nothing sourced",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mallandur"
+ },
+ {
+  "name": "Bandekallu Hill",
+  "altNames": [],
+  "taluk": "Chikkamagaluru",
+  "kind": "",
+  "status": "left-out",
+  "reason": "No source found that names it",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Madagada Kere",
+  "altNames": [],
+  "taluk": "Kadur",
+  "kind": "",
+  "status": "merged-into:ayyanakere-lake",
+  "reason": "Alternative name of Ayyanakere (Dodda Madagadakere)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+ },
+ {
+  "name": "Honnammana Halla Falls and Galikere Lake",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "left-out",
+  "reason": "One passing line in the Kemmangundi article, no detail",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kemmangundi"
+ },
+ {
+  "name": "Doddabale Siddaragudda Peak",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "left-out",
+  "reason": "Single travel-list source only",
+  "sourceUrl": "https://traveltriangle.com/blog/best-places-to-visit-in-chikmagalur/"
+ },
+ {
+  "name": "Madu Gundi Falls",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "left-out",
+  "reason": "Single travel-list source with conflicting location",
+  "sourceUrl": "https://traveltriangle.com/blog/best-places-to-visit-in-chikmagalur/"
+ },
+ {
+  "name": "Balehole Chennakeshava, Girijamba, Haluvalli Subramanya temples (Kalasa)",
+  "altNames": [],
+  "taluk": "Kalasa",
+  "kind": "",
+  "status": "left-out",
+  "reason": "One-line Wikipedia list entries, no detail",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kalasa"
+ },
+ {
+  "name": "Bettada Byraweshwara and Nanyada Byraweshwara temples",
+  "altNames": [],
+  "taluk": "Mudigere",
+  "kind": "",
+  "status": "left-out",
+  "reason": "One-line Wikipedia mention, no detail",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mudigere"
+ },
+ {
+  "name": "Sri Parshwanath Digambar Jain Temple, Sringeri",
+  "altNames": [],
+  "taluk": "Sringeri",
+  "kind": "",
+  "status": "left-out",
+  "reason": "Only an external-link label on Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sringeri"
+ },
+ {
+  "name": "Chikmagalur tea plantation / Samse tea estate",
+  "altNames": [],
+  "taluk": "",
+  "kind": "",
+  "status": "left-out",
+  "reason": "Generic estate tours, no named visit site",
+  "sourceUrl": "https://traveltriangle.com/blog/best-places-to-visit-in-chikmagalur/"
+ },
+ {
+  "name": "Ajjampura and Birur taluks",
+  "altNames": [],
+  "taluk": "Ajjampura/Birur",
+  "kind": "",
+  "status": "left-out",
+  "reason": "No named tourist site found beyond town listings (Birur temples and Biredevaru jatra on Wikipedia, no detail)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Birur"
+ },
+ {
+  "name": "Tarikere fort / Tarikere garrison",
+  "altNames": [],
+  "taluk": "Tarikere",
+  "kind": "",
+  "status": "left-out",
+  "reason": "History only on Wikipedia; no visible monument sourced",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tarikere"
+ }
+]
