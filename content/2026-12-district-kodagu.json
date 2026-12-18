@@ -1,0 +1,390 @@
+{
+ "destinations": [],
+ "places": [
+  {
+   "id": "madikeri-fort-museum",
+   "destinationId": "coorg",
+   "fields": {
+    "name": "Madikeri Fort Museum (St Mark's Church)",
+    "area": "Madikeri",
+    "circuit": "Madikeri & Central Coorg",
+    "tags": [
+     "Heritage",
+     "Museum",
+     "Colonial"
+    ],
+    "crowd": "Quiet; usually a short stop inside the fort",
+    "duration": "30-60 min",
+    "overview": "A Gothic-style church of 1859 inside Madikeri Fort that now serves as the district's government museum. Its displays include British-period relics, Hindu and Jain sculptures, village deity figures, old weapons, and coins and documents of the former Kingdom of Coorg, plus a section on Field Marshal K M Cariappa.",
+    "whyFamous": "It is the one place in Madikeri that shows the district's layers in a single room: the carved fragments of older temples, the Kodagu kingdom's coins, and the East India Company garrison that built the church. The church was raised by the officers and men of the Company regiments stationed at Coorg, with funds from the Government of Madras, and was consecrated in April 1859 as St Mark's.",
+    "bestTime": "October to March for easy walking around the fort; the monsoon is wet and misty. Museum days and hours were not confirmed; check locally.",
+    "notes": "Entry is inside the fort complex (see madikeri-fort). Opening hours, closing day and ticket price were not confirmed from a current official source: check locally. The museum is run by the Karnataka State Archaeological department.",
+    "mapQuery": "Madikeri Fort Museum, Madikeri, Kodagu",
+    "nearby": [
+     "madikeri-fort",
+     "rajas-seat",
+     "omkareshwara-temple",
+     "rajas-tomb"
+    ],
+    "history": "The church was built on a site chosen in 1853 where a disused Virabhadra temple lay in ruins. The Company's chaplain from Mangalore had held services in the regimental mess from 1842, and a request to the Government of Madras for a small church was approved in 1847; the building cost is recorded as about Rs 9,650 and it was consecrated on 19 April 1859 by Bishop Dealtry. It was closed after Indian independence and taken over by the Government of Karnataka in 1971, and the building now houses the Madikeri Fort Museum.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/St._Mark%27s_Church,_Mercara"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannon_in_the_Madikeri_Fort_Museum.jpg",
+     "caption": "Cannon and cannonballs displayed in the Madikeri Fort Museum"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:12th_century_Lintel.jpg",
+     "caption": "Carved temple lintel in the museum, labelled 12th century"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taxidermized_Leopard_in_Madikeri_Museum.jpg",
+     "caption": "Natural-history display in the museum"
+    }
+   ]
+  },
+  {
+   "id": "general-thimayya-memorial-museum",
+   "destinationId": "coorg",
+   "fields": {
+    "name": "General Thimayya Memorial Museum (Sunny Side)",
+    "area": "Madikeri",
+    "circuit": "Madikeri & Central Coorg",
+    "tags": [
+     "Museum",
+     "Military history",
+     "Heritage"
+    ],
+    "crowd": "Moderate; short family stop",
+    "duration": "1-2 hours",
+    "overview": "A military museum in Madikeri set up in Sunny Side, the house associated with General K S Thimayya, one of the Kodagu soldiers honoured alongside Field Marshal K M Cariappa. Displays cover uniforms, medals, arms, photographs and personal items, with a war tank and an aircraft shown outdoors.",
+    "whyFamous": "Kodagu has an outsized place in the Indian Army's story, and this is the district's tribute to it. The museum was inaugurated by the then President, Ram Nath Kovind, in February 2021 and gives a good picture of Thimayya's career and the district's military tradition.",
+    "bestTime": "October to March is more comfortable; June to September brings heavy rain.",
+    "notes": "Names are spelled both Thimayya and Thimmaiah in sources. A tourism listing gives about 10:00 to 17:30 and Rs 50 per person, and about 1 km from the Madikeri bus stand; these figures are from a third-party site and could not be confirmed from an official page, so check locally. Reported outdoor exhibits (a tank and a MiG-21) also come from that listing. Madikeri's Wikipedia article lists the museum as a town attraction.",
+    "mapQuery": "General Thimayya Memorial Museum, Madikeri",
+    "nearby": [
+     "madikeri-fort",
+     "madikeri-fort-museum",
+     "rajas-seat"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "padi-igguthappa-temple",
+   "destinationId": "coorg",
+   "fields": {
+    "name": "Padi Igguthappa Temple",
+    "area": "Padi, near Kakkabe",
+    "circuit": "Kakkabe & Virajpet",
+    "tags": [
+     "Temple",
+     "Kodava culture",
+     "Pilgrimage"
+    ],
+    "crowd": "Quiet most days; large around the harvest festival",
+    "duration": "45-90 min",
+    "overview": "The hill temple at Padi is regarded as the chief shrine of the Kodava people, dedicated to Igguthappa, a Subramanya form of the deity. It stands in forested country below the Brahmagiri range, a short drive from Bhagamandala and close to Kakkabe.",
+    "whyFamous": "Igguthappa is the presiding Kodava deity, and the Padi temple is the centre of the Puthari harvest festival, which begins each year with the first paddy cut from fields belonging to the temple. Kodava families travel here from across the district, and visitors can see the community's own rituals more closely than at most sights.",
+    "bestTime": "Daytime visits in the dry months (October to March) are easiest. The Puthari harvest festival falls roughly in November and December; check the local calendar.",
+    "notes": "The date of the present temple is disputed: one account says the temple was built in 1810 by the Kodagu king Linga Rajendra and renovated under Dewan Apparanda Bopu after 1835, while a newspaper report mentions a tradition of 1153 AD. Treat dates as tradition. Dress modestly and ask before photographing inside. Opening hours were not confirmed: check locally. No free Commons photo of the temple itself was found.",
+    "mapQuery": "Padi Igguthappa Temple, Kodagu",
+    "nearby": [
+     "bhagamandala",
+     "nalknad-palace",
+     "thadiyandamol-peak",
+     "chelavara-falls"
+    ],
+    "history": "In local tradition, Igguthappa was one of seven celestial siblings who came from Kerala; he settled at Malma in Kodagu and a temple was raised for him in the Padi region, while his sister Thangamma is worshipped at Ponnangala near Kakkabe. Wikipedia's Bhagamandala article calls the Padi temple one of the most sacred shrines of the Kodava people.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Igguthappa"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "st-annes-church-virajpet",
+   "destinationId": "coorg",
+   "fields": {
+    "name": "St Anne's Church, Virajpet",
+    "area": "Virajpet",
+    "circuit": "Kakkabe & Virajpet",
+    "tags": [
+     "Church",
+     "Heritage",
+     "Town"
+    ],
+    "crowd": "Quiet",
+    "duration": "20-40 min",
+    "overview": "A Gothic-style church in Virajpet town with a tall white spire, standing above the town on a hillside. It is tied to the town's founding story under the Kodagu king Dodda Vira Rajendra.",
+    "whyFamous": "The church is a landmark of Virajpet. A local tourism site records that the king ordered a church built here in 1792, granting land and funds, after giving refuge to Christians from Mangalore who had escaped from Tipu Sultan's captivity at Periyapatna. The present building replaced the first in 1868.",
+    "bestTime": "Daytime in any season; Sundays are service days and busier.",
+    "notes": "The 1792 founding and 1868 rebuilding rest on one local tourism page (no second source found). The same page says a brass lamp given by the king survives inside the church. Opening hours were not confirmed: check locally and keep quiet during services.",
+    "mapQuery": "St Anne's Church, Virajpet",
+    "nearby": [
+     "virajpet-clock-tower",
+     "nalknad-palace",
+     "padi-igguthappa-temple"
+    ],
+    "history": "Virajpet was founded in 1792 by Dodda Vira Rajendra, who named it after himself to mark his 1791 meeting with General Robert Abercromby, his ally against Tipu Sultan. A local tourism site says the same king ordered St Anne's Church in 1792 and gave a gold crown, a brass lamp and an ornamental brass box, of which only the lamp (locally kuthu bolucha) remains; the original was dismantled in 1868 and the present church built on the same site.",
+    "historySourceUrl": "https://www.coorgtourisminfo.com/destinations/st-annes-church/"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:StAnnesVirajpet.jpg",
+     "caption": "St Anne's Church above Virajpet town"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St-annes-church-at-night.jpg",
+     "caption": "St Anne's Church lit up at night"
+    }
+   ]
+  },
+  {
+   "id": "virajpet-clock-tower",
+   "destinationId": "coorg",
+   "fields": {
+    "name": "Virajpet Clock Tower",
+    "area": "Virajpet town centre",
+    "circuit": "Kakkabe & Virajpet",
+    "tags": [
+     "Heritage",
+     "Town landmark"
+    ],
+    "crowd": "Busy as a town junction; quick look",
+    "duration": "10-15 min",
+    "overview": "A colonial-era clock tower in the middle of Virajpet town. It was built to commemorate the 1911 coronation of King George V at the Delhi Durbar and opened in 1915.",
+    "whyFamous": "It is a small piece of the town's colonial history, and a handy marker if you are passing through Virajpet on the way to Kakkabe or the south Kodagu forests.",
+    "bestTime": "Any time of day; it is on a public road.",
+    "notes": "A philatelic cover was released for its centenary on 16 January 2015. This is a roadside landmark rather than a destination: combine it with St Anne's Church and the Virajpet market. No free Commons photo was found.",
+    "mapQuery": "Clock Tower, Virajpet, Kodagu",
+    "nearby": [
+     "st-annes-church-virajpet",
+     "nalknad-palace"
+    ],
+    "history": "The land was donated to the Virajpet town authority by the Mukkatira family of Devanageri. The foundation stone was laid on 5 February 1914 by Sir Hugh Daly, then Chief Commissioner of Coorg, and the tower was inaugurated in January 1915 by the District Magistrate R K Ellis.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Virajpet_Clock_Tower"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "chomakund-trek",
+   "destinationId": "coorg",
+   "fields": {
+    "name": "Chomakund (Choma Kundu) Trek",
+    "area": "Kabbe hills, near Chelavara",
+    "circuit": "Kakkabe & Virajpet",
+    "tags": [
+     "Trek",
+     "Hills",
+     "Offbeat"
+    ],
+    "crowd": "Quiet; few trekkers",
+    "duration": "Half day to full day",
+    "overview": "A grassland-and-shola ridge walk on the Kodagu-Kerala border near Chelavara and Kakkabe, usually combined with the Kabbe hills viewpoint. It ends at the Chomakund (Somana Kadu) summit at about 1,620 m.",
+    "whyFamous": "It is one of the lesser-known Kodagu summit walks, giving long views of the Brahmagiri ranges and, on clear days, villages in Kerala, without the crowds of Tadiandamol. Trek reports describe a gentle first stage to a viewpoint, then steeper ground with loose stones.",
+    "bestTime": "November to February for clear weather; the hills are fogged in during the monsoon and the grass is dry in summer.",
+    "notes": "The route lies in Brahmagiri Wildlife Sanctuary, so forest department rules apply. Karnataka has required online booking and a certified guide on approved forest treks since 2024: check the Aranya Vihaara booking page and local guides before going, and do not trek alone. Height (1,620 m) is from Wikivoyage; trek blogs give no distance. Sources are thin and trek-report based; no free photo was found.",
+    "mapQuery": "Chomakund Betta, Kakkabe, Kodagu",
+    "nearby": [
+     "kabbe-betta-view",
+     "chelavara-falls",
+     "thadiyandamol-peak",
+     "nalknad-palace"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "brahmagiri-peak-munikal-cave-trek",
+   "destinationId": "coorg",
+   "fields": {
+    "name": "Brahmagiri Peak and Munikal Cave Trek (Irpu route)",
+    "area": "Irpu, near Kutta",
+    "circuit": "Kutta & Nagarahole",
+    "tags": [
+     "Trek",
+     "Forest",
+     "Border hills"
+    ],
+    "crowd": "Very quiet; forest permission needed",
+    "duration": "Full day or more",
+    "overview": "A forest trek from Irpu Falls to the Brahmagiri ridge on the Kodagu-Wayanad border. From the Karnataka side, the route to Brahmagiri is given as about 9 km from Irpu, and the Munikal cave (called Pakshipathalam on the Kerala side) as about 7 km.",
+    "whyFamous": "This is the wild side of Brahmagiri, a hill range with dense forest, grassland ridges and views across to Wayanad. The Brahmagiri sanctuary is a core Western Ghats habitat, and the walk from Irpu is the Karnataka-side approach to the summit.",
+    "bestTime": "November to February; the monsoon makes the trail leech-ridden and slippery.",
+    "notes": "Wikipedia says trekkers need permission from the Range Forest Officer at Srimangala; with the 2024 Karnataka trekking rules (online booking, a certified guide) check locally before planning, because this trail may not be open to visitors. The height of Brahmagiri is given as 1,608 m in Wikipedia and about 1,340 m on Wikivoyage; treat as roughly 1,600 m. The Thirunelli temple lies on the Kerala side. Photos show the Brahmagiri ridge from the Thirunelli (Kerala) side of the trek.",
+    "mapQuery": "Irupu Falls, Kutta, Kodagu",
+    "nearby": [
+     "iruppu-falls",
+     "brahmagiri-wildlife-sanctuary",
+     "nagarahole-national-park"
+    ],
+    "history": "Wikipedia's Brahmagiri article places the range on the Kodagu-Wayanad border and records the Irpu Falls legend: Lakshmana shot an arrow into the hill to create the river, and Rama is said to have dedicated a Shiva shrine on its banks. It also notes a Kadamba-era Jain temple near the falls.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Brahmagiri_(Karnataka)"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thirunelli_to_Brahmagiri_Peak_trekking_-_40498kgb25_(1001).jpg",
+     "caption": "Grassy Brahmagiri ridge, seen on the trek from the Thirunelli (Kerala) side"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thirunelli_to_Brahmagiri_Peak_trekking_-_40498kgb25_(1004).jpg",
+     "caption": "Another view along the Brahmagiri ridge"
+    }
+   ]
+  },
+  {
+   "id": "kote-betta",
+   "destinationId": "coorg",
+   "fields": {
+    "name": "Kote Betta",
+    "area": "Kote Betta, Somwarpet side",
+    "circuit": "Somwarpet & Pushpagiri",
+    "tags": [
+     "Trek",
+     "Hills",
+     "Shiva temple"
+    ],
+    "crowd": "Quiet",
+    "duration": "Full day",
+    "overview": "The third-highest peak in Kodagu after Tadiandamol and Brahmagiri, about 1,620 m, named 'Fort Hill' for its fort-like outline. It lies near the Kodagu-Dakshina Kannada border and has a Shiva temple at its foot.",
+    "whyFamous": "For trekkers who have done Tadiandamol, Kote Betta is the quieter alternative: a long approach through hill country, with a rocky summit that gives wide views over the Pushpagiri range.",
+    "bestTime": "November to February; avoid the monsoon.",
+    "notes": "Per Wikipedia the trek starts at a junction near a bridge at Hattihole and the peak is about 10 km from there. Karnataka now requires forest-department permission and often online booking and a certified guide on trekking routes: check locally, and do not go alone. Elevation figures vary between 1,620 m and 1,650 m in sources.",
+    "mapQuery": "Kote Betta, Kodagu",
+    "nearby": [
+     "mallalli-falls",
+     "honnamana-kere",
+     "kote-abbe-falls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kotebetta_,_Coorg.jpg",
+     "caption": "Hill country with a distant waterfall at Kotebetta, Coorg (as titled on Commons)"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "male-malleshwara-betta",
+   "destinationId": "coorg",
+   "fields": {
+    "name": "Male Malleshwara Betta",
+    "area": "Near Shanivarsanthe, Somwarpet",
+    "circuit": "Somwarpet & Pushpagiri",
+    "tags": [
+     "Hill temple",
+     "Short climb",
+     "Shiva"
+    ],
+    "crowd": "Quiet except at Maha Shivaratri",
+    "duration": "1-2 hours",
+    "overview": "A hill-top Shiva shrine about 13 km from Somwarpet and 7 km from Shanivarsanthe. Puja is held regularly and the temple has a large celebration every year on Maha Shivaratri.",
+    "whyFamous": "It is a short local pilgrimage and viewpoint hill for those exploring north Kodagu beyond the tourist trail.",
+    "bestTime": "Maha Shivaratri (February or March) for the festival; October to February otherwise.",
+    "notes": "Only a short Wikipedia entry confirms the temple, its distances and the Shivaratri celebration; the hill's height and trail details were not found. Check locally for the road and opening hours.",
+    "mapQuery": "Male Malleshwara Betta, Somwarpet, Kodagu",
+    "nearby": [
+     "honnamana-kere",
+     "mallalli-falls",
+     "kote-betta"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "makkalagudi-betta",
+   "destinationId": "coorg",
+   "fields": {
+    "name": "Makkalagudi Betta",
+    "area": "Kiraganduru, Somwarpet side",
+    "circuit": "Somwarpet & Pushpagiri",
+    "tags": [
+     "Viewpoint",
+     "Hill",
+     "Short walk"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A hill at Kiraganduru, about 10 km along the Somwarpet-Madikeri road, with views of paddy fields, forest and the waters of the Harangi reservoir.",
+    "whyFamous": "A local viewpoint hill that works as a short stop between Madikeri and Somwarpet, with a different view of Harangi's backwaters.",
+    "bestTime": "October to February for clear views.",
+    "notes": "Only a short Wikipedia mention and a travel guide confirm the hill (one guide calls it the Kodaikanal of Kodagu, which is promotional). Trail and access details were not confirmed: ask locally.",
+    "mapQuery": "Makkalagudi Betta, Kiraganduru, Kodagu",
+    "nearby": [
+     "harangi-dam",
+     "honnamana-kere",
+     "mallalli-falls"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "pushpagiri-wildlife-sanctuary",
+   "destinationId": "coorg",
+   "fields": {
+    "name": "Pushpagiri Wildlife Sanctuary (Kodagu side)",
+    "area": "Beedehalli, near Somwarpet",
+    "circuit": "Somwarpet & Pushpagiri",
+    "tags": [
+     "Wildlife",
+     "Trek",
+     "Western Ghats"
+    ],
+    "crowd": "Quiet; booking-based trekking",
+    "duration": "Full day to 2 days",
+    "overview": "One of Karnataka's wildlife sanctuaries, in Somwarpet taluk, rich in rare birdlife. Its highest peak is Pushpagiri, better known as Kumara Parvatha, and the Kodagu approach starts at the eastern entrance near Beedehalli.",
+    "whyFamous": "It is a cloud-forest and shola grassland landscape at the tri-junction of Kodagu, Dakshina Kannada and Hassan, and a proposed addition to the Western Ghats World Heritage listing. The peak feeds the Kumaradhara river, a main tributary of the Netravati.",
+    "bestTime": "November to February is the recommended trekking window; Wikipedia says trekking is prohibited from June to September because of very heavy rain.",
+    "notes": "The Kodagu (Beedehalli) route is the shorter and easier of the two main approaches; the other starts at Kukke Subramanya in Dakshina Kannada (see kumara-parvatha-trek in that district's content). Forest permission is needed and Karnataka has moved treks to online booking and certified guides: check the Aranya Vihaara site and local operators. Camping is allowed only at designated spots with permission. The peak is given as 1,715 m by Wikipedia and about 1,870 m by Wikivoyage; sources differ.",
+    "mapQuery": "Pushpagiri Wildlife Sanctuary, Beedehalli, Kodagu",
+    "nearby": [
+     "mallalli-falls",
+     "kote-betta",
+     "male-malleshwara-betta",
+     "honnamana-kere"
+    ],
+    "history": "Wikipedia describes the sanctuary as one of Karnataka's 21 wildlife sanctuaries, in Somwarpet taluk, adjoining Bisle reserve forest to the north and the Kukke Subramanya forest range to the west, with the Kadamakkal reserve forest as part of it. Local belief records a footmark of Subramanya at a hilltop temple on the peak.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Pushpagiri_Wildlife_Sanctuary"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pushpagiri_WildlifeSanctuary-Coorg.jpg",
+     "caption": "Grass-covered ridges of Pushpagiri Wildlife Sanctuary, Coorg"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pushpagiri,_Kumar_Parvata_Range_Hills,_Karnataka.jpg",
+     "caption": "The Kumara Parvata range in Pushpagiri"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clouds_at_sunrise_in_Kumaraparvatha,_India_20_December_2015.jpg",
+     "caption": "Sunrise above the clouds at Kumara Parvatha"
+    }
+   ]
+  }
+ ]
+}
