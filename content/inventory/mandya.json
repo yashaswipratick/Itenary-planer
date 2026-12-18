@@ -1,0 +1,910 @@
+[
+ {
+  "name": "Masjid-i-Ala (Jama Masjid), Srirangapatna",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "mosque",
+  "status": "written",
+  "reason": "id masjid-i-ala-srirangapatna, destination mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Masjid-i-Ala"
+ },
+ {
+  "name": "Colonel Bailey's Dungeon",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "dungeon",
+  "status": "written",
+  "reason": "id colonel-baileys-dungeon, destination mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Colonel_Bailey's_Dungeon"
+ },
+ {
+  "name": "Tipu Sultan's Memorial Spot and Water Gate",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "fort",
+  "status": "written",
+  "reason": "id tipu-death-spot-water-gate, destination mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Srirangapatna"
+ },
+ {
+  "name": "Wellesley Bridge, Srirangapatna",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "bridge",
+  "status": "written",
+  "reason": "id wellesley-bridge-srirangapatna, destination mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Srirangapatna"
+ },
+ {
+  "name": "Garrison Cemetery, Srirangapatna",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "cemetery",
+  "status": "written",
+  "reason": "id garrison-cemetery-srirangapatna, destination mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Srirangapatna"
+ },
+ {
+  "name": "Scott's Bungalow, Srirangapatna",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "colonial heritage",
+  "status": "written",
+  "reason": "id scotts-bungalow-srirangapatna, destination mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Srirangapatna"
+ },
+ {
+  "name": "Lord Harris's House, Srirangapatna",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "colonial heritage",
+  "status": "written",
+  "reason": "id lord-harris-house-srirangapatna, destination mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Srirangapatna"
+ },
+ {
+  "name": "Sangama (confluence), Srirangapatna",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "river confluence",
+  "status": "written",
+  "reason": "id sangama-srirangapatna, destination mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gumbaz,_Srirangapatna"
+ },
+ {
+  "name": "Gosai Ghat, Srirangapatna",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "ghat",
+  "status": "written",
+  "reason": "id gosai-ghat-srirangapatna, destination mysuru",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Nimishamba Temple, Ganjam",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id nimishamba-temple-srirangapatna, destination mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nimishamba"
+ },
+ {
+  "name": "Karighatta Hill and Srinivasa Temple",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "hill",
+  "status": "written",
+  "reason": "id karighatta-hill, destination mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Karighatta"
+ },
+ {
+  "name": "Mahadevapura Kashi Vishweshwara Temple",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id mahadevapura-kashi-vishweshwara-temple, destination mysuru",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Balamuri Anicut and Agasthyeshwara Temple",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "anicut",
+  "status": "written",
+  "reason": "id balamuri-anicut, destination mysuru",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Belagola: Bhaktavatsala and Janardhana Temples",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "Hoysala-era temples",
+  "status": "written",
+  "reason": "id belagola-bhaktavatsala-temple, destination mysuru",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Hulikere Tunnel",
+  "altNames": [],
+  "taluk": "Srirangapatna (per district page, Kalenahalli)",
+  "kind": "engineering heritage",
+  "status": "written",
+  "reason": "id hulikere-tunnel, destination mysuru",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Venugopala Swamy Temple, Hosa Kannambadi",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "Hoysala",
+  "status": "written",
+  "reason": "id venugopala-swamy-temple-krs, destination mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Venugopala_Swamy_Temple"
+ },
+ {
+  "name": "Yoga Narasimha Temple, Melukote",
+  "altNames": [],
+  "taluk": "Pandavapura",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id yoga-narasimha-temple-melukote, destination pandavapura-melukote",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Melukote"
+ },
+ {
+  "name": "Dhanushkoti and Pandava Gudi, Melukote",
+  "altNames": [],
+  "taluk": "Pandavapura",
+  "kind": "legend",
+  "status": "written",
+  "reason": "id melukote-dhanushkoti-pandava-gudi, destination pandavapura-melukote",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Academy of Sanskrit Research, Melukote",
+  "altNames": [],
+  "taluk": "Pandavapura",
+  "kind": "library",
+  "status": "written",
+  "reason": "id melukote-academy-of-sanskrit-research, destination pandavapura-melukote",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Tonnur (Kere Thonnur) and its Lake",
+  "altNames": [],
+  "taluk": "Pandavapura",
+  "kind": "lake",
+  "status": "written",
+  "reason": "id tonnur-lake, destination pandavapura-melukote",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/tonnuru-lake/"
+ },
+ {
+  "name": "Kunti Betta, Pandavapura",
+  "altNames": [],
+  "taluk": "Pandavapura",
+  "kind": "hill",
+  "status": "written",
+  "reason": "id kunti-betta-pandavapura, destination pandavapura-melukote",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pandavapura"
+ },
+ {
+  "name": "Muthathi on the Kaveri",
+  "altNames": [],
+  "taluk": "Malavalli",
+  "kind": "river",
+  "status": "written",
+  "reason": "id muthathi, destination malavalli-muthathi",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Chikkamuttatti Muttettiraya Temple",
+  "altNames": [],
+  "taluk": "Malavalli",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id chikkamuttatti-muttettiraya-temple, destination malavalli-muthathi",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Malavalli Town and Market",
+  "altNames": [],
+  "taluk": "Malavalli",
+  "kind": "town",
+  "status": "written",
+  "reason": "id malavalli-town, destination malavalli-muthathi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Malavalli"
+ },
+ {
+  "name": "Marehalli Lakshmi Narasimha Swamy Temple",
+  "altNames": [],
+  "taluk": "Malavalli",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id marehalli-lakshmi-narasimha-temple, destination malavalli-muthathi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Malavalli"
+ },
+ {
+  "name": "Antaravalli Temples and Hill",
+  "altNames": [],
+  "taluk": "Malavalli",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id antaravalli, destination malavalli-muthathi",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/antaravalli/"
+ },
+ {
+  "name": "Ganalu (Benki) Falls",
+  "altNames": [],
+  "taluk": "Malavalli",
+  "kind": "waterfall",
+  "status": "written",
+  "reason": "id ganalu-falls, destination malavalli-muthathi",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Kokkarebellur Bird Sanctuary (Pelicanry)",
+  "altNames": [],
+  "taluk": "Maddur",
+  "kind": "birds",
+  "status": "written",
+  "reason": "id kokkarebellur-bird-sanctuary, destination maddur-mandya",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kokrebellur"
+ },
+ {
+  "name": "Aretippur (Arthipura) Jain Monuments",
+  "altNames": [],
+  "taluk": "Maddur",
+  "kind": "Jain",
+  "status": "written",
+  "reason": "id aretippur-jain-monuments, destination maddur-mandya",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Aretippur"
+ },
+ {
+  "name": "Narasimha Temple, Maddur",
+  "altNames": [],
+  "taluk": "Maddur",
+  "kind": "Hoysala",
+  "status": "written",
+  "reason": "id maddur-narasimha-temple, destination maddur-mandya",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Varadaraja Temple, Maddur",
+  "altNames": [],
+  "taluk": "Maddur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id varadaraja-temple-maddur, destination maddur-mandya",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Vaidyanathapura Vidyanatheswara Temple and Shimsha",
+  "altNames": [],
+  "taluk": "Maddur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id vaidyanathapura-temple-maddur, destination maddur-mandya",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Shivapura Satyagraha Soudha",
+  "altNames": [],
+  "taluk": "Maddur",
+  "kind": "freedom movement",
+  "status": "written",
+  "reason": "id shivapura-satyagraha-soudha, destination maddur-mandya",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Hanumantha Nagara Atmalingeshwara Temple",
+  "altNames": [],
+  "taluk": "Maddur",
+  "kind": "modern temple",
+  "status": "written",
+  "reason": "id hanumantha-nagara-atmalingeshwara-temple, destination maddur-mandya",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Guttalu Lake and Arkeshwara Temple",
+  "altNames": [],
+  "taluk": "Mandya",
+  "kind": "lake",
+  "status": "written",
+  "reason": "id guttalu-lake, destination maddur-mandya",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Konanahalli Lake",
+  "altNames": [],
+  "taluk": "Mandya",
+  "kind": "lake",
+  "status": "written",
+  "reason": "id konanahalli-lake, destination maddur-mandya",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Hosabudanuru Anantapadmanabha Temple",
+  "altNames": [],
+  "taluk": "Mandya",
+  "kind": "Hoysala",
+  "status": "written",
+  "reason": "id hosabudanuru-anantapadmanabha-temple, destination maddur-mandya",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/hosabudanuru/"
+ },
+ {
+  "name": "Ganadalu Basaveshwara Temple and Kalyani",
+  "altNames": [],
+  "taluk": "Mandya",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id ganadalu-basaveshwara-temple, destination maddur-mandya",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Lakshminarayana Temple, Hosaholalu",
+  "altNames": [],
+  "taluk": "K R Pete",
+  "kind": "Hoysala",
+  "status": "written",
+  "reason": "id hosaholalu-lakshminarayana-temple, destination kr-pete-hoysala",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lakshminarayana_Temple,_Hosaholalu"
+ },
+ {
+  "name": "Panchalingeshwara Temple, Govindanahalli",
+  "altNames": [],
+  "taluk": "K R Pete",
+  "kind": "Hoysala",
+  "status": "written",
+  "reason": "id govindanahalli-panchalingeshwara-temple, destination kr-pete-hoysala",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Panchalingeshwara_Temple,_Govindanahalli"
+ },
+ {
+  "name": "Brahmeshvara Temple, Kikkeri",
+  "altNames": [],
+  "taluk": "K R Pete",
+  "kind": "Hoysala",
+  "status": "written",
+  "reason": "id kikkeri-brahmeshvara-temple, destination kr-pete-hoysala",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Brahmeshvara_Temple,_Kikkeri"
+ },
+ {
+  "name": "Mahalingeshvara Temple, Santebachalli",
+  "altNames": [],
+  "taluk": "K R Pete (taluk not confirmed)",
+  "kind": "Hoysala",
+  "status": "written",
+  "reason": "id santebachalli-mahalingeshvara-temple, destination kr-pete-hoysala",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Aghalaya Malleshwara Temple",
+  "altNames": [],
+  "taluk": "K R Pete",
+  "kind": "Shiva",
+  "status": "written",
+  "reason": "id aghalaya-malleshwara-temple, destination kr-pete-hoysala",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Hoysaleswara Temple, Thenginaghatta",
+  "altNames": [],
+  "taluk": "K R Pete",
+  "kind": "Hoysala",
+  "status": "written",
+  "reason": "id thenginaghatta-hoysaleshwara-temple, destination kr-pete-hoysala",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Krishnarajpet"
+ },
+ {
+  "name": "Hemagiri and the Hemavathi Anicut",
+  "altNames": [],
+  "taluk": "K R Pete",
+  "kind": "hill",
+  "status": "written",
+  "reason": "id hemagiri-hemavathi-anicut, destination kr-pete-hoysala",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Saumyakeshava Temple, Nagamangala",
+  "altNames": [],
+  "taluk": "Nagamangala",
+  "kind": "Hoysala",
+  "status": "written",
+  "reason": "id saumyakeshava-temple-nagamangala, destination nagamangala",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Saumyakeshava_Temple,_Nagamangala"
+ },
+ {
+  "name": "Bindiganavile Channakeshava Temple",
+  "altNames": [],
+  "taluk": "Nagamangala",
+  "kind": "Vaishnava",
+  "status": "written",
+  "reason": "id bindiganavile-channakeshava-temple, destination nagamangala",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Mallikarjuna Temple, Basaralu",
+  "altNames": [],
+  "taluk": "Nagamangala (per Wikipedia: near Nagamangala)",
+  "kind": "Hoysala",
+  "status": "written",
+  "reason": "id basaralu-mallikarjuna-temple, destination nagamangala",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mallikarjuna_Temple,_Basaralu"
+ },
+ {
+  "name": "Kotebetta Kambada Narasimha Swamy Temple",
+  "altNames": [],
+  "taluk": "Nagamangala",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id kotebetta-kambada-narasimha-temple, destination nagamangala",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Adichunchanagiri Hill and Mahasamsthana Math",
+  "altNames": [],
+  "taluk": "Nagamangala",
+  "kind": "pilgrimage",
+  "status": "written",
+  "reason": "id adichunchanagiri-hill, destination nagamangala",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/adichunchanagiri/"
+ },
+ {
+  "name": "Adichunchanagiri Peacock Sanctuary (Mayuravana)",
+  "altNames": [],
+  "taluk": "Nagamangala",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "id adichunchanagiri-peacock-sanctuary, destination nagamangala",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Adichunchanagiri_Peacock_Wildlife_Sanctuary"
+ },
+ {
+  "name": "Halathi Hill and Malleshwara Cave Temple",
+  "altNames": [],
+  "taluk": "Nagamangala",
+  "kind": "hill",
+  "status": "written",
+  "reason": "id halathi-malleshwara-cave-temple, destination nagamangala",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/halathi/"
+ },
+ {
+  "name": "Panchakuta Basadi, Kambadahalli",
+  "altNames": [],
+  "taluk": "Mandya district (taluk not stated)",
+  "kind": "Jain",
+  "status": "written",
+  "reason": "id kambadahalli-panchakuta-basadi, destination nagamangala",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kambadahalli"
+ },
+ {
+  "name": "Sasalu Someshwara and Shambhulingeshwara Temples",
+  "altNames": [],
+  "taluk": "Mandya district (taluk not stated)",
+  "kind": "Shiva temples",
+  "status": "written",
+  "reason": "id sasalu-shiva-temples, destination kr-pete-hoysala",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Belakavadi Temples and Megalithic Site",
+  "altNames": [],
+  "taluk": "Malavalli",
+  "kind": "Kaveri",
+  "status": "written",
+  "reason": "id belakavadi-shambhulingeshwara-temple, destination malavalli-muthathi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Belakavadi"
+ },
+ {
+  "name": "Arakere Village Temples",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "village temples",
+  "status": "written",
+  "reason": "id arakere-temples-srirangapatna, destination mysuru",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Payana Vintage Vehicle Museum",
+  "altNames": [],
+  "taluk": "Mandya district (expressway)",
+  "kind": "museum",
+  "status": "written",
+  "reason": "id payana-vintage-car-museum, destination mysuru",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Srirangapatna Sri Ranganathaswamy Temple",
+  "altNames": [
+   "Ranganathaswamy Temple"
+  ],
+  "taluk": "Srirangapatna",
+  "kind": "temple",
+  "status": "merged-into:srirangapatna-ranganathaswamy-temple",
+  "reason": "live place in RoamPlan (mysuru)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangapatna"
+ },
+ {
+  "name": "Srirangapatna Fort",
+  "altNames": [
+   "Tipu Sultan Fort"
+  ],
+  "taluk": "Srirangapatna",
+  "kind": "fort",
+  "status": "merged-into:srirangapatna-fort",
+  "reason": "live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tipu_Sultan_Fort"
+ },
+ {
+  "name": "Tipu Sultan Summer Palace",
+  "altNames": [
+   "Daria Daulat Bagh"
+  ],
+  "taluk": "Srirangapatna",
+  "kind": "heritage",
+  "status": "merged-into:daria-daulat-bagh",
+  "reason": "live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Daria_Daulat_Bagh"
+ },
+ {
+  "name": "Tipu Sultan Gumbaz",
+  "altNames": [
+   "Gumbaz"
+  ],
+  "taluk": "Srirangapatna",
+  "kind": "heritage",
+  "status": "merged-into:gumbaz-srirangapatna",
+  "reason": "live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gumbaz,_Srirangapatna"
+ },
+ {
+  "name": "Ranganathittu Bird Sanctuary",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "wildlife",
+  "status": "merged-into:ranganathittu-bird-sanctuary",
+  "reason": "live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ranganathittu_Bird_Sanctuary"
+ },
+ {
+  "name": "Krishnarajasagara Dam",
+  "altNames": [
+   "KRS"
+  ],
+  "taluk": "Srirangapatna",
+  "kind": "dam",
+  "status": "merged-into:krs-dam",
+  "reason": "live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Krishna_Raja_Sagara"
+ },
+ {
+  "name": "Brindavan Gardens",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "park",
+  "status": "merged-into:brindavan-gardens",
+  "reason": "live place",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/brindavan-garden/"
+ },
+ {
+  "name": "Melukote Cheluvanarayana Swamy Temple",
+  "altNames": [
+   "Melkote",
+   "Thirunarayanapuram"
+  ],
+  "taluk": "Pandavapura",
+  "kind": "temple",
+  "status": "merged-into:melukote",
+  "reason": "live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Cheluvanarayana_Swamy_Temple"
+ },
+ {
+  "name": "Shivanasamudra Falls",
+  "altNames": [
+   "Gaganachukki",
+   "Barachukki"
+  ],
+  "taluk": "Malavalli",
+  "kind": "falls",
+  "status": "merged-into:shivanasamudra-falls",
+  "reason": "live place covers both falls",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shivanasamudra_Falls"
+ },
+ {
+  "name": "Gaganachukki Falls",
+  "altNames": [],
+  "taluk": "Malavalli",
+  "kind": "falls",
+  "status": "merged-into:shivanasamudra-falls",
+  "reason": "live place covers both falls",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/gagana-chukki-falls/"
+ },
+ {
+  "name": "Barachukki Falls",
+  "altNames": [
+   "Bharachukki"
+  ],
+  "taluk": "Malavalli",
+  "kind": "falls",
+  "status": "merged-into:shivanasamudra-falls",
+  "reason": "live place covers both falls",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shivanasamudra_Falls"
+ },
+ {
+  "name": "Bheemeshwari Fishing Camp",
+  "altNames": [
+   "Bheemeshwari"
+  ],
+  "taluk": "Malavalli",
+  "kind": "camp",
+  "status": "left-out",
+  "reason": "Ramanagara/Kanakapura side per brief; not this district pack",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Halaguru"
+ },
+ {
+  "name": "Sangama (Shimsha-Kaveri confluence, Tore Kudala)",
+  "altNames": [],
+  "taluk": "Malavalli",
+  "kind": "confluence",
+  "status": "merged-into:sangama-kanakapura",
+  "reason": "covered in Ramanagara pack (3 km from Bheemeshwari per district page)",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/sangama/"
+ },
+ {
+  "name": "Shivanasamudra Ranganathaswamy Temple (Madhya Ranga)",
+  "altNames": [
+   "Madhya Ranga"
+  ],
+  "taluk": "Malavalli/Kollegal",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Wikipedia places it in Kollegal taluk, Chamarajanagar district; district page places it in Malavalli revenue limits. Conflicting, so not written",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Shivanasamudra"
+ },
+ {
+  "name": "Tonnur Narayanaswamy Temple",
+  "altNames": [],
+  "taluk": "Pandavapura",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "no page found naming this temple; Tonnur covered by tonnur-lake",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/tonnuru-lake/"
+ },
+ {
+  "name": "Kere Thonnur",
+  "altNames": [
+   "Tonnuru Lake"
+  ],
+  "taluk": "Pandavapura",
+  "kind": "lake",
+  "status": "merged-into:tonnur-lake",
+  "reason": "same place, two sources",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kere_Thonnur"
+ },
+ {
+  "name": "Shingapoore and Narayanapura",
+  "altNames": [],
+  "taluk": "Pandavapura",
+  "kind": "village",
+  "status": "left-out",
+  "reason": "Wikipedia only says known for temples, scenery and film shoots; no identifiable sight (mentioned in tonnur-lake context)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shingapoore"
+ },
+ {
+  "name": "Chikkadevaraya Sagara Dam",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "no fetched page found naming it as a sight (low-confidence candidate)",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Arathi Ukkada",
+  "altNames": [],
+  "taluk": "unknown",
+  "kind": "pilgrim",
+  "status": "left-out",
+  "reason": "district page gives only a myth about Ahalya and no location, so it cannot be mapped",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/arathi-ukkada/"
+ },
+ {
+  "name": "Kikkeramma Temple, Kikkeri",
+  "altNames": [],
+  "taluk": "K R Pete",
+  "kind": "temple",
+  "status": "merged-into:kikkeri-brahmeshvara-temple",
+  "reason": "named in the Brahmeshvara article only; no separate description",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Brahmeshvara_Temple,_Kikkeri"
+ },
+ {
+  "name": "Malleswara and Janardhana temples, Kikkeri",
+  "altNames": [],
+  "taluk": "K R Pete",
+  "kind": "temple",
+  "status": "merged-into:kikkeri-brahmeshvara-temple",
+  "reason": "ruined temples beside the lake, described in the Brahmeshvara article",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Brahmeshvara_Temple,_Kikkeri"
+ },
+ {
+  "name": "Sri Yoganarasimha Temple, Nagamangala",
+  "altNames": [],
+  "taluk": "Nagamangala",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "only a name in a Wikipedia list of temples, no description",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nagamangala"
+ },
+ {
+  "name": "Malaguru Veerabhadra Swamy Temple",
+  "altNames": [],
+  "taluk": "K R Pete",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "single search snippet only, no fetched page",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Krishnarajpet"
+ },
+ {
+  "name": "Kirugavalu, Halaguru and similar village temples",
+  "altNames": [],
+  "taluk": "Malavalli",
+  "kind": "village temple",
+  "status": "left-out",
+  "reason": "ordinary village temples with only a listing source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kirugavalu"
+ },
+ {
+  "name": "Galibore fishing camp",
+  "altNames": [],
+  "taluk": "Malavalli?",
+  "kind": "camp",
+  "status": "left-out",
+  "reason": "Wikipedia (Malavalli) names it but gives no taluk or description, and it is likely on the Ramanagara side",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Malavalli"
+ },
+ {
+  "name": "Jalbagh Belagola",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "garden",
+  "status": "merged-into:belagola-bhaktavatsala-temple",
+  "reason": "Mysuru agent left it out; only Belagola temples are described in fetched pages",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Belagola"
+ },
+ {
+  "name": "Kunthi Betta (Mallikarjuna and Dakshinamurthy temples, Shankarananda Vidyapeetha)",
+  "altNames": [],
+  "taluk": "Pandavapura",
+  "kind": "hill",
+  "status": "merged-into:kunti-betta-pandavapura",
+  "reason": "same site",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/kunthi-betta/"
+ },
+ {
+  "name": "Muttatti (Muthathi)",
+  "altNames": [
+   "Muttatti"
+  ],
+  "taluk": "Malavalli",
+  "kind": "forest/river",
+  "status": "merged-into:muthathi",
+  "reason": "same site",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/muttatti/"
+ },
+ {
+  "name": "Kokkare Belluru",
+  "altNames": [],
+  "taluk": "Maddur",
+  "kind": "birds",
+  "status": "merged-into:kokkarebellur-bird-sanctuary",
+  "reason": "same site",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/kokkare-belluru/"
+ },
+ {
+  "name": "Hemagiri Falls",
+  "altNames": [],
+  "taluk": "K R Pete",
+  "kind": "falls",
+  "status": "merged-into:hemagiri-hemavathi-anicut",
+  "reason": "same site; tourist articles call the seasonal falls",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/hemagiri-falls/"
+ },
+ {
+  "name": "Jain monuments at Aretippuru",
+  "altNames": [],
+  "taluk": "Maddur",
+  "kind": "jain",
+  "status": "merged-into:aretippur-jain-monuments",
+  "reason": "same site",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/jain-monuments-at-aretippuru/"
+ },
+ {
+  "name": "Kotebetta",
+  "altNames": [],
+  "taluk": "Nagamangala",
+  "kind": "temple",
+  "status": "merged-into:kotebetta-kambada-narasimha-temple",
+  "reason": "same site",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/kotebetta/"
+ },
+ {
+  "name": "Halathi",
+  "altNames": [],
+  "taluk": "Nagamangala",
+  "kind": "hill",
+  "status": "merged-into:halathi-malleshwara-cave-temple",
+  "reason": "same site",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/halathi/"
+ },
+ {
+  "name": "Adichunchanagiri",
+  "altNames": [],
+  "taluk": "Nagamangala",
+  "kind": "pilgrim",
+  "status": "merged-into:adichunchanagiri-hill",
+  "reason": "same site",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/adichunchanagiri/"
+ },
+ {
+  "name": "Kambadahalli Panchakuta Basadi",
+  "altNames": [],
+  "taluk": "unclear",
+  "kind": "jain",
+  "status": "merged-into:kambadahalli-panchakuta-basadi",
+  "reason": "same site",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kambadahalli"
+ },
+ {
+  "name": "Sri Basaveshwara Temple, Ganadalu",
+  "altNames": [],
+  "taluk": "Mandya",
+  "kind": "temple",
+  "status": "merged-into:ganadalu-basaveshwara-temple",
+  "reason": "same site",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/sri-basaveshwara-temple-ganadalu/"
+ },
+ {
+  "name": "Hosabudanuru",
+  "altNames": [],
+  "taluk": "Mandya",
+  "kind": "temple",
+  "status": "merged-into:hosabudanuru-anantapadmanabha-temple",
+  "reason": "same site",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/hosabudanuru/"
+ },
+ {
+  "name": "Mahadevapura",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "temple",
+  "status": "merged-into:mahadevapura-kashi-vishweshwara-temple",
+  "reason": "same site",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/mahadevapura/"
+ },
+ {
+  "name": "Nimishambha Temple",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "temple",
+  "status": "merged-into:nimishamba-temple-srirangapatna",
+  "reason": "same site",
+  "sourceUrl": "https://mandya.nic.in/en/tourist-place/nimishambha-temple/"
+ },
+ {
+  "name": "Somanathapura Chennakeshava Temple",
+  "altNames": [],
+  "taluk": "T. Narasipura (Mysuru district)",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Mysuru agent owns it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Somanathapura"
+ },
+ {
+  "name": "Talakadu",
+  "altNames": [],
+  "taluk": "Mysuru district",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Mysuru agent owns it",
+  "sourceUrl": ""
+ }
+]
