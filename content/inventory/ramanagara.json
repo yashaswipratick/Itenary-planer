@@ -1,0 +1,559 @@
+[
+ {
+  "name": "Savandurga",
+  "altNames": [],
+  "taluk": "Magadi",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Savandurga",
+  "id": "savandurga"
+ },
+ {
+  "name": "Manchanabele Dam",
+  "altNames": [],
+  "taluk": "Magadi",
+  "kind": "dam",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Manchanabele",
+  "id": "manchanabele-dam"
+ },
+ {
+  "name": "Magadi Ranganathaswamy Temple (Tirumale)",
+  "altNames": [],
+  "taluk": "Magadi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Group_of_temples_at_Magadi,_Karnataka",
+  "id": "magadi-ranganathaswamy-temple"
+ },
+ {
+  "name": "Someshwara Temple, Magadi",
+  "altNames": [],
+  "taluk": "Magadi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Group_of_temples_at_Magadi,_Karnataka",
+  "id": "someshwara-temple-magadi"
+ },
+ {
+  "name": "Magadi Kempegowda Fort",
+  "altNames": [],
+  "taluk": "Magadi",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://trawell.in/karnataka/bangalore/kempegowda-fort-magadi",
+  "id": "magadi-kempegowda-fort"
+ },
+ {
+  "name": "Ramadevara Betta (Sholay Hills)",
+  "altNames": [],
+  "taluk": "Ramanagara",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bengaluru_South_district",
+  "id": "ramadevara-betta"
+ },
+ {
+  "name": "Ramadevarabetta Vulture Sanctuary",
+  "altNames": [],
+  "taluk": "Ramanagara",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ramadevarabetta_Vulture_Sanctuary",
+  "id": "ramadevarabetta-vulture-sanctuary"
+ },
+ {
+  "name": "Revanasiddeshwara Betta (SRS Betta)",
+  "altNames": [],
+  "taluk": "Ramanagara",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Revanasiddeshwara_Betta",
+  "id": "revanasiddeshwara-betta"
+ },
+ {
+  "name": "Thenginakal Betta (Thenginkaibetta)",
+  "altNames": [],
+  "taluk": "Ramanagara",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bengaluru_South_district",
+  "id": "thenginakal-betta"
+ },
+ {
+  "name": "Handigundi Hills",
+  "altNames": [],
+  "taluk": "Ramanagara",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bengaluru_South_district",
+  "id": "handigundi-hills"
+ },
+ {
+  "name": "Ramanagara Rock-Climbing Crags",
+  "altNames": [],
+  "taluk": "Ramanagara",
+  "kind": "rock climbing",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bengaluru_South_district",
+  "id": "ramanagara-rock-climbing-crags"
+ },
+ {
+  "name": "Janapada Loka (Folk Arts Museum)",
+  "altNames": [],
+  "taluk": "Ramanagara",
+  "kind": "museum",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Janapada_Loka",
+  "id": "janapada-loka"
+ },
+ {
+  "name": "Ramanagara Silk Cocoon Market",
+  "altNames": [],
+  "taluk": "Ramanagara",
+  "kind": "market",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ramanagara",
+  "id": "ramanagara-silk-cocoon-market"
+ },
+ {
+  "name": "Wonderla Bengaluru",
+  "altNames": [],
+  "taluk": "Ramanagara (Bidadi hobli)",
+  "kind": "amusement park",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Wonderla",
+  "id": "wonderla-bengaluru"
+ },
+ {
+  "name": "Meher Baba Universal Spiritual Centre",
+  "altNames": [],
+  "taluk": "Ramanagara (Bidadi hobli)",
+  "kind": "spiritual",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bidadi",
+  "id": "meher-baba-universal-spiritual-centre"
+ },
+ {
+  "name": "Bidadi Thatte Idli",
+  "altNames": [],
+  "taluk": "Ramanagara (Bidadi hobli)",
+  "kind": "food",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bidadi",
+  "id": "bidadi-thatte-idli"
+ },
+ {
+  "name": "Channapatna Toy Town",
+  "altNames": [],
+  "taluk": "Channapatna",
+  "kind": "crafts",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Channapatna_toys",
+  "id": "channapatna-toys"
+ },
+ {
+  "name": "Kanva Reservoir",
+  "altNames": [],
+  "taluk": "Channapatna",
+  "kind": "reservoir",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kanva_Reservoir",
+  "id": "kanva-reservoir"
+ },
+ {
+  "name": "Purushotthama Tirtha Gavi (cave temple)",
+  "altNames": [],
+  "taluk": "Channapatna",
+  "kind": "cave temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kanva_Reservoir",
+  "id": "kanva-purushotthama-tirtha-gavi"
+ },
+ {
+  "name": "Aprameya Swamy Temple, Doddamallur (Navaneetha Krishna)",
+  "altNames": [],
+  "taluk": "Channapatna",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mallur,_Karnataka",
+  "id": "doddamallur-aprameya-swamy-temple"
+ },
+ {
+  "name": "Kabbaladurga",
+  "altNames": [],
+  "taluk": "Kanakapura",
+  "kind": "hill fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kabbaldurga",
+  "id": "kabbaladurga"
+ },
+ {
+  "name": "Chunchi Falls",
+  "altNames": [],
+  "taluk": "Kanakapura/Harohalli",
+  "kind": "waterfall",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Arkavathi_River",
+  "id": "chunchi-falls"
+ },
+ {
+  "name": "Sangama (Kaveri-Arkavathy Confluence)",
+  "altNames": [],
+  "taluk": "Kanakapura",
+  "kind": "confluence",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mekedatu",
+  "id": "sangama-kanakapura"
+ },
+ {
+  "name": "Mekedatu",
+  "altNames": [],
+  "taluk": "Kanakapura",
+  "kind": "gorge",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mekedatu",
+  "id": "mekedatu"
+ },
+ {
+  "name": "Cauvery Wildlife Sanctuary (Sangama and Mugguru ranges)",
+  "altNames": [],
+  "taluk": "Kanakapura",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Cauvery_Wildlife_Sanctuary",
+  "id": "cauvery-wildlife-sanctuary-kanakapura"
+ },
+ {
+  "name": "Bilikal Rangaswamy Betta",
+  "altNames": [],
+  "taluk": "Kanakapura",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bengaluru_South_district",
+  "id": "bilikal-rangaswamy-betta"
+ },
+ {
+  "name": "Savandurga Fort",
+  "altNames": [],
+  "taluk": "Magadi",
+  "kind": "fort",
+  "status": "merged-into:savandurga",
+  "reason": "same hill; fort ruins described in the Savandurga entry",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Savandurga"
+ },
+ {
+  "name": "Savandi Veerabhadreshwara and Narasimha Swamy temples",
+  "altNames": [],
+  "taluk": "Magadi",
+  "kind": "temple",
+  "status": "merged-into:savandurga",
+  "reason": "foot-of-hill temples, named in the Savandurga article",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Savandurga"
+ },
+ {
+  "name": "Ramadevara Betta Vulture Conservation Reserve",
+  "altNames": [],
+  "taluk": "Ramanagara",
+  "kind": "wildlife",
+  "status": "merged-into:ramadevarabetta-vulture-sanctuary",
+  "reason": "alt name",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ramadevarabetta_Vulture_Sanctuary"
+ },
+ {
+  "name": "Sholay Hills / Ramagiri",
+  "altNames": [],
+  "taluk": "Ramanagara",
+  "kind": "hill",
+  "status": "merged-into:ramadevara-betta",
+  "reason": "alt name",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ramanagara"
+ },
+ {
+  "name": "Anna-Thamma, Wanakkal wall, Rainbow wall",
+  "altNames": [],
+  "taluk": "Ramanagara",
+  "kind": "rock climbing",
+  "status": "merged-into:ramanagara-rock-climbing-crags",
+  "reason": "named climbing walls",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bengaluru_South_district"
+ },
+ {
+  "name": "Kabbalamma and Bheemalingeshwara temples (Kabbaladurga)",
+  "altNames": [],
+  "taluk": "Kanakapura",
+  "kind": "temple",
+  "status": "merged-into:kabbaladurga",
+  "reason": "hilltop shrines",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kabbaldurga"
+ },
+ {
+  "name": "Galibore Fishing Camp",
+  "altNames": [],
+  "taluk": "Kanakapura",
+  "kind": "camp",
+  "status": "merged-into:cauvery-wildlife-sanctuary-kanakapura",
+  "reason": "eco-camp inside the sanctuary, named in Wikipedia Mekedatu",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mekedatu"
+ },
+ {
+  "name": "Thippagondanahalli (Chamarajasagara) Reservoir",
+  "altNames": [],
+  "taluk": "Magadi/Bengaluru South (unconfirmed)",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "Wikipedia places it only \"35 km west of Bangalore\" on Magadi Road with no district; it is a Bengaluru drinking-water source with no confirmed visitor access; left to the Bengaluru Urban pack to decide",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Thippagondanahalli_Reservoir"
+ },
+ {
+  "name": "Kempegowda Vanadhama (forest park near Savandurga)",
+  "altNames": [],
+  "taluk": "Magadi",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "single 2008 article only",
+  "sourceUrl": "https://citizenmatters.in/?p=256"
+ },
+ {
+  "name": "Dabbaguli",
+  "altNames": [],
+  "taluk": "Magadi",
+  "kind": "village / camps",
+  "status": "left-out",
+  "reason": "aggregator listing only; mentioned in the Manchanabele and Savandurga entries as an access point",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Manchanabele"
+ },
+ {
+  "name": "Dodda Alada Mara (Big Banyan Tree)",
+  "altNames": [],
+  "taluk": "Bengaluru Urban",
+  "kind": "tree",
+  "status": "left-out",
+  "reason": "at Kethohalli, Bengaluru Urban side, not this district",
+  "sourceUrl": "https://www.trawell.in/karnataka/bangalore/ramanagara"
+ },
+ {
+  "name": "Kalya Inscriptions",
+  "altNames": [],
+  "taluk": "Magadi",
+  "kind": "inscription",
+  "status": "left-out",
+  "reason": "no page fetched that describes it; only a Wikipedia link-list name",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Magadi"
+ },
+ {
+  "name": "Arkeshwara Temple (Agrahara, Arkavathy bank)",
+  "altNames": [],
+  "taluk": "Ramanagara",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "single Trawell mention, no taluk or place name",
+  "sourceUrl": "https://www.trawell.in/karnataka/bangalore/ramanagara"
+ },
+ {
+  "name": "Seven hills around Ramanagara (Shivaramagiri, Yatirajagiri, Somagiri, Krishnagiri, Jala Siddeshwara, Sidilakallu)",
+  "altNames": [],
+  "taluk": "Ramanagara",
+  "kind": "hills",
+  "status": "left-out",
+  "reason": "names only in one listing, no facts",
+  "sourceUrl": "https://www.trawell.in/karnataka/bangalore/ramanagara"
+ },
+ {
+  "name": "Innovative Film City",
+  "altNames": [],
+  "taluk": "Ramanagara (Bidadi)",
+  "kind": "commercial",
+  "status": "left-out",
+  "reason": "commercial attraction, no verified current status",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bidadi"
+ },
+ {
+  "name": "Jollywood, Eagleton Golf Resort",
+  "altNames": [],
+  "taluk": "Ramanagara (Bidadi)",
+  "kind": "commercial",
+  "status": "left-out",
+  "reason": "commercial resorts",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bidadi"
+ },
+ {
+  "name": "Silhaandra Resort",
+  "altNames": [],
+  "taluk": "Ramanagara",
+  "kind": "resort",
+  "status": "left-out",
+  "reason": "private resort",
+  "sourceUrl": "https://tripxl.com/blog/places-to-visit-in-ramanagara/"
+ },
+ {
+  "name": "Vandaraguppe Hoysala temple",
+  "altNames": [],
+  "taluk": "Channapatna",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "single blog source",
+  "sourceUrl": "https://holistic-traveling.blogspot.com/2023/02/quick-trip-to-channapatna-temples-on.html"
+ },
+ {
+  "name": "Gavi Ranganatha Swamy temple (Gavi Rangana Betta, Honganuru)",
+  "altNames": [],
+  "taluk": "Channapatna",
+  "kind": "hill temple",
+  "status": "left-out",
+  "reason": "single Tripoto blog source; no map or encyclopaedic page found",
+  "sourceUrl": "https://www.tripoto.com/karnataka/trips/it-is-not-down-on-any-map-true-places-never-are-ramanagara-channapatna-5f94795f868cd"
+ },
+ {
+  "name": "Heritage Winery / Domaine Sula",
+  "altNames": [],
+  "taluk": "Channapatna",
+  "kind": "winery",
+  "status": "left-out",
+  "reason": "commercial",
+  "sourceUrl": "https://karnatakatourism.org/places-to-see-in-ramanagara"
+ },
+ {
+  "name": "Kunnirkatte Lake Park, Jagadevaraya fort, Timmapparaja mansion",
+  "altNames": [],
+  "taluk": "Channapatna",
+  "kind": "misc",
+  "status": "left-out",
+  "reason": "single travel-listing mentions only",
+  "sourceUrl": "https://www.expedia.com/Things-To-Do-In-Channapatna.d6258458.Travel-Guide-Activities"
+ },
+ {
+  "name": "Kengal Hanuman temple",
+  "altNames": [],
+  "taluk": "Channapatna",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "single blog source",
+  "sourceUrl": "https://www.hindu-blog.com/2013/06/kengal-hanuman-temple-channapatna.html"
+ },
+ {
+  "name": "Kokkare Bellur",
+  "altNames": [],
+  "taluk": "Maddur (Mandya)",
+  "kind": "bird village",
+  "status": "left-out",
+  "reason": "in Mandya district, named in the Channapatna article only as nearby",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Channapatna"
+ },
+ {
+  "name": "Muthathi",
+  "altNames": [],
+  "taluk": "Malavalli (Mandya)",
+  "kind": "temple / fishing camp",
+  "status": "left-out",
+  "reason": "Wikipedia places it in Malavalli taluk, Mandya district",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Muthathi"
+ },
+ {
+  "name": "Bheemeshwari",
+  "altNames": [],
+  "taluk": "Malavalli (Mandya)",
+  "kind": "fishing camp",
+  "status": "left-out",
+  "reason": "listed under Kanakapura by a travel blog but lies in Mandya district side of the Kaveri",
+  "sourceUrl": "https://tripxl.com/blog/places-to-visit-in-kanakapura/"
+ },
+ {
+  "name": "Achalu Betta",
+  "altNames": [],
+  "taluk": "Kanakapura",
+  "kind": "hill",
+  "status": "left-out",
+  "reason": "single travel-blog listing; Wikipedia has only the village",
+  "sourceUrl": "https://tripxl.com/blog/places-to-visit-in-kanakapura/"
+ },
+ {
+  "name": "Kanakapura Fort (Madarahalli)",
+  "altNames": [],
+  "taluk": "Kanakapura",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "single travel-blog listing",
+  "sourceUrl": "https://tripxl.com/blog/places-to-visit-in-kanakapura/"
+ },
+ {
+  "name": "Bananthimari Betta",
+  "altNames": [],
+  "taluk": "Ramanagara",
+  "kind": "hill",
+  "status": "left-out",
+  "reason": "two commercial listings only",
+  "sourceUrl": "https://tripxl.com/blog/places-to-visit-in-kanakapura/"
+ },
+ {
+  "name": "Prani The Pet Sanctuary",
+  "altNames": [],
+  "taluk": "Kanakapura",
+  "kind": "private sanctuary",
+  "status": "left-out",
+  "reason": "private, commercial",
+  "sourceUrl": "https://tripxl.com/blog/places-to-visit-in-kanakapura/"
+ },
+ {
+  "name": "Art of Living International Centre",
+  "altNames": [],
+  "taluk": "Bengaluru Urban (Udaypura)",
+  "kind": "ashram",
+  "status": "left-out",
+  "reason": "by address lies in Bengaluru Urban (Kanakapura Road, Udaypura), not in this district; left to the Bengaluru Urban pack",
+  "sourceUrl": "https://karnatakatourism.org/en/destinations/ramanagara"
+ },
+ {
+  "name": "Turahalli Forest, Banashankari-side Banathagere Lake",
+  "altNames": [],
+  "taluk": "Bengaluru Urban",
+  "kind": "forest / lake",
+  "status": "left-out",
+  "reason": "in Bengaluru Urban",
+  "sourceUrl": "https://tripxl.com/blog/places-to-visit-in-kanakapura/"
+ },
+ {
+  "name": "Shivanahalli",
+  "altNames": [],
+  "taluk": "Ramanagara/Kanakapura (sources disagree)",
+  "kind": "village",
+  "status": "left-out",
+  "reason": "a village; no sight or temple found there",
+  "sourceUrl": "https://villageinfo.in/karnataka/ramanagara/kanakapura/shivanahalli.html"
+ },
+ {
+  "name": "Harohalli town",
+  "altNames": [],
+  "taluk": "Harohalli",
+  "kind": "town",
+  "status": "left-out",
+  "reason": "industrial town (KIADB Harohalli industrial area); the only taluk sight is Chunchi Falls near Haroshivanahalli, covered under Kanakapura",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Harohalli"
+ }
+]
