@@ -1,0 +1,4029 @@
+{
+ "destinations": [
+  {
+   "id": "central-bengaluru",
+   "fields": {
+    "name": "Central Bengaluru: Cubbon Park and the Museums",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "tagline": "Cubbon Park, the Vidhana Soudha, the Attara Kacheri and the city's main museums and galleries",
+    "summary": "The heart of the city around the 300-acre Cubbon Park. The Vidhana Soudha and the red Attara Kacheri face each other across the road, and the Government Museum, Visvesvaraya science museum, Venkatappa Art Gallery and aquarium sit within the park or beside it. Nearby are the National Gallery of Modern Art, the Chitrakala Parishath, the Museum of Art and Photography, the planetarium and the National Military Memorial.",
+    "bestTime": "October to February is cool and pleasant for walking Cubbon Park. March to May is hot and June to September brings rain. Museums keep closed days (often Monday), so check locally.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Cubbon_Park"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Legislative_House_(_Vidhana_Soudha)_building_of_Karnataka._02.jpg",
+    "caption": "Front of the Vidhana Soudha"
+   }
+  },
+  {
+   "id": "cantonment-bengaluru",
+   "fields": {
+    "name": "Cantonment, MG Road and Shivajinagar",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "tagline": "Raj-era churches, MG Road shopping streets and the Shivajinagar basilica",
+    "summary": "East of Cubbon Park the old British Cantonment has St Mark's Cathedral, Holy Trinity Church, St Andrew's Church, St John's Church and East Parade Church. Commercial Street, Church Street and Brigade Road are the main shopping and eating streets. Across to Shivajinagar are St Mary's Basilica and Russell Market, with Mosque Road in Fraser Town known for its Ramzan evenings and the Infant Jesus Shrine and St Francis Xavier's Cathedral also nearby.",
+    "bestTime": "October to February is cool for walking between the churches; evenings suit the shopping streets and Mosque Road during Ramzan. St Mary's feast in September and Thursdays at the Infant Jesus Shrine are very crowded.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bangalore_Cantonment"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Mary's_Basilica_Bangalore.jpg",
+    "caption": "The spire of St Mary's Basilica"
+   }
+  },
+  {
+   "id": "old-bengaluru",
+   "fields": {
+    "name": "Old Bengaluru: the Pete, Basavanagudi and Malleshwaram",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "tagline": "Kempe Gowda's fort town, Tipu's palace, Lalbagh and the old temple quarters",
+    "summary": "This is the city Kempe Gowda I founded in 1537. In the Pete are the surviving Delhi Gate of the fort, Tipu Sultan's wooden Summer Palace, the Dharmaraya Swamy Temple that starts the Karaga, the Venkataramana and Ranganathaswamy temples and the Avenue Road bazaar. South are Lalbagh Botanical Garden, the Bull Temple, Bugle Rock, the Gavi Gangadhareshwara cave temple and the Gandhi Bazaar and VV Puram food streets. North-west, Malleshwaram has the Kadu Malleshwara temple, the Nandi Tirtha tank, Sankey Tank and the ISKCON temple.",
+    "bestTime": "October to February for walking the old quarters and Lalbagh. The flower shows at Lalbagh run around Republic Day (26 January) and Independence Day (15 August). The Karaga is held in March and April, and the Makara Sankranti sun-ray day at Gavi Gangadhareshwara is in mid January. Pete streets are very crowded in the afternoon.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bangalore_Fort"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bangalore_Lalbagh_IMG_1796.JPG",
+    "caption": "Flower-lined entrance avenue in Lalbagh"
+   }
+  },
+  {
+   "id": "north-bengaluru",
+   "fields": {
+    "name": "North Bengaluru: Palace, Hebbal, Yelahanka and Hesaraghatta",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "tagline": "A Tudor-style palace, bird lakes and the grasslands and dance village near Hesaraghatta",
+    "summary": "The northern side of the city has the Wadiyar-built Bengaluru Palace and a chain of lakes: Hebbal, Jakkur and the small Puttenahalli lake near Yelahanka. Yelahanka itself is the Nadaprabhu Kempegowda's home town and keeps the old Venugopala Swamy temple. Further north-west the Hesaraghatta reservoir, grasslands and the Nrityagram dance village make a quiet half-day outside the city centre.",
+    "bestTime": "October to February for birds, and early morning or late afternoon for the lakes. The Hesaraghatta lake bed is dry in some years and full in others, so check conditions locally before travelling.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Yelahanka"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BANGALORE_PALACE.jpg",
+    "caption": "The Tudor-style facade of Bengaluru Palace"
+   }
+  },
+  {
+   "id": "east-bengaluru",
+   "fields": {
+    "name": "East Bengaluru: Ulsoor, Domlur and Whitefield",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "tagline": "Ulsoor Lake, Chola-era temples and the eastern lakes towards Whitefield",
+    "summary": "Ulsoor Lake and the Halasuru Someshwara temple anchor the east side, with the Ramakrishna Math nearby. Domlur has the old Chokkanathaswamy temple with its Kannada and Tamil inscriptions, and the HAL Aerospace Museum is on the Old Airport Road side. Further out are the Kashi Vishweshwara temple and Sathya Sai ashram at Kadugodi and the big eastern lakes: Bellandur, Varthur and Yele Mallappa Shetty.",
+    "bestTime": "October to February is comfortable. The eastern lakes are mainly viewpoints and their water quality is poor; visit in the morning or evening. Temples are busiest on Shivaratri.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Halasuru_Someshwara_Temple"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulsoor_lake_(5392925868).jpg",
+    "caption": "An island in Ulsoor Lake"
+   }
+  },
+  {
+   "id": "south-bengaluru",
+   "fields": {
+    "name": "South Bengaluru: Banashankari, JP Nagar and Kengeri",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "tagline": "Chola and Ganga temples, community lakes and a giant banyan tree",
+    "summary": "South Bengaluru mixes old village temples with modern neighbourhoods. The Nageshvara temple at Begur holds the earliest inscription naming Bengaluru, Madiwala has a Chola-period Someshwara temple, and Hulimavu has a cave temple. There are lakes at Madiwala, Agara, Arekere, Sarakki and Puttenahalli, the culture venues Ranga Shankara and the Indian Music Experience in JP Nagar, and the Dodda Alada Mara banyan tree near Kengeri. Omkar Hills has the Dwadasha Jyotirlinga temple.",
+    "bestTime": "October to February for lakes and birds; Madiwala sees spot-billed pelicans in winter. Temples are busiest on festival days. The banyan tree and hill temples are best in the morning.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Nageshvara_Temple,_Begur"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Part_of_big_banyan_tree.jpg",
+    "caption": "The spreading prop roots of the Dodda Alada Mara"
+   }
+  },
+  {
+   "id": "anekal-bannerghatta",
+   "fields": {
+    "name": "Anekal and Bannerghatta",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "tagline": "Bannerghatta's zoo, safari and national park and the Pearl Valley falls near Anekal",
+    "summary": "Anekal is the southernmost taluk of Bengaluru Urban. Bannerghatta National Park, about 22 km south of the city, was declared in 1974 and holds the Bannerghatta Biological Park with its zoo, safari and butterfly park. Near Anekal town are the Muthyala Maduvu falls (Pearl Valley) and the Thimmaraya Swami temple.",
+    "bestTime": "October to February for the park and safari; the falls at Muthyala Maduvu are best just after rain. Weekends and holidays are very crowded at Bannerghatta, and the zoo has a weekly closed day, so check locally.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bannerghatta_National_Park"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beasty.jpg",
+    "caption": "A tiger at Bannerghatta"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "cubbon-park",
+   "destinationId": "central-bengaluru",
+   "fields": {
+    "name": "Cubbon Park (Sri Chamarajendra Park)",
+    "area": "Central Business District",
+    "circuit": "Cubbon Park and Vidhana Soudha",
+    "tags": [
+     "park",
+     "heritage",
+     "walk"
+    ],
+    "crowd": "Busy on weekend mornings with walkers; calmer on weekdays",
+    "duration": "1-2 hours",
+    "overview": "A large green park in the middle of the Central Business District, officially Sri Chamarajendra Park. Rock outcrops, bamboo clumps, lawns and old buildings and statues share the grounds.",
+    "whyFamous": "It is the city's best-known urban park and the reason many call Bengaluru the Garden City. The grounds hold the High Court (Attara Kacheri), museums, an aquarium and statues of Queen Victoria, Edward VII, Mark Cubbon and Chamarajendra Wodeyar.",
+    "bestTime": "Early morning, October to February, is coolest; avoid midday heat in March to May. Gates and entry rules change, so check locally.",
+    "notes": "The district tourism page also lists the park. Some roads inside restrict vehicles at certain times; check locally.",
+    "mapQuery": "Cubbon Park, Bengaluru",
+    "nearby": [
+     "vidhana-soudha",
+     "attara-kacheri",
+     "freedom-park-bengaluru",
+     "bengaluru-town-hall",
+     "bengaluru-aquarium",
+     "government-museum-bengaluru"
+    ],
+    "history": "Laid out in 1870 under Major General Richard Sankey, then Chief Engineer of Mysore State, and first named Meade's Park after the acting commissioner Sir John Meade. It was renamed Cubbon Park after Sir Mark Cubbon in 1873 and renamed again in 1927 after Chamarajendra Wodeyar. It started at about 100 acres and is now reported at about 300 acres.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Cubbon_Park"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:State_central_library.jpg",
+     "caption": "The red High Court building seen along a path in Cubbon Park"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stage-4-cubbon_park-bangalore-India.jpg",
+     "caption": "The bandstand in Cubbon Park"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wood_art-11-cubbon_park-bangalore-India.jpg",
+     "caption": "A sculpture on the lawn in Cubbon Park"
+    }
+   ]
+  },
+  {
+   "id": "vidhana-soudha",
+   "destinationId": "central-bengaluru",
+   "fields": {
+    "name": "Vidhana Soudha",
+    "area": "Cubbon Park, Dr B R Ambedkar Road",
+    "circuit": "Cubbon Park and Vidhana Soudha",
+    "tags": [
+     "heritage",
+     "architecture",
+     "landmark"
+    ],
+    "crowd": "Exterior is always crowded with photographers; interior is restricted",
+    "duration": "20-40 minutes",
+    "overview": "The granite seat of the Karnataka legislature, finished in 1956 in a Neo-Dravidian style that borrows from Indo-Saracenic and Rajasthani elements. It faces the Attara Kacheri across the road.",
+    "whyFamous": "It is the state's most recognised building and the symbol of Bengaluru as capital. Chief Minister Kengal Hanumanthaiah pushed for an indigenous style in place of colonial architecture.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "It is a working government building: the interior is generally not open to casual visitors, so most people photograph it from the road or from the Attara Kacheri side. Check locally for any guided-visit arrangement.",
+    "mapQuery": "Vidhana Soudha, Bengaluru",
+    "nearby": [
+     "cubbon-park",
+     "attara-kacheri",
+     "freedom-park-bengaluru",
+     "bengaluru-town-hall",
+     "bengaluru-aquarium",
+     "government-museum-bengaluru"
+    ],
+    "history": "The foundation stone was laid by Jawaharlal Nehru on 13 July 1951 and the building was completed in 1956. Before it, the legislature met in the Attara Kacheri.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Vidhana_Soudha"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Legislative_House_(_Vidhana_Soudha)_building_of_Karnataka._02.jpg",
+     "caption": "Front of the Vidhana Soudha"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raj_Bhavan,_Bengaluru_-_A_wider_view.jpg",
+     "caption": "The Vidhana Soudha from its gardens"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vidhan_Souda_Karnataka.jpg",
+     "caption": "The Vidhana Soudha seen across the lawn"
+    }
+   ]
+  },
+  {
+   "id": "attara-kacheri",
+   "destinationId": "central-bengaluru",
+   "fields": {
+    "name": "Attara Kacheri (Karnataka High Court)",
+    "area": "Cubbon Park, Ambedkar Road",
+    "circuit": "Cubbon Park and Vidhana Soudha",
+    "tags": [
+     "heritage",
+     "architecture",
+     "court"
+    ],
+    "crowd": "Working court; lawyers and litigants on weekdays",
+    "duration": "20 minutes outside",
+    "overview": "A red-painted neoclassical building of stone and brick in Cubbon Park that now houses the Karnataka High Court. It stands opposite the Vidhana Soudha.",
+    "whyFamous": "Its name means 'eighteen departments', recalling how the Wadiyar rulers organised the Mysore secretariat. It was the secretariat of Mysore State before becoming the High Court.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Active court complex; inside access is for court business. View it from outside.",
+    "mapQuery": "Attara Kacheri Karnataka High Court, Bengaluru",
+    "nearby": [
+     "cubbon-park",
+     "vidhana-soudha",
+     "freedom-park-bengaluru",
+     "bengaluru-town-hall",
+     "bengaluru-aquarium",
+     "government-museum-bengaluru"
+    ],
+    "history": "Built to house the secretariat and completed in 1868, on the orders of the British commissioner Lewin Bentham Bowring. The Mysore Wadiyar king Chikka Devaraja Wadiyar reorganised his government into eighteen departments after his 1699 embassy to Aurangzeb's court, which gave the secretariat its name.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Attara_Kacheri"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karnataka_High_Court_-_June_2019.jpg",
+     "caption": "The Attara Kacheri, home of the Karnataka High Court"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:High_Court_Karnataka_8361.jpg",
+     "caption": "Front facade of the Attara Kacheri"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:High_Court_of_Karntaka,_Bangalore_(01).jpg",
+     "caption": "The portico of the Karnataka High Court building"
+    }
+   ]
+  },
+  {
+   "id": "freedom-park-bengaluru",
+   "destinationId": "central-bengaluru",
+   "fields": {
+    "name": "Freedom Park",
+    "area": "Central Business District",
+    "circuit": "Cubbon Park and Vidhana Soudha",
+    "tags": [
+     "park",
+     "heritage",
+     "history"
+    ],
+    "crowd": "Moderate; protests held in a designated section",
+    "duration": "45 minutes",
+    "overview": "A public park on the site of the old Central Jail, opened to the public in November 2008, with a part set aside for demonstrations.",
+    "whyFamous": "During the 1975 Emergency opposition leaders including Atal Bihari Vajpayee and L. K. Advani were held in this prison. Anna Hazare held a fast here during the Lok Pal campaign.",
+    "bestTime": "Early morning, October to February, is coolest; avoid midday heat in March to May. Gates and entry rules change, so check locally.",
+    "notes": "A short thin entry from one encyclopaedic source; layout and opening hours change, so check locally.",
+    "mapQuery": "Freedom Park, Bengaluru",
+    "nearby": [
+     "cubbon-park",
+     "vidhana-soudha",
+     "attara-kacheri",
+     "bengaluru-town-hall",
+     "bengaluru-aquarium",
+     "government-museum-bengaluru"
+    ],
+    "history": "The Central Jail site became the park, opened in November 2008.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Freedom_Park,_Bengaluru"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Freedom_Park,_Bengaluru_(2024)_01.jpg",
+     "caption": "A path through Freedom Park"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Freedom_Park,_Bengaluru_(2024)_10.jpg",
+     "caption": "The shaded avenue in Freedom Park"
+    }
+   ]
+  },
+  {
+   "id": "bengaluru-town-hall",
+   "destinationId": "central-bengaluru",
+   "fields": {
+    "name": "Town Hall (Sir K. P. Puttanna Chetty Town Hall)",
+    "area": "Kasturba Road area",
+    "circuit": "Cubbon Park and Vidhana Soudha",
+    "tags": [
+     "heritage",
+     "architecture"
+    ],
+    "crowd": "Quiet outside events",
+    "duration": "20 minutes outside",
+    "overview": "A neoclassical municipal building with a flight of steps and Tuscan columns, used for civic and cultural events.",
+    "whyFamous": "A landmark of 1930s civic architecture, named after the philanthropist and former president of the Bangalore City Municipality.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Mainly seen from outside; interior access depends on events.",
+    "mapQuery": "Town Hall, Bengaluru",
+    "nearby": [
+     "cubbon-park",
+     "vidhana-soudha",
+     "attara-kacheri",
+     "freedom-park-bengaluru",
+     "bengaluru-aquarium",
+     "government-museum-bengaluru"
+    ],
+    "history": "The foundation stone was laid by Maharaja Krishnaraja Wadiyar IV on 6 March 1933 and the building was completed on 11 September 1935; it was designed by Sir Mirza Ismail and inaugurated by Yuvaraja Kanteerava Narasimharaja Wadiyar.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bengaluru_Town_Hall"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sir_Puttanna_Chetty_Town_Hall_,_Bangalore,_India.jpg",
+     "caption": "The Town Hall with its Tuscan columns"
+    }
+   ]
+  },
+  {
+   "id": "bengaluru-aquarium",
+   "destinationId": "central-bengaluru",
+   "fields": {
+    "name": "Namma Bengaluru Aquarium",
+    "area": "Cubbon Park entrance",
+    "circuit": "Cubbon Park and Vidhana Soudha",
+    "tags": [
+     "aquarium",
+     "family"
+    ],
+    "crowd": "Busy on weekends and holidays",
+    "duration": "45 minutes",
+    "overview": "A three-storey, octagonal freshwater aquarium at the entrance of Cubbon Park, run by the state Fisheries Department.",
+    "whyFamous": "It is the second largest aquarium in India and a quick family stop beside the science museum.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Ticketed; check timings and closed days locally.",
+    "mapQuery": "Government Aquarium, Cubbon Park, Bengaluru",
+    "nearby": [
+     "cubbon-park",
+     "vidhana-soudha",
+     "attara-kacheri",
+     "freedom-park-bengaluru",
+     "bengaluru-town-hall",
+     "government-museum-bengaluru"
+    ],
+    "history": "Constructed during 1972 and officially inaugurated on 27 August 1983; the building has about 2,700 square metres of area.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bengaluru_Aquarium"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namma_Bengaluru_Aquarium_(2025)_114.jpg",
+     "caption": "Entrance of the Cubbon Park aquarium building"
+    }
+   ]
+  },
+  {
+   "id": "government-museum-bengaluru",
+   "destinationId": "central-bengaluru",
+   "fields": {
+    "name": "Government Museum",
+    "area": "Kasturba Road, Cubbon Park",
+    "circuit": "Museums and science",
+    "tags": [
+     "museum",
+     "archaeology"
+    ],
+    "crowd": "Moderate; school groups on weekdays",
+    "duration": "1-1.5 hours",
+    "overview": "One of the oldest museums in India, with archaeological and geological collections, jewellery, sculpture, coins and inscriptions.",
+    "whyFamous": "It holds the Halmidi inscription, the earliest known Kannada inscription (about 450 AD), and is the second oldest museum in South India.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Closed days and ticket prices change; check locally.",
+    "mapQuery": "Government Museum, Kasturba Road, Bengaluru",
+    "nearby": [
+     "visvesvaraya-museum-bengaluru",
+     "nehru-planetarium-bengaluru",
+     "kempegowda-museum-mayo-hall",
+     "sandesh-museum-of-communication",
+     "gandhi-bhavan-bengaluru",
+     "cubbon-park"
+    ],
+    "history": "Founded on 18 August 1865 during L. B. Bowring's time as Chief Commissioner of Mysore, with guidance from Surgeon Edward Balfour, who had founded the Madras museum. The official notification was issued in the Mysore Government Gazette on 17 April 1866.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Government_Museum,_Bengaluru"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Government_Museum_Banglore_305.jpg",
+     "caption": "The red-painted Government Museum building"
+    }
+   ]
+  },
+  {
+   "id": "visvesvaraya-museum-bengaluru",
+   "destinationId": "central-bengaluru",
+   "fields": {
+    "name": "Visvesvaraya Industrial and Technological Museum",
+    "area": "Kasturba Road, Cubbon Park",
+    "circuit": "Museums and science",
+    "tags": [
+     "museum",
+     "science",
+     "family"
+    ],
+    "crowd": "Busy with school groups on weekdays",
+    "duration": "2 hours",
+    "overview": "A science and technology museum in Cubbon Park with industrial products, scientific models and engines.",
+    "whyFamous": "Named for the engineer-statesman Sir M. Visvesvaraya, it is a hands-on stop for children and the best-known science museum in the city.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Check timings and ticket rules locally.",
+    "mapQuery": "Visvesvaraya Industrial and Technological Museum, Bengaluru",
+    "nearby": [
+     "government-museum-bengaluru",
+     "nehru-planetarium-bengaluru",
+     "kempegowda-museum-mayo-hall",
+     "sandesh-museum-of-communication",
+     "gandhi-bhavan-bengaluru",
+     "cubbon-park"
+    ],
+    "history": "A unit of the National Council of Science Museums. Its foundation stone was laid on 15 September 1958 by Chief Minister B. D. Jatti, and Jawaharlal Nehru inaugurated the 4,000 square metre building on 14 July 1962.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Visvesvaraya_Industrial_and_Technological_Museum"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visvesvaraya_Industrial_and_Technological_Museum_DSC_5952.jpg",
+     "caption": "Cathode ray tube display at the Visvesvaraya museum"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visvesvaraya_Industrial_and_Technological_Museum_DSC_5964.jpg",
+     "caption": "A scientific instrument on display"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visvesvaraya_Industrial_and_Technological_Museum_DSC_5967.jpg",
+     "caption": "Historic telephones on display"
+    }
+   ]
+  },
+  {
+   "id": "venkatappa-art-gallery",
+   "destinationId": "central-bengaluru",
+   "fields": {
+    "name": "Venkatappa Art Gallery",
+    "area": "Kasturba Road, Cubbon Park",
+    "circuit": "Galleries and memorials",
+    "tags": [
+     "gallery",
+     "art"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A gallery beside the Government Museum showing the works of the Karnataka painter K. Venkatappa, including paintings, musical instruments and plaster bas-reliefs.",
+    "whyFamous": "Venkatappa (1886-1965), a pupil of Abanindranath Tagore, is Karnataka's most famous artist, and this is the main place to see his collection.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Temporary exhibitions are also held; check what is on locally.",
+    "mapQuery": "Venkatappa Art Gallery, Bengaluru",
+    "nearby": [
+     "ngma-bengaluru",
+     "karnataka-chitrakala-parishath",
+     "national-military-memorial-bengaluru",
+     "museum-of-art-and-photography-bengaluru",
+     "cubbon-park",
+     "vidhana-soudha"
+    ],
+    "history": "The Mysore government decided in 1966 to house his collection; the foundation stone was laid on 24 November 1967 by Chief Minister S. Nijalingappa and completion took a long time.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Venkatappa_Art_Gallery"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venkatappa_Art_Gallery,_Bengaluru_(2026)_05.jpg",
+     "caption": "Entrance of the Venkatappa Art Gallery"
+    }
+   ]
+  },
+  {
+   "id": "ngma-bengaluru",
+   "destinationId": "central-bengaluru",
+   "fields": {
+    "name": "National Gallery of Modern Art (NGMA) Bengaluru",
+    "area": "Palace Road",
+    "circuit": "Galleries and memorials",
+    "tags": [
+     "gallery",
+     "art",
+     "heritage-building"
+    ],
+    "crowd": "Quiet to moderate",
+    "duration": "1.5-2 hours",
+    "overview": "A modern and contemporary Indian art gallery inaugurated in 2009, with an auditorium, art library, cafeteria and shop.",
+    "whyFamous": "It shows works by Raja Ravi Varma, Jamini Roy, Amrita Sher-Gil and Rabindranath Tagore among many others, and runs talks, screenings and guided art walks.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Check current exhibitions, tickets and closed days locally.",
+    "mapQuery": "National Gallery of Modern Art, Palace Road, Bengaluru",
+    "nearby": [
+     "venkatappa-art-gallery",
+     "karnataka-chitrakala-parishath",
+     "national-military-memorial-bengaluru",
+     "museum-of-art-and-photography-bengaluru",
+     "cubbon-park",
+     "vidhana-soudha"
+    ],
+    "history": "The gallery was inaugurated in 2009.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/National_Gallery_of_Modern_Art,_Bengaluru"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Gallery_of_Modern_Art,_Bangalore_(2025)_35.jpg",
+     "caption": "A stone sculpture in the NGMA garden"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Gallery_of_Modern_Art,_Bangalore_(2025)_36.jpg",
+     "caption": "A sculpture displayed outdoors at the NGMA"
+    }
+   ]
+  },
+  {
+   "id": "karnataka-chitrakala-parishath",
+   "destinationId": "central-bengaluru",
+   "fields": {
+    "name": "Karnataka Chitrakala Parishath",
+    "area": "Kumara Krupa Road",
+    "circuit": "Galleries and memorials",
+    "tags": [
+     "gallery",
+     "art",
+     "folk-art"
+    ],
+    "crowd": "Busy during the January Chitra Santhe",
+    "duration": "1-1.5 hours",
+    "overview": "A visual-art complex with 18 galleries, 13 of them with permanent collections of paintings, sculpture and folk art, including Mysore paintings and leather puppets.",
+    "whyFamous": "It runs the College of Fine Arts and the annual Chitra Santhe each January, an open-air art fair whose motto is 'Art for All'.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Check opening hours and the Chitra Santhe date locally.",
+    "mapQuery": "Karnataka Chitrakala Parishath, Bengaluru",
+    "nearby": [
+     "venkatappa-art-gallery",
+     "ngma-bengaluru",
+     "national-military-memorial-bengaluru",
+     "museum-of-art-and-photography-bengaluru",
+     "cubbon-park",
+     "vidhana-soudha"
+    ],
+    "history": "Chief Minister Kengal Hanumanthaiah, while the Vidhana Soudha was being built, called for an arts project; the Parishath grew from that call.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Karnataka_Chitrakala_Parishath"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chitra_Sante_2015_(15924377074).jpg",
+     "caption": "The entrance gate during Chitra Santhe"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chitra_Sante_2015_(16359484040).jpg",
+     "caption": "Visitors at Chitra Santhe"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chitra_Sante_2015_(15926769663).jpg",
+     "caption": "Art stalls under the trees at Chitra Santhe"
+    }
+   ]
+  },
+  {
+   "id": "nehru-planetarium-bengaluru",
+   "destinationId": "central-bengaluru",
+   "fields": {
+    "name": "Jawaharlal Nehru Planetarium",
+    "area": "Central Bengaluru",
+    "circuit": "Museums and science",
+    "tags": [
+     "planetarium",
+     "science",
+     "family"
+    ],
+    "crowd": "Busy on weekends",
+    "duration": "1-1.5 hours",
+    "overview": "The Bengaluru planetarium of the five Nehru planetariums, with sky shows and a science exhibition.",
+    "whyFamous": "It is a popular family stop beside the National Military Memorial.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Show times and languages vary; check locally.",
+    "mapQuery": "Jawaharlal Nehru Planetarium, Bengaluru",
+    "nearby": [
+     "government-museum-bengaluru",
+     "visvesvaraya-museum-bengaluru",
+     "kempegowda-museum-mayo-hall",
+     "sandesh-museum-of-communication",
+     "gandhi-bhavan-bengaluru",
+     "cubbon-park"
+    ],
+    "history": "It was founded by the Bangalore City Corporation in 1989.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Nehru_Planetarium"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "national-military-memorial-bengaluru",
+   "destinationId": "central-bengaluru",
+   "fields": {
+    "name": "National Military Memorial",
+    "area": "Millers Road, Vasanth Nagar",
+    "circuit": "Galleries and memorials",
+    "tags": [
+     "memorial",
+     "park",
+     "history"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A 7.5 acre memorial park honouring soldiers who died in service, set inside the Indira Gandhi Musical Fountain Park opposite the planetarium.",
+    "whyFamous": "It is a quiet, landscaped memorial and a good stop next to the planetarium.",
+    "bestTime": "Early morning, October to February, is coolest; avoid midday heat in March to May. Gates and entry rules change, so check locally.",
+    "notes": "Check opening hours locally.",
+    "mapQuery": "National Military Memorial, Millers Road, Bengaluru",
+    "nearby": [
+     "venkatappa-art-gallery",
+     "ngma-bengaluru",
+     "karnataka-chitrakala-parishath",
+     "museum-of-art-and-photography-bengaluru",
+     "cubbon-park",
+     "vidhana-soudha"
+    ],
+    "history": "Foundation laid in February 2009 and thrown open to the public in 2013 by the Government of Karnataka.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/National_Military_Memorial"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Military_Memorial_and_Indira_Gandhi_Musical_Fountain_15.jpg",
+     "caption": "A paved path through the National Military Memorial park"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:'Z2388'_Mil_Mi-8T_National_Military_Memorial_Park,_Bangalore_(Ank_Kumar,_Infosys_Limited)_04.jpg",
+     "caption": "A helicopter displayed in the memorial park"
+    }
+   ]
+  },
+  {
+   "id": "kempegowda-museum-mayo-hall",
+   "destinationId": "central-bengaluru",
+   "fields": {
+    "name": "Kempegowda Museum, Mayo Hall",
+    "area": "Mayo Hall, MG Road area",
+    "circuit": "Museums and science",
+    "tags": [
+     "museum",
+     "heritage",
+     "history"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A small government museum on the first floor of Mayo Hall, with a statue of Kempegowda and pictures of the forts, temples, reservoirs and inscriptions from his time.",
+    "whyFamous": "Kempegowda (1513-1569), the Yelahanka chieftain, is regarded as the founder of Bengaluru, and this is the city's memorial to him.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Mayo Hall is a government building; check access and hours locally.",
+    "mapQuery": "Mayo Hall, Bengaluru",
+    "nearby": [
+     "government-museum-bengaluru",
+     "visvesvaraya-museum-bengaluru",
+     "nehru-planetarium-bengaluru",
+     "sandesh-museum-of-communication",
+     "gandhi-bhavan-bengaluru",
+     "cubbon-park"
+    ],
+    "history": "The museum idea was proposed in 2000, the committees were founded in 2005 and it opened on 7 April 2011. Mayo Hall itself was built in memory of a Viceroy and houses municipal offices.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kempegowda_Museum"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mayo_hall_1_-_MG_road.jpg",
+     "caption": "Mayo Hall building"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mayo_hall_2_-_MG_road.jpg",
+     "caption": "Facade of Mayo Hall"
+    }
+   ]
+  },
+  {
+   "id": "sandesh-museum-of-communication",
+   "destinationId": "central-bengaluru",
+   "fields": {
+    "name": "Sandesh Museum of Communication",
+    "area": "Museum Road",
+    "circuit": "Museums and science",
+    "tags": [
+     "museum",
+     "postal",
+     "heritage-building"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A museum of India's postal history and modes of communication, opened in 2019 inside a preserved and refurbished 140-year-old post office.",
+    "whyFamous": "The building once held the first Government Museum (1865) and gave Museum Road its name.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Check timings locally.",
+    "mapQuery": "Sandesh Museum of Communication, Museum Road, Bengaluru",
+    "nearby": [
+     "government-museum-bengaluru",
+     "visvesvaraya-museum-bengaluru",
+     "nehru-planetarium-bengaluru",
+     "kempegowda-museum-mayo-hall",
+     "gandhi-bhavan-bengaluru",
+     "cubbon-park"
+    ],
+    "history": "The structure earlier housed a Government Museum in 1865, later was a supervisor's residence and a bank, and then part of the General Post Office before the museum opened in 2019.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sandesh_Museum_of_Communication"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "museum-of-art-and-photography-bengaluru",
+   "destinationId": "central-bengaluru",
+   "fields": {
+    "name": "Museum of Art & Photography (MAP)",
+    "area": "Kasturba Road",
+    "circuit": "Galleries and memorials",
+    "tags": [
+     "museum",
+     "art",
+     "photography"
+    ],
+    "crowd": "Moderate",
+    "duration": "2 hours",
+    "overview": "A private museum of Indian art, textiles, photography, craft and design objects from the twelfth century to the present.",
+    "whyFamous": "MAP opened to the public on 18 February 2023 and holds more than 20,000 works in six departments, from the private collection donated by its founder Abhishek Poddar.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Ticketed with advance booking commonly offered; check locally.",
+    "mapQuery": "Museum of Art and Photography, Kasturba Road, Bengaluru",
+    "nearby": [
+     "venkatappa-art-gallery",
+     "ngma-bengaluru",
+     "karnataka-chitrakala-parishath",
+     "national-military-memorial-bengaluru",
+     "cubbon-park",
+     "vidhana-soudha"
+    ],
+    "history": "Launched as a digital museum in 2020; physical doors opened on 18 February 2023.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Museum_of_Art_%26_Photography"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museum_of_Art_and_Photography,_Bangalore_(2025)_109.jpg",
+     "caption": "The Museum of Art and Photography building"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_of_Museum_of_Art_and_Photography_Bangalore.jpg",
+     "caption": "Entrance wall of the museum"
+    }
+   ]
+  },
+  {
+   "id": "gandhi-bhavan-bengaluru",
+   "destinationId": "central-bengaluru",
+   "fields": {
+    "name": "Gandhi Bhavan",
+    "area": "Kumara Park",
+    "circuit": "Museums and science",
+    "tags": [
+     "museum",
+     "gandhi"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 minutes",
+    "overview": "A small museum on Mahatma Gandhi with rare photographs, his letters, a library and an auditorium.",
+    "whyFamous": "It is a quiet stop for Gandhian history and hosts meetings on Gandhian values.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Check opening hours locally.",
+    "mapQuery": "Gandhi Bhavan, Kumara Park, Bengaluru",
+    "nearby": [
+     "government-museum-bengaluru",
+     "visvesvaraya-museum-bengaluru",
+     "nehru-planetarium-bengaluru",
+     "kempegowda-museum-mayo-hall",
+     "sandesh-museum-of-communication",
+     "cubbon-park"
+    ],
+    "history": "It began as Gandhi Smaraka Nidhi under Rajendra Prasad and was inaugurated as Gandhi Bhavan in 1965 by President S. Radhakrishnan.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gandhi_Bhavan,_Bengaluru"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gandhi_Bhavan_Bangalore.jpg",
+     "caption": "The Gandhi Bhavan building"
+    }
+   ]
+  },
+  {
+   "id": "st-marks-cathedral-bengaluru",
+   "destinationId": "cantonment-bengaluru",
+   "fields": {
+    "name": "St Mark's Cathedral",
+    "area": "MG Road, MacIver Town",
+    "circuit": "Cantonment churches",
+    "tags": [
+     "church",
+     "heritage",
+     "colonial"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A Church of South India cathedral in English Baroque style inspired by St Paul's in London, at the west end of MG Road.",
+    "whyFamous": "Consecrated in 1816, it is regarded as one of the oldest churches in the city and is open to people of all faiths.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Check visiting hours locally; services take precedence.",
+    "mapQuery": "St Mark's Cathedral, Bengaluru",
+    "nearby": [
+     "holy-trinity-church-bengaluru",
+     "st-andrews-church-bengaluru",
+     "st-johns-church-bengaluru",
+     "east-parade-church",
+     "st-marys-basilica-bengaluru",
+     "infant-jesus-church-bengaluru"
+    ],
+    "history": "Foundation stone laid in 1808, construction completed in 1812 and consecrated by the Bishop of Calcutta in 1816; expanded in 1901.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/St._Mark%27s_Cathedral,_Bengaluru"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Marks_Cathedral,_Bangalore._(Old_Postcard_Re-print),_India_Post_(2014).jpg",
+     "caption": "An old photograph of St Mark's Cathedral"
+    }
+   ]
+  },
+  {
+   "id": "holy-trinity-church-bengaluru",
+   "destinationId": "cantonment-bengaluru",
+   "fields": {
+    "name": "Holy Trinity Church",
+    "area": "Trinity Circle, MG Road",
+    "circuit": "Cantonment churches",
+    "tags": [
+     "church",
+     "heritage",
+     "colonial"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "An Anglican church at the east end of MG Road in English Renaissance style, said to be the largest military church in southern India.",
+    "whyFamous": "A landmark at Trinity Circle that seats about 700.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Check visiting hours locally.",
+    "mapQuery": "Holy Trinity Church, Bengaluru",
+    "nearby": [
+     "st-marks-cathedral-bengaluru",
+     "st-andrews-church-bengaluru",
+     "st-johns-church-bengaluru",
+     "east-parade-church",
+     "st-marys-basilica-bengaluru",
+     "infant-jesus-church-bengaluru"
+    ],
+    "history": "Built in 1851 for the British regiment stationed in Bangalore; the foundation stone was laid on 16 February 1848.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Holy_Trinity_Church,_Bengaluru"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trinity_Church,_Bangalore.jpg",
+     "caption": "An old postcard view of Trinity Church, Bangalore"
+    }
+   ]
+  },
+  {
+   "id": "st-andrews-church-bengaluru",
+   "destinationId": "cantonment-bengaluru",
+   "fields": {
+    "name": "St Andrew's Church",
+    "area": "Cubbon Road",
+    "circuit": "Cantonment churches",
+    "tags": [
+     "church",
+     "heritage",
+     "colonial"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A Presbyterian church on Cubbon Road, consecrated in 1866 as a Church of Scotland kirk and part of the Church of South India since 1959.",
+    "whyFamous": "It has a tall stained glass window behind the altar and an old pipe organ.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Check visiting hours locally.",
+    "mapQuery": "St Andrew's Church, Cubbon Road, Bengaluru",
+    "nearby": [
+     "st-marks-cathedral-bengaluru",
+     "holy-trinity-church-bengaluru",
+     "st-johns-church-bengaluru",
+     "east-parade-church",
+     "st-marys-basilica-bengaluru",
+     "infant-jesus-church-bengaluru"
+    ],
+    "history": "Consecrated in 1866 (150-year anniversary marked on 20 November 2014); built by R. C. Dobbs and Major Sankey.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/St._Andrew%27s_Church,_Bengaluru"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Andrew's_Church,_Cubbon_Road,_Bangalore.jpg",
+     "caption": "St Andrew's Church"
+    }
+   ]
+  },
+  {
+   "id": "st-johns-church-bengaluru",
+   "destinationId": "cantonment-bengaluru",
+   "fields": {
+    "name": "St John's Church",
+    "area": "St John's Hill, Cleveland Town",
+    "circuit": "Cantonment churches",
+    "tags": [
+     "church",
+     "heritage",
+     "colonial"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A red church with a tall steeple among trees on St John's Hill in the old Cantonment, dedicated to St John the Evangelist.",
+    "whyFamous": "It is described as the fourth oldest Protestant church in the city.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Check visiting hours locally.",
+    "mapQuery": "St John's Church, Cleveland Town, Bengaluru",
+    "nearby": [
+     "st-marks-cathedral-bengaluru",
+     "holy-trinity-church-bengaluru",
+     "st-andrews-church-bengaluru",
+     "east-parade-church",
+     "st-marys-basilica-bengaluru",
+     "infant-jesus-church-bengaluru"
+    ],
+    "history": "It grew out of a small chapel and school on Haines Road, from which St John's High School also developed.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/St._John%27s_Church,_Bengaluru"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._John's_Church,_Bangalore_(around_1895),_by_J_H_Furneaux.jpg",
+     "caption": "An old print of St John's Church"
+    }
+   ]
+  },
+  {
+   "id": "east-parade-church",
+   "destinationId": "cantonment-bengaluru",
+   "fields": {
+    "name": "East Parade Church",
+    "area": "Mahatma Gandhi Road, Cantonment",
+    "circuit": "Cantonment churches",
+    "tags": [
+     "church",
+     "heritage",
+     "colonial"
+    ],
+    "crowd": "Quiet",
+    "duration": "20-30 minutes",
+    "overview": "A Church of South India church on MG Road that began as a Wesleyan Mission chapel for the Madras Army; today its services are in Tamil and Malayalam.",
+    "whyFamous": "Its name comes from its position east of the parade grounds of the Madras Engineer Group.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Check visiting hours locally.",
+    "mapQuery": "East Parade Church, Bengaluru",
+    "nearby": [
+     "st-marks-cathedral-bengaluru",
+     "holy-trinity-church-bengaluru",
+     "st-andrews-church-bengaluru",
+     "st-johns-church-bengaluru",
+     "st-marys-basilica-bengaluru",
+     "infant-jesus-church-bengaluru"
+    ],
+    "history": "Consecrated in 1865 on the site of the old Wesleyan Mission Chapel; an inscription marks the foundation stone on 6 October 1863.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/East_Parade_Church"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_Parade_Church,_Bangalore.jpg",
+     "caption": "The columned front of East Parade Church"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bangalore._Wesleyan_Church._East_Parade.jpg",
+     "caption": "An old print of the Wesleyan Church, East Parade"
+    }
+   ]
+  },
+  {
+   "id": "st-marys-basilica-bengaluru",
+   "destinationId": "cantonment-bengaluru",
+   "fields": {
+    "name": "St Mary's Basilica",
+    "area": "Shivajinagar",
+    "circuit": "Shivajinagar and Fraser Town",
+    "tags": [
+     "church",
+     "basilica",
+     "pilgrimage"
+    ],
+    "crowd": "Very crowded during the September feast",
+    "duration": "30-45 minutes",
+    "overview": "A Catholic shrine in Shivajinagar, the first church in Karnataka raised to the status of a minor basilica.",
+    "whyFamous": "The September St Mary's Feast draws devotees from across the metropolitan area.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Feast week is extremely crowded; check dates locally. Nearby Russell Market is on the same side of Shivajinagar.",
+    "mapQuery": "St Mary's Basilica, Shivajinagar, Bengaluru",
+    "nearby": [
+     "infant-jesus-church-bengaluru",
+     "st-francis-xavier-cathedral-bengaluru",
+     "mosque-road-bengaluru",
+     "russell-market",
+     "masjid-e-khadria",
+     "st-marks-cathedral-bengaluru"
+    ],
+    "history": "It began as a thatched hut chapel of Tamil Christian migrants from Gingee in the 17th century, known as the Chapel of Kanikkai Madha; the current church was consecrated in 1882.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/St._Mary%27s_Basilica,_Bengaluru"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Mary's_Basilica_Bangalore.jpg",
+     "caption": "The spire of St Mary's Basilica"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Mary's_Basilica_Bangalore_Inside.jpg",
+     "caption": "Interior of the basilica"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Mary's_Basilica_Bangalore_front.jpg",
+     "caption": "St Mary's Basilica seen from the street"
+    }
+   ]
+  },
+  {
+   "id": "infant-jesus-church-bengaluru",
+   "destinationId": "cantonment-bengaluru",
+   "fields": {
+    "name": "Infant Jesus Shrine",
+    "area": "Neelasandra, Vivek Nagar",
+    "circuit": "Shivajinagar and Fraser Town",
+    "tags": [
+     "church",
+     "shrine",
+     "pilgrimage"
+    ],
+    "crowd": "Crowded on Thursdays",
+    "duration": "30 minutes",
+    "overview": "A Roman Catholic shrine near Vivek Nagar dedicated to the Infant Jesus, with a newer church building from 2005 beside the older one.",
+    "whyFamous": "Thursdays draw large crowds of devotees.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Plan around Thursday crowds; check service times locally.",
+    "mapQuery": "Infant Jesus Church, Neelasandra, Bengaluru",
+    "nearby": [
+     "st-marys-basilica-bengaluru",
+     "st-francis-xavier-cathedral-bengaluru",
+     "mosque-road-bengaluru",
+     "russell-market",
+     "masjid-e-khadria",
+     "st-marks-cathedral-bengaluru"
+    ],
+    "history": "Foundation laid on 18 April 1969 by Archbishop Duraisamy Simon Lourdusamy; the church was established in 1971 and a new building was added in 2005.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Infant_Jesus_Church,_Bengaluru"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:InfantJesus_Church_Blr1.jpg",
+     "caption": "The Infant Jesus Shrine church"
+    }
+   ]
+  },
+  {
+   "id": "st-francis-xavier-cathedral-bengaluru",
+   "destinationId": "cantonment-bengaluru",
+   "fields": {
+    "name": "St Francis Xavier's Cathedral",
+    "area": "Cantonment",
+    "circuit": "Shivajinagar and Fraser Town",
+    "tags": [
+     "church",
+     "cathedral"
+    ],
+    "crowd": "Quiet",
+    "duration": "20-30 minutes",
+    "overview": "The cathedral of the Roman Catholic Archdiocese of Bangalore, chosen as the diocesan cathedral when the Bangalore diocese was formed in 1940.",
+    "whyFamous": "The present church replaced an earlier 1851 church built by French missionaries.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Short sourced entry; check visiting hours locally.",
+    "mapQuery": "St Francis Xavier's Cathedral, Bengaluru",
+    "nearby": [
+     "st-marys-basilica-bengaluru",
+     "infant-jesus-church-bengaluru",
+     "mosque-road-bengaluru",
+     "russell-market",
+     "masjid-e-khadria",
+     "st-marks-cathedral-bengaluru"
+    ],
+    "history": "The first church was built in 1851 by French missionaries of the Paris Foreign Missions Society; the foundation of a larger church was laid in 1911.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/St._Francis_Xavier%27s_Cathedral,_Bengaluru"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Francis_Xavier_Cathedral,_Bangalore_oblique.jpg",
+     "caption": "St Francis Xavier's Cathedral"
+    }
+   ]
+  },
+  {
+   "id": "commercial-street-bengaluru",
+   "destinationId": "cantonment-bengaluru",
+   "fields": {
+    "name": "Commercial Street",
+    "area": "Tasker Town",
+    "circuit": "MG Road shopping streets",
+    "tags": [
+     "market",
+     "shopping",
+     "street"
+    ],
+    "crowd": "Very crowded, especially evenings and festival season",
+    "duration": "1-2 hours",
+    "overview": "One of the oldest and busiest shopping streets in Bengaluru, known for clothes, footwear, jewellery and electronics, with food joints along it.",
+    "whyFamous": "Its bylanes extend the shopping area, and parking is very limited.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Only a few parking slots exist; metro or auto is easier.",
+    "mapQuery": "Commercial Street, Bengaluru",
+    "nearby": [
+     "church-street-bengaluru",
+     "brigade-road-bengaluru",
+     "st-marks-cathedral-bengaluru",
+     "holy-trinity-church-bengaluru",
+     "st-andrews-church-bengaluru",
+     "st-johns-church-bengaluru"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "church-street-bengaluru",
+   "destinationId": "cantonment-bengaluru",
+   "fields": {
+    "name": "Church Street",
+    "area": "Central Business District",
+    "circuit": "MG Road shopping streets",
+    "tags": [
+     "street",
+     "food",
+     "nightlife"
+    ],
+    "crowd": "Busy evenings",
+    "duration": "1-2 hours",
+    "overview": "A 750 m street from Brigade Road to St Mark's Road, parallel to MG Road, with shops, cafes and nightlife.",
+    "whyFamous": "It was repaved in granite cobblestones in a Kasuti embroidery pattern in a project begun in 2017 and is a New Year's Eve gathering place.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Named for St Mark's Cathedral, to which it leads.",
+    "mapQuery": "Church Street, Bengaluru",
+    "nearby": [
+     "commercial-street-bengaluru",
+     "brigade-road-bengaluru",
+     "st-marks-cathedral-bengaluru",
+     "holy-trinity-church-bengaluru",
+     "st-andrews-church-bengaluru",
+     "st-johns-church-bengaluru"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "brigade-road-bengaluru",
+   "destinationId": "cantonment-bengaluru",
+   "fields": {
+    "name": "Brigade Road",
+    "area": "Central Business District",
+    "circuit": "MG Road shopping streets",
+    "tags": [
+     "street",
+     "shopping"
+    ],
+    "crowd": "Crowded evenings and weekends",
+    "duration": "1 hour",
+    "overview": "A large one-way shopping street from MG Road to Hosur Road.",
+    "whyFamous": "Notable buildings on it include St Patrick's Church and the old Opera House, and the Sapper War Memorial stands at its junction with Residency Road.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Check locally for traffic closures during festivals.",
+    "mapQuery": "Brigade Road, Bengaluru",
+    "nearby": [
+     "commercial-street-bengaluru",
+     "church-street-bengaluru",
+     "st-marks-cathedral-bengaluru",
+     "holy-trinity-church-bengaluru",
+     "st-andrews-church-bengaluru",
+     "st-johns-church-bengaluru"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brigade_Road_on_26_May_2013.jpg",
+     "caption": "Shops on Brigade Road"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brigade_Road,_Bangalore_at_night_(2024)_02.jpg",
+     "caption": "Brigade Road lit up for a festival"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "mosque-road-bengaluru",
+   "destinationId": "cantonment-bengaluru",
+   "fields": {
+    "name": "Mosque Road (Fraser Town)",
+    "area": "Fraser Town",
+    "circuit": "Shivajinagar and Fraser Town",
+    "tags": [
+     "street",
+     "food",
+     "festival"
+    ],
+    "crowd": "Very crowded during Ramzan evenings",
+    "duration": "1-2 hours",
+    "overview": "A busy commercial road in Fraser Town named for the mosque at its end, with many eateries.",
+    "whyFamous": "It is well known for its Iftar celebrations, when both sides are lit and thousands gather in the evenings.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Best during Ramzan evenings; otherwise ordinary shopping street.",
+    "mapQuery": "Mosque Road, Fraser Town, Bengaluru",
+    "nearby": [
+     "st-marys-basilica-bengaluru",
+     "infant-jesus-church-bengaluru",
+     "st-francis-xavier-cathedral-bengaluru",
+     "russell-market",
+     "masjid-e-khadria",
+     "st-marks-cathedral-bengaluru"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "russell-market",
+   "destinationId": "cantonment-bengaluru",
+   "fields": {
+    "name": "Russell Market",
+    "area": "Shivajinagar",
+    "circuit": "Shivajinagar and Fraser Town",
+    "tags": [
+     "market",
+     "heritage"
+    ],
+    "crowd": "Busy mornings",
+    "duration": "1 hour",
+    "overview": "An old covered market in Shivajinagar named after the municipal commissioner T. B. Russell.",
+    "whyFamous": "A traditional city market near St Mary's Basilica.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Thin sourced entry.",
+    "mapQuery": "Russell Market, Shivajinagar, Bengaluru",
+    "nearby": [
+     "st-marys-basilica-bengaluru",
+     "infant-jesus-church-bengaluru",
+     "st-francis-xavier-cathedral-bengaluru",
+     "mosque-road-bengaluru",
+     "masjid-e-khadria",
+     "st-marks-cathedral-bengaluru"
+    ],
+    "history": "Built in 1927 and inaugurated in 1933 by Ismail Sait. A fire on 26 February 2012 gutted 123 shops.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Russell_Market"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russell_Market.jpg",
+     "caption": "The entrance of Russell Market"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russel_Market_Shivaji_Nagar_Bengaluru.jpg",
+     "caption": "Russell Market building"
+    }
+   ]
+  },
+  {
+   "id": "masjid-e-khadria",
+   "destinationId": "cantonment-bengaluru",
+   "fields": {
+    "name": "Masjid-e-Khadria",
+    "area": "Millers Road, Vasanth Nagar",
+    "circuit": "Shivajinagar and Fraser Town",
+    "tags": [
+     "mosque",
+     "heritage"
+    ],
+    "crowd": "Crowded at Eid and Friday prayers",
+    "duration": "20-30 minutes",
+    "overview": "A mosque on Millers Road that is described in the Bengaluru attractions list as one of the most beautiful in the city.",
+    "whyFamous": "It hosts the Eid prayers and the Haj camp.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Thin entry from a single list article; no separate article or photos were found. Check visiting rules locally.",
+    "mapQuery": "Masjid-e-Khadria, Millers Road, Bengaluru",
+    "nearby": [
+     "st-marys-basilica-bengaluru",
+     "infant-jesus-church-bengaluru",
+     "st-francis-xavier-cathedral-bengaluru",
+     "mosque-road-bengaluru",
+     "russell-market",
+     "st-marks-cathedral-bengaluru"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "bangalore-fort",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Bangalore Fort (Delhi Gate)",
+    "area": "Kalasipalya, KR Market",
+    "circuit": "Fort, palace and Pete temples",
+    "tags": [
+     "fort",
+     "heritage",
+     "history"
+    ],
+    "crowd": "Quiet; few visitors",
+    "duration": "30-45 minutes",
+    "overview": "What survives of the old fort is the Delhi Gate on Krishnarajendra Road and two bastions, with a plaque marking where the British breached the wall in 1791.",
+    "whyFamous": "It marks the origin of the city: the mud fort Kempe Gowda I built in 1537, later rebuilt in stone by Hyder Ali and Tipu Sultan.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Archaeological Survey of India protected site; check access and timings locally. Tipu's Summer Palace stands within the old fort area.",
+    "mapQuery": "Bangalore Fort Delhi Gate, Krishnarajendra Road, Bengaluru",
+    "nearby": [
+     "tipu-sultan-summer-palace",
+     "kote-venkataramana-temple",
+     "kote-jalakanteshwara-temple",
+     "dharmaraya-swamy-temple",
+     "ranganathaswamy-temple-chickpet",
+     "kaalikaamba-kamatheshwara-temple",
+     "yelahanka-gate-anjaneya-temple"
+    ],
+    "history": "Construction began in 1537 as a mud fort built by Kempe Gowda I, a Vijayanagara vassal. Hyder Ali replaced it with a stone fort in 1761 and Tipu Sultan improved it. The East India Company army under Lord Cornwallis captured it on 21 March 1791 in the Third Mysore War.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bangalore_Fort"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bangalore_Fort_DSC_6027.jpg",
+     "caption": "Steps and the stone wall of Bangalore Fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bangalore_Fort_DSC_6070.jpg",
+     "caption": "The wall and arched gateway of the fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bangalore_Fort_DSC_6071.jpg",
+     "caption": "A bastion and arch of Bangalore Fort"
+    }
+   ]
+  },
+  {
+   "id": "tipu-sultan-summer-palace",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Tipu Sultan's Summer Palace",
+    "area": "Kalasipalya",
+    "circuit": "Fort, palace and Pete temples",
+    "tags": [
+     "palace",
+     "heritage",
+     "museum"
+    ],
+    "crowd": "Moderate",
+    "duration": "45 minutes",
+    "overview": "A two-storey teak palace with carved pillars, arches and balconies, in Indo-Islamic style, with a small museum on the ground floor about Hyder Ali and Tipu Sultan.",
+    "whyFamous": "It was the summer residence of Tipu Sultan; tradition holds that he held durbar from its upper balconies. Floral motifs decorate the walls and there is a painting of his planned throne.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "The article gives the entry fee as Rs 20 for Indians and Rs 200 for foreigners; fees and hours change (sources disagree), so check locally. The district tourism page also lists it.",
+    "mapQuery": "Tipu Sultan's Summer Palace, Bengaluru",
+    "nearby": [
+     "bangalore-fort",
+     "kote-venkataramana-temple",
+     "kote-jalakanteshwara-temple",
+     "dharmaraya-swamy-temple",
+     "ranganathaswamy-temple-chickpet",
+     "kaalikaamba-kamatheshwara-temple",
+     "yelahanka-gate-anjaneya-temple"
+    ],
+    "history": "Hyder Ali began it in 1781 inside the Bangalore Fort and it was finished under Tipu Sultan in 1791. After 1799 the British used it as a secretariat until the move to Attara Kacheri in 1868. The Archaeological Survey of India maintains it.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Tipu_Sultan%27s_Summer_Palace"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Distance_view_of_Tipu_Sultan's_summer_palace_in_Bangalore.jpg",
+     "caption": "The wooden pillared hall of Tipu Sultan's Summer Palace"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Welcome_to_the_Bangalore_Tippu_Palace.JPG",
+     "caption": "The palace seen from the garden path"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tippu's_Palace_Balcony.jpg",
+     "caption": "Carved wooden balcony of the palace"
+    }
+   ]
+  },
+  {
+   "id": "kote-venkataramana-temple",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Kote Venkataramana Temple",
+    "area": "Krishnarajendra Road",
+    "circuit": "Fort, palace and Pete temples",
+    "tags": [
+     "temple",
+     "heritage",
+     "vishnu"
+    ],
+    "crowd": "Moderate on Saturdays and festivals",
+    "duration": "30 minutes",
+    "overview": "A Vishnu temple beside the old fort with a sanctum, vestibule and hall in Dravidian and Vijayanagara style, with a frieze of deity figures at the base of the walls.",
+    "whyFamous": "It stands next to the old Wadiyar residence that later became Tipu's palace.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Check darshan timings locally.",
+    "mapQuery": "Kote Venkataramana Temple, Bengaluru",
+    "nearby": [
+     "bangalore-fort",
+     "tipu-sultan-summer-palace",
+     "kote-jalakanteshwara-temple",
+     "dharmaraya-swamy-temple",
+     "ranganathaswamy-temple-chickpet",
+     "kaalikaamba-kamatheshwara-temple",
+     "yelahanka-gate-anjaneya-temple"
+    ],
+    "history": "Built in 1689 by Chikka Devaraja Wodeyar, ruler of Mysore.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kote_Venkataramana_Temple,_Bengaluru"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dravidian_style_shikhara_(superstructure)_over_shrines_in_the_Kote_Venkataramana_Swami,_Bangalore.jpg",
+     "caption": "The towers of the Kote Venkataramana Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venkataramana_Swamy_Temple,_K.R_Market,_Bangalore.JPG",
+     "caption": "Gopuram and shrine roofs of the temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mantapa_(hall)_in_Kote_Venkataramana_Swamy_Temple_at_Bengaluru.JPG",
+     "caption": "Carved pillars inside the temple"
+    }
+   ]
+  },
+  {
+   "id": "kote-jalakanteshwara-temple",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Kote Jalakantheshwara Temple",
+    "area": "Kalasipalya",
+    "circuit": "Fort, palace and Pete temples",
+    "tags": [
+     "temple",
+     "shiva",
+     "chola"
+    ],
+    "crowd": "Quiet",
+    "duration": "20 minutes",
+    "overview": "A Shiva temple near Kalasipalya bus stand with three sanctums, to Jalakantheshwara, Parvati and Kailashnathar.",
+    "whyFamous": "It is dated to the Chola era and was renovated by Kempegowda.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Short sourced entry.",
+    "mapQuery": "Kote Jalakantheshwara Temple, Kalasipalya, Bengaluru",
+    "nearby": [
+     "bangalore-fort",
+     "tipu-sultan-summer-palace",
+     "kote-venkataramana-temple",
+     "dharmaraya-swamy-temple",
+     "ranganathaswamy-temple-chickpet",
+     "kaalikaamba-kamatheshwara-temple",
+     "yelahanka-gate-anjaneya-temple"
+    ],
+    "history": "The temple dates back to the Chola era and was renovated by Kempegowda.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kote_Jalakantheshwara_temple"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "dharmaraya-swamy-temple",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Dharmaraya Swamy Temple",
+    "area": "Tigalarapete, Nagarathpete",
+    "circuit": "Fort, palace and Pete temples",
+    "tags": [
+     "temple",
+     "karaga",
+     "heritage"
+    ],
+    "crowd": "Very crowded during Karaga",
+    "duration": "30 minutes",
+    "overview": "A Dravidian-style temple with a gopuram, where Dharmaraya, Krishna, Arjuna, Draupadi and the other Pandavas are worshipped.",
+    "whyFamous": "The Bengaluru Karaga procession begins from here: a priest dressed as a woman carries an enormous clay pot on his head through the old city on the full moon day, in a ritual dedicated to Draupadi.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "The Karaga is held in March and April on the full moon day; expect road closures and very large crowds. Check dates locally.",
+    "mapQuery": "Dharmaraya Swamy Temple, Bengaluru",
+    "nearby": [
+     "bangalore-fort",
+     "tipu-sultan-summer-palace",
+     "kote-venkataramana-temple",
+     "kote-jalakanteshwara-temple",
+     "ranganathaswamy-temple-chickpet",
+     "kaalikaamba-kamatheshwara-temple",
+     "yelahanka-gate-anjaneya-temple"
+    ],
+    "history": "Built by the Vahni Kula Kshatriyas more than 800 years ago, it may predate the founding of Bangalore by Kempe Gowda I in 1530; its architecture shows Ganga, Pallava and Vijayanagara influences.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Dharmaraya_Swamy_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dharmaraya_Swamy_Temple_Bengaluru_01.jpg",
+     "caption": "The colourful gopuram of the Dharmaraya Swamy Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shri_Dharmaraya_Swamy_Temple.JPG",
+     "caption": "The temple gopuram decorated for the Karaga"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yelkunga_aka_Aarthi_Depotsava.JPG",
+     "caption": "Garlanded processional items at the Karaga festival"
+    }
+   ]
+  },
+  {
+   "id": "ranganathaswamy-temple-chickpet",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Sri Ranganathaswamy Temple",
+    "area": "Chickpet, Avenue Road",
+    "circuit": "Fort, palace and Pete temples",
+    "tags": [
+     "temple",
+     "heritage",
+     "vishnu"
+    ],
+    "crowd": "Moderate",
+    "duration": "30 minutes",
+    "overview": "A Vaikhanasa Vishnu temple in Vijayanagara style with carved granite pillars that recall Hoysala work.",
+    "whyFamous": "It gives its name to Ranganathaswamy Temple Street in Chikkapete.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Check timings locally.",
+    "mapQuery": "Ranganathaswamy Temple, Chickpet, Bengaluru",
+    "nearby": [
+     "bangalore-fort",
+     "tipu-sultan-summer-palace",
+     "kote-venkataramana-temple",
+     "kote-jalakanteshwara-temple",
+     "dharmaraya-swamy-temple",
+     "kaalikaamba-kamatheshwara-temple",
+     "yelahanka-gate-anjaneya-temple"
+    ],
+    "history": "It dates back to the 16th century.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Bengaluru"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kaalikaamba-kamatheshwara-temple",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Kalikamba Kamatheshwara Temple",
+    "area": "Nagarathpete",
+    "circuit": "Fort, palace and Pete temples",
+    "tags": [
+     "temple",
+     "chola",
+     "shakti"
+    ],
+    "crowd": "Quiet",
+    "duration": "20 minutes",
+    "overview": "A temple to Kaalikaamba and Kamatheshwara (Shiva and Shakti) in Nagarathpete.",
+    "whyFamous": "About 800 years old and dated to the Chola period.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Short sourced entry. Another list calls it the second largest temple in the city.",
+    "mapQuery": "Kalikamba Kamateshwara Temple, Nagarathpete, Bengaluru",
+    "nearby": [
+     "bangalore-fort",
+     "tipu-sultan-summer-palace",
+     "kote-venkataramana-temple",
+     "kote-jalakanteshwara-temple",
+     "dharmaraya-swamy-temple",
+     "ranganathaswamy-temple-chickpet",
+     "yelahanka-gate-anjaneya-temple"
+    ],
+    "history": "Described as nearly 800 years old and dating to the Chola period.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kaalikaamba_Kamatheshwara_Temple"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "yelahanka-gate-anjaneya-temple",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Yelahanka Gate Anjaneya Temple",
+    "area": "Avenue Road",
+    "circuit": "Fort, palace and Pete temples",
+    "tags": [
+     "temple",
+     "heritage",
+     "hanuman"
+    ],
+    "crowd": "Quiet",
+    "duration": "15-20 minutes",
+    "overview": "An old Hanuman temple on Avenue Road, named for the Yelahanka gate of the old fort.",
+    "whyFamous": "Built by Kempegowda at the Yelahanka gate of the fort.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Short sourced entry.",
+    "mapQuery": "Yelahanka Gate Anjaneya Temple, Avenue Road, Bengaluru",
+    "nearby": [
+     "bangalore-fort",
+     "tipu-sultan-summer-palace",
+     "kote-venkataramana-temple",
+     "kote-jalakanteshwara-temple",
+     "dharmaraya-swamy-temple",
+     "ranganathaswamy-temple-chickpet",
+     "kaalikaamba-kamatheshwara-temple"
+    ],
+    "history": "The temple was built by Kempegowda, the founder of Bangalore, and takes its name from the Yelahanka gate of Bangalore Fort where it stands.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Yelahanka_Gate_Anjaneya_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple_at_entrance_to_Avensue_road_of_the_Old_Bangaluru_Pete.JPG",
+     "caption": "The temple at the road junction in the old fort area"
+    }
+   ]
+  },
+  {
+   "id": "avenue-road-bengaluru",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Avenue Road",
+    "area": "Chickpet",
+    "circuit": "Avenue Road and Pete churches",
+    "tags": [
+     "market",
+     "books",
+     "pete"
+    ],
+    "crowd": "Very crowded",
+    "duration": "1 hour",
+    "overview": "A busy trading street in Chickpet that was earlier called Doddapete, known for used books, garments, textiles, jewellery and pawnbroking.",
+    "whyFamous": "A cross-section of the old Pete market district, with the Rice Memorial Church and temples and dargahs on or near it.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Very congested; visit on foot or by metro.",
+    "mapQuery": "Avenue Road, Chickpet, Bengaluru",
+    "nearby": [
+     "rice-memorial-church",
+     "hudson-memorial-church",
+     "bangalore-fort",
+     "tipu-sultan-summer-palace",
+     "kote-venkataramana-temple",
+     "kote-jalakanteshwara-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "rice-memorial-church",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Rice Memorial Church",
+    "area": "Avenue Road, Pete",
+    "circuit": "Avenue Road and Pete churches",
+    "tags": [
+     "church",
+     "heritage",
+     "colonial"
+    ],
+    "crowd": "Quiet",
+    "duration": "20 minutes",
+    "overview": "A colonial stone church on Avenue Road, set among temples, dargahs and bookshops in the market district.",
+    "whyFamous": "Named after the London Missionary Society missionary Rev. Benjamin Holt Rice, a Canarese scholar and educator.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Check visiting hours locally.",
+    "mapQuery": "Rice Memorial Church, Avenue Road, Bengaluru",
+    "nearby": [
+     "avenue-road-bengaluru",
+     "hudson-memorial-church",
+     "bangalore-fort",
+     "tipu-sultan-summer-palace",
+     "kote-venkataramana-temple",
+     "kote-jalakanteshwara-temple"
+    ],
+    "history": "It stands on the site of the London Mission Canarese Chapel built by Rev. Rice, which itself replaced the first Canarese chapel built by William Campbell in 1834.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Rice_Memorial_Church"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rice_Memorial_Church,_Bangalore.jpg",
+     "caption": "The Rice Memorial Church on Avenue Road"
+    }
+   ]
+  },
+  {
+   "id": "hudson-memorial-church",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Hudson Memorial Church",
+    "area": "Hudson Circle",
+    "circuit": "Avenue Road and Pete churches",
+    "tags": [
+     "church",
+     "heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "20 minutes",
+    "overview": "A Kannada Church of South India church at Hudson Circle near Cubbon Park.",
+    "whyFamous": "Named after Rev. Josiah Hudson, a missionary who started many Canarese schools in the Pete.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Check visiting hours locally.",
+    "mapQuery": "Hudson Memorial Church, Hudson Circle, Bengaluru",
+    "nearby": [
+     "avenue-road-bengaluru",
+     "rice-memorial-church",
+     "bangalore-fort",
+     "tipu-sultan-summer-palace",
+     "kote-venkataramana-temple",
+     "kote-jalakanteshwara-temple"
+    ],
+    "history": "Established in 1904 after moving from Ganikara Street in Nagarathpet; it was earlier the Wesleyan Mission Canarese Chapel.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hudson_Memorial_Church,_Bengaluru"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "lalbagh-botanical-garden",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Lalbagh Botanical Garden",
+    "area": "Basavanagudi / Mavalli",
+    "circuit": "Basavanagudi and Lalbagh",
+    "tags": [
+     "garden",
+     "botanical",
+     "heritage",
+     "flower-show"
+    ],
+    "crowd": "Busy on weekends and during the flower shows",
+    "duration": "2-3 hours",
+    "overview": "A botanical garden of about 240 acres with old trees, a lake, a rock topped by a Kempegowda-era watchtower, and a central Glass House.",
+    "whyFamous": "It hosts two flower shows around Republic Day (26 January) and Independence Day (15 August), and is home to many wild birds. The rock is about 3,000 million years old.",
+    "bestTime": "Early morning, October to February, is coolest; avoid midday heat in March to May. Gates and entry rules change, so check locally.",
+    "notes": "Entry fees and flower-show dates change; check locally.",
+    "mapQuery": "Lalbagh Botanical Garden, Bengaluru",
+    "nearby": [
+     "bull-temple-basavanagudi",
+     "bugle-rock",
+     "gavi-gangadhareshwara-temple",
+     "ragigudda-anjaneya-temple",
+     "banashankari-amma-temple-bengaluru",
+     "gandhi-bazaar",
+     "vv-puram-food-street"
+    ],
+    "history": "Hyder Ali commissioned it in 1760 and his son Tipu Sultan completed it, modelling it on Mughal gardens. Made the Government Botanical Garden in August 1856 under Mark Cubbon, it was run by Kew-trained horticulturists, and the iron-framed Glass House and bandstand were added in 1890-91.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Lal_Bagh"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Appu_the_Kannadiga,Namma_Rajakumara.jpg",
+     "caption": "The Glass House at Lalbagh"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bangalore_Lalbagh_IMG_1796.JPG",
+     "caption": "Flower-lined entrance avenue in Lalbagh"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flower_show_at_Lalbagh_botanical_garden_2026_(30725).jpg",
+     "caption": "Flower display during the Lalbagh flower show"
+    }
+   ]
+  },
+  {
+   "id": "bull-temple-basavanagudi",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Bull Temple (Dodda Basavana Gudi) and Dodda Ganesha",
+    "area": "Basavanagudi, Bull Temple Road",
+    "circuit": "Basavanagudi and Lalbagh",
+    "tags": [
+     "temple",
+     "nandi",
+     "heritage"
+    ],
+    "crowd": "Busy on weekends; very crowded at the groundnut fair",
+    "duration": "45 minutes",
+    "overview": "A temple to Nandi, Shiva's bull, with a granite monolith about 15 feet high, polished with charcoal and oil, in a shrine in Vijayanagara style. A Ganesha shrine stands close by.",
+    "whyFamous": "Every year on the last Monday and Tuesday of the month of Karthika a groundnut fair (Kadalekaayi Parishe) is held here.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "The Dodda Ganesha shrine is part of the same precinct per the source. Bugle Rock and its park are right beside the temple.",
+    "mapQuery": "Dodda Basavana Gudi Bull Temple, Basavanagudi, Bengaluru",
+    "nearby": [
+     "lalbagh-botanical-garden",
+     "bugle-rock",
+     "gavi-gangadhareshwara-temple",
+     "ragigudda-anjaneya-temple",
+     "banashankari-amma-temple-bengaluru",
+     "gandhi-bazaar",
+     "vv-puram-food-street"
+    ],
+    "history": "Built in 1537 by Kempe Gowda under the Vijayanagara Empire; the present tower was added in the early 20th century.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Dodda_Basavana_Gudi"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kadlekai_Parishe.jpg",
+     "caption": "Groundnuts at the Kadalekaayi Parishe fair at the Bull Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detail_of_the_Bull_Temple,_Bangalore,_India.jpg",
+     "caption": "Sculpted figures on the temple tower"
+    }
+   ]
+  },
+  {
+   "id": "bugle-rock",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Bugle Rock (Kahale Bande)",
+    "area": "Basavanagudi",
+    "circuit": "Basavanagudi and Lalbagh",
+    "tags": [
+     "rock",
+     "park",
+     "geology",
+     "viewpoint"
+    ],
+    "crowd": "Moderate; busy at sunrise and evenings",
+    "duration": "45 minutes",
+    "overview": "A massive gneiss rock in a park in Basavanagudi that rises abruptly from the ground, with a view over the city.",
+    "whyFamous": "It is estimated at about 3,000 million years old, and was the southern watchtower of Kempe Gowda II's four towers: a sentry would blow a bugle at sunset and hold a torch.",
+    "bestTime": "Early morning, October to February, is coolest; avoid midday heat in March to May. Gates and entry rules change, so check locally.",
+    "notes": "The Bull Temple stands inside the same park.",
+    "mapQuery": "Bugle Rock Park, Basavanagudi, Bengaluru",
+    "nearby": [
+     "lalbagh-botanical-garden",
+     "bull-temple-basavanagudi",
+     "gavi-gangadhareshwara-temple",
+     "ragigudda-anjaneya-temple",
+     "banashankari-amma-temple-bengaluru",
+     "gandhi-bazaar",
+     "vv-puram-food-street"
+    ],
+    "history": "Kempe Gowda II, who came to power in 1585, is credited with four watchtowers marking the limits of Bangalore, one of them on Bugle Rock.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bugle_Rock"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:BugleRock1.JPG",
+     "caption": "The rock outcrop at Bugle Rock park"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bugle_Rock_Kahale.jpg",
+     "caption": "The bugle sculpture in the park"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:SChapman1982_Buglerock_Open_Gym.jpg",
+     "caption": "An open-air gym and trees in Bugle Rock park"
+    }
+   ]
+  },
+  {
+   "id": "gavi-gangadhareshwara-temple",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Gavi Gangadhareshwara Temple",
+    "area": "Gavipuram",
+    "circuit": "Basavanagudi and Lalbagh",
+    "tags": [
+     "temple",
+     "cave-temple",
+     "shiva"
+    ],
+    "crowd": "Crowded on Makara Sankranti",
+    "duration": "30-45 minutes",
+    "overview": "A Shiva cave temple cut into a monolithic rock in Gavipuram, with giant sun and moon discs on granite pillars in the forecourt and carved Nandi pillars.",
+    "whyFamous": "On the day of Makara Sankranti the sun's rays fall on the Shivalinga in the shrine.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Expect a very large crowd around the 14 January Makara Sankranti.",
+    "mapQuery": "Gavi Gangadhareshwara Temple, Gavipuram, Bengaluru",
+    "nearby": [
+     "lalbagh-botanical-garden",
+     "bull-temple-basavanagudi",
+     "bugle-rock",
+     "ragigudda-anjaneya-temple",
+     "banashankari-amma-temple-bengaluru",
+     "gandhi-bazaar",
+     "vv-puram-food-street"
+    ],
+    "history": "Tradition credits the sages Gautama and Bharadwaja in the Vedic period; the temple was renovated in the 16th century by Kempe Gowda in thanks after his release from five years' imprisonment by Rama Raya. Paintings by Thomas and William Daniell dated 1 May 1792 show it had additions by then.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gavi_Gangadhareshwara_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:GGTemple2.jpg",
+     "caption": "The stone sun disc in the forecourt of the Gavi Gangadhareshwara Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_Gopuras_(towers)_above_the_caves_of_the_main_shrines_of_Gavigangadreswara_temple_in_Bangalore.jpg",
+     "caption": "Carved temple wall and pillar"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:GGTemple1.jpg",
+     "caption": "A small shrine tower in the temple complex"
+    }
+   ]
+  },
+  {
+   "id": "ragigudda-anjaneya-temple",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Ragigudda Anjaneya Temple",
+    "area": "Jayanagar 9th Block",
+    "circuit": "Basavanagudi and Lalbagh",
+    "tags": [
+     "temple",
+     "hanuman",
+     "hill"
+    ],
+    "crowd": "Crowded on Saturdays",
+    "duration": "45 minutes",
+    "overview": "A Hanuman temple on a hillock across five acres in Jayanagar, with shrines to Rama, Sita and Lakshmana, a lingam, and a Trimurti shrine carved on large rocks.",
+    "whyFamous": "The hillock's name recalls a legend in which a heap of ragi (finger millet) given in alms turned into the hill.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "The legend is traditional, not a dated record.",
+    "mapQuery": "Ragigudda Anjaneya Temple, Jayanagar, Bengaluru",
+    "nearby": [
+     "lalbagh-botanical-garden",
+     "bull-temple-basavanagudi",
+     "bugle-rock",
+     "gavi-gangadhareshwara-temple",
+     "banashankari-amma-temple-bengaluru",
+     "gandhi-bazaar",
+     "vv-puram-food-street"
+    ],
+    "history": "Local tradition, as recorded in the source, ties the hill to a pious woman named Sudharma who gave ragi to the Trimurti.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ragigudda_Anjaneya_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ragigudda_Anjaneya_Temple_(2026)_05.jpg",
+     "caption": "The temple towers above the rock of Ragigudda hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ragigudda_Anjaneya_Temple_(2026)_01.jpg",
+     "caption": "The entrance arch of the temple precinct"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ragigudda_temple,_Bangalore_(2025)_20.jpg",
+     "caption": "Inside the main temple hall"
+    }
+   ]
+  },
+  {
+   "id": "banashankari-amma-temple-bengaluru",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Banashankari Amma Temple",
+    "area": "Banashankari, Kanakapura Road",
+    "circuit": "Basavanagudi and Lalbagh",
+    "tags": [
+     "temple",
+     "shakti",
+     "goddess"
+    ],
+    "crowd": "Crowded on Fridays and festivals",
+    "duration": "30 minutes",
+    "overview": "The goddess temple on Kanakapura Road that gives the Banashankari locality its name.",
+    "whyFamous": "It is one of Bangalore's well-known temples; devotees offer around 350 sarees a week (2012 figure), auctioned on Fridays for temple development.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Do not confuse it with the Banashankari temple near Badami in Bagalkot district.",
+    "mapQuery": "Banashankari Amma Temple, Kanakapura Road, Bengaluru",
+    "nearby": [
+     "lalbagh-botanical-garden",
+     "bull-temple-basavanagudi",
+     "bugle-rock",
+     "gavi-gangadhareshwara-temple",
+     "ragigudda-anjaneya-temple",
+     "gandhi-bazaar",
+     "vv-puram-food-street"
+    ],
+    "history": "The temple was constructed by Subramanya Shetty in 1915.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Banashankari,_Bangalore"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "gandhi-bazaar",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Gandhi Bazaar and DVG Road",
+    "area": "Basavanagudi",
+    "circuit": "Basavanagudi and Lalbagh",
+    "tags": [
+     "market",
+     "flowers",
+     "food"
+    ],
+    "crowd": "Busy; very crowded around festivals",
+    "duration": "1-2 hours",
+    "overview": "A market area in Basavanagudi known for flower and condiment stalls, fruit, vegetables, cloth shops and old restaurants.",
+    "whyFamous": "The famous Vidyarthi Bhavan eatery here dates from 1943. The market runs from about 6 am to 9 pm.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Hours are from the encyclopaedia; check locally.",
+    "mapQuery": "Gandhi Bazaar, Basavanagudi, Bengaluru",
+    "nearby": [
+     "lalbagh-botanical-garden",
+     "bull-temple-basavanagudi",
+     "bugle-rock",
+     "gavi-gangadhareshwara-temple",
+     "ragigudda-anjaneya-temple",
+     "banashankari-amma-temple-bengaluru",
+     "vv-puram-food-street"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gandhi_Bazaar_Circle.jpg",
+     "caption": "A busy street junction at Gandhi Bazaar"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "vv-puram-food-street",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "VV Puram Food Street (Thindi Beedi)",
+    "area": "Visveswarapura, Basavanagudi",
+    "circuit": "Basavanagudi and Lalbagh",
+    "tags": [
+     "food",
+     "street"
+    ],
+    "crowd": "Busy after 6 pm",
+    "duration": "1-1.5 hours",
+    "overview": "A short street with over 20 stalls in under 150 metres, serving vegetarian street food and sweets.",
+    "whyFamous": "Locally called Thindi Beedi, with an Avarekai Mela each winter around December and January for dishes made with hyacinth beans.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Busy evenings; check which stalls are open.",
+    "mapQuery": "VV Puram Food Street, Bengaluru",
+    "nearby": [
+     "lalbagh-botanical-garden",
+     "bull-temple-basavanagudi",
+     "bugle-rock",
+     "gavi-gangadhareshwara-temple",
+     "ragigudda-anjaneya-temple",
+     "banashankari-amma-temple-bengaluru",
+     "gandhi-bazaar"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tindi_Beedi,_Bangalooru.JPG",
+     "caption": "Evening at VV Puram Food Street"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kach_Dabeli_-_VV_Puram_Food_Street,_Bangalore_-_Karnataka_-_PXL5846.jpg",
+     "caption": "Street food from the stalls"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kadu-malleshwara-temple",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Kadu Malleshwara Temple",
+    "area": "Malleshwaram",
+    "circuit": "Malleshwaram and the north-west",
+    "tags": [
+     "temple",
+     "shiva",
+     "heritage"
+    ],
+    "crowd": "Crowded on Shivaratri",
+    "duration": "30 minutes",
+    "overview": "A 17th-century Dravidian Shiva temple in Malleshwaram, set in thick greenery (Kadu means forest).",
+    "whyFamous": "Malleshwaram takes its name from this temple. Shivaratri draws thousands of devotees.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Close to the Nandi Tirtha and Gangamma temples on 2nd Temple Street.",
+    "mapQuery": "Kadu Malleshwara Temple, Malleshwaram, Bengaluru",
+    "nearby": [
+     "nandi-tirtha-malleshwaram",
+     "gangamma-devi-temple-malleshwaram",
+     "sankey-tank",
+     "iskcon-bengaluru",
+     "bangalore-fort",
+     "tipu-sultan-summer-palace"
+    ],
+    "history": "Developed in 1669 by Venkoji, the step-brother of the Maratha king Shivaji.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kadu_Malleshwara_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:9th_Malleshwaram_Kadalekai_Parishe,_Bangalore_(2025)_125.jpg",
+     "caption": "The shrine and forecourt of the Kadu Malleshwara Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:9th_Malleshwaram_Kadalekai_Parishe,_Bangalore_(2025)_135.jpg",
+     "caption": "Entrance doorway of the temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serpent_worship_at_Kadu_Mallikarjuna_Temple.jpg",
+     "caption": "Rows of snake stones in the temple grounds"
+    }
+   ]
+  },
+  {
+   "id": "nandi-tirtha-malleshwaram",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Dakshinamukha Nandi Tirtha Kalyani",
+    "area": "Malleshwaram, 2nd Temple Street",
+    "circuit": "Malleshwaram and the north-west",
+    "tags": [
+     "temple",
+     "tirtha",
+     "nandi"
+    ],
+    "crowd": "Quiet",
+    "duration": "20 minutes",
+    "overview": "A small temple opposite the Gangamma temple with a south-facing Nandi from whose mouth water flows onto a Shivalinga and into a stepped tank.",
+    "whyFamous": "The stream is held to be the source of the Vrishabhavati river. The temple was rediscovered in 1997 after being buried for 400 years.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Short sourced entry.",
+    "mapQuery": "Dakshinamukha Nandi Tirtha Kalyani Kshetra, Malleshwaram, Bengaluru",
+    "nearby": [
+     "kadu-malleshwara-temple",
+     "gangamma-devi-temple-malleshwaram",
+     "sankey-tank",
+     "iskcon-bengaluru",
+     "bangalore-fort",
+     "tipu-sultan-summer-palace"
+    ],
+    "history": "The temple was rediscovered in 1997 after being buried for about 400 years.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sri_Dakshinamukha_Nandi_Tirtha_Kalyani_Kshetra"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nandi-Tirtha-Temple-Malleswaram-Bangalore_(1).jpg",
+     "caption": "The gate of the Nandi Tirtha temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nandi-teertha-temple_(1).jpg",
+     "caption": "The Nandi inside the temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nandi-teertha-temple_(4).jpg",
+     "caption": "The stepped tank inside the temple"
+    }
+   ]
+  },
+  {
+   "id": "gangamma-devi-temple-malleshwaram",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Sri Gangamma Devi Temple",
+    "area": "Malleshwaram",
+    "circuit": "Malleshwaram and the north-west",
+    "tags": [
+     "temple",
+     "goddess"
+    ],
+    "crowd": "Crowded during the jathre",
+    "duration": "20 minutes",
+    "overview": "A temple to Gangamma, a local goddess of Bangalore, near the Kadu Malleshwara temple, with smaller shrines to Ganesha, Subramanya and the Navagrahas.",
+    "whyFamous": "The annual Gangamma jathre has been held around Malleshwaram since 1928.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Short sourced entry.",
+    "mapQuery": "Sri Gangamma Devi Temple, Malleshwaram, Bengaluru",
+    "nearby": [
+     "kadu-malleshwara-temple",
+     "nandi-tirtha-malleshwaram",
+     "sankey-tank",
+     "iskcon-bengaluru",
+     "bangalore-fort",
+     "tipu-sultan-summer-palace"
+    ],
+    "history": "The jathre in Malleshwaram has been held since 1928, and a permanent temple was consecrated in 2004.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sri_Gangamma_Devi_Temple"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "sankey-tank",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "Sankey Tank",
+    "area": "Malleshwaram, Sadashivanagar",
+    "circuit": "Malleshwaram and the north-west",
+    "tags": [
+     "lake",
+     "walk",
+     "birds"
+    ],
+    "crowd": "Busy mornings and evenings",
+    "duration": "1 hour",
+    "overview": "An artificial lake of about 15 hectares between Malleshwaram, Vyalikaval and Sadashivanagar with a walking path.",
+    "whyFamous": "It was built to secure the city's water supply and is a local favourite for walks.",
+    "bestTime": "October to February is best for birds and cooler walks; water levels and access vary by season.",
+    "notes": "Gate timings and entry rules apply; check locally.",
+    "mapQuery": "Sankey Tank, Bengaluru",
+    "nearby": [
+     "kadu-malleshwara-temple",
+     "nandi-tirtha-malleshwaram",
+     "gangamma-devi-temple-malleshwaram",
+     "iskcon-bengaluru",
+     "bangalore-fort",
+     "tipu-sultan-summer-palace"
+    ],
+    "history": "Built in 1882 by Col. Richard Hieram Sankey of the Madras Sappers to meet Bangalore's water needs; it was also known as Gandhadhakotikere, after the nearby Government Sandalwood Depot.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sankey_tank"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_of_Bangalore.jpg",
+     "caption": "Sunset over Sankey Tank"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sankey_Tank.jpeg.jpg",
+     "caption": "The Sankey Tank promenade at dusk"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ducks_coming_out_of_their_nest.JPG",
+     "caption": "A floating bird platform in the tank"
+    }
+   ]
+  },
+  {
+   "id": "iskcon-bengaluru",
+   "destinationId": "old-bengaluru",
+   "fields": {
+    "name": "ISKCON Temple (Hare Krishna Hill)",
+    "area": "Rajajinagar",
+    "circuit": "Malleshwaram and the north-west",
+    "tags": [
+     "temple",
+     "krishna",
+     "modern"
+    ],
+    "crowd": "Very crowded on weekends and festivals",
+    "duration": "1-2 hours",
+    "overview": "One of the largest Krishna temples in the world, dedicated to Radha and Krishna, on a hillock called Hare Krishna Hill.",
+    "whyFamous": "A large, modern complex run by the ISKCON society.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "The tourist page lists it as Hare Krishna Hill. Queues on weekends can be long; check locally.",
+    "mapQuery": "ISKCON Temple Bangalore, Hare Krishna Hill, Rajajinagar",
+    "nearby": [
+     "kadu-malleshwara-temple",
+     "nandi-tirtha-malleshwaram",
+     "gangamma-devi-temple-malleshwaram",
+     "sankey-tank",
+     "bangalore-fort",
+     "tipu-sultan-summer-palace"
+    ],
+    "history": "Inaugurated in May 1997 by President Shankar Dayal Sharma.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/ISKCON_Temple,_Bengaluru"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ISKCON_Bangalore_Temple.jpg",
+     "caption": "The ISKCON temple lit up at night"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:JBSBangalore.jpg",
+     "caption": "Deities decorated at the ISKCON temple"
+    }
+   ]
+  },
+  {
+   "id": "bengaluru-palace",
+   "destinationId": "north-bengaluru",
+   "fields": {
+    "name": "Bengaluru Palace",
+    "area": "Palace Grounds, near Mekhri Circle",
+    "circuit": "Palace and Hebbal",
+    "tags": [
+     "palace",
+     "heritage",
+     "royal"
+    ],
+    "crowd": "Busy on event days",
+    "duration": "1-2 hours",
+    "overview": "A 19th-century Wadiyar palace in Tudor Revival style, based on Windsor Castle, with fortified towers, turreted parapets and 34 rooms with intricate woodwork.",
+    "whyFamous": "It is open to visitors and its large grounds host concerts, exhibitions and fairs. An amusement park is inside the grounds.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "The district tourism page lists it. Entry fee and the camera fee vary and closure days are reported (Mondays in one listing); check locally.",
+    "mapQuery": "Bengaluru Palace, Bengaluru",
+    "nearby": [
+     "hebbal-lake",
+     "ananda-lingeshwara-temple-hebbal",
+     "jakkur-lake",
+     "puttenahalli-lake-yelahanka",
+     "yelahanka-venugopala-swamy-temple",
+     "hesaraghatta-lake"
+    ],
+    "history": "Commissioned in 1873 for Chamarajendra Wadiyar X, Maharaja of Mysore, on land owned by the linguist John Garrett, and completed in 1878 at a cost of about Rs 1 million; the built-up area is 45,000 sq ft.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bengaluru_Palace"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:BANGALORE_PALACE.jpg",
+     "caption": "The Tudor-style facade of Bengaluru Palace"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bangalore_Palace_Interior_4870.jpg",
+     "caption": "Courtyard with arches and a patterned floor inside the palace"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bangalore_palace3221.jpg",
+     "caption": "The fortified entrance towers"
+    }
+   ]
+  },
+  {
+   "id": "hebbal-lake",
+   "destinationId": "north-bengaluru",
+   "fields": {
+    "name": "Hebbal Lake",
+    "area": "Hebbal, Bellary Road",
+    "circuit": "Palace and Hebbal",
+    "tags": [
+     "lake",
+     "birds"
+    ],
+    "crowd": "Moderate; busy at weekends",
+    "duration": "1 hour",
+    "overview": "A lake in north Bengaluru at the Bellary Road and Outer Ring Road junction, favoured by waterbirds such as spot-billed pelican, Eurasian spoonbill, grey and purple herons and little grebe.",
+    "whyFamous": "A convenient birdwatching stop; the nearby Bhoopasandra inscription of the 8th century suggests the lake area is old.",
+    "bestTime": "October to February is best for birds and cooler walks; water levels and access vary by season.",
+    "notes": "Water and access conditions vary; check locally.",
+    "mapQuery": "Hebbal Lake, Bengaluru",
+    "nearby": [
+     "bengaluru-palace",
+     "ananda-lingeshwara-temple-hebbal",
+     "jakkur-lake",
+     "puttenahalli-lake-yelahanka",
+     "yelahanka-venugopala-swamy-temple",
+     "hesaraghatta-lake"
+    ],
+    "history": "An inscription of the 8th century found near the lake, studied by epigraphist P. V. Krishnamurthy, records a grant to a Durga idol near the lake bund.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hebbal_Lake,_Bengaluru"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hebbal_lake_water.jpg",
+     "caption": "The open water of Hebbal Lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hebbal_MS-012_5_1_3_15_J_0026.jpg",
+     "caption": "An old photograph of the lake and bund"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardeola_grayii_009.jpg",
+     "caption": "A bird at the lake edge"
+    }
+   ]
+  },
+  {
+   "id": "ananda-lingeshwara-temple-hebbal",
+   "destinationId": "north-bengaluru",
+   "fields": {
+    "name": "Sri Ananda Lingeshwara Temple",
+    "area": "Ananda Giri Hill, Hebbal",
+    "circuit": "Palace and Hebbal",
+    "tags": [
+     "temple",
+     "shiva",
+     "hill",
+     "cave"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A Shiva temple on a small hill, Ananda Giri, near Hebbal, with a cave shrine to Kala Bhairaveshwara and a Ganesha temple on the west side.",
+    "whyFamous": "A quiet hilltop temple within the city.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Short sourced entry.",
+    "mapQuery": "Sri Ananda Lingeshwara Temple, Hebbal, Bengaluru",
+    "nearby": [
+     "bengaluru-palace",
+     "hebbal-lake",
+     "jakkur-lake",
+     "puttenahalli-lake-yelahanka",
+     "yelahanka-venugopala-swamy-temple",
+     "hesaraghatta-lake"
+    ],
+    "history": "The source says it originated in the 13th century in the Chola era and was renovated in 2000, 2009 and 2012; the Kala Bhairava idol was installed in the cave in 2013.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sri_Ananda_Lingeshwara_Temple"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "jakkur-lake",
+   "destinationId": "north-bengaluru",
+   "fields": {
+    "name": "Jakkur Lake",
+    "area": "Jakkur",
+    "circuit": "Yelahanka and Jakkur",
+    "tags": [
+     "lake",
+     "birds",
+     "walk"
+    ],
+    "crowd": "Moderate",
+    "duration": "1-1.5 hours",
+    "overview": "One of the biggest lakes in north Bengaluru, about 35 hectares with several islands and a walking loop of about 4 km.",
+    "whyFamous": "A bird-rich lake with islands; it is open in two time slots a day.",
+    "bestTime": "October to February is best for birds and cooler walks; water levels and access vary by season.",
+    "notes": "The article gives open hours of 6-9 am and 4-7 pm; check locally.",
+    "mapQuery": "Jakkur Lake, Bengaluru",
+    "nearby": [
+     "puttenahalli-lake-yelahanka",
+     "yelahanka-venugopala-swamy-temple",
+     "bengaluru-palace",
+     "hebbal-lake",
+     "ananda-lingeshwara-temple-hebbal",
+     "hesaraghatta-lake"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jakkur_lake,_Bangalore_(2025)_14.jpg",
+     "caption": "An island in Jakkur Lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jakkur_lake,_Bangalore_(2025)_23.jpg",
+     "caption": "The lake seen through the shoreline plants"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jakkur_lake,_Bangalore_(2025)_01.jpg",
+     "caption": "The walking track beside the lake"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "puttenahalli-lake-yelahanka",
+   "destinationId": "north-bengaluru",
+   "fields": {
+    "name": "Puttenahalli Lake (Yelahanka)",
+    "area": "Yelahanka",
+    "circuit": "Yelahanka and Jakkur",
+    "tags": [
+     "lake",
+     "birds"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A 10-hectare lake near Yelahanka, 14 km north of the city centre, with a local trust working to protect its birds.",
+    "whyFamous": "A small birding lake; not to be confused with the Puttenahalli lake in JP Nagar.",
+    "bestTime": "October to February is best for birds and cooler walks; water levels and access vary by season.",
+    "notes": "Check access locally.",
+    "mapQuery": "Puttenahalli Lake, Yelahanka, Bengaluru",
+    "nearby": [
+     "jakkur-lake",
+     "yelahanka-venugopala-swamy-temple",
+     "bengaluru-palace",
+     "hebbal-lake",
+     "ananda-lingeshwara-temple-hebbal",
+     "hesaraghatta-lake"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "yelahanka-venugopala-swamy-temple",
+   "destinationId": "north-bengaluru",
+   "fields": {
+    "name": "Venugopala Swamy Temple, Yelahanka",
+    "area": "Old Yelahanka",
+    "circuit": "Yelahanka and Jakkur",
+    "tags": [
+     "temple",
+     "heritage",
+     "vishnu"
+    ],
+    "crowd": "Quiet",
+    "duration": "20-30 minutes",
+    "overview": "An old temple in Yelahanka, the home town of Kempegowda, mentioned as a survivor of the town's past; a street near it is still called Kote Beedi (Fort Street).",
+    "whyFamous": "Yelahanka is where the Nadaprabhu Kempegowda I began before moving his capital to Bengaluru.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Thin entry from one source; a second source for opening hours and details was not found. Check locally.",
+    "mapQuery": "Venugopala Swamy Temple, Yelahanka, Bengaluru",
+    "nearby": [
+     "jakkur-lake",
+     "puttenahalli-lake-yelahanka",
+     "bengaluru-palace",
+     "hebbal-lake",
+     "ananda-lingeshwara-temple-hebbal",
+     "hesaraghatta-lake"
+    ],
+    "history": "The source names the temple as a testimony to Yelahanka's rich past; it gives no building date.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Yelahanka"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "hesaraghatta-lake",
+   "destinationId": "north-bengaluru",
+   "fields": {
+    "name": "Hesaraghatta Lake and Grasslands",
+    "area": "Hesaraghatta",
+    "circuit": "Hesaraghatta and the north-west",
+    "tags": [
+     "lake",
+     "grassland",
+     "birds",
+     "reservoir"
+    ],
+    "crowd": "Quiet on weekdays",
+    "duration": "2 hours",
+    "overview": "A reservoir 18 km north-west of Bengaluru across the Arkavathy river, part of the Hesaraghatta Grasslands Conservation Reserve, with harriers, eagles and winter migrants over the grassland.",
+    "whyFamous": "It once supplied the city's drinking water. It was dry by 2020 and filled again in 2022 after 23 years.",
+    "bestTime": "October to February is best for birds and cooler walks; water levels and access vary by season.",
+    "notes": "Driving cars onto the lake bed to photograph birds has damaged the grassland; stay on paths. Water levels vary.",
+    "mapQuery": "Hesaraghatta Lake, Bengaluru",
+    "nearby": [
+     "nrityagram",
+     "bengaluru-palace",
+     "hebbal-lake",
+     "ananda-lingeshwara-temple-hebbal",
+     "jakkur-lake",
+     "puttenahalli-lake-yelahanka"
+    ],
+    "history": "Created in 1894 by damming the Arkavathy as the Chamarajendra Water Works, planned by Dewan K. Seshadri Iyer and chief engineer M. C. Hutchins; a second reservoir at T. G. Halli was built downstream in 1925 when it began drying.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hesaraghatta_Lake"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hesarghatta_Lake_Pump_House.jpg",
+     "caption": "The inlet tower in Hesaraghatta Lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:HessarghattaAqueduct.jpg",
+     "caption": "The old brick aqueduct near the lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hessarghatta_Lake_(50935033881).jpg",
+     "caption": "Wetland and open water at Hesaraghatta"
+    }
+   ]
+  },
+  {
+   "id": "nrityagram",
+   "destinationId": "north-bengaluru",
+   "fields": {
+    "name": "Nrityagram Dance Village",
+    "area": "Hesaraghatta",
+    "circuit": "Hesaraghatta and the north-west",
+    "tags": [
+     "dance",
+     "culture",
+     "architecture"
+    ],
+    "crowd": "Quiet; by arrangement",
+    "duration": "2 hours",
+    "overview": "India's first modern gurukul for Indian classical dance, a residential dance village designed by architect Gerard da Cunha near Hesaraghatta Lake, 30 km from Bengaluru.",
+    "whyFamous": "Students train in Odissi, Mohiniattam, Kathak, Bharatanatyam, Kuchipudi, Kathakali and Manipuri.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "A working school; visits and performances are by arrangement, so check with the institution before travelling.",
+    "mapQuery": "Nrityagram, Hesaraghatta, Bengaluru",
+    "nearby": [
+     "hesaraghatta-lake",
+     "bengaluru-palace",
+     "hebbal-lake",
+     "ananda-lingeshwara-temple-hebbal",
+     "jakkur-lake",
+     "puttenahalli-lake-yelahanka"
+    ],
+    "history": "Set up in 1985 by the Odissi dancer Protima Gauri on land leased by the state government.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Nrityagram"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buildings_in_the_Nrityagram_Dance_Community.jpg",
+     "caption": "A path and stone-roofed cottage at Nrityagram"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nrityagram2.jpg",
+     "caption": "Thatched village-style huts and stone seats"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sculptures_in_the_garden_at_the_Nrityagram_Dance_Community.jpg",
+     "caption": "Sculpture garden at Nrityagram"
+    }
+   ]
+  },
+  {
+   "id": "ulsoor-lake",
+   "destinationId": "east-bengaluru",
+   "fields": {
+    "name": "Ulsoor Lake (Halasuru Lake)",
+    "area": "Halasuru, near MG Road",
+    "circuit": "Ulsoor and the Cantonment east",
+    "tags": [
+     "lake",
+     "boating",
+     "heritage"
+    ],
+    "crowd": "Busy evenings and weekends",
+    "duration": "1-1.5 hours",
+    "overview": "One of the biggest lakes in Bengaluru, about 50 hectares with several islands, close to MG Road.",
+    "whyFamous": "It dates to Kempe Gowda's time, but the present lake was shaped by the Commissioner Lewin Bentham Bowring.",
+    "bestTime": "October to February is best for birds and cooler walks; water levels and access vary by season.",
+    "notes": "Pollution has been a recurring problem; check boating and access locally.",
+    "mapQuery": "Ulsoor Lake, Bengaluru",
+    "nearby": [
+     "halasuru-someshwara-temple",
+     "halasuru-subrahmanya-temple",
+     "ramakrishna-math-ulsoor",
+     "domlur-chokkanathaswamy-temple",
+     "hal-aerospace-museum",
+     "kadugodi-kashi-vishweshwara-temple"
+    ],
+    "history": "The lake is dated to Kempe Gowda's time and the present form was created by Lewin Bentham Bowring. Part is controlled by the Madras Engineer Group and the rest by the BBMP.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ulsoor_Lake"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulsoor_lake_(5392925868).jpg",
+     "caption": "An island in Ulsoor Lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulsoor_Lake_(6136776259).jpg",
+     "caption": "A tree-covered island in the lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rowing_in_Ulsoor_Lake.jpg",
+     "caption": "Boating on Ulsoor Lake"
+    }
+   ]
+  },
+  {
+   "id": "halasuru-someshwara-temple",
+   "destinationId": "east-bengaluru",
+   "fields": {
+    "name": "Halasuru Someshwara Temple",
+    "area": "Halasuru (Ulsoor)",
+    "circuit": "Ulsoor and the Cantonment east",
+    "tags": [
+     "temple",
+     "shiva",
+     "heritage"
+    ],
+    "crowd": "Very crowded at Shivaratri",
+    "duration": "45 minutes",
+    "overview": "One of the old and large Shiva temples of the city, with a Chola-period core and Vijayanagara-period additions including the rajagopura and walls.",
+    "whyFamous": "More than 100,000 visitors come during Shivaratri. Vahanas include a bull, elephant, peacock and snake, and there is a silver chariot.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Check darshan times locally.",
+    "mapQuery": "Halasuru Someshwara Temple, Bengaluru",
+    "nearby": [
+     "ulsoor-lake",
+     "halasuru-subrahmanya-temple",
+     "ramakrishna-math-ulsoor",
+     "domlur-chokkanathaswamy-temple",
+     "hal-aerospace-museum",
+     "kadugodi-kashi-vishweshwara-temple"
+    ],
+    "history": "It dates back to the Chola period; Hiriya Kempe Gowda II made major additions in the late Vijayanagara period, and legend says Kempe Gowda built it on a dream of the deity Someshwara.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Halasuru_Someshwara_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Someshwara_temple.jpg",
+     "caption": "The gopuram and gilded shrine at the Halasuru Someshwara Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mantapa_(hall)_in_Someshwara_temple_(16th_century)_in_Bengaluru.JPG",
+     "caption": "Carved pillared hall inside the temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Depictions_of_the_Girija_Kalyana_(marriage_of_Parvati_to_the_god_Shiva.jpg",
+     "caption": "Relief carvings on the temple wall"
+    }
+   ]
+  },
+  {
+   "id": "halasuru-subrahmanya-temple",
+   "destinationId": "east-bengaluru",
+   "fields": {
+    "name": "Sri Subrahmanya Temple, Halasuru",
+    "area": "Halasuru",
+    "circuit": "Ulsoor and the Cantonment east",
+    "tags": [
+     "temple",
+     "murugan"
+    ],
+    "crowd": "Quiet to moderate",
+    "duration": "20-30 minutes",
+    "overview": "A Murugan temple said to be over 350 years old, close to the Someshwara temple, with the deity as Ananda Murugan flanked by Valli and Devasena.",
+    "whyFamous": "Its image is a replica of Murugan at Thiruthani.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Short sourced entry.",
+    "mapQuery": "Sri Subrahmanya Temple, Halasuru, Bengaluru",
+    "nearby": [
+     "ulsoor-lake",
+     "halasuru-someshwara-temple",
+     "ramakrishna-math-ulsoor",
+     "domlur-chokkanathaswamy-temple",
+     "hal-aerospace-museum",
+     "kadugodi-kashi-vishweshwara-temple"
+    ],
+    "history": "Reputed to be more than 350 years old and said to be older than the Someshwara temple, with a legend of a Mysore maharaja.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sri_Subrahmanya_Temple,_Halasuru"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "ramakrishna-math-ulsoor",
+   "destinationId": "east-bengaluru",
+   "fields": {
+    "name": "Ramakrishna Math, Ulsoor",
+    "area": "Ulsoor",
+    "circuit": "Ulsoor and the Cantonment east",
+    "tags": [
+     "ashram",
+     "spiritual"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A branch of the Ramakrishna Math and Mission in Ulsoor, started in 1906 as Vivekananda Ashrama.",
+    "whyFamous": "A quiet ashram in the east of the city.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Check visiting hours locally.",
+    "mapQuery": "Ramakrishna Math, Ulsoor, Bengaluru",
+    "nearby": [
+     "ulsoor-lake",
+     "halasuru-someshwara-temple",
+     "halasuru-subrahmanya-temple",
+     "domlur-chokkanathaswamy-temple",
+     "hal-aerospace-museum",
+     "kadugodi-kashi-vishweshwara-temple"
+    ],
+    "history": "Ramakrishna disciples leased premises in 1906; on 5 May 1906 Swami Vimalananda declared it an ashram, and it was formally inaugurated on 17 November 1907. It was affiliated to the Math in 1944.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ramakrishna_Math,_Ulsoor"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "domlur-chokkanathaswamy-temple",
+   "destinationId": "east-bengaluru",
+   "fields": {
+    "name": "Chokkanathaswamy Temple, Domlur",
+    "area": "Domlur",
+    "circuit": "Domlur to Whitefield",
+    "tags": [
+     "temple",
+     "vishnu",
+     "inscriptions",
+     "chola"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A Vishnu temple at Domlur with Kannada and Tamil inscriptions, documented in Epigraphia Carnatica; Vijayanagara-style hall and pillars were added later.",
+    "whyFamous": "One of the oldest temples in the city, at least as old as 1200 CE on the evidence of its inscriptions.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Another list attributes the original build to Rajaraja Chola I around 1004, which the main article does not state; treat the Chola date as traditional.",
+    "mapQuery": "Chokkanathaswamy Temple, Domlur, Bengaluru",
+    "nearby": [
+     "hal-aerospace-museum",
+     "kadugodi-kashi-vishweshwara-temple",
+     "sai-baba-brindavan-ashram-kadugodi",
+     "ulsoor-lake",
+     "halasuru-someshwara-temple",
+     "halasuru-subrahmanya-temple"
+    ],
+    "history": "A Tamil inscription of 1270 CE on a door frame records a gift of doors, and an inscription of 1290 CE records donations by the Hoysala Vira Ramanatha. Domlur appears in the inscriptions as Tombalur or Desimanikkapattanam.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Domlur_Chokkanathaswamy_temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Domlur_Chokkanathaswamy_Temple.jpg",
+     "caption": "The Chokkanathaswamy temple at Domlur"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Domlur_Chola_Temple.jpg",
+     "caption": "Old inscription at the temple"
+    }
+   ]
+  },
+  {
+   "id": "hal-aerospace-museum",
+   "destinationId": "east-bengaluru",
+   "fields": {
+    "name": "HAL Aerospace Museum",
+    "area": "HAL Heritage Centre, Old Airport Road",
+    "circuit": "Domlur to Whitefield",
+    "tags": [
+     "museum",
+     "aviation",
+     "family"
+    ],
+    "crowd": "Busy on weekends",
+    "duration": "1.5 hours",
+    "overview": "India's first aerospace museum, with aircraft and helicopters, engine models, flight simulators, a mock air traffic control tower and displays on Indian aviation.",
+    "whyFamous": "It is part of the HAL Heritage Centre and Aerospace Museum, maintained by Hindustan Aeronautics Limited.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "It is on a HAL campus, so ID and security checks apply; check timings locally.",
+    "mapQuery": "HAL Aerospace Museum, Bengaluru",
+    "nearby": [
+     "domlur-chokkanathaswamy-temple",
+     "kadugodi-kashi-vishweshwara-temple",
+     "sai-baba-brindavan-ashram-kadugodi",
+     "ulsoor-lake",
+     "halasuru-someshwara-temple",
+     "halasuru-subrahmanya-temple"
+    ],
+    "history": "Established in 2001.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/HAL_Aerospace_Museum"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:HAL_Heritage_Centre_and_Aerospace_Museum,_Bengaluru,_India_(Ank_Kumar)_05.jpg",
+     "caption": "An old radar structure displayed in the museum grounds"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:HAL_Museum_Bengaluru.jpg",
+     "caption": "The HAL heritage centre building and lawn"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:HAL_heritage_centre_and_aerospace_museum_bangalore_7637.JPG",
+     "caption": "Entrance to the Heritage Centre and Aerospace Museum"
+    }
+   ]
+  },
+  {
+   "id": "kadugodi-kashi-vishweshwara-temple",
+   "destinationId": "east-bengaluru",
+   "fields": {
+    "name": "Kashi Vishweshwara Temple, Kadugodi",
+    "area": "Kadugodi, Whitefield",
+    "circuit": "Domlur to Whitefield",
+    "tags": [
+     "temple",
+     "shiva",
+     "chola"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A Shiva temple at Kadugodi with inscriptions on its base that call the deity Rajadhi Raja Bhangisvaram. The village name comes from the temple in the forest (kadu and gudi).",
+    "whyFamous": "Dated to the Chola king Rajendra Chola's period; its architecture resembles the earlier Ganga style.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Short sourced entry.",
+    "mapQuery": "Kashi Vishweshwara Temple, Kadugodi, Bengaluru",
+    "nearby": [
+     "domlur-chokkanathaswamy-temple",
+     "hal-aerospace-museum",
+     "sai-baba-brindavan-ashram-kadugodi",
+     "ulsoor-lake",
+     "halasuru-someshwara-temple",
+     "halasuru-subrahmanya-temple"
+    ],
+    "history": "The temple dates to the period of Rajendra Chola; inscriptions on the basement name the deity, and the original lingam was stolen and replaced.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kashi_Vishweshwar_Temple,_Kadugodi,_Bengaluru"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple-kadugudi.png",
+     "caption": "The Kashi Vishweshwara temple at Kadugodi"
+    }
+   ]
+  },
+  {
+   "id": "sai-baba-brindavan-ashram-kadugodi",
+   "destinationId": "east-bengaluru",
+   "fields": {
+    "name": "Sri Sathya Sai Baba Brindavan Ashram",
+    "area": "Kadugodi, Whitefield",
+    "circuit": "Domlur to Whitefield",
+    "tags": [
+     "ashram",
+     "spiritual"
+    ],
+    "crowd": "Busy on Thursdays and festivals",
+    "duration": "1 hour",
+    "overview": "The Whitefield-area ashram of Sri Sathya Sai Baba, founded in 1960, with the Sai Ramesh Krishan Hall and the Brindavan campus of the Sri Sathya Sai Institute of Higher Learning.",
+    "whyFamous": "Sai Baba spent summers here, giving discourses to students from 1972 until 2002.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Dress code and entry rules apply; check locally.",
+    "mapQuery": "Brindavan Ashram, Kadugodi, Whitefield, Bengaluru",
+    "nearby": [
+     "domlur-chokkanathaswamy-temple",
+     "hal-aerospace-museum",
+     "kadugodi-kashi-vishweshwara-temple",
+     "ulsoor-lake",
+     "halasuru-someshwara-temple",
+     "halasuru-subrahmanya-temple"
+    ],
+    "history": "Established on 25 June 1960 at Kadugodi, about 24 km from the city centre.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sathya_Sai_Baba"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "bellandur-lake",
+   "destinationId": "east-bengaluru",
+   "fields": {
+    "name": "Bellandur Lake",
+    "area": "Bellandur",
+    "circuit": "Eastern lakes",
+    "tags": [
+     "lake",
+     "environment"
+    ],
+    "crowd": "Quiet; viewing from edges",
+    "duration": "45 minutes",
+    "overview": "The largest lake in Bengaluru, in the south-east, receiving water from three upstream lake chains over a catchment of about 148 sq km.",
+    "whyFamous": "It became known internationally for frothing and fires linked to sewage and industrial effluent.",
+    "bestTime": "October to February is best for birds and cooler walks; water levels and access vary by season.",
+    "notes": "Mainly a viewpoint and environmental landmark, not a recreation lake; water quality is poor.",
+    "mapQuery": "Bellandur Lake, Bengaluru",
+    "nearby": [
+     "varthur-lake",
+     "yele-mallappa-shetty-lake",
+     "ulsoor-lake",
+     "halasuru-someshwara-temple",
+     "halasuru-subrahmanya-temple",
+     "ramakrishna-math-ulsoor"
+    ],
+    "history": "The 1940s saw Catalina amphibious aircraft landing here. Frothing was recorded in 2015-2019 and parts of the lake caught fire in 2015, 2017, 2018 and 2021.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bellandur_Lake"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bellandur_Lake_on_a_foggy_wintery_morning.jpg",
+     "caption": "Marshy waters and boats on Bellandur Lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dying_Lake_Bellandur.jpg",
+     "caption": "Palms and the lake edge at Bellandur"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bellandur_Lake_road_2010.jpg",
+     "caption": "The lake bund road at Bellandur"
+    }
+   ]
+  },
+  {
+   "id": "varthur-lake",
+   "destinationId": "east-bengaluru",
+   "fields": {
+    "name": "Varthur Lake",
+    "area": "Varthur",
+    "circuit": "Eastern lakes",
+    "tags": [
+     "lake",
+     "environment"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A large lake in the eastern outskirts downstream of Bellandur, in the Varthur area close to Whitefield.",
+    "whyFamous": "The area also hosts the Brahmarathotsava of Sri Chennaraya Swamy.",
+    "bestTime": "October to February is best for birds and cooler walks; water levels and access vary by season.",
+    "notes": "Thin entry; water quality and access vary.",
+    "mapQuery": "Varthur Lake, Bengaluru",
+    "nearby": [
+     "bellandur-lake",
+     "yele-mallappa-shetty-lake",
+     "ulsoor-lake",
+     "halasuru-someshwara-temple",
+     "halasuru-subrahmanya-temple",
+     "ramakrishna-math-ulsoor"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_vtr_lake.jpg",
+     "caption": "Sunset over Varthur Lake"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "yele-mallappa-shetty-lake",
+   "destinationId": "east-bengaluru",
+   "fields": {
+    "name": "Yele Mallappa Shetty Lake",
+    "area": "Near KR Puram",
+    "circuit": "Eastern lakes",
+    "tags": [
+     "lake",
+     "heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A large artificial reservoir on the north-east side of the city near KR Puram, crossed by the Old Madras Road.",
+    "whyFamous": "It is named for the philanthropist Yele Mallappa Shetty, a betel leaf merchant who funded it during a drought.",
+    "bestTime": "October to February is best for birds and cooler walks; water levels and access vary by season.",
+    "notes": "Check access locally.",
+    "mapQuery": "Yele Mallappa Shetty Lake, Bengaluru",
+    "nearby": [
+     "bellandur-lake",
+     "varthur-lake",
+     "ulsoor-lake",
+     "halasuru-someshwara-temple",
+     "halasuru-subrahmanya-temple",
+     "ramakrishna-math-ulsoor"
+    ],
+    "history": "The reservoir was built in the early 1900s with a donation from Yele Mallappa Shetty during a drought.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Yele_Mallappa_Shetty_Lake"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yele_Mallappa_Shetty_Lake_2019.jpg",
+     "caption": "The reservoir with water hyacinth in the foreground"
+    }
+   ]
+  },
+  {
+   "id": "hulimavu-cave-temple",
+   "destinationId": "south-bengaluru",
+   "fields": {
+    "name": "Hulimavu Cave Temple",
+    "area": "Hulimavu, Bannerghatta Road",
+    "circuit": "Banashankari, JP Nagar and Bannerghatta Road",
+    "tags": [
+     "temple",
+     "cave",
+     "shiva"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A Shiva cave temple in a natural rock cave on Bannerghatta Road, with a lingam, a Devi, a Ganesha, a dhyana mantapa and the samadhi of a saint.",
+    "whyFamous": "A lesser-known cave shrine inside the city, run by the Sri Sri Bala Gangadaraswami Mutt.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Short entry; the age claims are as given by the source and unverified.",
+    "mapQuery": "Hulimavu Cave Temple, Bannerghatta Road, Bengaluru",
+    "nearby": [
+     "arekere-lake",
+     "puttenahalli-lake-jp-nagar",
+     "sarakki-lake",
+     "ranga-shankara",
+     "indian-music-experience",
+     "kumara-swamy-temple-hanumanthanagar"
+    ],
+    "history": "The source says the cave is claimed to be 2,000 years old as a rock formation, while the temple itself is said to be four to five hundred years old, founded by Balagangadharaswami; a detailed history is not available.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hulimavu_cave_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cave_Temple_Entrance.jpg",
+     "caption": "The entrance of the Hulimavu cave temple"
+    }
+   ]
+  },
+  {
+   "id": "arekere-lake",
+   "destinationId": "south-bengaluru",
+   "fields": {
+    "name": "Arekere Lake",
+    "area": "Arekere, Hulimavu",
+    "circuit": "Banashankari, JP Nagar and Bannerghatta Road",
+    "tags": [
+     "lake",
+     "walk"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A small lake of about 25 acres (originally about 37) in Arekere-Hulimavu, with a perimeter of about 3 km.",
+    "whyFamous": "A neighbourhood walking and bird lake.",
+    "bestTime": "October to February is best for birds and cooler walks; water levels and access vary by season.",
+    "notes": "Short sourced entry.",
+    "mapQuery": "Arekere Lake, Bengaluru",
+    "nearby": [
+     "hulimavu-cave-temple",
+     "puttenahalli-lake-jp-nagar",
+     "sarakki-lake",
+     "ranga-shankara",
+     "indian-music-experience",
+     "kumara-swamy-temple-hanumanthanagar"
+    ],
+    "history": "It was possibly built about 100 years ago; encroachment has reduced its extent.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Arekere_Lake"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "puttenahalli-lake-jp-nagar",
+   "destinationId": "south-bengaluru",
+   "fields": {
+    "name": "Puttenahalli Lake (JP Nagar)",
+    "area": "JP Nagar 7th Phase",
+    "circuit": "Banashankari, JP Nagar and Bannerghatta Road",
+    "tags": [
+     "lake",
+     "birds",
+     "community"
+    ],
+    "crowd": "Quiet to moderate",
+    "duration": "1 hour",
+    "overview": "A restored 13-acre freshwater lake in JP Nagar, kept up by a citizens' trust, and now a bird-watching spot.",
+    "whyFamous": "A model of community lake restoration; the trust rescued it when it was close to disappearing.",
+    "bestTime": "October to February is best for birds and cooler walks; water levels and access vary by season.",
+    "notes": "Not to be confused with the Puttenahalli lake in Yelahanka.",
+    "mapQuery": "Puttenahalli Lake, JP Nagar, Bengaluru",
+    "nearby": [
+     "hulimavu-cave-temple",
+     "arekere-lake",
+     "sarakki-lake",
+     "ranga-shankara",
+     "indian-music-experience",
+     "kumara-swamy-temple-hanumanthanagar"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puttenahalli_Lake,_JP_Nagar,_Bangalore.jpg",
+     "caption": "Puttenahalli Lake at dusk"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "sarakki-lake",
+   "destinationId": "south-bengaluru",
+   "fields": {
+    "name": "Sarakki Lake",
+    "area": "JP Nagar",
+    "circuit": "Banashankari, JP Nagar and Bannerghatta Road",
+    "tags": [
+     "lake",
+     "birds"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A lake in JP Nagar whose name comes from Saavira Hakki, 'a thousand birds'; it formerly covered 84 acres, of which 34 acres had been encroached as of 2013.",
+    "whyFamous": "The name recalls the birds once seen here.",
+    "bestTime": "October to February is best for birds and cooler walks; water levels and access vary by season.",
+    "notes": "Short sourced entry.",
+    "mapQuery": "Sarakki Lake, JP Nagar, Bengaluru",
+    "nearby": [
+     "hulimavu-cave-temple",
+     "arekere-lake",
+     "puttenahalli-lake-jp-nagar",
+     "ranga-shankara",
+     "indian-music-experience",
+     "kumara-swamy-temple-hanumanthanagar"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarakki_lake,_Bengaluru_(2026)_56.jpg",
+     "caption": "The walking track beside Sarakki Lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarakki_lake_at_night.jpg",
+     "caption": "Sarakki Lake from above at dusk"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "ranga-shankara",
+   "destinationId": "south-bengaluru",
+   "fields": {
+    "name": "Ranga Shankara",
+    "area": "JP Nagar",
+    "circuit": "Banashankari, JP Nagar and Bannerghatta Road",
+    "tags": [
+     "theatre",
+     "culture",
+     "performing-arts"
+    ],
+    "crowd": "Busy on show evenings",
+    "duration": "Evening",
+    "overview": "One of Bengaluru's best-known theatres in JP Nagar, run by the Sanket Trust, with a policy of a play a day, six days a week except Mondays.",
+    "whyFamous": "Opened in 2004 by Arundhati Nag in memory of her husband, the actor Shankar Nag; it has staged over 2,700 performances in Kannada and 23 other languages.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Plan around the show calendar; tickets by booking.",
+    "mapQuery": "Ranga Shankara, JP Nagar, Bengaluru",
+    "nearby": [
+     "hulimavu-cave-temple",
+     "arekere-lake",
+     "puttenahalli-lake-jp-nagar",
+     "sarakki-lake",
+     "indian-music-experience",
+     "kumara-swamy-temple-hanumanthanagar"
+    ],
+    "history": "The auditorium opened in 2004.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ranga_Shankara"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ranga_Shankara,_Bangalore_(2024)_02.jpg",
+     "caption": "The Ranga Shankara theatre frontage"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ranga_Shankara,_Bangalore_(2024)_03.jpg",
+     "caption": "Entrance of Ranga Shankara"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ranga_Shankara,_Bangalore_(2024)_10.jpg",
+     "caption": "The foyer and cafe area"
+    }
+   ]
+  },
+  {
+   "id": "indian-music-experience",
+   "destinationId": "south-bengaluru",
+   "fields": {
+    "name": "Indian Music Experience",
+    "area": "JP Nagar",
+    "circuit": "Banashankari, JP Nagar and Bannerghatta Road",
+    "tags": [
+     "museum",
+     "music",
+     "interactive"
+    ],
+    "crowd": "Moderate",
+    "duration": "2 hours",
+    "overview": "India's first interactive music museum, in Jayaprakash Nagar, with nine galleries over three floors and an outdoor Sound Garden.",
+    "whyFamous": "It presents Hindustani and Carnatic classical traditions and contemporary genres through interactive exhibits.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Check timings and tickets locally.",
+    "mapQuery": "Indian Music Experience, JP Nagar, Bengaluru",
+    "nearby": [
+     "hulimavu-cave-temple",
+     "arekere-lake",
+     "puttenahalli-lake-jp-nagar",
+     "sarakki-lake",
+     "ranga-shankara",
+     "kumara-swamy-temple-hanumanthanagar"
+    ],
+    "history": "Established in 2019, supported by the Brigade Group, in 50,000 sq ft.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Indian_Music_Experience_Museum"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kumara-swamy-temple-hanumanthanagar",
+   "destinationId": "south-bengaluru",
+   "fields": {
+    "name": "Kumara Swamy Temple, Hanumanthanagar",
+    "area": "Hanumanthanagar, Mount Joy",
+    "circuit": "Banashankari, JP Nagar and Bannerghatta Road",
+    "tags": [
+     "temple",
+     "murugan",
+     "hill"
+    ],
+    "crowd": "Crowded on Subbaraya Shashti",
+    "duration": "30-45 minutes",
+    "overview": "A Kartikeya temple on top of a hill called Mount Joy, reached by walkways and stairs, with a Panchamukhi Ganesha shrine.",
+    "whyFamous": "Its main shrine shows Murugan as guru to Shiva, like the Swaminatha temple in Thanjavur.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Check timings locally.",
+    "mapQuery": "Kumara Swamy Temple, Hanumanthanagar, Bengaluru",
+    "nearby": [
+     "hulimavu-cave-temple",
+     "arekere-lake",
+     "puttenahalli-lake-jp-nagar",
+     "sarakki-lake",
+     "ranga-shankara",
+     "indian-music-experience"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "jnanakshi-rajarajeshwari-temple",
+   "destinationId": "south-bengaluru",
+   "fields": {
+    "name": "Jnanakshi Rajarajeshwari Temple",
+    "area": "Rajarajeshwari Nagar",
+    "circuit": "Kengeri, Begur and the south-west",
+    "tags": [
+     "temple",
+     "shakti"
+    ],
+    "crowd": "Crowded on festival days",
+    "duration": "30 minutes",
+    "overview": "A temple to Rajarajeshwari (Tripura Sundari) in Rajarajeshwari Nagar, believed to be the 'ear' of India's Shakti peethas.",
+    "whyFamous": "A place of worship between the Kaveri and Vrishabhavati rivers according to tradition.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Short sourced entry.",
+    "mapQuery": "Jnanakshi Rajarajeshwari Temple, Rajarajeshwari Nagar, Bengaluru",
+    "nearby": [
+     "kengeri-eshwara-temple",
+     "dodda-alada-mara",
+     "begur-nageshvara-temple",
+     "art-of-living-international-center",
+     "hulimavu-cave-temple",
+     "arekere-lake"
+    ],
+    "history": "The temple was built in 1978.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Jnanakshi_Rajarajeshwari_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rajarajeshwari_Temple,_Rajarajeshwari_Nagar,_Bangalore_(2024)_04.jpg",
+     "caption": "The temple tower seen from the road"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Rajarajeshwari_Temple_,_Bangalore_._01.jpg",
+     "caption": "Entrance and gopuram of the temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Rajarajeshwari_Temple_,_Bangalore_._04.jpg",
+     "caption": "A pillared hall inside the temple"
+    }
+   ]
+  },
+  {
+   "id": "kengeri-eshwara-temple",
+   "destinationId": "south-bengaluru",
+   "fields": {
+    "name": "Eshwara (Prasanna Someshwara) Temple, Kengeri",
+    "area": "Kengeri",
+    "circuit": "Kengeri, Begur and the south-west",
+    "tags": [
+     "temple",
+     "chola",
+     "shiva"
+    ],
+    "crowd": "Quiet",
+    "duration": "20-30 minutes",
+    "overview": "A Shiva temple in Kengeri, near the Kote Anjaneya temple, dated to the Chola period.",
+    "whyFamous": "It is listed among the Chola-era temples of Bengaluru.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Short sourced entry.",
+    "mapQuery": "Eshwara Temple, Kengeri, Bengaluru",
+    "nearby": [
+     "jnanakshi-rajarajeshwari-temple",
+     "dodda-alada-mara",
+     "begur-nageshvara-temple",
+     "art-of-living-international-center",
+     "hulimavu-cave-temple",
+     "arekere-lake"
+    ],
+    "history": "The source dates it to the time of Rajendra Chola (about 1050).",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Eshwara_Temple,_Kengeri,_Bengaluru"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "dodda-alada-mara",
+   "destinationId": "south-bengaluru",
+   "fields": {
+    "name": "Dodda Alada Mara (Big Banyan Tree)",
+    "area": "Kethohalli, near Ramohalli, off Mysuru Road",
+    "circuit": "Kengeri, Begur and the south-west",
+    "tags": [
+     "banyan",
+     "heritage-tree",
+     "nature"
+    ],
+    "crowd": "Moderate on weekends",
+    "duration": "1 hour",
+    "overview": "A banyan tree of about 400 years that covers about three acres, now looking like many separate trees after its main trunk fell.",
+    "whyFamous": "One of the largest banyans of its kind, declared a heritage tree and listed on the district tourism page as the Big Banyan Tree.",
+    "bestTime": "Early morning, October to February, is coolest; avoid midday heat in March to May. Gates and entry rules change, so check locally.",
+    "notes": "Some portions have fallen in heavy rain; check locally.",
+    "mapQuery": "Dodda Alada Mara, Kethohalli, Ramohalli, Bengaluru",
+    "nearby": [
+     "jnanakshi-rajarajeshwari-temple",
+     "kengeri-eshwara-temple",
+     "begur-nageshvara-temple",
+     "art-of-living-international-center",
+     "hulimavu-cave-temple",
+     "arekere-lake"
+    ],
+    "history": "Its main roots died around 2000; in 2019 an expert committee was formed to plan the site, and in 2020 the state spent Rs 1.5 crore on visitor amenities.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Dodda_Alada_Mara"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Part_of_big_banyan_tree.jpg",
+     "caption": "The spreading prop roots of the Dodda Alada Mara"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banyan_Tree_2.jpg",
+     "caption": "Branches of the giant banyan"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:শ্ৰী_শ্ৰী_বাসুদেৱ_থান_2.jpg",
+     "caption": "The entrance pavilion at the banyan"
+    }
+   ]
+  },
+  {
+   "id": "begur-nageshvara-temple",
+   "destinationId": "south-bengaluru",
+   "fields": {
+    "name": "Nageshvara Temple, Begur",
+    "area": "Begur",
+    "circuit": "Kengeri, Begur and the south-west",
+    "tags": [
+     "temple",
+     "ganga",
+     "inscription",
+     "heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A temple complex at Begur with Western Ganga-era shrines, later added to by the Cholas, Hoysalas and Vijayanagara rulers.",
+    "whyFamous": "An Old Kannada inscription of about 890 found here, describing a 'Bengaluru war', is the earliest reference to Bengaluru by name.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "A state or ASI protection status is not confirmed here; check on site.",
+    "mapQuery": "Nageshvara Temple, Begur, Bengaluru",
+    "nearby": [
+     "jnanakshi-rajarajeshwari-temple",
+     "kengeri-eshwara-temple",
+     "dodda-alada-mara",
+     "art-of-living-international-center",
+     "hulimavu-cave-temple",
+     "arekere-lake"
+    ],
+    "history": "Two shrines were commissioned under the Western Ganga kings Nitimarga I (843-870) and Nitimarga II (907-921). The Old Kannada inscription dated c. 890 was found by the epigraphist R. Narasimhachar.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Nageshvara_Temple,_Begur"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shri_Panchalinga_Nageshwara_Temple_(Begur,_Bengaluru)_-_East_Galigopuram.jpg",
+     "caption": "The gopuram at the Begur temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shri_Panchalinga_Nageshwara_Temple_(Begur,_Bengaluru)_-_Detailed_view_of_the_West_Galigopuram.jpg",
+     "caption": "Sculpted figures on the temple tower"
+    }
+   ]
+  },
+  {
+   "id": "madiwala-lake",
+   "destinationId": "south-bengaluru",
+   "fields": {
+    "name": "Madiwala Lake",
+    "area": "BTM Layout",
+    "circuit": "Madiwala to Agara",
+    "tags": [
+     "lake",
+     "birds",
+     "pelican"
+    ],
+    "crowd": "Moderate",
+    "duration": "1 hour",
+    "overview": "A big lake of about 114 hectares in BTM Layout, run by the Forest Department, with a children's park.",
+    "whyFamous": "Spot-billed pelicans arrive in numbers in winter (about November-December), alongside egrets.",
+    "bestTime": "October to February is best for birds and cooler walks; water levels and access vary by season.",
+    "notes": "Water quality is poor; check access locally.",
+    "mapQuery": "Madiwala Lake, BTM Layout, Bengaluru",
+    "nearby": [
+     "old-madiwala-someshwara-temple",
+     "agara-lake",
+     "jagannath-temple-agara",
+     "masjid-e-bilal",
+     "hulimavu-cave-temple",
+     "arekere-lake"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Island_in_Madiwala_Lake.jpg",
+     "caption": "A wooded island in Madiwala Lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madiwala_Lake_West_Side.jpg",
+     "caption": "The lake shore at Madiwala"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birds_at_Madiwala_Lake.jpg",
+     "caption": "Madiwala Lake in the evening"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "old-madiwala-someshwara-temple",
+   "destinationId": "south-bengaluru",
+   "fields": {
+    "name": "Old Madiwala Someshwara Temple",
+    "area": "Madiwala",
+    "circuit": "Madiwala to Agara",
+    "tags": [
+     "temple",
+     "chola",
+     "inscriptions"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A well-kept Chola-period Shiva temple with a self-manifested (swayambhu) lingam and Tamil and Grantha inscriptions on its outer walls.",
+    "whyFamous": "Its oldest inscription, of 1247 AD, records a land grant 'below the big tank of Vengalur'.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "The article's dating is internally loose (12th century versus 1247); treat as Chola-period.",
+    "mapQuery": "Old Madiwala Someshwara Temple, Bengaluru",
+    "nearby": [
+     "madiwala-lake",
+     "agara-lake",
+     "jagannath-temple-agara",
+     "masjid-e-bilal",
+     "hulimavu-cave-temple",
+     "arekere-lake"
+    ],
+    "history": "Dates to the Chola period (early 12th century according to the article); inscriptions also mention grants in the reigns of Ballala III and Rajendra Chola, and one of 1365.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Old_Madiwala_Someshwara_Temple,_Bengaluru"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "agara-lake",
+   "destinationId": "south-bengaluru",
+   "fields": {
+    "name": "Agara Lake",
+    "area": "Agara, HSR Layout",
+    "circuit": "Madiwala to Agara",
+    "tags": [
+     "lake",
+     "walk",
+     "cycling"
+    ],
+    "crowd": "Moderate",
+    "duration": "1 hour",
+    "overview": "An 80-acre lake in the Varthur lake series, well maintained with a walking and cycling track, a constructed wetland at the inflow and a park at the north end.",
+    "whyFamous": "Madiwala is upstream and Bellandur downstream; the lake dates back at least to the 8th-9th century.",
+    "bestTime": "October to February is best for birds and cooler walks; water levels and access vary by season.",
+    "notes": "Check access hours locally.",
+    "mapQuery": "Agara Lake, Bengaluru",
+    "nearby": [
+     "madiwala-lake",
+     "old-madiwala-someshwara-temple",
+     "jagannath-temple-agara",
+     "masjid-e-bilal",
+     "hulimavu-cave-temple",
+     "arekere-lake"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agara_Lake_view.jpg",
+     "caption": "Agara Lake behind its fence"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gazebo_in_Agara_Lake_park.jpg",
+     "caption": "A pavilion at Agara Lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_AgaraLake_Bangalore.jpg",
+     "caption": "Sunset over Agara Lake"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "jagannath-temple-agara",
+   "destinationId": "south-bengaluru",
+   "fields": {
+    "name": "Jagannath Temple, Agara",
+    "area": "Sarjapur Road, Agara",
+    "circuit": "Madiwala to Agara",
+    "tags": [
+     "temple",
+     "vishnu",
+     "rath-yatra"
+    ],
+    "crowd": "Very crowded at Rath Yatra",
+    "duration": "30 minutes",
+    "overview": "A temple to Jagannath, Balabhadra and Subhadra on Sarjapur Road, run by the Shree Jagannath Temple Trust of Bangalore.",
+    "whyFamous": "Its Rath Yatra draws more than fifteen thousand devotees.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Short sourced entry.",
+    "mapQuery": "Jagannath Temple, Agara, Sarjapur Road, Bengaluru",
+    "nearby": [
+     "madiwala-lake",
+     "old-madiwala-someshwara-temple",
+     "agara-lake",
+     "masjid-e-bilal",
+     "hulimavu-cave-temple",
+     "arekere-lake"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shree_Jagannath_Temple-Bangalore_Wall_Sculpture_2_Sankar.jpg",
+     "caption": "Carved temple walls at the Jagannath temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shree_jagannath_temple_inside_bangalore_sankar_.jpg",
+     "caption": "The deities Jagannath, Balabhadra and Subhadra"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jagannatha_temple_Agara_Bangalore1.JPG",
+     "caption": "The entrance board of the Jagannath temple"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "masjid-e-bilal",
+   "destinationId": "south-bengaluru",
+   "fields": {
+    "name": "Masjid-e-Bilal",
+    "area": "Bannerghatta Road",
+    "circuit": "Madiwala to Agara",
+    "tags": [
+     "mosque",
+     "architecture"
+    ],
+    "crowd": "Crowded on Fridays and Eid",
+    "duration": "20-30 minutes",
+    "overview": "One of the largest mosques in Bengaluru Urban, a four-storey Turkish-style mosque on Bannerghatta Road for 6,500 worshippers.",
+    "whyFamous": "Consecrated on 11 June 2015 after construction by Prestige Group developers (2010-2015) at a cost of Rs 200 million; it stands on the Bilal Eidgah land bought in 1990.",
+    "bestTime": "Open year-round; check opening days and hours locally before going.",
+    "notes": "Non-Muslim visitor access and dress rules should be checked locally.",
+    "mapQuery": "Masjid-e-Bilal, Bannerghatta Road, Bengaluru",
+    "nearby": [
+     "madiwala-lake",
+     "old-madiwala-someshwara-temple",
+     "agara-lake",
+     "jagannath-temple-agara",
+     "hulimavu-cave-temple",
+     "arekere-lake"
+    ],
+    "history": "Construction began in 2010 and the mosque was consecrated on 11 June 2015.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Masjid-e-Bilal"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masjid_Eidgah_Bilal_Bengaluru_-_02.jpg",
+     "caption": "The minarets of Masjid-e-Bilal"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masjid_e_Bilal_BTM.jpg",
+     "caption": "Masjid-e-Bilal seen from the road"
+    }
+   ]
+  },
+  {
+   "id": "dwadasha-jyotirlinga-temple-omkar-hills",
+   "destinationId": "south-bengaluru",
+   "fields": {
+    "name": "Dwadasha Jyotirlinga Temple, Omkar Hills",
+    "area": "Omkar Ashram, Srinivasapura",
+    "circuit": "Omkar Hills and Vasanthapura",
+    "tags": [
+     "temple",
+     "shiva",
+     "pilgrimage"
+    ],
+    "crowd": "Moderate",
+    "duration": "45 minutes",
+    "overview": "A large temple in the Omkar Ashram on Omkar Hills, one of the highest points in Bengaluru, with all twelve representative Jyotirlingas, each with its own sanctum and vimana-gopura.",
+    "whyFamous": "A single place to see replicas of the twelve Jyotirlinga shrines.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Short sourced entry.",
+    "mapQuery": "Dwadasha Jyotirlinga Temple, Omkar Hills, Bengaluru",
+    "nearby": [
+     "matsya-narayana-temple-omkar-hills",
+     "vasantha-vallabharaya-temple",
+     "hulimavu-cave-temple",
+     "arekere-lake",
+     "puttenahalli-lake-jp-nagar",
+     "sarakki-lake"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ohmkar_hills.jpg",
+     "caption": "The white shrine towers of the Dwadasha Jyotirlinga temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Dwadasha_Jyothirlinga_Devasthana_32.jpg",
+     "caption": "The temple complex on Omkar Hills"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Dwadasha_Jyothirlinga_Devasthana_13.jpg",
+     "caption": "Inside one of the Jyotirlinga shrines"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "matsya-narayana-temple-omkar-hills",
+   "destinationId": "south-bengaluru",
+   "fields": {
+    "name": "Matsya Narayana Temple, Omkar Hills",
+    "area": "Omkar Ashram",
+    "circuit": "Omkar Hills and Vasanthapura",
+    "tags": [
+     "temple",
+     "vishnu"
+    ],
+    "crowd": "Quiet",
+    "duration": "20 minutes",
+    "overview": "A temple to the fish avatar of Vishnu in the Omkar Ashram, described as the only temple in Karnataka dedicated to Matsya Narayana.",
+    "whyFamous": "A rare shrine to the Matsya incarnation.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Short sourced entry.",
+    "mapQuery": "Matsya Narayana Temple, Omkar Hills, Bengaluru",
+    "nearby": [
+     "dwadasha-jyotirlinga-temple-omkar-hills",
+     "vasantha-vallabharaya-temple",
+     "hulimavu-cave-temple",
+     "arekere-lake",
+     "puttenahalli-lake-jp-nagar",
+     "sarakki-lake"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Matsya_Narayana_Temple_and_Sri_Vanadurga_Devi_Temple_29.jpg",
+     "caption": "The Matsya Narayana temple at Omkar Ashram"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "vasantha-vallabharaya-temple",
+   "destinationId": "south-bengaluru",
+   "fields": {
+    "name": "Vasantha Vallabharaya Temple",
+    "area": "Vasanthapura",
+    "circuit": "Omkar Hills and Vasanthapura",
+    "tags": [
+     "temple",
+     "vishnu",
+     "chola",
+     "hill"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A Chola-period Vishnu temple on a hillock south of the city at Vasanthapura, with two surviving springs, Devatirtha and Vasantatirtha.",
+    "whyFamous": "A hill temple in a quiet village setting, tied by tradition to the sage Mandavya.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Check access locally.",
+    "mapQuery": "Vasantha Vallabharaya Temple, Vasanthapura, Bengaluru",
+    "nearby": [
+     "dwadasha-jyotirlinga-temple-omkar-hills",
+     "matsya-narayana-temple-omkar-hills",
+     "hulimavu-cave-temple",
+     "arekere-lake",
+     "puttenahalli-lake-jp-nagar",
+     "sarakki-lake"
+    ],
+    "history": "The source dates it to the Chola dynasty and records the sthalapurana of the sage Mandavya; two of the tirthas have been filled for real estate.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Vasantha_Vallabharaya_Temple"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "bannerghatta-national-park",
+   "destinationId": "anekal-bannerghatta",
+   "fields": {
+    "name": "Bannerghatta National Park",
+    "area": "Bannerghatta",
+    "circuit": "Bannerghatta",
+    "tags": [
+     "national-park",
+     "wildlife",
+     "safari",
+     "trek"
+    ],
+    "crowd": "Very crowded on weekends and holidays",
+    "duration": "Half to full day",
+    "overview": "A national park of about 260 sq km in the hills of the Anekal range, 22 km south of Bengaluru, with dry deciduous forest, granite hills and old temples inside.",
+    "whyFamous": "It offers guided bus safaris on about 6 km of safari roads and trekking.",
+    "bestTime": "Early morning, October to February, is coolest; avoid midday heat in March to May. Gates and entry rules change, so check locally.",
+    "notes": "The zoo and safari reportedly close one day a week (Tuesday in one listing) and safari timings change; check locally.",
+    "mapQuery": "Bannerghatta National Park, Bengaluru",
+    "nearby": [
+     "bannerghatta-biological-park",
+     "muthyala-maduvu",
+     "anekal-thimmaraya-swamy-temple"
+    ],
+    "history": "Founded in 1970 and declared a national park in 1974; in 2002 a part became the Bannerghatta Biological Park. The dry deciduous forest shrank by about 44% between 1995 and 2021.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bannerghatta_National_Park"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ottayaan.jpg",
+     "caption": "Forested hills and water at Bannerghatta"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beasty.jpg",
+     "caption": "A tiger at Bannerghatta"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saffari_at_Bannerghatta_National_Park_Bangalore_8418.JPG",
+     "caption": "View from the safari bus"
+    }
+   ]
+  },
+  {
+   "id": "bannerghatta-biological-park",
+   "destinationId": "anekal-bannerghatta",
+   "fields": {
+    "name": "Bannerghatta Biological Park (zoo, safari and Butterfly Park)",
+    "area": "Bannerghatta",
+    "circuit": "Bannerghatta",
+    "tags": [
+     "zoo",
+     "safari",
+     "butterfly-park",
+     "family"
+    ],
+    "crowd": "Very crowded on weekends and holidays",
+    "duration": "Half to full day",
+    "overview": "A zoological garden of 731.88 hectares with a zoo, safari park, butterfly park and rescue centre, carved out of the national park in 2002.",
+    "whyFamous": "A top family day-out from Bengaluru. The butterfly park has a polycarbonate-roofed conservatory with over 20 butterfly species.",
+    "bestTime": "Early morning, October to February, is coolest; avoid midday heat in March to May. Gates and entry rules change, so check locally.",
+    "notes": "Opening days, safari bookings and prices change; check locally. The district tourism page lists the park.",
+    "mapQuery": "Bannerghatta Biological Park, Bengaluru",
+    "nearby": [
+     "bannerghatta-national-park",
+     "muthyala-maduvu",
+     "anekal-thimmaraya-swamy-temple"
+    ],
+    "history": "A picnic corner was created in the forest in 1971 by Chief Conservator Y. M. L. Sharma, a mini zoo followed, and the Biological Park was separated from the national park in 2002.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bannerghatta_Biological_Park"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Tiger_at_Bannerghatta_Biological_Park.jpg",
+     "caption": "A white tiger at the Biological Park"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bannerghatta_Biological_Park,_Bengaluru,_India_(Unsplash_lbuXprjhtc4).jpg",
+     "caption": "A lion on the safari road"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bannerghatta_Biological_Park,_Bengaluru,_India_(Unsplash).jpg",
+     "caption": "Elephants at the park"
+    }
+   ]
+  },
+  {
+   "id": "muthyala-maduvu",
+   "destinationId": "anekal-bannerghatta",
+   "fields": {
+    "name": "Muthyala Maduvu (Pearl Valley)",
+    "area": "5 km from Anekal",
+    "circuit": "Anekal town and falls",
+    "tags": [
+     "waterfall",
+     "nature",
+     "birds"
+    ],
+    "crowd": "Busy on weekends and monsoon",
+    "duration": "2 hours",
+    "overview": "A small waterfall and valley 5 km from Anekal and about 40 km from Bengaluru, with a Shiva temple near the falls and many birds.",
+    "whyFamous": "The water sliding down the rock looks like strings of pearls, hence Pearl Valley (muthyala maduvu).",
+    "bestTime": "Early morning, October to February, is coolest; avoid midday heat in March to May. Gates and entry rules change, so check locally.",
+    "notes": "Flow is best after rain; entry rules and timings change, so check locally.",
+    "mapQuery": "Muthyala Maduvu, Anekal, Bengaluru",
+    "nearby": [
+     "anekal-thimmaraya-swamy-temple",
+     "bannerghatta-national-park",
+     "bannerghatta-biological-park"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muthyalamaduvu1.jpg",
+     "caption": "The rocky cliff and falls at Muthyala Maduvu"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "anekal-thimmaraya-swamy-temple",
+   "destinationId": "anekal-bannerghatta",
+   "fields": {
+    "name": "Sri Thimmaraya Swami Gudi, Anekal",
+    "area": "Anekal",
+    "circuit": "Anekal town and falls",
+    "tags": [
+     "temple",
+     "town"
+    ],
+    "crowd": "Quiet",
+    "duration": "20 minutes",
+    "overview": "A temple in Anekal town, listed among the town's tourist attractions.",
+    "whyFamous": "Anekal is also known for its Karaga and Dasara festivals.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Thin entry: only a listing in the Anekal article names it; a second source with its history was not found. Check locally.",
+    "mapQuery": "Thimmaraya Swamy Temple, Anekal",
+    "nearby": [
+     "muthyala-maduvu",
+     "bannerghatta-national-park",
+     "bannerghatta-biological-park"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "art-of-living-international-center",
+   "destinationId": "south-bengaluru",
+   "fields": {
+    "name": "Art of Living International Center",
+    "area": "South Bengaluru",
+    "circuit": "Kengeri, Begur and the south-west",
+    "tags": [
+     "ashram",
+     "spiritual",
+     "meditation"
+    ],
+    "crowd": "Moderate; busy on programme days",
+    "duration": "1-2 hours",
+    "overview": "The international centre of the Art of Living Foundation in Bengaluru, a spiritual and meditation campus.",
+    "whyFamous": "The Foundation was founded in 1981 by Ravi Shankar in Bengaluru and teaches Sudarshan Kriya breathing, meditation and yoga; it has centres in 180 countries.",
+    "bestTime": "Early morning or evening; festival days are far busier. Check darshan timings locally.",
+    "notes": "Thin entry: the encyclopaedia names Bengaluru as the site of the international centre but gives no precise location or visiting rules. Check with the organisation before visiting.",
+    "mapQuery": "The Art of Living International Center, Bengaluru",
+    "nearby": [
+     "jnanakshi-rajarajeshwari-temple",
+     "kengeri-eshwara-temple",
+     "dodda-alada-mara",
+     "begur-nageshvara-temple",
+     "hulimavu-cave-temple",
+     "arekere-lake"
+    ],
+    "history": "The foundation was founded in 1981 by Ravi Shankar in Bengaluru, where its international centre is located.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Art_of_Living_Foundation"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  }
+ ]
+}
