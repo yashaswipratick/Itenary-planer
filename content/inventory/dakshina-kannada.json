@@ -1,0 +1,826 @@
+[
+ {
+  "name": "Kadri Manjunath Temple",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id kadri-manjunath-temple-mangaluru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kadri_Manjunath_Temple"
+ },
+ {
+  "name": "Mangaladevi Temple",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id mangaladevi-temple-mangaluru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mangaladevi_Temple"
+ },
+ {
+  "name": "Kudroli Gokarnanatheshwara Temple",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id kudroli-gokarnanatheshwara-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gokarnanatheshwara_Temple"
+ },
+ {
+  "name": "Zeenath Baksh Juma Masjid",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id zeenath-baksh-masjid-mangaluru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Masjid_Zeenath_Baksh"
+ },
+ {
+  "name": "Rosario Cathedral",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id rosario-cathedral-mangaluru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Rosary_Cathedral,_Mangalore"
+ },
+ {
+  "name": "Milagres Church",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id milagres-church-mangaluru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Milagres_Church_(Mangalore)"
+ },
+ {
+  "name": "St Aloysius Chapel",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id st-aloysius-chapel-mangaluru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/St._Aloysius_Chapel"
+ },
+ {
+  "name": "Aloyseum",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id aloyseum-mangaluru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Aloyseum"
+ },
+ {
+  "name": "Sultan Battery",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id sultan-battery-mangaluru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sultan_Battery_(Mangalore)"
+ },
+ {
+  "name": "Srimanthi Bai Memorial Government Museum",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id srimanthi-bhai-memorial-museum-mangaluru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Srimanthi_Bhai_Memorial_Government_Museum"
+ },
+ {
+  "name": "Kadri Park",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id kadri-park-mangaluru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kadri_Park"
+ },
+ {
+  "name": "Tagore Park and Lighthouse Hill",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id tagore-park-lighthouse-hill-mangaluru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tagore_Park"
+ },
+ {
+  "name": "Pilikula Nisargadhama",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id pilikula-nisargadhama",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pilikula_Nisargadhama"
+ },
+ {
+  "name": "Swami Vivekananda Planetarium",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id swami-vivekananda-planetarium-pilikula",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Swami_Vivekananda_Planetarium"
+ },
+ {
+  "name": "Pavoor Uliya Island",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id pavoor-uliya-island",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pavoor_Uliya"
+ },
+ {
+  "name": "Adyar Falls",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id adyar-falls-mangaluru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Adyar_Falls"
+ },
+ {
+  "name": "Monte Mariano Church",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id monte-mariano-church-farangipet",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Monte_Mariano_Church"
+ },
+ {
+  "name": "Panambur Beach",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id panambur-beach",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Panambur_Beach"
+ },
+ {
+  "name": "Tannirbhavi Beach",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id tannirbhavi-beach",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tannirbhavi_Beach"
+ },
+ {
+  "name": "NITK (Surathkal) Beach and Lighthouse",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id nitk-surathkal-beach",
+  "sourceUrl": "https://en.wikipedia.org/wiki/NITK_Beach"
+ },
+ {
+  "name": "Mukka Beach",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id mukka-beach-mangaluru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mukka_Beach"
+ },
+ {
+  "name": "Sasihithlu Beach",
+  "altNames": [],
+  "taluk": "Mulki",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id sasihithlu-beach",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sasihithlu_Beach"
+ },
+ {
+  "name": "Someshwar Beach",
+  "altNames": [],
+  "taluk": "Ullal",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id someshwara-beach-ullal",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Someshwar_Beach"
+ },
+ {
+  "name": "Someshwara Temple",
+  "altNames": [],
+  "taluk": "Ullal",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id someshwara-temple-ullal",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Someshwara_Temple"
+ },
+ {
+  "name": "Ullal Beach and Abbakka Heritage",
+  "altNames": [],
+  "taluk": "Ullal",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id ullal-beach",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Abbakka_Chowta"
+ },
+ {
+  "name": "Saavira Kambada Basadi (Thousand Pillar Temple)",
+  "altNames": [],
+  "taluk": "Moodbidri",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id saavira-kambada-basadi-moodbidri",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Saavira_Kambada_Basadi"
+ },
+ {
+  "name": "Guru Basadi",
+  "altNames": [],
+  "taluk": "Moodbidri",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id guru-basadi-moodbidri",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Moodabidri"
+ },
+ {
+  "name": "Chowta Palace (Chowta Aramane)",
+  "altNames": [],
+  "taluk": "Moodbidri",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id chowta-palace-moodbidri",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Moodabidri"
+ },
+ {
+  "name": "Kateel Sri Durgaparameshwari Temple",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id kateel-durgaparameshwari-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kateel"
+ },
+ {
+  "name": "Karinjeshwara Temple",
+  "altNames": [],
+  "taluk": "Bantwal",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id karinjeshwara-temple-bantwal",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Karinjeshwara_Temple"
+ },
+ {
+  "name": "Polali Rajarajeshwari Temple",
+  "altNames": [],
+  "taluk": "Bantwal",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id polali-rajarajeshwari-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Polali_Rajarajeshwari_Temple"
+ },
+ {
+  "name": "Kudupu Sri Ananta Padmanabha Temple",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id kudupu-ananta-padmanabha-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kudupu"
+ },
+ {
+  "name": "Sri Parashakthi Kshetra, Madyar",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id madyar-parashakthi-kshetra",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sri_Parashakthi_Kshetra,_Madyar"
+ },
+ {
+  "name": "Agrar Church (Most Holy Saviour)",
+  "altNames": [],
+  "taluk": "Bantwal",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id agrar-church-bantwal",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Church_of_Most_Holy_Saviour,_Agrar"
+ },
+ {
+  "name": "Vitla Panchalingeshwara Temple",
+  "altNames": [],
+  "taluk": "Bantwal",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id vitla-panchalingeshwara-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Vitla"
+ },
+ {
+  "name": "Dharmasthala Manjunatha Temple",
+  "altNames": [],
+  "taluk": "Belthangady",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id dharmasthala-manjunatha-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharmasthala_Temple"
+ },
+ {
+  "name": "Dharmasthala Bahubali Statue",
+  "altNames": [],
+  "taluk": "Belthangady",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id dharmasthala-bahubali-statue",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharmasthala"
+ },
+ {
+  "name": "Manjusha Museum and Car Museum",
+  "altNames": [],
+  "taluk": "Belthangady",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id manjusha-museum-dharmasthala",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Manjusha_Museum"
+ },
+ {
+  "name": "Venur Bahubali Statue",
+  "altNames": [],
+  "taluk": "Belthangady",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id venur-bahubali-statue",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Venur"
+ },
+ {
+  "name": "Surya Sadashiva Temple, Nada",
+  "altNames": [],
+  "taluk": "Belthangady",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id surya-sadashiva-temple-nada",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Surya_Sadashiva_Temple"
+ },
+ {
+  "name": "Sowthadka Maha Ganapathi Temple",
+  "altNames": [],
+  "taluk": "Belthangady",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id sowthadka-ganapathi-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sowthadka_Maha_Ganapathi_Temple"
+ },
+ {
+  "name": "Jamalabad Fort (Gadaikallu)",
+  "altNames": [],
+  "taluk": "Belthangady",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id jamalabad-fort-gadaikallu",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jamalabad"
+ },
+ {
+  "name": "Charmadi Ghat",
+  "altNames": [],
+  "taluk": "Belthangady",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id charmadi-ghat",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Charmadi_Ghat"
+ },
+ {
+  "name": "Bandaje Falls (Bandaje Arbi)",
+  "altNames": [],
+  "taluk": "Belthangady",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id bandaje-falls",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bandaje_Falls"
+ },
+ {
+  "name": "Ermai Falls",
+  "altNames": [],
+  "taluk": "Belthangady",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id ermai-falls",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ermai_Falls"
+ },
+ {
+  "name": "Kukke Subramanya Temple",
+  "altNames": [],
+  "taluk": "Kadaba",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id kukke-subramanya-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kukke_Subramanya_Temple"
+ },
+ {
+  "name": "Kumara Parvatha (Pushpagiri) Trek",
+  "altNames": [],
+  "taluk": "Kadaba",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id kumara-parvatha-trek",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pushpagiri_(mountain)"
+ },
+ {
+  "name": "Puttur Mahalingeshwara Temple",
+  "altNames": [],
+  "taluk": "Puttur",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id puttur-mahalingeshwara-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Puttur_Shree_Mahalingeshwara_Temple"
+ },
+ {
+  "name": "Shivarama Karantha Balavana",
+  "altNames": [],
+  "taluk": "Puttur",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id shivarama-karantha-balavana-puttur",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shivarama_Karantha_Balavana"
+ },
+ {
+  "name": "Bendru Theertha Hot Spring",
+  "altNames": [],
+  "taluk": "Puttur",
+  "kind": "place",
+  "status": "written",
+  "reason": "pack id bendru-theertha",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bendru_Theertha"
+ },
+ {
+  "name": "Ullal Dargah (Said Madani Dargah)",
+  "altNames": [
+   "Said Madani Dargah"
+  ],
+  "taluk": "Ullal",
+  "kind": "dargah",
+  "status": "merged-into:ullal-beach",
+  "reason": "Named on the Ullal beach page and Mangalore article; no separate history page",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ullal_beach"
+ },
+ {
+  "name": "Rani Abbakka statue, Ullal",
+  "altNames": [
+   "Abbakka Rani Statue"
+  ],
+  "taluk": "Ullal",
+  "kind": "heritage",
+  "status": "merged-into:ullal-beach",
+  "reason": "A bronze statue; covered in the Ullal Beach entry",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Abbakka_Chowta"
+ },
+ {
+  "name": "Tannirbhavi Tree Park",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "park",
+  "status": "merged-into:tannirbhavi-beach",
+  "reason": "Beside the beach",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tannirbhavi_Beach"
+ },
+ {
+  "name": "Surathkal Sadashiva temple and lighthouse",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "temple",
+  "status": "merged-into:nitk-surathkal-beach",
+  "reason": "On the same rocks",
+  "sourceUrl": "https://en.wikipedia.org/wiki/NITK_Beach"
+ },
+ {
+  "name": "Pilikula Regional Science Centre",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "museum",
+  "status": "merged-into:pilikula-nisargadhama",
+  "reason": "Inside Pilikula",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pilikula_Nisargadhama"
+ },
+ {
+  "name": "Pilikula Heritage Village (Guthu house)",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "museum",
+  "status": "merged-into:pilikula-nisargadhama",
+  "reason": "Inside Pilikula",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pilikula_Nisargadhama"
+ },
+ {
+  "name": "Bejai Museum",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "museum",
+  "status": "merged-into:srimanthi-bhai-memorial-museum-mangaluru",
+  "reason": "Same museum",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Srimanthi_Bhai_Memorial_Government_Museum"
+ },
+ {
+  "name": "Dharmasthala Car Museum",
+  "altNames": [],
+  "taluk": "Belthangady",
+  "kind": "museum",
+  "status": "merged-into:manjusha-museum-dharmasthala",
+  "reason": "Wikipedia describes both under one museums heading",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharmasthala"
+ },
+ {
+  "name": "Venur Jain basadis",
+  "altNames": [],
+  "taluk": "Belthangady",
+  "kind": "heritage",
+  "status": "merged-into:venur-bahubali-statue",
+  "reason": "No separate source with details",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Venur"
+ },
+ {
+  "name": "Moodbidri Jain Basadis (general)",
+  "altNames": [
+   "Moodbidri Saavira Kambada Basadi"
+  ],
+  "taluk": "Moodbidri",
+  "kind": "heritage",
+  "status": "merged-into:saavira-kambada-basadi-moodbidri",
+  "reason": "18 basadis; the two with sourced detail have own entries",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Moodabidri"
+ },
+ {
+  "name": "Pushpagiri Wildlife Sanctuary",
+  "altNames": [],
+  "taluk": "Kadaba",
+  "kind": "wildlife",
+  "status": "merged-into:kumara-parvatha-trek",
+  "reason": "Sanctuary is in Kodagu district; Kukke is its western access",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pushpagiri_Wildlife_Sanctuary"
+ },
+ {
+  "name": "Moodbidri Hosa Basadi",
+  "altNames": [],
+  "taluk": "Moodbidri",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "Not named in the Wikipedia Moodabidri article or other page checked; unconfirmed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Moodabidri"
+ },
+ {
+  "name": "Sultan Battery duplicates / ferry",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "other",
+  "status": "merged-into:sultan-battery-mangaluru",
+  "reason": "Ferry is part of Sultan Battery entry",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sultan_Battery_(Mangalore)"
+ },
+ {
+  "name": "Kadri Museum",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "museum",
+  "status": "left-out",
+  "reason": "Low: no page names it separately; could not be confirmed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kadri_Manjunath_Temple"
+ },
+ {
+  "name": "Venkataramana Temple, Car Street",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Low: single weak source, no encyclopaedic confirmation",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Lighthouse Hill Garden",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "park",
+  "status": "merged-into:tagore-park-lighthouse-hill-mangaluru",
+  "reason": "Same place as Tagore Park",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tagore_Park"
+ },
+ {
+  "name": "Sharavu Mahaganapathi Temple",
+  "altNames": [
+   "Sharavu"
+  ],
+  "taluk": "Mangaluru",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Only travel-blog pages; no encyclopaedic page found, dates disagree (800 years vs 12th c). Add later if user wants it",
+  "sourceUrl": "https://trawell.in/karnataka/mangalore/sharavu-mahaganapathi-temple"
+ },
+ {
+  "name": "Batapady Beach / mangrove",
+  "altNames": [
+   "Batapady"
+  ],
+  "taluk": "Ullal",
+  "kind": "beach",
+  "status": "left-out",
+  "reason": "Only a one-word mention in the Mangalore article; nothing to verify",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mangalore"
+ },
+ {
+  "name": "Kotekar Beach",
+  "altNames": [],
+  "taluk": "Ullal",
+  "kind": "beach",
+  "status": "left-out",
+  "reason": "Only a one-word mention in the Mangalore article",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mangalore"
+ },
+ {
+  "name": "Santhoor Subramanya Temple",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Santhoor is near Padubidri; district and taluk unclear",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Santhoor_Subramanya_Temple"
+ },
+ {
+  "name": "Nellitheertha Cave Temple",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "cave temple",
+  "status": "left-out",
+  "reason": "Already in the Udupi pack (id nellitheertha-cave-temple); not duplicated",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nellitheertha_Cave_Temple"
+ },
+ {
+  "name": "Kudremukh National Park",
+  "altNames": [],
+  "taluk": "Belthangady",
+  "kind": "wildlife",
+  "status": "left-out",
+  "reason": "Already live as kudremukh-national-park (Chikkamagaluru)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kudremukh_National_Park"
+ },
+ {
+  "name": "Bisle Ghat / Bisle Ghat Viewpoint",
+  "altNames": [
+   "Bisle Ghat Viewpoint"
+  ],
+  "taluk": "Sullia",
+  "kind": "viewpoint",
+  "status": "left-out",
+  "reason": "Already live as bisle-view-point (Sakleshpur)",
+  "sourceUrl": "https://trawell.in/karnataka/sakleshpur/bisle-ghat-viewpoint"
+ },
+ {
+  "name": "Shiradi Ghat",
+  "altNames": [],
+  "taluk": "Puttur",
+  "kind": "ghat",
+  "status": "left-out",
+  "reason": "Already live as shiradi-ghat-railway (Sakleshpur)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ghat_Roads"
+ },
+ {
+  "name": "Kuthlur Village",
+  "altNames": [],
+  "taluk": "Belthangady",
+  "kind": "village",
+  "status": "left-out",
+  "reason": "Low: one weak source (karnataka.com tourism-village page); no map or encyclopaedic confirmation",
+  "sourceUrl": "https://www.karnataka.com/mangalore/kuthlur"
+ },
+ {
+  "name": "Neerathana Falls",
+  "altNames": [],
+  "taluk": "Belthangady",
+  "kind": "falls",
+  "status": "left-out",
+  "reason": "Low: candidate list only, no page found naming it",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Alekan Falls (Devaragundi)",
+  "altNames": [
+   "Devaragundi Falls"
+  ],
+  "taluk": "Puttur",
+  "kind": "falls",
+  "status": "left-out",
+  "reason": "Low: one travel blog (Devaragundi, Aranthodu road)",
+  "sourceUrl": "https://traveltriangle.com/blog/waterfalls-in-mangalore/"
+ },
+ {
+  "name": "Kadamgundi Falls",
+  "altNames": [],
+  "taluk": "Belthangady",
+  "kind": "falls",
+  "status": "left-out",
+  "reason": "Low: Wikivoyage only",
+  "sourceUrl": "https://en.wikivoyage.org/wiki/Dakshina_Kannada"
+ },
+ {
+  "name": "Ujire Sri Janardhana Swamy Temple",
+  "altNames": [],
+  "taluk": "Belthangady",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Low: a Tripoto listing only",
+  "sourceUrl": "https://www.tripoto.com/dakshina-kannada/places-to-visit"
+ },
+ {
+  "name": "Ujire Siddhavana",
+  "altNames": [],
+  "taluk": "Belthangady",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "Low: Wikipedia names only Siddavana Gurukula (a school)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ujire"
+ },
+ {
+  "name": "Netravati Peak Trek",
+  "altNames": [],
+  "taluk": "Belthangady",
+  "kind": "trek",
+  "status": "left-out",
+  "reason": "No page found naming it with details; Netravati river source is in Chikkamagaluru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Netravati_River"
+ },
+ {
+  "name": "Amedikallu / Ettina Bhuja / Ombattu Gudda peaks",
+  "altNames": [],
+  "taluk": "Belthangady",
+  "kind": "trek",
+  "status": "left-out",
+  "reason": "Wikivoyage only; no map or encyclopaedic confirmation",
+  "sourceUrl": "https://en.wikivoyage.org/wiki/Dakshina_Kannada"
+ },
+ {
+  "name": "Narahari Parvatha, Bantwal",
+  "altNames": [],
+  "taluk": "Bantwal",
+  "kind": "hill",
+  "status": "left-out",
+  "reason": "Low: Wanderlog reviews only",
+  "sourceUrl": "https://wanderlog.com/tp/6076/bantwal-trip-planner"
+ },
+ {
+  "name": "Puttur Fort / Beeramale Hill / Nelyadi Betta / Campco chocolate factory",
+  "altNames": [],
+  "taluk": "Puttur",
+  "kind": "various",
+  "status": "left-out",
+  "reason": "Low: one travel blog (tripxl) only",
+  "sourceUrl": "https://tripxl.com/blog/places-to-visit-in-puttur/"
+ },
+ {
+  "name": "Mai De Deus Church, Puttur / Peer Mohalla Juma Masjid",
+  "altNames": [],
+  "taluk": "Puttur",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "Low: one travel blog only",
+  "sourceUrl": "https://tripxl.com/blog/places-to-visit-in-puttur/"
+ },
+ {
+  "name": "Holy Cross Church, Cordel / St Francis Xavier Church, Bejai",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "church",
+  "status": "left-out",
+  "reason": "Ordinary parish churches, sourced but little visit value",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Holy_Cross_Church,_Cordel"
+ },
+ {
+  "name": "Hospet Church, Moodbidri",
+  "altNames": [],
+  "taluk": "Moodbidri",
+  "kind": "church",
+  "status": "left-out",
+  "reason": "One line in Wikipedia Moodabidri; ordinary church, no detail",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Moodabidri"
+ },
+ {
+  "name": "Thumbe Vented Dam",
+  "altNames": [],
+  "taluk": "Bantwal",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "No page found naming it",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Ullal / Mulki / Kadaba / Sullia town sights",
+  "altNames": [],
+  "taluk": "Sullia",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "No attraction beyond Kukke Subramanya confirmed by two sources; Sullia: Bantamale trek only in a Wikivoyage-derived guide",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sullia"
+ },
+ {
+  "name": "Kinnigoli / Mithur / Aikala / Gurpur / Bajpe",
+  "altNames": [],
+  "taluk": "Mangaluru",
+  "kind": "town",
+  "status": "left-out",
+  "reason": "Towns with no tourist sight named",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kinnigoli"
+ }
+]

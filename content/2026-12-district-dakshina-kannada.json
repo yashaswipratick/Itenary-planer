@@ -1,0 +1,1863 @@
+{
+ "destinations": [
+  {
+   "id": "mangaluru",
+   "fields": {
+    "name": "Mangaluru",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Dakshina Kannada",
+    "tagline": "Coastal port city of old temples, churches and city parks",
+    "summary": "Mangaluru (Mangalore) is the headquarters of Dakshina Kannada and a port on the Arabian Sea coast. The city is known for its hill and river-side temples such as Kadri Manjunath, Mangaladevi and Kudroli, its old Catholic churches and the Jesuit St Aloysius Chapel, the Sultan Battery watchtower at Boloor, and green spaces like Pilikula, Kadri Park and Tagore Park on Lighthouse Hill.",
+    "bestTime": "November to February is dry and warm. March to May is hot and humid; June to September is very wet (the monsoon is heavy on this coast).",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mangalore"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosario._Church.jpg",
+    "caption": "Our Lady of the Rosary Cathedral, Mangaluru"
+   }
+  },
+  {
+   "id": "mangaluru-coast",
+   "fields": {
+    "name": "Mangaluru Coast",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Dakshina Kannada",
+    "tagline": "Beaches north and south of the city, from Panambur to Ullal",
+    "summary": "The sandy coast around Mangaluru runs from Mukka and Surathkal in the north, through Panambur and Tannirbhavi beside the Netravati and Gurupura river mouths, to Ullal and the rocky Someshwar shore in the south. These are sunset beaches, best for walks, not for swimming in the monsoon when the sea is rough.",
+    "bestTime": "October to March for calm, clear weather and good sunsets; the sea is rough and swimming unsafe in the monsoon (June to September).",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mangalore"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forest_of_pine_trees_at_Tannirbhavi_Beach_in_Mangalore.jpg",
+    "caption": "Casuarina grove behind Tannirbhavi Beach"
+   }
+  },
+  {
+   "id": "moodbidri-bantwal",
+   "fields": {
+    "name": "Moodbidri and Bantwal",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Dakshina Kannada",
+    "tagline": "Jain basadis of Moodbidri and old temples of the Bantwal and Kateel hills",
+    "summary": "Moodbidri is the 'Jain Kashi' of the coast, with the Saavira Kambada (Thousand Pillar) Basadi and Guru Basadi. Around it are the Durgaparameshwari temple at Kateel, the hilltop Karinjeshwara temple, the Polali Rajarajeshwari temple and the Kudupu Ananta Padmanabha temple with its tank, spread across Mangaluru, Moodbidri and Bantwal taluks.",
+    "bestTime": "October to February, when it is dry and warm; the monsoon is very wet but the hills turn green.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Moodabidri"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Images_of_Saavira_kambada_basadi_16_46_46_721000.jpeg",
+    "caption": "Saavira Kambada Basadi, Moodbidri"
+   }
+  },
+  {
+   "id": "dharmasthala-belthangady",
+   "fields": {
+    "name": "Dharmasthala and Belthangady",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Dakshina Kannada",
+    "tagline": "Pilgrimage town, Bahubali statues and Western Ghats falls and ghats",
+    "summary": "Belthangady taluk combines the pilgrimage town of Dharmasthala, with its Manjunatha temple and Manjusha museum, and the Bahubali statues of Dharmasthala and Venur, with the Western Ghats edge: the Charmadi Ghat road, Bandaje Falls and the Jamalabad fort hill.",
+    "bestTime": "October to February; the monsoon (June to September) turns the hills green and the falls full but brings landslides and trek closures.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Dharmasthala"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dharmasthala_1.jpg",
+    "caption": "Dharmasthala Manjunatha Temple"
+   }
+  },
+  {
+   "id": "puttur-sullia-kukke",
+   "fields": {
+    "name": "Puttur, Sullia and Kukke",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Dakshina Kannada",
+    "tagline": "Kukke Subramanya temple, Kumara Parvatha and Puttur's temple town",
+    "summary": "In the east of the district, Kukke Subramanya is a major serpent-worship temple at the foot of the Kumara Parvatha range, whose peak trek starts from the town. Puttur has the Mahalingeshwara temple and the Shivarama Karantha Balavana, and a lukewarm spring lies at Bendru Theertha.",
+    "bestTime": "October to February for treks and temple visits; June to September is wet.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kukke_Subramanya_Temple"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Second_Viewpoint_Pushagiri_Karnataka_India.jpg",
+    "caption": "View on the Kumara Parvatha trek"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "kadri-manjunath-temple-mangaluru",
+   "destinationId": "mangaluru",
+   "fields": {
+    "name": "Kadri Manjunath Temple",
+    "area": "Kadri",
+    "circuit": "Temples & Mosque",
+    "tags": [
+     "Spiritual",
+     "Heritage",
+     "Famous"
+    ],
+    "crowd": "Busy on festival days",
+    "duration": "45-60 min",
+    "overview": "A hillside Shiva temple in Kadri, known for a bronze Lokeshwara image that carries an inscription of the Alupa king Kundavarma.",
+    "whyFamous": "Among the oldest temples of Mangaluru, it is a rare place where Shaiva and Buddhist traditions meet: the bronze images of Lokeshwara (Avalokiteshwara) and Buddha are older than the present stone structure.",
+    "bestTime": "November to February, when it is dry and warm; the monsoon (June to September) is very wet, and April-May is hot and humid. Mornings are quieter; festival days draw crowds.",
+    "notes": "A working temple: dress modestly and follow the rules on footwear and photography. Darshan hours have a midday break; check locally.",
+    "mapQuery": "Kadri Manjunath Temple, Mangaluru",
+    "nearby": [
+     "kadri-park-mangaluru",
+     "mangaladevi-temple-mangaluru",
+     "kudroli-gokarnanatheshwara-temple"
+    ],
+    "history": "The temple of Manjunatheshwara on Kadri hill is said to have been built in the 10th or 11th century and was made a full stone structure in the 14th century. Its bronze (panchaloha) image of Lokeshwara, about 5 feet high, has an inscription on its pedestal dated 968 CE (some read 1068 CE), recording that the Alupa king Kundavarma installed it in the Kadarika Vihara and calling the town Mangalapura. Two other bronze images of similar craft are identified as Avalokiteshwara and Buddha. Scholars link the temple to a Buddhist monastery of the Vajrayana tradition that merged with the Nath and Shaiva cults.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kadri_Manjunath_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gokarnanatheshwara_Temple_in_Kudroli.jpg",
+     "caption": "Kadri Manjunath Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kadri_temple.JPG",
+     "caption": "Kadri Manjunath Temple (view 2)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seven_Ponds_in_Kadri.JPG",
+     "caption": "Kadri Manjunath Temple (view 3)"
+    }
+   ]
+  },
+  {
+   "id": "mangaladevi-temple-mangaluru",
+   "destinationId": "mangaluru",
+   "fields": {
+    "name": "Mangaladevi Temple",
+    "area": "Bolara",
+    "circuit": "Temples & Mosque",
+    "tags": [
+     "Spiritual",
+     "Heritage",
+     "Famous"
+    ],
+    "crowd": "Very busy at Navaratri",
+    "duration": "30-45 min",
+    "overview": "The temple of Mangaladevi at Bolara, about 3 km south-west of the city centre, from whom Mangaluru takes its name.",
+    "whyFamous": "The goddess Mangaladevi is the presiding deity that gave the city its name, and her temple is the focus of Navaratri in Mangaluru.",
+    "bestTime": "November to February, when it is dry and warm; the monsoon (June to September) is very wet, and April-May is hot and humid. The Navaratri festival (September-October) is the peak of activity and crowds.",
+    "notes": "A living temple; dress modestly. Wikipedia lists daily hours of 6 am to 1 pm and 4 pm to 8:30 pm, but check locally.",
+    "mapQuery": "Mangaladevi Temple, Bolara, Mangaluru",
+    "nearby": [
+     "kadri-manjunath-temple-mangaluru",
+     "zeenath-baksh-masjid-mangaluru",
+     "milagres-church-mangaluru"
+    ],
+    "history": "The temple is believed to date to the 9th century and to have been built by Kundavarman, the best-known king of the Alupa dynasty, under the patronage of Matsyendranath of the Nath tradition; another legend credits the sage Parashurama. According to the local tradition a princess from Malabar named Parimala or Premaladevi became a disciple of Matsyendranath and was renamed Mangaladevi, and the city is said to be named after her.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mangaladevi_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kadri_Manjunatha_temple_Mangalore.jpg",
+     "caption": "Mangaladevi Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mangaladevi_temple_Mangalore2.jpg",
+     "caption": "Mangaladevi Temple (view 2)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mangaladevi_Temple_Mangalore_1.jpg",
+     "caption": "Mangaladevi Temple (view 3)"
+    }
+   ]
+  },
+  {
+   "id": "kudroli-gokarnanatheshwara-temple",
+   "destinationId": "mangaluru",
+   "fields": {
+    "name": "Kudroli Gokarnanatheshwara Temple",
+    "area": "Kudroli",
+    "circuit": "Temples & Mosque",
+    "tags": [
+     "Spiritual",
+     "Architecture",
+     "Festival"
+    ],
+    "crowd": "Packed during Dasara",
+    "duration": "30-45 min",
+    "overview": "A colourful Shiva temple in Kudroli, 2 km from the city centre, with a gopuram painted with scenes from the epics.",
+    "whyFamous": "It hosts Mangaluru Dasara, a ten-day festival that draws devotees from across India, and is an important temple of the Billava community.",
+    "bestTime": "November to February, when it is dry and warm; the monsoon (June to September) is very wet, and April-May is hot and humid. The Dasara festival (September-October) is spectacular with its tableaux and tiger dancers, but very crowded.",
+    "notes": "Dress modestly. Dasara days are extremely busy; check locally for timings.",
+    "mapQuery": "Gokarnanatheshwara Temple, Kudroli, Mangaluru",
+    "nearby": [
+     "kadri-manjunath-temple-mangaluru",
+     "mangaladevi-temple-mangaluru",
+     "sultan-battery-mangaluru"
+    ],
+    "history": "The temple was consecrated by Narayana Guru and built in 1912 by H. Koragappa, a Billava businessman and devotee of Shiva, on land that had been grazing ground for Tipu Sultan's horses; the locality's name Kudroli comes from this (kudre means horse). Its gopuram carries murals of gods and goddesses and scenes from the epics.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gokarnanatheshwara_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kudroli_Shri_Gokarnanatha_Swami_Temple1.jpg",
+     "caption": "Kudroli Gokarnanatheshwara Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kudroli_Shri_Gokarnanatha_Swami_Temple2.jpg",
+     "caption": "Kudroli Gokarnanatheshwara Temple (view 2)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grandeur_of_Kudroli_Gokarnanatheshwaratemple_Dusshera_Devi6.png",
+     "caption": "Kudroli Gokarnanatheshwara Temple (view 3)"
+    }
+   ]
+  },
+  {
+   "id": "zeenath-baksh-masjid-mangaluru",
+   "destinationId": "mangaluru",
+   "fields": {
+    "name": "Zeenath Baksh Juma Masjid",
+    "area": "Bunder",
+    "circuit": "Temples & Mosque",
+    "tags": [
+     "Heritage",
+     "Architecture",
+     "Spiritual"
+    ],
+    "crowd": "Quiet",
+    "duration": "20-30 min",
+    "overview": "A historic mosque in the old port quarter of Bunder, known locally as Beliye Palli, in a restrained Indian style with Dravidian echoes.",
+    "whyFamous": "Wikipedia calls it the oldest mosque in Karnataka, tracing it to the early Arab traders on the Malabar coast.",
+    "bestTime": "November to February, when it is dry and warm; the monsoon (June to September) is very wet, and April-May is hot and humid. Visit outside prayer times.",
+    "notes": "Visitors should dress modestly and respect prayer times; non-Muslim visitors should ask before entering.",
+    "mapQuery": "Zeenath Baksh Juma Masjid, Bunder, Mangaluru",
+    "nearby": [
+     "sultan-battery-mangaluru",
+     "rosario-cathedral-mangaluru",
+     "mangaladevi-temple-mangaluru"
+    ],
+    "history": "By Wikipedia's account the Zeenath Baksh mosque was built in 22 AH (642-643 CE) by a group of Arab traders led by Malik bin Deenar, as the second of ten mosques they founded after the Cheraman Juma Mosque at Kodungallur. It is said to be the third oldest mosque in India and the oldest in Karnataka; treat the early dates as tradition rather than archaeology.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Masjid_Zeenath_Baksh"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jumma_mazjid,_Zinad_Baksh,_Bunder,_Mangalore-2.jpg",
+     "caption": "Zeenath Baksh Juma Masjid"
+    }
+   ]
+  },
+  {
+   "id": "rosario-cathedral-mangaluru",
+   "destinationId": "mangaluru",
+   "fields": {
+    "name": "Rosario Cathedral",
+    "area": "Mangaluru city",
+    "circuit": "Churches & Heritage",
+    "tags": [
+     "Heritage",
+     "Spiritual",
+     "Architecture"
+    ],
+    "crowd": "Quiet",
+    "duration": "20-30 min",
+    "overview": "The cathedral of Our Lady of the Rosary, with a dome crowning its sanctuary, on the site of the old Portuguese church.",
+    "whyFamous": "Wikipedia describes it as the first Catholic church of Kanara; the present building (1910) stands on a church of 1568.",
+    "bestTime": "November to February, when it is dry and warm; the monsoon (June to September) is very wet, and April-May is hot and humid.",
+    "notes": "Open for visitors around services; respect worship. Check locally for hours.",
+    "mapQuery": "Rosario Cathedral, Mangaluru",
+    "nearby": [
+     "milagres-church-mangaluru",
+     "st-aloysius-chapel-mangaluru",
+     "zeenath-baksh-masjid-mangaluru"
+    ],
+    "history": "The church began as the church of the old Portuguese factory, built in 1568, and was mentioned by the Italian traveller Pietro Della Valle in 1623. Tipu Sultan destroyed it in 1784; rebuilding began in 1813, and in 1910 the old structure was pulled down and the present cathedral erected. It is the only church in the Mangalore diocese with a dome over the sanctuary.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Rosary_Cathedral,_Mangalore"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosario._Church.jpg",
+     "caption": "Rosario Cathedral"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_Rosary_of_Mangalore(1).jpg",
+     "caption": "Rosario Cathedral (view 2)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosario_Cathedral.jpg",
+     "caption": "Rosario Cathedral (view 3)"
+    }
+   ]
+  },
+  {
+   "id": "milagres-church-mangaluru",
+   "destinationId": "mangaluru",
+   "fields": {
+    "name": "Milagres Church",
+    "area": "Hampankatta",
+    "circuit": "Churches & Heritage",
+    "tags": [
+     "Heritage",
+     "Spiritual",
+     "Architecture"
+    ],
+    "crowd": "Quiet",
+    "duration": "20-30 min",
+    "overview": "A Roman Catholic church in the Hampankatta area, one of the oldest in Dakshina Kannada.",
+    "whyFamous": "It marks the first church of the Canara Catholics, founded in 1680, and reflects the community's later history under Tipu Sultan and the British.",
+    "bestTime": "November to February, when it is dry and warm; the monsoon (June to September) is very wet, and April-May is hot and humid.",
+    "notes": "Open outside services; keep silence during mass. Check locally.",
+    "mapQuery": "Milagres Church, Hampankatta, Mangaluru",
+    "nearby": [
+     "rosario-cathedral-mangaluru",
+     "st-aloysius-chapel-mangaluru",
+     "mangaladevi-temple-mangaluru"
+    ],
+    "history": "The first church on the site was built in 1680 by Bishop Thomas de Castro, a Theatine from Goa, on land gifted by Queen Chennamma of Keladi. A new church was built on the present site in 1756; in 1784 Tipu Sultan took about 60,000 Mangalorean Catholics captive to Seringapatam. After the British defeated Tipu in 1799 the survivors returned and rebuilt; the facade collapsed in 1911 and the present structure was erected under Fr. Frank Pereira, with Fr. Diamanti as architect.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Milagres_Church_(Mangalore)"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milagres_Church_in_Mangalore.jpg",
+     "caption": "Milagres Church"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milagres_Charch,_Hampanakatte,_Mangaluru.jpg",
+     "caption": "Milagres Church (view 2)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milagres_Church_Mangalore.jpg",
+     "caption": "Milagres Church (view 3)"
+    }
+   ]
+  },
+  {
+   "id": "st-aloysius-chapel-mangaluru",
+   "destinationId": "mangaluru",
+   "fields": {
+    "name": "St Aloysius Chapel",
+    "area": "Lighthouse Hill",
+    "circuit": "Churches & Heritage",
+    "tags": [
+     "Heritage",
+     "Art",
+     "Famous"
+    ],
+    "crowd": "Moderate",
+    "duration": "20-30 min",
+    "overview": "The chapel of St Aloysius College on Lighthouse Hill, whose walls and ceiling are almost entirely covered with paintings.",
+    "whyFamous": "Its interior was painted by the Italian Jesuit Antonio Moscheni, an unusually complete scheme of wall painting for a chapel in India.",
+    "bestTime": "November to February, when it is dry and warm; the monsoon (June to September) is very wet, and April-May is hot and humid. Daylight shows the paintings best.",
+    "notes": "Open to visitors with a small ticket on most days, but timings and fees change: check locally. Dress modestly and keep silence.",
+    "mapQuery": "St Aloysius Chapel, Lighthouse Hill, Mangaluru",
+    "nearby": [
+     "aloyseum-mangaluru",
+     "tagore-park-lighthouse-hill-mangaluru",
+     "milagres-church-mangaluru"
+    ],
+    "history": "The chapel was built by Italian Jesuit missionaries who arrived in Mangalore in 1878 and founded St Aloysius College in 1880. Its interior was painted by Antonio Moscheni (1854-1905), with the central ceiling row depicting the life of St Aloysius Gonzaga, to whom the college and chapel are dedicated.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/St._Aloysius_Chapel"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St.Aloysius_Chapel,Mangalore.jpg",
+     "caption": "St Aloysius Chapel"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Aloysius_chapel,_Mangaluru_Front_view.jpg",
+     "caption": "St Aloysius Chapel (view 2)"
+    }
+   ]
+  },
+  {
+   "id": "aloyseum-mangaluru",
+   "destinationId": "mangaluru",
+   "fields": {
+    "name": "Aloyseum",
+    "area": "Mangaluru city",
+    "circuit": "Parks & Museums",
+    "tags": [
+     "Museum",
+     "Heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 min",
+    "overview": "A small museum on the St Aloysius College campus, started in 1913 around an Italian Jesuit's gift of minerals.",
+    "whyFamous": "Part natural history, part curiosity cabinet, it holds Mangalore's first car, a whale skeleton, Roman coins and a piece of the Berlin Wall.",
+    "bestTime": "November to February, when it is dry and warm; the monsoon (June to September) is very wet, and April-May is hot and humid.",
+    "notes": "Check locally for opening days and any entry fee; it is on a college campus.",
+    "mapQuery": "Aloyseum, St Aloysius College, Mangaluru",
+    "nearby": [
+     "st-aloysius-chapel-mangaluru",
+     "tagore-park-lighthouse-hill-mangaluru"
+    ],
+    "history": "The museum began in 1913 when an Italian Jesuit priest, Fr. Chiapi, donated about 2,000 minerals, a herbarium and a collection of Roman coins. Among the exhibits are stone age tools, postal stamps, pieces of the Berlin Wall, drawings of Antonio Moscheni, a whale skeleton and Mangalore's first car, a De Dion imported in 1906 by P. F. X. Saldanha.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Aloyseum"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Konkani_Institute_and_Aloyseum,_St_Aloysius_College_campus,_Mangalore,_Karnataka,_India_(2017).jpg",
+     "caption": "Aloyseum"
+    }
+   ]
+  },
+  {
+   "id": "sultan-battery-mangaluru",
+   "destinationId": "mangaluru",
+   "fields": {
+    "name": "Sultan Battery",
+    "area": "Boloor",
+    "circuit": "Churches & Heritage",
+    "tags": [
+     "Heritage",
+     "Fort",
+     "Views"
+    ],
+    "crowd": "Moderate",
+    "duration": "30-45 min",
+    "overview": "A stone watch tower on the Gurupura riverbank at Boloor, built by Tipu Sultan to guard the river mouth.",
+    "whyFamous": "It was built to stop enemy warships entering the Gurupura river; today it gives views over the estuary, and ferries run from here to Tannirbhavi Beach.",
+    "bestTime": "November to February, when it is dry and warm; the monsoon (June to September) is very wet, and April-May is hot and humid. Late afternoon is pleasant.",
+    "notes": "Climbing the tower may be restricted; check locally. The ferry to Tannirbhavi runs across the Gurupura river (hours vary).",
+    "mapQuery": "Sultan Battery, Boloor, Mangaluru",
+    "nearby": [
+     "kudroli-gokarnanatheshwara-temple",
+     "zeenath-baksh-masjid-mangaluru"
+    ],
+    "history": "The watch tower was built in 1784 by Tipu Sultan in Boloor, about 4 km from the city centre, of black stone, with mountings for cannon, to block British ships from entering the river. An underground store was used for gunpowder. Wikipedia notes legends of a secret tunnel to Mysore, now closed.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sultan_Battery_(Mangalore)"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sultan_Battery,_Mangaluru_3.jpg",
+     "caption": "Sultan Battery"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rundown_Fort_in_Mangalore.jpg",
+     "caption": "Sultan Battery (view 2)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suthan_Battery_Mangaluru,.jpg",
+     "caption": "Sultan Battery (view 3)"
+    }
+   ]
+  },
+  {
+   "id": "srimanthi-bhai-memorial-museum-mangaluru",
+   "destinationId": "mangaluru",
+   "fields": {
+    "name": "Srimanthi Bai Memorial Government Museum",
+    "area": "Bejai",
+    "circuit": "Parks & Museums",
+    "tags": [
+     "Museum",
+     "Heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "45-60 min",
+    "overview": "A government museum in a ship-shaped house donated by Col. V. R. Mirajkar, with archaeology, Tulunadu artefacts and art replicas.",
+    "whyFamous": "Its collection runs from Stone Age tools and Bhootha-worship masks to replicas of famous Indian sculptures, in a 1935 house designed to look like a ship.",
+    "bestTime": "November to February, when it is dry and warm; the monsoon (June to September) is very wet, and April-May is hot and humid.",
+    "notes": "State museums keep fixed weekly closures and short hours; check locally.",
+    "mapQuery": "Srimanthi Bai Memorial Government Museum, Mangaluru",
+    "nearby": [
+     "kadri-park-mangaluru",
+     "kadri-manjunath-temple-mangaluru"
+    ],
+    "history": "The museum was founded on 4 May 1960 by the then Chief Minister B. D. Jatti. Most of its collection was assembled by Col. V. R. Mirajkar, whose 1935 house was built to a plan modelled on structures of Milan and looks like a ship; he donated it to the Karnataka government in 1955 and it was named for his mother, Srimanthi Bhai. Galleries show Tulunadu's Bhootha idols and masks, Paleolithic and Neolithic tools, coins, arms and armour, and replicas of Harappan, Gandhara and other schools of art.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Srimanthi_Bhai_Memorial_Government_Museum"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seemanthi_Bai_Government_Museum_Bejai_Mangaluru_-_2.jpg",
+     "caption": "Srimanthi Bai Memorial Government Museum"
+    }
+   ]
+  },
+  {
+   "id": "kadri-park-mangaluru",
+   "destinationId": "mangaluru",
+   "fields": {
+    "name": "Kadri Park",
+    "area": "Kadri",
+    "circuit": "Parks & Museums",
+    "tags": [
+     "Park",
+     "Family"
+    ],
+    "crowd": "Moderate",
+    "duration": "30-45 min",
+    "overview": "The largest park in Mangaluru, on Kadri hill, with a musical fountain and seasonal flower shows.",
+    "whyFamous": "A green break in the city, close to Kadri Manjunath Temple, famous for its flower shows and the Karavali Utsav.",
+    "bestTime": "November to February, when it is dry and warm; the monsoon (June to September) is very wet, and April-May is hot and humid. Evenings are best for the fountain.",
+    "notes": "Check locally for opening hours and fountain timings.",
+    "mapQuery": "Kadri Park, Mangaluru",
+    "nearby": [
+     "kadri-manjunath-temple-mangaluru",
+     "srimanthi-bhai-memorial-museum-mangaluru"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kadri_Park_in_Mangalore_-_1.jpg",
+     "caption": "Kadri Park"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kadri_Park_in_Mangalore_-_Alley.jpg",
+     "caption": "Kadri Park (view 2)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kadri_Park_in_Mangalore_-_Carriages_in_the_circular_garden.jpg",
+     "caption": "Kadri Park (view 3)"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "tagore-park-lighthouse-hill-mangaluru",
+   "destinationId": "mangaluru",
+   "fields": {
+    "name": "Tagore Park and Lighthouse Hill",
+    "area": "Lighthouse Hill",
+    "circuit": "Parks & Museums",
+    "tags": [
+     "Park",
+     "Views",
+     "Heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "20-30 min",
+    "overview": "A small recreation park on Lighthouse Hill with an old lighthouse built in 1900.",
+    "whyFamous": "A quiet hilltop corner in the middle of the city, beside St Aloysius Chapel.",
+    "bestTime": "November to February, when it is dry and warm; the monsoon (June to September) is very wet, and April-May is hot and humid.",
+    "notes": "Check locally for opening times.",
+    "mapQuery": "Tagore Park, Lighthouse Hill, Mangaluru",
+    "nearby": [
+     "st-aloysius-chapel-mangaluru",
+     "aloyseum-mangaluru"
+    ],
+    "history": "Wikipedia records that the park contains a 33-foot lighthouse built in 1900 that carries an acetylene light.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Tagore_Park"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tagore_Park_in_Mangalore.jpg",
+     "caption": "Tagore Park and Lighthouse Hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rabindranath_Tagore_sculpture_at_Tagore_Park_-_Mangalore.jpg",
+     "caption": "Tagore Park and Lighthouse Hill (view 2)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tagore_park.jpg",
+     "caption": "Tagore Park and Lighthouse Hill (view 3)"
+    }
+   ]
+  },
+  {
+   "id": "pilikula-nisargadhama",
+   "destinationId": "mangaluru",
+   "fields": {
+    "name": "Pilikula Nisargadhama",
+    "area": "Vamanjoor",
+    "circuit": "Parks & Museums",
+    "tags": [
+     "Family",
+     "Nature",
+     "Science"
+    ],
+    "crowd": "Busy on weekends",
+    "duration": "3-5 hr",
+    "overview": "A 370-acre complex at Vamanjoor with a lake, botanical garden, zoo, water park, science centre, planetarium, golf course and a Tulunadu heritage village.",
+    "whyFamous": "Mangaluru's biggest family attraction, combining nature and learning. Its name is Tulu for 'tiger lake' (pili, tiger; kula, lake).",
+    "bestTime": "November to February, when it is dry and warm; the monsoon (June to September) is very wet, and April-May is hot and humid. Go early to see the animals active; weekends are crowded.",
+    "notes": "Each section has its own ticket and hours; check locally. Wikipedia reports that, in November 2026, the park's management was expected to pass to the Karnataka Zoo Authority, so facilities may change.",
+    "mapQuery": "Pilikula Nisargadhama, Vamanjoor, Mangaluru",
+    "nearby": [
+     "swami-vivekananda-planetarium-pilikula",
+     "kadri-park-mangaluru"
+    ],
+    "history": "In Tulu, pili means tiger and kula means lake, from the tale that tigers used to drink at the lake. The arboretum covers 35 ha with about 60,000 seedlings of 236 taxa from the Western Ghats, and the zoo keeps animals in open enclosures. The Pilikula Regional Science Centre was inaugurated in October 2014, and a heritage village displays a Tulunadu house with its crafts, pottery and culture. The park is managed by the Dakshina Kannada district administration.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Pilikula_Nisargadhama"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cool_water_and_Tiger.jpg",
+     "caption": "Pilikula Nisargadhama"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_of_the_Manasa_Water_Park_at_Pilikula_in_Mangalore.jpg",
+     "caption": "Pilikula Nisargadhama (view 2)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kangeelu.jpg",
+     "caption": "Pilikula Nisargadhama (view 3)"
+    }
+   ]
+  },
+  {
+   "id": "swami-vivekananda-planetarium-pilikula",
+   "destinationId": "mangaluru",
+   "fields": {
+    "name": "Swami Vivekananda Planetarium",
+    "area": "Vamanjoor",
+    "circuit": "Parks & Museums",
+    "tags": [
+     "Science",
+     "Family"
+    ],
+    "crowd": "Moderate",
+    "duration": "45-60 min",
+    "overview": "A 3D planetarium inside Pilikula Nisargadhama, opened on 1 March 2018 and billed as the first of its kind in India.",
+    "whyFamous": "It combines an 8K digital projection with an opto-mechanical (hybrid) system, in the first 3D planetarium in the country.",
+    "bestTime": "November to February, when it is dry and warm; the monsoon (June to September) is very wet, and April-May is hot and humid. Shows are indoors, so any weather works.",
+    "notes": "Show times and tickets change; check locally. It sits inside Pilikula and is run with the Pilikula Regional Science Centre.",
+    "mapQuery": "Swami Vivekananda Planetarium, Pilikula, Mangaluru",
+    "nearby": [
+     "pilikula-nisargadhama"
+    ],
+    "history": "The project was started in 2013 to mark Swami Vivekananda's 150th birth anniversary, with a foundation stone laid by the then Chief Minister Jagadish Shettar. It was planned at a cost of Rs 35.69 crore and opened on 1 March 2018, funded by the Karnataka Science and Technology Promotion Society.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Swami_Vivekananda_Planetarium"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Panetarium_behind_the_Pilikula_Regional_Science_Centre_in_Mangalore_-_1.jpg",
+     "caption": "Swami Vivekananda Planetarium"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Panetarium_behind_the_Pilikula_Regional_Science_Centre_in_Mangalore_-_2.jpg",
+     "caption": "Swami Vivekananda Planetarium (view 2)"
+    }
+   ]
+  },
+  {
+   "id": "pavoor-uliya-island",
+   "destinationId": "mangaluru",
+   "fields": {
+    "name": "Pavoor Uliya Island",
+    "area": "Adyar",
+    "circuit": "Parks & Museums",
+    "tags": [
+     "Offbeat",
+     "Nature",
+     "River"
+    ],
+    "crowd": "Very quiet",
+    "duration": "1-2 hr",
+    "overview": "A small river island on the Netravati, about 12 km from Mangaluru, with 35 houses, a chapel and a former school, reached by footbridge or ferry.",
+    "whyFamous": "A look at village life on a riverine island with no shops or street lights, off the usual tourist trail.",
+    "bestTime": "October to February; avoid the monsoon when the footbridge closes and the river runs high.",
+    "notes": "Access depends on season: a footbridge from Adyar (closed in monsoon) and a ferry in the rains; check locally. There are no shops or medical facilities on the island.",
+    "mapQuery": "Pavoor Uliya, Mangaluru",
+    "nearby": [
+     "adyar-falls-mangaluru"
+    ],
+    "history": "Uliya means leftover or remaining land in Tulu. According to Wikipedia most families are Roman Catholic and speak Konkani, fishing and farming are the main livelihoods, and sand mining has damaged the island.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Pavoor_Uliya"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "adyar-falls-mangaluru",
+   "destinationId": "mangaluru",
+   "fields": {
+    "name": "Adyar Falls",
+    "area": "Adyar",
+    "circuit": "Parks & Museums",
+    "tags": [
+     "Waterfall",
+     "Offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hr",
+    "overview": "A series of small waterfalls in the Adyar suburb on the Netravati river, about 12 km from the city centre.",
+    "whyFamous": "A short monsoon outing from the city; the falls run best after the rains.",
+    "bestTime": "July to October, when the water flows; they thin out in the dry season.",
+    "notes": "Seasonal and rock-slippery; stay out of the water when it is high. Check locally for access.",
+    "mapQuery": "Adyar Falls, Mangaluru",
+    "nearby": [
+     "pavoor-uliya-island"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "monte-mariano-church-farangipet",
+   "destinationId": "mangaluru",
+   "fields": {
+    "name": "Monte Mariano Church",
+    "area": "Farangipet",
+    "circuit": "Churches & Heritage",
+    "tags": [
+     "Heritage",
+     "Spiritual",
+     "Offbeat"
+    ],
+    "crowd": "Quiet except on feast day",
+    "duration": "20-30 min",
+    "overview": "A Portuguese-era church on the banks of the Netravati at Farangipet, home of the Monti Fest each 8 September.",
+    "whyFamous": "One of the old churches of the coast, said to have been spared by Tipu Sultan, and the origin of the Monti Fest harvest festival.",
+    "bestTime": "November to February, when it is dry and warm; the monsoon (June to September) is very wet, and April-May is hot and humid. The Monti Fest is on 8 September.",
+    "notes": "A parish church; visit outside mass times.",
+    "mapQuery": "Monte Mariano Church, Farangipet",
+    "nearby": [
+     "pavoor-uliya-island"
+    ],
+    "history": "Wikipedia says the church was built by the Portuguese in 1568 and was mentioned as the Church of St Francis of Assisi by the traveller Pietro Della Valle in 1623. Fr. Joachim Miranda began the annual Monti Fest, the Feast of Our Lady of the Mount, in 1763. Although Tipu Sultan destroyed the churches of Canara, he is said to have spared this one because of his father Hyder Ali's friendship with Fr. Miranda.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Monte_Mariano_Church"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "panambur-beach",
+   "destinationId": "mangaluru-coast",
+   "fields": {
+    "name": "Panambur Beach",
+    "area": "Panambur",
+    "circuit": "Mangaluru Beaches",
+    "tags": [
+     "Beach",
+     "Famous",
+     "Family",
+     "Sunset"
+    ],
+    "crowd": "Very busy at weekends and sunset",
+    "duration": "2-3 hr",
+    "overview": "Mangaluru's most visited beach, 10 km north of the city centre beside the New Mangalore Port, with food stalls, lifeguards and water sports.",
+    "whyFamous": "A well-run city beach famous for sunsets, ships waiting off the port, and jet skis, boating and dolphin-watching trips.",
+    "bestTime": "October to March for clear, calm weather; the sea is rough and swimming is unsafe in the monsoon (June to September). Sunsets are the highlight.",
+    "notes": "Stay within the lifeguard-patrolled zone. Walking on the breakwater rocks is forbidden. Parking is paid; water-sport and boat prices vary, so check locally.",
+    "mapQuery": "Panambur Beach, Mangaluru",
+    "nearby": [
+     "tannirbhavi-beach",
+     "nitk-surathkal-beach"
+    ],
+    "history": "Wikipedia describes it as the most visited beach in Mangaluru, run by a private enterprise under the Panambur Beach Tourism Development Project, and next to the New Mangalore Port; the rock wall of the port's northern breakwater protects the harbour entrance.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Panambur_Beach"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panambur_Beach,_Mangalore_-_24792281798.jpg",
+     "caption": "Panambur Beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panamburu_beach_entrance.jpg",
+     "caption": "Panambur Beach (view 2)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panambur_Beach_3.jpg",
+     "caption": "Panambur Beach (view 3)"
+    }
+   ]
+  },
+  {
+   "id": "tannirbhavi-beach",
+   "destinationId": "mangaluru-coast",
+   "fields": {
+    "name": "Tannirbhavi Beach",
+    "area": "Tannirbhavi",
+    "circuit": "Mangaluru Beaches",
+    "tags": [
+     "Beach",
+     "Family",
+     "Offbeat"
+    ],
+    "crowd": "Moderate",
+    "duration": "1-2 hr",
+    "overview": "The second most popular beach in Mangaluru, reached by road near Kuloor Bridge or by ferry from Sultan Battery.",
+    "whyFamous": "A quieter beach with a tree park beside it and the ferry ride across the Gurupura river as part of the trip.",
+    "bestTime": "October to March for clear, calm weather; the sea is rough and swimming is unsafe in the monsoon (June to September). Sunsets are the highlight.",
+    "notes": "Ferry times and fares vary; check locally. A barge-mounted power plant stands on the other side of the sand strip. The marine museum mentioned by Wikipedia was only proposed.",
+    "mapQuery": "Tannirbhavi Beach, Mangaluru",
+    "nearby": [
+     "panambur-beach"
+    ],
+    "history": "Wikipedia notes that the beach, locally called Thandrai in Tulu, lies 12 km from Mangaluru. A 15-hectare Tannirbhavi Tree Park, set up by the Karnataka Forest Department, grows Western Ghats and medicinal species and displays sculptures of Yakshagana and Bhuta Kola.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Tannirbhavi_Beach"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Near_the_entrance_of_Tannirbhavi_Beach_in_Mangalore.jpg",
+     "caption": "Tannirbhavi Beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tannirbhavi_Beach_in_Mangalore_-_2.jpg",
+     "caption": "Tannirbhavi Beach (view 2)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forest_of_pine_trees_at_Tannirbhavi_Beach_in_Mangalore.jpg",
+     "caption": "Tannirbhavi Beach (view 3)"
+    }
+   ]
+  },
+  {
+   "id": "nitk-surathkal-beach",
+   "destinationId": "mangaluru-coast",
+   "fields": {
+    "name": "NITK (Surathkal) Beach and Lighthouse",
+    "area": "Surathkal",
+    "circuit": "Mangaluru Beaches",
+    "tags": [
+     "Beach",
+     "Views",
+     "Offbeat"
+    ],
+    "crowd": "Moderate",
+    "duration": "1-2 hr",
+    "overview": "A rocky beach at Surathkal, 16 km north of the centre, with a lighthouse and an old Sadashiva Ganapathi temple on a big rock.",
+    "whyFamous": "A scenic, uncluttered coast with a lighthouse that has been open to visitors in the evening and a temple on the shore.",
+    "bestTime": "October to March for clear, calm weather; the sea is rough and swimming is unsafe in the monsoon (June to September). Sunsets are the highlight.",
+    "notes": "Swimming is dangerous: the same article records many drownings since the 1960s, strong waves and whirlpools, and no lifeguards. Keep out of the water.",
+    "mapQuery": "NITK Beach, Surathkal, Mangaluru",
+    "nearby": [
+     "mukka-beach-mangaluru",
+     "panambur-beach"
+    ],
+    "history": "Wikipedia says the beach, also called Dodda Kopla by locals, is named after the nearby National Institute of Technology Karnataka. A Sadashiva Ganapathi temple about 900 years old stands on a large rock near the Surathkal lighthouse, which was built in 1972.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/NITK_Beach"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Surathkal_Lighthouse1.jpg",
+     "caption": "NITK (Surathkal) Beach and Lighthouse"
+    }
+   ]
+  },
+  {
+   "id": "mukka-beach-mangaluru",
+   "destinationId": "mangaluru-coast",
+   "fields": {
+    "name": "Mukka Beach",
+    "area": "Mukka",
+    "circuit": "Mangaluru Beaches",
+    "tags": [
+     "Beach",
+     "Offbeat",
+     "Surf"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hr",
+    "overview": "A golden beach north of NITK Beach, backed by tall pine trees and an old lighthouse, known for the variety of shells.",
+    "whyFamous": "A calm, little-visited stretch on the way to Sasihithlu, close to the surfing coast.",
+    "bestTime": "October to March for clear, calm weather; the sea is rough and swimming is unsafe in the monsoon (June to September). Sunsets are the highlight.",
+    "notes": "Strong currents; swim only where lifeguards allow. Check locally for access.",
+    "mapQuery": "Mukka Beach, Mangaluru",
+    "nearby": [
+     "nitk-surathkal-beach",
+     "sasihithlu-beach"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mukka_beach.jpg",
+     "caption": "Mukka Beach"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "sasihithlu-beach",
+   "destinationId": "mangaluru-coast",
+   "fields": {
+    "name": "Sasihithlu Beach",
+    "area": "Sasihithlu",
+    "circuit": "Mangaluru Beaches",
+    "tags": [
+     "Beach",
+     "Surfing",
+     "Offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hr",
+    "overview": "A beach about 6 km west of NH 66 where the Pavanje and Shambhavi rivers meet the sea, a surfing spot also called Daibittil.",
+    "whyFamous": "Known as a surf spot that hosted the Indian Open of Surfing in 2016 and 2017.",
+    "bestTime": "October to March for clear, calm weather; the sea is rough and swimming is unsafe in the monsoon (June to September). Sunsets are the highlight.",
+    "notes": "Check locally for surf-school and lifeguard arrangements.",
+    "mapQuery": "Sasihithlu Beach, Mangaluru",
+    "nearby": [
+     "mukka-beach-mangaluru"
+    ],
+    "history": "Wikipedia lists the beach, also called Daibittil, as hosting the Indian Open of Surfing in 2016 and 2017.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sasihithlu_Beach"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ಸಶಿಹಿತ್ಲು_ಕಡಲ್.jpg",
+     "caption": "Sasihithlu Beach"
+    }
+   ]
+  },
+  {
+   "id": "someshwara-beach-ullal",
+   "destinationId": "mangaluru-coast",
+   "fields": {
+    "name": "Someshwar Beach",
+    "area": "Someshwar, Ullal",
+    "circuit": "Ullal & Someshwar",
+    "tags": [
+     "Beach",
+     "Rocks",
+     "Offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hr",
+    "overview": "A rocky beach at Ullal beside the Someshwara temple, with large rocks locally called Rudra Shile or Rudra Paadhe.",
+    "whyFamous": "The sea-edge rocks and the shore temple give it a character quite unlike the long sandy beaches.",
+    "bestTime": "October to March for clear, calm weather; the sea is rough and swimming is unsafe in the monsoon (June to September). Sunsets are the highlight.",
+    "notes": "Do not swim: hidden rocks and currents. Watch your footing on wet rocks.",
+    "mapQuery": "Someshwar Beach, Ullal",
+    "nearby": [
+     "someshwara-temple-ullal",
+     "ullal-beach"
+    ],
+    "history": "The name comes from Lord Somanatha, whose temple stands on the shore. Wikipedia warns that hidden rocks and currents make the stretch unsuitable for swimming, and mentions the nearby Ottinene Hill with medicinal plants.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Someshwar_Beach"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Someshwar_Beach_(4531032078).jpg",
+     "caption": "Someshwar Beach"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Someshwar_Beach_(4531041542).jpg",
+     "caption": "Someshwar Beach (view 2)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Someshwara_beach_(a_beach_with_rocky_shore).jpg",
+     "caption": "Someshwar Beach (view 3)"
+    }
+   ]
+  },
+  {
+   "id": "someshwara-temple-ullal",
+   "destinationId": "mangaluru-coast",
+   "fields": {
+    "name": "Someshwara Temple",
+    "area": "Someshwar, Ullal",
+    "circuit": "Ullal & Someshwar",
+    "tags": [
+     "Spiritual",
+     "Heritage",
+     "Seaside"
+    ],
+    "crowd": "Moderate",
+    "duration": "20-30 min",
+    "overview": "A Shiva temple on the sea shore at Ullal, a place for rites for the departed and called Rudrapada Kshetra.",
+    "whyFamous": "A very old shore temple with inscriptions, set against the sea rocks.",
+    "bestTime": "October to March. The temple is open all year; avoid monsoon sea spray.",
+    "notes": "Dress modestly; hours vary, check locally.",
+    "mapQuery": "Someshwara Temple, Ullal",
+    "nearby": [
+     "someshwara-beach-ullal",
+     "ullal-beach"
+    ],
+    "history": "Historically it is said to have been built by the Alupa kings in the 10th century CE. Two inscriptions record a renovation in the 15th century under the Vijayanagara king Immadi Devaraya by the Rajaguru Sree Kriyashaktri Devavodeya; the Kadambas of Banavasi and the Chowta kings of Ullal also ruled the temple's area.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Someshwara_Temple"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "ullal-beach",
+   "destinationId": "mangaluru-coast",
+   "fields": {
+    "name": "Ullal Beach and Abbakka Heritage",
+    "area": "Ullal",
+    "circuit": "Ullal & Someshwar",
+    "tags": [
+     "Beach",
+     "History",
+     "Heritage"
+    ],
+    "crowd": "Moderate",
+    "duration": "1-2 hr",
+    "overview": "A coconut-fringed beach 10 km south of Mangaluru, with a fishermen's lane, the ruined fort of Rani Abbakka, 16th-century Jain temples and a famous dargah nearby.",
+    "whyFamous": "It is the home town of Rani Abbakka, the Jain queen of Ullal who resisted the Portuguese for over four decades; a bronze statue of her stands in Ullal.",
+    "bestTime": "October to March for clear, calm weather; the sea is rough and swimming is unsafe in the monsoon (June to September). Sunsets are the highlight.",
+    "notes": "Mind the sea: sea erosion has hit this coast. Visit the Ullal dargah and the Abbakka statue on the same trip; check locally for timings.",
+    "mapQuery": "Ullal Beach, Mangaluru",
+    "nearby": [
+     "someshwara-beach-ullal",
+     "someshwara-temple-ullal"
+    ],
+    "history": "Rani Abbakka Chowta belonged to the Chowta dynasty, whose capital was Puttige, with Ullal as a subsidiary capital. She fought the Portuguese in the later 16th century and repulsed their attacks for over four decades, earning the title Abhaya Rani, the fearless queen. Ullal Beach itself is described by Wikipedia as having a stretch of coconut trees, a fishermen's lane, Abbakka's ruined fort and 16th-century Jain temples, and the dargah of Sayed Mohammed Shereful Madani, said to have come from Madina about 400 years ago, is nearby.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Abbakka_Chowta"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ullal_beach.jpg",
+     "caption": "Ullal Beach and Abbakka Heritage"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rudra_Padhe_at_Someshwara_Beach,_Ullal,_Mangalore.jpg",
+     "caption": "Ullal Beach and Abbakka Heritage (view 2)"
+    }
+   ]
+  },
+  {
+   "id": "saavira-kambada-basadi-moodbidri",
+   "destinationId": "moodbidri-bantwal",
+   "fields": {
+    "name": "Saavira Kambada Basadi (Thousand Pillar Temple)",
+    "area": "Moodbidri",
+    "circuit": "Moodbidri Jain Heritage",
+    "tags": [
+     "Heritage",
+     "Jain",
+     "Architecture",
+     "Famous"
+    ],
+    "crowd": "Moderate",
+    "duration": "45-60 min",
+    "overview": "The finest of Moodbidri's 18 Jain basadis, a three-storey granite temple with an open hall of carved pillars and a tall stone pillar outside.",
+    "whyFamous": "Called the Thousand Pillar Temple, it is the largest and most ornate Jain temple of the region and a pilgrimage for Jains from across the country.",
+    "bestTime": "October to February, when it is dry and warm; the monsoon is very wet but the hills turn green.",
+    "notes": "Remove footwear; dress modestly. Photography rules inside vary; check locally.",
+    "mapQuery": "Saavira Kambada Basadi, Moodbidri",
+    "nearby": [
+     "guru-basadi-moodbidri",
+     "chowta-palace-moodbidri"
+    ],
+    "history": "The basadi, also known as Tribhuvana Tilaka Chudamani, was built in 1430 CE by the local chieftain Devaraya Wodeyar, and Wikipedia says it took 31 years to complete. The main shrine honours the tirthankara Chandraprabha (Chandranatha) with a sacred bronze image about 2.5 m tall. The open hall in front has Vijayanagara-style carved pillars, no two alike, and a roughly 15 m monolithic manastambha stands in front. The roof of the veranda is wooden, covered with copper tiles.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Saavira_Kambada_Basadi"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Images_of_Saavira_kambada_basadi_16_46_46_721000.jpeg",
+     "caption": "Saavira Kambada Basadi (Thousand Pillar Temple)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Images_of_Saavira_kambada_basadi_16_48_16_628000.jpeg",
+     "caption": "Saavira Kambada Basadi (Thousand Pillar Temple) (view 2)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Images_of_Saavira_kambada_basadi_16_48_42_330000.jpeg",
+     "caption": "Saavira Kambada Basadi (Thousand Pillar Temple) (view 3)"
+    }
+   ]
+  },
+  {
+   "id": "guru-basadi-moodbidri",
+   "destinationId": "moodbidri-bantwal",
+   "fields": {
+    "name": "Guru Basadi",
+    "area": "Moodbidri",
+    "circuit": "Moodbidri Jain Heritage",
+    "tags": [
+     "Heritage",
+     "Jain",
+     "Manuscripts"
+    ],
+    "crowd": "Quiet",
+    "duration": "20-30 min",
+    "overview": "The earliest of Moodbidri's Jain monuments, with a 3.5 m stone image of Parshvanatha in the sanctum.",
+    "whyFamous": "It is linked with the Dhavala texts, rare 12th-century Jain palm-leaf manuscripts kept in the Jain Math nearby.",
+    "bestTime": "October to February, when it is dry and warm; the monsoon is very wet but the hills turn green.",
+    "notes": "Remove footwear; the manuscripts are not on general display. Check locally.",
+    "mapQuery": "Guru Basadi, Moodbidri",
+    "nearby": [
+     "saavira-kambada-basadi-moodbidri",
+     "chowta-palace-moodbidri"
+    ],
+    "history": "Wikipedia calls it the earliest of the Jain monuments of Moodabidri. A stone idol of Parshvanatha about 3.5 m tall stands in the sanctum, and the rare 12th-century palm-leaf manuscripts known as Dhavala texts, along with other palm-leaf manuscripts, are preserved at the Jain Math. The Jain Math is headed by a Bhattaraka of the Mula Sangh order.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Moodabidri"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "chowta-palace-moodbidri",
+   "destinationId": "moodbidri-bantwal",
+   "fields": {
+    "name": "Chowta Palace (Chowta Aramane)",
+    "area": "Moodbidri",
+    "circuit": "Moodbidri Jain Heritage",
+    "tags": [
+     "Heritage",
+     "Palace",
+     "Offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "20-30 min",
+    "overview": "The remains of the 17th-century palace of the Jain Chowta family, known for carved wooden pillars and ceilings.",
+    "whyFamous": "A rare surviving royal residence of the Chowta dynasty, who ruled coastal Tulu Nadu.",
+    "bestTime": "October to February, when it is dry and warm; the monsoon is very wet but the hills turn green.",
+    "notes": "It is a private heritage property; check locally whether visits are allowed.",
+    "mapQuery": "Chowta Aramane, Moodbidri",
+    "nearby": [
+     "saavira-kambada-basadi-moodbidri",
+     "guru-basadi-moodbidri"
+    ],
+    "history": "The Chowtas, a Jain ruling family, were originally at Puthige, about 5 km away, and moved their capital to Moodbidri in the 17th century (Wikipedia gives 1603). They lost power to Tipu Sultan and kept up symbolic rituals after the British defeated him; the last coronation at Moodbidri was in 1865, according to a Pattavali.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Moodabidri"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kateel-durgaparameshwari-temple",
+   "destinationId": "moodbidri-bantwal",
+   "fields": {
+    "name": "Kateel Sri Durgaparameshwari Temple",
+    "area": "Kateel",
+    "circuit": "Temples & Churches",
+    "tags": [
+     "Spiritual",
+     "Famous",
+     "River"
+    ],
+    "crowd": "Busy at festivals",
+    "duration": "45-60 min",
+    "overview": "A temple of the goddess Durgaparameshwari on an islet in the Nandini river at Kateel, about 20 km from Mangaluru.",
+    "whyFamous": "Wikipedia calls Kateel one of the holiest temple towns; the shrine on the river island draws thousands of devotees.",
+    "bestTime": "October to February, when it is dry and warm; the monsoon is very wet but the hills turn green.",
+    "notes": "A working temple; dress modestly. Festival days are very crowded; check locally.",
+    "mapQuery": "Kateel Durgaparameshwari Temple, Kateel",
+    "nearby": [
+     "karinjeshwara-temple-bantwal",
+     "polali-rajarajeshwari-temple"
+    ],
+    "history": "The temple town lies on the banks of the Nandini river; its name comes from Tulu kati (centre) and ila (land). The shrine stands on an islet in the middle of the river and the temple trust also runs a college and Sanskrit studies centre.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kateel"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shri_durgaparameshwari_temple.jpg",
+     "caption": "Kateel Sri Durgaparameshwari Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shree_Durgaparameshwari_Temple_Kareel.jpg",
+     "caption": "Kateel Sri Durgaparameshwari Temple (view 2)"
+    }
+   ]
+  },
+  {
+   "id": "karinjeshwara-temple-bantwal",
+   "destinationId": "moodbidri-bantwal",
+   "fields": {
+    "name": "Karinjeshwara Temple",
+    "area": "Karinje",
+    "circuit": "Temples & Churches",
+    "tags": [
+     "Spiritual",
+     "Hill",
+     "Offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "1.5-2 hr",
+    "overview": "A Shiva temple at the top of Karinje Hill in the Kodyamale hills, reached by about 600 steps, with a troop of revered monkeys.",
+    "whyFamous": "A hill shrine with two sacred ponds and a daily food offering for the monkeys, led by the senior male called Karinja Dadda.",
+    "bestTime": "October to February, when it is dry and warm; the monsoon is very wet but the hills turn green.",
+    "notes": "Hold on to your belongings: the monkeys are bold. Wear shoes for steps; check locally for darshan times.",
+    "mapQuery": "Karinjeshwara Temple, Karinje, Bantwal",
+    "nearby": [
+     "polali-rajarajeshwari-temple",
+     "agrar-church-bantwal"
+    ],
+    "history": "Wikipedia says the temple, in Kavalamudur village of Bantwal taluk, stands about 1,000 feet above sea level, with about 600 steps to the top. The Parvati and Ganesha shrines are partway up the hill, and ponds called Gadha Theertha (at the foot) and Ungusta Theertha (halfway) lie on the climb. A food offering is placed each afternoon on a stone platform for the monkeys.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Karinjeshwara_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karinjeshwara_Temple_(5).jpg",
+     "caption": "Karinjeshwara Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karinjeshwara_Temple_(7).jpg",
+     "caption": "Karinjeshwara Temple (view 2)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karinjeshwara_Temple_(10).jpg",
+     "caption": "Karinjeshwara Temple (view 3)"
+    }
+   ]
+  },
+  {
+   "id": "polali-rajarajeshwari-temple",
+   "destinationId": "moodbidri-bantwal",
+   "fields": {
+    "name": "Polali Rajarajeshwari Temple",
+    "area": "Polali",
+    "circuit": "Temples & Churches",
+    "tags": [
+     "Spiritual",
+     "Heritage",
+     "River"
+    ],
+    "crowd": "Busy at festivals",
+    "duration": "30-45 min",
+    "overview": "An ancient temple of Rajarajeshwari at Polali in Bantwal taluk, with a 10-foot stucco image of the goddess, beside a bend in the river.",
+    "whyFamous": "One of the old goddess temples of Tulu Nadu, with an idol of herbal-mixed clay and a 15th-century traveller's record.",
+    "bestTime": "October to February, when it is dry and warm; the monsoon is very wet but the hills turn green.",
+    "notes": "Dress modestly; the annual festival draws huge crowds. Check locally.",
+    "mapQuery": "Polali Rajarajeshwari Temple, Polali",
+    "nearby": [
+     "karinjeshwara-temple-bantwal",
+     "kateel-durgaparameshwari-temple"
+    ],
+    "history": "Polali was once called Pural (flute in Tulu). By an inscription found nearby the temple around the clay idol was built in the 8th century CE. Abdul Razzak, writing in 1448, recorded that the temple was originally of molten brass with four platforms, and an image of the deity 5 to 6 feet high with ruby eyes. Today's main image is a stucco figure of the goddess, about 10 feet high, made of specially prepared clay with herbal mixtures.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Polali_Rajarajeshwari_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_-_panoramio_(33).jpg",
+     "caption": "Polali Rajarajeshwari Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polali_Jaatre_2013_(8638694337).jpg",
+     "caption": "Polali Rajarajeshwari Temple (view 2)"
+    }
+   ]
+  },
+  {
+   "id": "kudupu-ananta-padmanabha-temple",
+   "destinationId": "moodbidri-bantwal",
+   "fields": {
+    "name": "Kudupu Sri Ananta Padmanabha Temple",
+    "area": "Kudupu",
+    "circuit": "Temples & Churches",
+    "tags": [
+     "Spiritual",
+     "Serpent worship",
+     "Offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 min",
+    "overview": "A well-known Naga kshetra (serpent shrine) at Kudupu, about 10 km from Mangaluru, with over 300 serpent idols in its sacred grove.",
+    "whyFamous": "One of the region's prominent serpent-worship centres, renovated and reconsecrated in February 2018.",
+    "bestTime": "October to February, when it is dry and warm; the monsoon is very wet but the hills turn green.",
+    "notes": "Dress modestly; festivals such as Nagara Panchami and Subrahmanya Shashthi are busiest.",
+    "mapQuery": "Kudupu Ananta Padmanabha Temple, Mangaluru",
+    "nearby": [
+     "polali-rajarajeshwari-temple"
+    ],
+    "history": "Wikipedia describes Kudupu's temple as one of the prominent Naga kshetras of the region, with main deities Ananta Padmanabha, Subrahmanya and Vasuki Nagaraja. The Naga Bana has more than 300 serpent idols and a holy pond called Bhadra Saraswathi Theertha. Renovation lasted from 2016 to February 2018, when the Brahmakalashotsava was held from 18 to 25 February 2018.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kudupu"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kudupu_temple.jpg",
+     "caption": "Kudupu Sri Ananta Padmanabha Temple"
+    }
+   ]
+  },
+  {
+   "id": "madyar-parashakthi-kshetra",
+   "destinationId": "moodbidri-bantwal",
+   "fields": {
+    "name": "Sri Parashakthi Kshetra, Madyar",
+    "area": "Madyar",
+    "circuit": "Temples & Churches",
+    "tags": [
+     "Spiritual",
+     "Offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 min",
+    "overview": "A temple complex at Madyar near Kotekar, about 20 km from Mangaluru, where the goddess Vaishnavi is the presiding deity.",
+    "whyFamous": "A modern temple complex of several shrines, on the road north of Mangaluru.",
+    "bestTime": "October to February, when it is dry and warm; the monsoon is very wet but the hills turn green.",
+    "notes": "Little is documented beyond the basic details; check locally before going.",
+    "mapQuery": "Sri Parashakthi Kshetra, Madyar",
+    "nearby": [
+     "kateel-durgaparameshwari-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "agrar-church-bantwal",
+   "destinationId": "moodbidri-bantwal",
+   "fields": {
+    "name": "Agrar Church (Most Holy Saviour)",
+    "area": "Agrar, Bantwal",
+    "circuit": "Temples & Churches",
+    "tags": [
+     "Heritage",
+     "Spiritual",
+     "Offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "20-30 min",
+    "overview": "One of the oldest churches in Dakshina Kannada, dated to 1702 and probably older, with a sanctuary painted by Br. Moscheni in 1902.",
+    "whyFamous": "A heritage parish church whose parish once stretched from Bantwal to the Charmadi border.",
+    "bestTime": "October to February, when it is dry and warm; the monsoon is very wet but the hills turn green.",
+    "notes": "A parish church; visit outside mass times.",
+    "mapQuery": "Agrar Church, Bantwal",
+    "nearby": [
+     "karinjeshwara-temple-bantwal"
+    ],
+    "history": "Wikipedia says the church was built in 1702 but is believed to be older; the village name Agrar comes from Agrahara (village of Brahmins). Tipu Sultan demolished the first church, and it was rebuilt on the same foundation after the Christians returned from captivity. It was expanded and renovated in 1889, and Br. Moscheni, S.J., painted its sanctuary in 1902.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Church_of_Most_Holy_Saviour,_Agrar"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Church_Of_Most_Holy_Saviour,_Agrar.jpg",
+     "caption": "Agrar Church (Most Holy Saviour)"
+    }
+   ]
+  },
+  {
+   "id": "vitla-panchalingeshwara-temple",
+   "destinationId": "moodbidri-bantwal",
+   "fields": {
+    "name": "Vitla Panchalingeshwara Temple",
+    "area": "Vitla",
+    "circuit": "Temples & Churches",
+    "tags": [
+     "Spiritual",
+     "Heritage",
+     "Offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 min",
+    "overview": "The main temple of Vitla, a town 18 km from Bantwal, once ruled by the Vittala Arasas of the Domba Heggade dynasty.",
+    "whyFamous": "The town is also known for the dynasty's palace and for the Kalenjimale forest, where a cave is said to be the demon Bakasura's resting place.",
+    "bestTime": "October to February, when it is dry and warm; the monsoon is very wet but the hills turn green.",
+    "notes": "The palace is a private residence, not open as a sight. Check locally for temple hours.",
+    "mapQuery": "Panchalingeshwara Temple, Vitla",
+    "nearby": [
+     "agrar-church-bantwal"
+    ],
+    "history": "Wikipedia says Vitla was formerly ruled by the Vittala Arasas, of the Domba Heggade dynasty, whose head still plays a leading role in the religious ceremonies of 16 temples; the town is known for the Panchalingeshwara Temple and surrounded by the Kalenjimale forest.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Vitla"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "dharmasthala-manjunatha-temple",
+   "destinationId": "dharmasthala-belthangady",
+   "fields": {
+    "name": "Dharmasthala Manjunatha Temple",
+    "area": "Dharmasthala",
+    "circuit": "Dharmasthala & Venur",
+    "tags": [
+     "Spiritual",
+     "Pilgrimage",
+     "Famous"
+    ],
+    "crowd": "Very busy; weekends and festivals peak",
+    "duration": "1.5-3 hr",
+    "overview": "A major Shiva temple on the Netravati, run by a Jain family with Madhva Brahmin priests, known for free meals and its long charitable tradition.",
+    "whyFamous": "Unusually, the temple unites Shaiva and Jain traditions: the deity is Manjunatha (Shiva) with the Dharma Daivas and the tirthankara Chandraprabha, administered by the Jain Heggade family.",
+    "bestTime": "October to February; the monsoon (June to September) turns the hills green and the falls full but brings landslides and trek closures.",
+    "notes": "Dress modestly; long queues at peak days; free meals are served to pilgrims. Check locally for darshan timings.",
+    "mapQuery": "Dharmasthala Manjunatha Temple, Dharmasthala",
+    "nearby": [
+     "dharmasthala-bahubali-statue",
+     "manjusha-museum-dharmasthala"
+    ],
+    "history": "Wikipedia calls it an 800-year-old institution. According to its legend, the Jain chieftain Birmanna Pergade and his wife Ammu Ballalthi hosted the guardian spirits of Dharma, who asked that he give up his house for their worship, after which the Shiva linga was brought from the Kadri Manjunath Temple and the Manjunatha temple built around it. The temple was reconsecrated in the 16th century by the Dvaita saint Vadiraja Tirtha. The Pergade family has held the post of Dharma Adhikari (Heggade) for nearly 20 generations. Free mass weddings began here in 1972.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Dharmasthala_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dharmasthala_1.jpg",
+     "caption": "Dharmasthala Manjunatha Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dharmasthala_Temple_Tower.jpg",
+     "caption": "Dharmasthala Manjunatha Temple (view 2)"
+    }
+   ]
+  },
+  {
+   "id": "dharmasthala-bahubali-statue",
+   "destinationId": "dharmasthala-belthangady",
+   "fields": {
+    "name": "Dharmasthala Bahubali Statue",
+    "area": "Dharmasthala",
+    "circuit": "Dharmasthala & Venur",
+    "tags": [
+     "Jain",
+     "Heritage",
+     "Views"
+    ],
+    "crowd": "Moderate",
+    "duration": "30-45 min",
+    "overview": "A 39-foot (12 m) monolithic statue of Bahubali on a low hill near the Manjunatha Temple, installed in 1973.",
+    "whyFamous": "One of five stone Bahubali statues in Karnataka, carved from a single rock and weighing about 175 tonnes.",
+    "bestTime": "October to February; the monsoon (June to September) turns the hills green and the falls full but brings landslides and trek closures.",
+    "notes": "Reached by a short climb; remove footwear at the top. Check locally for timings.",
+    "mapQuery": "Bahubali Statue, Dharmasthala",
+    "nearby": [
+     "dharmasthala-manjunatha-temple",
+     "manjusha-museum-dharmasthala"
+    ],
+    "history": "In 1973 a statue of Bahubali was carved from a single rock and installed at Dharmasthala on a low hill near the Manjunatha Temple. It is about 39 feet (12 m) high, stands on a 13-foot pedestal and weighs about 175 tonnes. It is one of the five stone statues of Bahubali in Karnataka.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Dharmasthala"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "manjusha-museum-dharmasthala",
+   "destinationId": "dharmasthala-belthangady",
+   "fields": {
+    "name": "Manjusha Museum and Car Museum",
+    "area": "Dharmasthala",
+    "circuit": "Dharmasthala & Venur",
+    "tags": [
+     "Museum",
+     "Heritage",
+     "Vintage cars"
+    ],
+    "crowd": "Moderate",
+    "duration": "1-1.5 hr",
+    "overview": "A museum of antiques, paintings, sculpture and temple chariots south of the temple, with a separate collection of vintage cars.",
+    "whyFamous": "The collection includes terracotta coins from the Mauryan period (about the 1st century BCE), around 6,000 palm-leaf manuscripts and a veena played by Veene Sheshanna.",
+    "bestTime": "October to February; the monsoon (June to September) turns the hills green and the falls full but brings landslides and trek closures.",
+    "notes": "Hours and tickets change; check locally.",
+    "mapQuery": "Manjusha Museum, Dharmasthala",
+    "nearby": [
+     "dharmasthala-manjunatha-temple",
+     "dharmasthala-bahubali-statue"
+    ],
+    "history": "Wikipedia says the museum was founded by Veerendra Heggade and houses antiques, paintings, artefacts and vintage vehicles gathered from temples across Karnataka. Its collection has terracotta coins from the Mauryan period around the 1st century BCE, an account book of the Manjunatha temple, and a collection of 6,000 palm leaf manuscripts. A car museum holds a rare collection of vintage cars.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Manjusha_Museum"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manjusha_Museum,_Dharmasthala_(2025)_07.jpg",
+     "caption": "Manjusha Museum and Car Museum"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manjusha_Car_Museum,_Dharmasthala_(2025)_13.jpg",
+     "caption": "Manjusha Museum and Car Museum (view 2)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manjusha_Museum,_Dharmasthala_(2025)_173.jpg",
+     "caption": "Manjusha Museum and Car Museum (view 3)"
+    }
+   ]
+  },
+  {
+   "id": "venur-bahubali-statue",
+   "destinationId": "dharmasthala-belthangady",
+   "fields": {
+    "name": "Venur Bahubali Statue",
+    "area": "Venur",
+    "circuit": "Dharmasthala & Venur",
+    "tags": [
+     "Jain",
+     "Heritage",
+     "River"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 min",
+    "overview": "A 38-foot monolithic Gommateshwara (Bahubali) statue on the Phalguni river bank at Venur, erected in 1604 by the Jain ruler Timmanna Ajila.",
+    "whyFamous": "Venur was the seat of the Ajila dynasty, and its statue is the smallest of the three Gommateshwara colossi within 250 km, modelled on Shravanabelagola.",
+    "bestTime": "October to February; the monsoon (June to September) turns the hills green and the falls full but brings landslides and trek closures.",
+    "notes": "Remove footwear; the Mahamastakabhisheka is held at long intervals. Check locally.",
+    "mapQuery": "Bahubali Statue, Venur",
+    "nearby": [
+     "surya-sadashiva-temple-nada"
+    ],
+    "history": "Venur lies on the Phalguni river and was the capital of the Ajila dynasty, which ruled from 1154 to 1786 CE. The 38-foot (12 m) statue was erected by Timmanna Ajila in 1604 and is said to have been sculpted by Beeru Kalkuda. It faces west on a high platform, in an enclosure like that at Shravanabelagola. Timmanna Ajila was a descendant of Chavundaraya, who raised the statue at Shravanabelagola.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Venur"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "surya-sadashiva-temple-nada",
+   "destinationId": "dharmasthala-belthangady",
+   "fields": {
+    "name": "Surya Sadashiva Temple, Nada",
+    "area": "Nada, Belthangady",
+    "circuit": "Dharmasthala & Venur",
+    "tags": [
+     "Offbeat",
+     "Spiritual",
+     "Folk"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 min",
+    "overview": "A small, remote temple at Nada, 12 km from Belthangady and 4 km from Ujire, famous for devotees offering clay models.",
+    "whyFamous": "Devotees offer clay figures of children, cradles, cattle and houses to symbolise their wishes, a custom said to be unique.",
+    "bestTime": "October to February; the monsoon (June to September) turns the hills green and the falls full but brings landslides and trek closures.",
+    "notes": "Go on a Monday if you want to see the offerings; check locally.",
+    "mapQuery": "Surya Sadashiva Temple, Nada, Belthangady",
+    "nearby": [
+     "venur-bahubali-statue",
+     "jamalabad-fort-gadaikallu"
+    ],
+    "history": "Wikipedia says the temple is probably unique for its tradition of clay offerings, which stand in a circular pile near the temple. The Finnish folklorist Lauri Honko estimated its age at about 1,200 years from folk literature (a rough estimate, not a documented date).",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Surya_Sadashiva_Temple"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "sowthadka-ganapathi-temple",
+   "destinationId": "dharmasthala-belthangady",
+   "fields": {
+    "name": "Sowthadka Maha Ganapathi Temple",
+    "area": "Sowthadka, Kokkada",
+    "circuit": "Dharmasthala & Venur",
+    "tags": [
+     "Spiritual",
+     "Offbeat"
+    ],
+    "crowd": "Quiet except festivals",
+    "duration": "30 min",
+    "overview": "A Ganapathi pilgrimage centre at Sowthadka, 3 km from Kokkada in Belthangady taluk.",
+    "whyFamous": "A pilgrim stop in Belthangady taluk, in the Dharmasthala area.",
+    "bestTime": "October to February; the monsoon (June to September) turns the hills green and the falls full but brings landslides and trek closures.",
+    "notes": "Little is documented in encyclopaedic sources; check locally for timings.",
+    "mapQuery": "Sowthadka Ganapathi Temple, Kokkada",
+    "nearby": [
+     "dharmasthala-manjunatha-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "jamalabad-fort-gadaikallu",
+   "destinationId": "dharmasthala-belthangady",
+   "fields": {
+    "name": "Jamalabad Fort (Gadaikallu)",
+    "area": "Belthangady",
+    "circuit": "Ghats, Falls & Forts",
+    "tags": [
+     "Trek",
+     "Fort",
+     "Views",
+     "Historic"
+    ],
+    "crowd": "Moderate",
+    "duration": "3-4 hr",
+    "overview": "A hilltop fort of Tipu Sultan, reached by a stepped climb of about 1,876 steps cut into the granite, 8 km north of Belthangady.",
+    "whyFamous": "A moderate trek to a ruined fort with views of the Kudremukh range, a rainwater tank and a lone cannon.",
+    "bestTime": "October to February; the steps are slippery and trekking has been closed in heavy rain.",
+    "notes": "Access needs a forest-department permit at the base; reports say entry is 6 am to 4 pm, overnight stays are banned, and entry has been restricted in the past (fire, slippery steps). Check locally for current rules.",
+    "mapQuery": "Jamalabad Fort, Gadaikallu, Belthangady",
+    "nearby": [
+     "surya-sadashiva-temple-nada",
+     "charmadi-ghat"
+    ],
+    "history": "The fort was built by Tipu Sultan in 1794 and named after his mother Jamalabee, who is said to have been impressed by the granite rock. Wikipedia says about 1,876 steps cut into the granite lead to the top, where a rainwater tank and one cannon remain; the British captured the fort in 1799 in the Fourth Mysore War.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Jamalabad"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gadaikallu_entrance.JPG",
+     "caption": "Jamalabad Fort (Gadaikallu)"
+    }
+   ]
+  },
+  {
+   "id": "charmadi-ghat",
+   "destinationId": "dharmasthala-belthangady",
+   "fields": {
+    "name": "Charmadi Ghat",
+    "area": "Charmadi, Ujire",
+    "circuit": "Ghats, Falls & Forts",
+    "tags": [
+     "Scenic drive",
+     "Ghat",
+     "Viewpoints"
+    ],
+    "crowd": "Moderate",
+    "duration": "1-2 hr (drive)",
+    "overview": "A scenic mountain road climbing the Western Ghats from Charmadi village to Kottigehara, with 12 hairpin bends.",
+    "whyFamous": "One of the notable ghat roads connecting Dakshina Kannada with Chikkamagaluru district, passing deep forest and falls.",
+    "bestTime": "October to February; the monsoon brings mist, falls and landslide risk.",
+    "notes": "Heavy rain can cause landslides and closures; check road status.",
+    "mapQuery": "Charmadi Ghat, Karnataka",
+    "nearby": [
+     "bandaje-falls",
+     "jamalabad-fort-gadaikallu"
+    ],
+    "history": "Wikipedia says the ghat begins at Charmadi village (153 m above sea level), 11 km from Ujire, and ends near Kottigehara (970 m), on NH 73, which links Mangaluru and Kadur. Ballarayanadurga fort stands on a hilltop about 10 km from Sunkasale, off the Kottigehara-Kalasa route.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Charmadi_Ghat"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charmudi_Ghat.jpg",
+     "caption": "Charmadi Ghat"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charmadi_Ghat_(30939383822).jpg",
+     "caption": "Charmadi Ghat (view 2)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charmadi_Ghat_(30737367870).jpg",
+     "caption": "Charmadi Ghat (view 3)"
+    }
+   ]
+  },
+  {
+   "id": "bandaje-falls",
+   "destinationId": "dharmasthala-belthangady",
+   "fields": {
+    "name": "Bandaje Falls (Bandaje Arbi)",
+    "area": "Ujire",
+    "circuit": "Ghats, Falls & Forts",
+    "tags": [
+     "Waterfall",
+     "Trek",
+     "Offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "Full day",
+    "overview": "A 200-foot waterfall on a tributary of the Netravati in the Kudremukh section of the Western Ghats, reached by a long forest trek from the Ujire side.",
+    "whyFamous": "One of the highest and most remote falls in the district, formed in a tributary of the Netravati river, usually dry in summer.",
+    "bestTime": "July to November, after the rains; it dries up in summer.",
+    "notes": "A forest-department permit (Belthangady wildlife range office, Kudremukh National Park) is required, and a local guide is strongly advised because trekkers have got lost. Check locally for any closure.",
+    "mapQuery": "Bandaje Falls, Ujire",
+    "nearby": [
+     "charmadi-ghat",
+     "jamalabad-fort-gadaikallu"
+    ],
+    "history": "Wikipedia places the falls in the Mudigere taluk of Chikkamagaluru district, reached from Ujire in Dakshina Kannada. About 25 km from Ujire, with a further 10 km trek from the village of Kadirudyavara.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bandaje_Falls"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bandaje_falls.jpg",
+     "caption": "Bandaje Falls (Bandaje Arbi)"
+    }
+   ]
+  },
+  {
+   "id": "ermai-falls",
+   "destinationId": "dharmasthala-belthangady",
+   "fields": {
+    "name": "Ermai Falls",
+    "area": "Ujire",
+    "circuit": "Ghats, Falls & Forts",
+    "tags": [
+     "Waterfall",
+     "Offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "2-3 hr",
+    "overview": "A seasonal waterfall about 10 km from Ujire, near Kajoor village, popular with trekkers in the rainy season.",
+    "whyFamous": "A smaller, easier waterfall than Bandaje, listed with the Ujire trek spots.",
+    "bestTime": "July to October after the rains.",
+    "notes": "Seasonal; check locally for access, guides and any permit.",
+    "mapQuery": "Ermai Falls, Ujire",
+    "nearby": [
+     "bandaje-falls"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kukke-subramanya-temple",
+   "destinationId": "puttur-sullia-kukke",
+   "fields": {
+    "name": "Kukke Subramanya Temple",
+    "area": "Subramanya, Kadaba",
+    "circuit": "Kukke Subramanya & Kumara Parvatha",
+    "tags": [
+     "Spiritual",
+     "Pilgrimage",
+     "Famous",
+     "Serpent"
+    ],
+    "crowd": "Very busy at festivals and weekends",
+    "duration": "1.5-2.5 hr",
+    "overview": "A serpent-worship temple on the Kumaradhara river at the foot of Kumara Parvatha, where Subrahmanya is worshipped as the lord of serpents.",
+    "whyFamous": "A major pilgrimage for relief from Sarpa Dosha and one of the seven holy places of the Parashurama Kshetra; the temple is the gateway to the Kumara Parvatha trek.",
+    "bestTime": "October to February for treks and temple visits; June to September is wet.",
+    "notes": "Rituals such as Ashlesha Bali and Sarpa Samskara are very popular, so expect queues. Dress modestly; check locally for timings and bookings.",
+    "mapQuery": "Kukke Subramanya Temple, Subramanya",
+    "nearby": [
+     "kumara-parvatha-trek"
+    ],
+    "history": "The legend says that the serpent king Vasuki took shelter here in the Biladwara caves from Garuda under Subrahmanya's guard. There is no recorded founding year; tradition claims 5,000 years. Madhvacharya is said to have visited in the 13th century. A copper plate of 1387 from Vijayanagara's Madhavaraya notes land grants to Skanda here, and another of 1406 records a grant to the deity Kukke Devaru. The temple is regarded as the first of three sacred Subrahmanya temples in Karnataka, worshipped as Adi Subrahmanya.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kukke_Subramanya_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kukke_Subramanya.jpg",
+     "caption": "Kukke Subramanya Temple"
+    }
+   ]
+  },
+  {
+   "id": "kumara-parvatha-trek",
+   "destinationId": "puttur-sullia-kukke",
+   "fields": {
+    "name": "Kumara Parvatha (Pushpagiri) Trek",
+    "area": "Subramanya",
+    "circuit": "Kukke Subramanya & Kumara Parvatha",
+    "tags": [
+     "Trek",
+     "Mountain",
+     "Views",
+     "Adventure"
+    ],
+    "crowd": "Moderate (permit-limited)",
+    "duration": "1-2 days",
+    "overview": "A demanding trek from Kukke Subramanya to Kumara Parvatha, also called Pushpagiri, the 1,715 m peak at the meeting point of Dakshina Kannada, Kodagu and Hassan.",
+    "whyFamous": "The fourth highest peak in Karnataka, set in the Pushpagiri Wildlife Sanctuary and reached from the Kukke side through forest and grassland.",
+    "bestTime": "October to February; the trail closes or is risky in the monsoon.",
+    "notes": "As reported in March 2026 news, the Forest Department made online booking compulsory for the trek from Kukke Subramanya (Aranya Vihaara portal), banned overnight stays and set an earlier start (about 5:30 am); seasonal closure dates are unclear. Verify on the official portal and with the forest office before you go.",
+    "mapQuery": "Kumara Parvatha trek start, Subramanya",
+    "nearby": [
+     "kukke-subramanya-temple"
+    ],
+    "history": "Pushpagiri, at 1,715 m (5,626 ft), is the highest peak in the Pushpagiri Wildlife Sanctuary and the fourth highest in Karnataka; the western entrance from Kukke Subramanya is at 165 m above sea level, and the forest department post at Batra Mane is 6 km from Subramanya. A hilltop temple area has two temples.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Pushpagiri_(mountain)"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:KumaraParvata._.jpg",
+     "caption": "Kumara Parvatha (Pushpagiri) Trek"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kumaraparvata.jpg",
+     "caption": "Kumara Parvatha (Pushpagiri) Trek (view 2)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Second_Viewpoint_Pushagiri_Karnataka_India.jpg",
+     "caption": "Kumara Parvatha (Pushpagiri) Trek (view 3)"
+    }
+   ]
+  },
+  {
+   "id": "puttur-mahalingeshwara-temple",
+   "destinationId": "puttur-sullia-kukke",
+   "fields": {
+    "name": "Puttur Mahalingeshwara Temple",
+    "area": "Puttur",
+    "circuit": "Puttur",
+    "tags": [
+     "Spiritual",
+     "Heritage",
+     "Festival"
+    ],
+    "crowd": "Busy at the annual festival",
+    "duration": "30-45 min",
+    "overview": "A 12th-century Shiva temple in Puttur, where the deity is Puttur Mahalingeshwara.",
+    "whyFamous": "The principal temple of Puttur, known for its annual car festival in April.",
+    "bestTime": "October to February for treks and temple visits; June to September is wet.",
+    "notes": "A local travel blog mentions an April car festival; check locally for festival dates and timings.",
+    "mapQuery": "Mahalingeshwara Temple, Puttur",
+    "nearby": [
+     "shivarama-karantha-balavana-puttur",
+     "bendru-theertha"
+    ],
+    "history": "Wikipedia dates the Puttur Mahalingeshwara temple to the 12th century, with Lord Shiva as the main deity.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Puttur_Shree_Mahalingeshwara_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Mahalingeshwar_Temple_Puttur.jpg",
+     "caption": "Puttur Mahalingeshwara Temple"
+    }
+   ]
+  },
+  {
+   "id": "shivarama-karantha-balavana-puttur",
+   "destinationId": "puttur-sullia-kukke",
+   "fields": {
+    "name": "Shivarama Karantha Balavana",
+    "area": "Puttur",
+    "circuit": "Puttur",
+    "tags": [
+     "Literature",
+     "Museum",
+     "Park",
+     "Offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-1.5 hr",
+    "overview": "The former home and nursery school of the novelist Kota Shivarama Karanth in Puttur, now a museum, park and recreation centre.",
+    "whyFamous": "For readers of Kannada literature, the place where Karanth wrote many of his novels in his 40-plus years here, including Chomana Dudi and Bettada Jeeva.",
+    "bestTime": "October to February, but open all year.",
+    "notes": "Check locally for opening days; the place is run by a trust.",
+    "mapQuery": "Shivarama Karantha Balavana, Puttur",
+    "nearby": [
+     "puttur-mahalingeshwara-temple"
+    ],
+    "history": "Balavana was the name Karanth gave to the place, a nursery where children could play and eat. Wikipedia says that in more than 40 years here he wrote many novels, took up Yakshagana projects and ran an experimental school. Karanth (10 October 1902 - 9 December 1997) was a polymath, novelist, playwright and conservationist. His home is now a museum, park and recreation centre run by a trust under the Dakshina Kannada administration.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Shivarama_Karantha_Balavana"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "bendru-theertha",
+   "destinationId": "puttur-sullia-kukke",
+   "fields": {
+    "name": "Bendru Theertha Hot Spring",
+    "area": "Near Puttur",
+    "circuit": "Puttur",
+    "tags": [
+     "Offbeat",
+     "Hot spring",
+     "Nature"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hr",
+    "overview": "A natural lukewarm spring about 15 km from Puttur, near the Seeresude stream, a tributary of the Chandragiri river.",
+    "whyFamous": "A rare hot spring in a non-volcanic area, thought to be heated by geothermal energy from hot rocks, with a sacred bathe on Teertha Amavasya.",
+    "bestTime": "Year-round; the pilgrim bathing day is Teertha Amavasya in early September.",
+    "notes": "The water temperature varies; check locally for access and facilities.",
+    "mapQuery": "Bendru Theertha, Puttur",
+    "nearby": [
+     "puttur-mahalingeshwara-temple"
+    ],
+    "history": "Wikipedia describes the spring as lukewarm rather than scalding, in a non-volcanic zone; its water is believed to be heated by subterranean hot rocks. Hindus come to bathe on Teertha Amavasya, the first week of September, believing it cures skin ailments. The state government now treats it as a tourist spot.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bendru_Theertha"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bendru_Theertha,_Puttur,_Mangalore_೨.jpg",
+     "caption": "Bendru Theertha Hot Spring"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bendru_Theertha,_Puttur,_Mangalore_೫.jpg",
+     "caption": "Bendru Theertha Hot Spring (view 2)"
+    }
+   ]
+  }
+ ]
+}
