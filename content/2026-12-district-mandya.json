@@ -1,0 +1,2131 @@
+{
+ "destinations": [
+  {
+   "id": "pandavapura-melukote",
+   "fields": {
+    "name": "Melukote and Pandavapura",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Mandya",
+    "tagline": "A hilltop Vaishnava town, lakes and rocky hills linked to the Pandavas",
+    "summary": "Melukote, on the Yadugiri hills in Pandavapura taluk, is where the Sri Vaishnava saint Ramanujacharya made his home for years, and it is a centre of Vaishnava pilgrimage with a hilltop Yoga Narasimha temple above the Kaveri valley. Around it are the old village of Tonnur with its twin lakes and Ramanuja legends, and Kunti Betta, a complex of rocky hills tied to Mahabharata stories. The town's Cheluvanarayana Swamy temple is already in RoamPlan as Melukote under Mysuru; this destination adds the hill, the lakes and the surrounding sights.",
+    "bestTime": "October to February is comfortable for the hill steps and the lakes. March-April brings the chariot festival and large crowds, and the Vairamudi festival draws very large numbers; check dates and book ahead.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Melukote"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pandavapura_lake_with_Kunti_betta_(hill)_view.jpeg",
+    "caption": "Kunti Betta beyond the Pandavapura lake"
+   }
+  },
+  {
+   "id": "malavalli-muthathi",
+   "fields": {
+    "name": "Malavalli and Muthathi",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Mandya",
+    "tagline": "Kaveri forest, Chola-era hill temples and a quiet market town south-east of Mandya",
+    "summary": "Malavalli taluk lies in the south-east of Mandya district on the Kaveri. Muthathi sits on the river inside the Kaveri Wildlife Sanctuary, tied to the Ramayana story of Sita's nose ornament, and a temple to Hanuman as Muttettiraya stands nearby. The market town of Malavalli was the site of an 1799 battle and has the Marehalli Narasimha temple, while Antaravalli has Chola-period temples on a hill. Shivanasamudra Falls and the Bheemeshwari camp are separate entries: Shivanasamudra is already in RoamPlan under Mysuru and Bheemeshwari is covered with Ramanagara.",
+    "bestTime": "October to February for the forest and river. During the monsoon some roads and river spots can be unsafe, and forest closures are common around festivals, so check locally.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Malavalli"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muthathi,Karnataka.jpg",
+    "caption": "Muthathi on the Kaveri"
+   }
+  },
+  {
+   "id": "maddur-mandya",
+   "fields": {
+    "name": "Maddur, Mandya and Kokkarebellur",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Mandya",
+    "tagline": "Pelican village, Ganga-era Jain hill, Shimsha-side temples and Mandya city lakes",
+    "summary": "Maddur and Mandya taluks sit on the Bengaluru-Mysuru road along the Shimsha and Kaveri. Kokkarebellur is a village where spot-billed pelicans and painted storks nest among village trees, and the Jain hill at Aretippur nearby has Western Ganga carvings. Maddur has old Narasimha and Varadaraja temples and a memorial to the 1938 Shivapura Satyagraha, while Mandya city has a Hoysala-era Anantapadmanabha temple at Hosabudanuru and lakes at Guttalu and Konanahalli. It suits a day or two off the highway.",
+    "bestTime": "October to March for the nesting season at Kokkarebellur and for comfortable touring. Summers are hot, and bird numbers vary from year to year.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kokrebellur"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Painted_Stork_@_Kokkrebellur.jpg",
+    "caption": "Kokkarebellur village with nesting birds"
+   }
+  },
+  {
+   "id": "kr-pete-hoysala",
+   "fields": {
+    "name": "K.R. Pet Hoysala Temples",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Mandya",
+    "tagline": "Small, rarely visited Hoysala temples around Krishnarajapete and Kikkeri",
+    "summary": "The taluk of Krishnarajapete (K.R. Pet) holds a cluster of 12th- and 13th-century Hoysala temples that are much quieter than Belur or Somanathapura. Hosaholalu has a finely carved three-shrine Vishnu temple, Kikkeri has the 1171 CE Brahmeshvara temple beside its lake, and Govindanahalli has a rare five-shrine Panchalingeshwara temple. Smaller ruined temples such as Thenginaghatta and Aghalaya reward the curious, and Hemagiri on the Hemavathi has a hill temple and an old anicut. A car makes it a good day tour from Mysuru or Hassan.",
+    "bestTime": "October to March is best for temple touring. The Hemagiri festival in January is lively but busy.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Krishnarajpet"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakshminarayana_Temple,_Hosaholalu_-_during_PHMSTBGP-2020_(143).jpg",
+    "caption": "Hosaholalu Lakshminarayana temple"
+   }
+  },
+  {
+   "id": "nagamangala",
+   "fields": {
+    "name": "Nagamangala and Adichunchanagiri",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Mandya",
+    "tagline": "A Hoysala town, a pilgrimage hill with a peacock sanctuary and Jain heritage",
+    "summary": "Nagamangala taluk in the north of Mandya district has the 12th-century Saumyakeshava temple in the town, the richly carved Basaralu temple nearby, and the Prasanna Channakeshava temple at Bindiganavile. About 20 km north of the town rises Adichunchanagiri, a pilgrim hill with the Mahasamsthana Math and a peafowl sanctuary, and the Haltigiri hill has a cave temple on its peak. On the road to Shravanabelagola, the Western Ganga Panchakuta Basadi at Kambadahalli adds Jain heritage.",
+    "bestTime": "October to February is comfortable for hill and temple visits. Festival days at Adichunchanagiri are crowded.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Nagamangala"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saumyakeshava_temple_(rear_view_of_stellate_shrine)_at_Nagamangala.JPG",
+    "caption": "Saumyakeshava Temple, Nagamangala"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "masjid-i-ala-srirangapatna",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Masjid-i-Ala (Jama Masjid), Srirangapatna",
+    "area": "Srirangapatna island",
+    "circuit": "Srirangapatna island",
+    "tags": [
+     "mosque",
+     "Tipu Sultan",
+     "ASI monument",
+     "fort"
+    ],
+    "crowd": "Usually quiet; sees tour groups with the fort",
+    "duration": "30-45 min",
+    "overview": "A Friday mosque inside the Srirangapatna Fort, also called the Jama Masjid or Jama Mosque. It was built in 1786-87 during the rule of Tipu Sultan, close to his palace, and has a madrasa and a cloister of rooms.",
+    "whyFamous": "It is one of the monuments of national importance kept by the Archaeological Survey of India inside the fort. Three inscriptions on it name Tipu Sultan as its builder and list the nine names of Muhammad.",
+    "bestTime": "Daylight hours; combine with the rest of the fort walk. Winter mornings are the most comfortable.",
+    "history": "The Srirangapatna Fort is believed to have been built in 1454 CE by Timmanna Nayaka, a Vijayanagara ruler. It passed to the Wodeyars in 1495 and later changed hands among the Nawab of Arcot, the Peshwas and the Marathas. Tipu Sultan took the fort in 1782 and added fortifications. He built this mosque near his palace in 1786-87. The British attack on the fort took place on 4 May 1799, in which Tipu was killed.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Masjid-i-Ala",
+    "notes": "The Tipu Sultan Fort article names the mosque among the ASI-protected structures of the fort. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Masjid-i-Ala Srirangapatna Fort Karnataka",
+    "nearby": [
+     "srirangapatna-fort",
+     "srirangapatna-ranganathaswamy-temple",
+     "daria-daulat-bagh",
+     "gumbaz-srirangapatna",
+     "colonel-baileys-dungeon",
+     "wellesley-bridge-srirangapatna"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bangalore-Srirangapatna-Jama-Masjid.jpg",
+     "caption": "Masjid-i-Ala with its two minarets"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Srirangapatnam_Light_and_Sound_Show_near_Old_Fort_wall.jpg",
+     "caption": "The mosque beside the fort wall and a cannon"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_wide_angle_view_of_beautiful_Jama_Masjid_(Masjid-i-Ala)_against_deep_Blue_coloured_sky.jpg",
+     "caption": "Wide view of the Jama Masjid"
+    }
+   ]
+  },
+  {
+   "id": "colonel-baileys-dungeon",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Colonel Bailey's Dungeon",
+    "area": "Srirangapatna island",
+    "circuit": "Srirangapatna island",
+    "tags": [
+     "dungeon",
+     "Anglo-Mysore wars",
+     "ASI monument",
+     "fort"
+    ],
+    "crowd": "Light to moderate",
+    "duration": "20-30 min",
+    "overview": "An underground, white-walled prison on the northern side of the Srirangapatna island, built in the 18th century under Tipu Sultan to hold captured British officers and soldiers. It sits below an oblong bastion called Sultan Bateri, close to the Ranganathaswamy temple and Tipu's burial memorial, with gardens on all sides.",
+    "whyFamous": "It is named after Colonel William Baillie (spelt Bailey locally), captured at the Battle of Pollilur in 1780, who was the only British officer to die in the dungeon, in 1782. Accounts say prisoners were chained to fixtures in the stone slab and kept in water up to their necks.",
+    "bestTime": "Daylight hours; the dungeon is low and the grounds are easiest in winter.",
+    "history": "Colonel Baillie fell into Tipu Sultan's hands in the Second Anglo-Mysore War at the Battle of Pollilur in 1780 and spent months in the dungeons of Srirangapatna. He died there in 1782, the only British officer to do so, and the dungeon was later named after him. Srirangapatna was the capital of the Wadiyar dynasty and then of Hyder Ali and Tipu Sultan, who ruled from 1762 to 1782 and 1782 to 1799 respectively. The ramparts, with polygonal bastions and wide moats, were the work of French engineers in Tipu's service. The Inman Dungeon and Sultan Bateri lie nearby.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Colonel_Bailey's_Dungeon",
+    "notes": "The dungeon is hidden below the bastion and is easy to miss from the road. The Tipu Sultan Fort article lists it, with the Thomas Inman dungeon, among the ASI-protected monuments. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Colonel Bailey's Dungeon Srirangapatna",
+    "nearby": [
+     "srirangapatna-fort",
+     "srirangapatna-ranganathaswamy-temple",
+     "daria-daulat-bagh",
+     "gumbaz-srirangapatna",
+     "masjid-i-ala-srirangapatna",
+     "garrison-cemetery-srirangapatna"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colonel_Bailey's_Dungeon_Interiors.jpg",
+     "caption": "Vaulted corridor inside the dungeon"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colonel_Bailey's_Dungeon_Outside.jpg",
+     "caption": "The dungeon enclosure seen from outside"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colonel_Bailey's_Dungeon_-_Cannon.jpg",
+     "caption": "A cannon in the vaulted chamber"
+    }
+   ]
+  },
+  {
+   "id": "tipu-death-spot-water-gate",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Tipu Sultan's Memorial Spot and Water Gate",
+    "area": "Srirangapatna Fort walls",
+    "circuit": "Srirangapatna island",
+    "tags": [
+     "fort",
+     "1799 siege",
+     "memorial",
+     "obelisk"
+    ],
+    "crowd": "Light",
+    "duration": "30 min",
+    "overview": "Two spots on the fort's western walls tied to the 1799 siege: the place where Tipu Sultan fell inside the fort, now marked by a memorial, and the Water Gate. Near the breach in the walls an obelisk marks where the British broke through.",
+    "whyFamous": "These are the physical traces of the 4 May 1799 assault. Karnataka Tourism lists the site where Tipu was killed as an obelisk inside the fort, and Wikipedia notes the ramparts, Water Gate and the area where British prisoners were held are still largely intact.",
+    "bestTime": "Daylight; the fort is listed as open about 8:30 AM to 5:30 PM (verify).",
+    "history": "In the Battle of Seringapatam in 1799, the last battle of the Fourth Anglo-Mysore War, Tipu Sultan was killed within the fort when a combined force of about 50,000 men from the Nizam and the East India Company under General George Harris stormed it. The spot where he fell is today marked by a memorial.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Srirangapatna",
+    "notes": "The fort itself is a live RoamPlan place; this entry covers its siege-day sites. The exact position of the memorial and gate inside the fort was not given beyond the fort's western part, so ask at the ASI-run site. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Water Gate Srirangapatna Fort Tipu Sultan death spot",
+    "nearby": [
+     "srirangapatna-fort",
+     "srirangapatna-ranganathaswamy-temple",
+     "daria-daulat-bagh",
+     "gumbaz-srirangapatna",
+     "colonel-baileys-dungeon",
+     "masjid-i-ala-srirangapatna"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Water_Gate,_Srirangapatana_5.jpg",
+     "caption": "The Water Gate at Srirangapatna"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Srirangapatna_Tipu.jpg",
+     "caption": "Old photograph of the Water Gate where Tipu Sultan was killed"
+    }
+   ]
+  },
+  {
+   "id": "wellesley-bridge-srirangapatna",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Wellesley Bridge, Srirangapatna",
+    "area": "Srirangapatna island",
+    "circuit": "Srirangapatna island",
+    "tags": [
+     "bridge",
+     "colonial heritage",
+     "Kaveri"
+    ],
+    "crowd": "Light",
+    "duration": "15-20 min",
+    "overview": "A stone bridge over the Kaveri at Srirangapatna, built in 1804 by Purnaiah, the Dewan of the Kingdom of Mysore. It is built of stone pillars with stone corbels and stone girders.",
+    "whyFamous": "It was named after the Governor General of the day, the Marquis of Wellesley. The bridge has survived many years of heavy traffic and is one of the older surviving structures around the island.",
+    "bestTime": "Daylight; the river view is best in the cooler months.",
+    "history": "Wellesley Bridge was erected on the Kaveri in 1804 by Purnaiah, Dewan of the Kingdom of Mysore, and named after the Governor General, the Marquis of Wellesley. It is built of stone pillars and corbels with stone girders and, per the source, has survived heavy traffic for many years.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Srirangapatna",
+    "notes": "Thin entry: only one encyclopaedic source describes it. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Wellesley Bridge Srirangapatna",
+    "nearby": [
+     "srirangapatna-fort",
+     "srirangapatna-ranganathaswamy-temple",
+     "daria-daulat-bagh",
+     "gumbaz-srirangapatna",
+     "garrison-cemetery-srirangapatna",
+     "scotts-bungalow-srirangapatna"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wellesley_Bridge.jpg",
+     "caption": "Wellesley Bridge at Srirangapatna"
+    }
+   ]
+  },
+  {
+   "id": "garrison-cemetery-srirangapatna",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Garrison Cemetery, Srirangapatna",
+    "area": "Srirangapatna island",
+    "circuit": "Srirangapatna island",
+    "tags": [
+     "cemetery",
+     "colonial heritage",
+     "1799 siege"
+    ],
+    "crowd": "Very quiet",
+    "duration": "20-30 min",
+    "overview": "A walled burial ground on the bank of the Kaveri, about 300 m from the Bangalore-Mysore highway. It has about 307 graves of European officers killed in the final assault on Tipu Sultan in 1799, and of their family members.",
+    "whyFamous": "Among the graves are those of 80 officers of the Swiss Regiment de Meuron. It is a quiet counterpart to the Tipu Sultan monuments, showing the other side of the 1799 siege.",
+    "bestTime": "Daylight hours; cooler months are best.",
+    "history": "The cemetery holds officers killed in the final assault on Srirangapatna in 1799, the decisive battle of the Fourth Anglo-Mysore War, in which Tipu Sultan was killed inside the fort. Per the source, about 307 graves include 80 officers of the Swiss Regiment de Meuron, the rest being family members. It lies between Scott's Bungalow and Lord Harris's house along the river path.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Srirangapatna",
+    "notes": "Described only in the Srirangapatna article, so this is a short entry. Look for the path along the river that links it to Scott's Bungalow and Lord Harris's House. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Garrison Cemetery Srirangapatna",
+    "nearby": [
+     "scotts-bungalow-srirangapatna",
+     "lord-harris-house-srirangapatna",
+     "colonel-baileys-dungeon",
+     "wellesley-bridge-srirangapatna"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garrison_Cemetery,_Seringapatam.jpg",
+     "caption": "Obelisks in the Garrison Cemetery"
+    }
+   ]
+  },
+  {
+   "id": "scotts-bungalow-srirangapatna",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Scott's Bungalow, Srirangapatna",
+    "area": "Srirangapatna island",
+    "circuit": "Srirangapatna island",
+    "tags": [
+     "colonial heritage",
+     "ruin",
+     "legend"
+    ],
+    "crowd": "Very quiet",
+    "duration": "15-20 min",
+    "overview": "A colonial-era bungalow on the bank of the Kaveri, about half a mile from the Mysore Gate of the fort. It was the residence of Colonel Scott, an officer of the Madras Army who took part in the 1799 siege.",
+    "whyFamous": "The bungalow is tied to a legend and tragedy about Colonel Scott, lamented in Walter Yeldham's 1875 poem 'The Deserted Bungalow'.",
+    "bestTime": "Daylight; cool months.",
+    "history": "Per the Srirangapatna article, Col. Scott of the Madras Army took part in the 1799 siege of Seringapatam and lived here. The tragedy linked to the house is told in Walter Yeldham's poem 'The Deserted Bungalow' (1875).",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Srirangapatna",
+    "notes": "Short entry from a single encyclopaedic source; the current condition and access of the building were not confirmed. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Scott's Bungalow Srirangapatna",
+    "nearby": [
+     "garrison-cemetery-srirangapatna",
+     "lord-harris-house-srirangapatna",
+     "wellesley-bridge-srirangapatna"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scott's_Bungalow,_Srirangapatna_02.jpg",
+     "caption": "Scott's Bungalow behind its lawn"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scott's_Bungalow_Gates,_Seringapatam_Edited.jpg",
+     "caption": "The bungalow gateposts"
+    }
+   ]
+  },
+  {
+   "id": "lord-harris-house-srirangapatna",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Lord Harris's House, Srirangapatna",
+    "area": "Srirangapatna island",
+    "circuit": "Srirangapatna island",
+    "tags": [
+     "colonial heritage",
+     "Purnaiah",
+     "river path"
+    ],
+    "crowd": "Very quiet",
+    "duration": "15 min",
+    "overview": "A riverside house also known as the Doctor's Bungalow or Puraniah's Bungalow, reached by a path between the Garrison Cemetery and Scott's Bungalow.",
+    "whyFamous": "It was General Harris's residence for a short time after the 1799 siege and then the headquarters of the commanding officer of Seringapatam. A tablet on the wall records its link to Lord Harris and to Purnaiah.",
+    "bestTime": "Daylight hours.",
+    "history": "General Harris lived here briefly after the siege of 1799, after which it became the commanding officer's headquarters. In 1809 it was the scene of a mutiny by officers of the Madras Army, led by Col. Bell, against Sir George Barlow, Governor of Madras. Purnaiah lived here after retiring in 1811 and died on 28 March 1812.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Srirangapatna",
+    "notes": "Short entry from a single source; whether the house can be entered was not confirmed. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Lord Harris House Srirangapatna",
+    "nearby": [
+     "garrison-cemetery-srirangapatna",
+     "scotts-bungalow-srirangapatna",
+     "wellesley-bridge-srirangapatna"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "sangama-srirangapatna",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Sangama (confluence), Srirangapatna",
+    "area": "East end of Srirangapatna island",
+    "circuit": "Kaveri riverside",
+    "tags": [
+     "river confluence",
+     "riverside",
+     "ghat"
+    ],
+    "crowd": "Light; busier on festival days",
+    "duration": "30 min",
+    "overview": "The Sangama (confluence) lies at the extreme east end of the Srirangapatna island, on the road that runs east past Tipu's Daria Daulat summer palace and the Nimishamba temple.",
+    "whyFamous": "It is the quiet river end of the island, where the Gumbaz article also places a 1799 grave. Karnataka Tourism describes it as the point where two branches of the Kaveri meet, popular for ritual baths and calm riverside sitting. Boating is offered on the Kaveri bank near Nimishamba.",
+    "bestTime": "Winter and post-monsoon months when the river is full; avoid flood days.",
+    "history": "The Gumbaz article notes a British artillery officer who died on 8 May 1799, four days after the final assault, buried near the Sangam on the extreme east end of the island. The Nimishamba article places the temple about 2 km from Srirangapatna on the road to the Sangam.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gumbaz,_Srirangapatna",
+    "notes": "Thin entry: sources locate the Sangama and describe it only briefly (Karnataka Tourism page karnatakatourism.org/destinations/srirangapatna). Note that a different Sangama (Shimsha-Kaveri confluence near Mekedatu) is covered in the Ramanagara pack. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Sangama Srirangapatna Kaveri confluence",
+    "nearby": [
+     "nimishamba-temple-srirangapatna",
+     "gosai-ghat-srirangapatna",
+     "daria-daulat-bagh",
+     "gumbaz-srirangapatna"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaveri_ghat_at_Shrirangapatnam.JPG",
+     "caption": "A shrine at a Kaveri ghat in Srirangapatna"
+    }
+   ]
+  },
+  {
+   "id": "gosai-ghat-srirangapatna",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Gosai Ghat, Srirangapatna",
+    "area": "Srirangapatna, south bank of the Kaveri",
+    "circuit": "Kaveri riverside",
+    "tags": [
+     "ghat",
+     "riverside",
+     "Shiva temples"
+    ],
+    "crowd": "Light",
+    "duration": "30-40 min",
+    "overview": "Two bathing ghats on the southern bank of the Kaveri, about 1 km along the road to the Gumbaz. The smaller ghat has a small temple; the bigger Gosayi ghat has a temple complex above the bathing steps.",
+    "whyFamous": "The complex includes Ishwara, Hanumantha and Kashi Vishwanatha shrines. The spacious Kashi Vishwanatha temple is the main shrine, with the river flowing in front of it.",
+    "bestTime": "Cool months and mornings.",
+    "notes": "Source is the district tourism page, which lists it under adventure, scenic and recreational places. Bathing in the river depends on water levels and local advice. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Gosai Ghat Srirangapatna",
+    "nearby": [
+     "gumbaz-srirangapatna",
+     "sangama-srirangapatna",
+     "nimishamba-temple-srirangapatna"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaveri_river_near_Gosai_Ghat,_Mysore,_Karnataka,_India.JPG",
+     "caption": "Bathing place on the Kaveri near Gosai Ghat"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "nimishamba-temple-srirangapatna",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Nimishamba Temple, Ganjam",
+    "area": "Ganjam, Srirangapatna",
+    "circuit": "Kaveri riverside",
+    "tags": [
+     "temple",
+     "goddess",
+     "Kaveri",
+     "pilgrimage"
+    ],
+    "crowd": "Crowds on Tuesdays and Fridays",
+    "duration": "30-45 min",
+    "overview": "A small riverside shrine to goddess Nimishamba about 2 km east of Srirangapatna bus stand, beyond Tipu's summer palace on the road to the Sangama. It sits above the Kaveri with stone steps down to the water and a seven-tiered rajagopuram.",
+    "whyFamous": "Nimishamba is regarded as a form of Parvati, believed to remove her devotees' troubles within a minute, which is what the name means. A Sri Chakra carved on stone in front of the goddess is worshipped with kumkum. Shrines of Shiva as Aksheeswara and of Lakshminarayana stand beside her.",
+    "bestTime": "Tuesdays and Fridays bring the most devotees; go on another day for a quieter visit.",
+    "history": "A Puranic legend tells of the king Muktharaja of the Somavamsha who was promised the goddess's help against demons within a minute, which gave the temple and the Mukteshwara linga their names. Per the source, the temple was installed in the time of Mummadi Krishnaraja Wodeyar, about 300 to 400 years ago. Karighatta hill, which rises nearby, gives a view of the shrine.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Nimishamba",
+    "notes": "Boating is offered on the river bank here according to the district tourism page. Karnataka Tourism lists the temple as open 6 AM to 8:30 PM with free entry (verify). Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Nimishamba Temple Ganjam Srirangapatna",
+    "nearby": [
+     "sangama-srirangapatna",
+     "gosai-ghat-srirangapatna",
+     "karighatta-hill",
+     "daria-daulat-bagh",
+     "gumbaz-srirangapatna"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Nimishamba_Temple.jpg",
+     "caption": "Gateway tower of the Nimishamba temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaveri_banks_near_Nimishamba_temple,_Mysore.jpg",
+     "caption": "Bathing steps on the Kaveri near the temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nimishamba_temple.jpg",
+     "caption": "The temple tower at Srirangapatna"
+    }
+   ]
+  },
+  {
+   "id": "karighatta-hill",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Karighatta Hill and Srinivasa Temple",
+    "area": "5 km east of Srirangapatna",
+    "circuit": "Kaveri riverside",
+    "tags": [
+     "hill",
+     "temple",
+     "viewpoint",
+     "steps"
+    ],
+    "crowd": "Moderate; busier on festival days",
+    "duration": "1-2 hours",
+    "overview": "A 2,697-ft hill about 5 km east of Srirangapatna, topped by a Srinivasa (Venkataramanaswamy) temple of the Mysore kings' time. The summit can be reached by about 450 stone steps or by a winding paved road, and the view takes in Srirangapatna, Mysuru and the meeting of the North Kaveri and the Lokapavani.",
+    "whyFamous": "The name means Black Hill in Kannada. The main shrine holds a black-stone Vaikunta Srinivasa flanked by Yoga Srinivasa and Bhoga Srinivasa, in a large quadrangle with a spacious prakara.",
+    "bestTime": "Early morning for the view and cooler climb; post-monsoon months are greenest.",
+    "history": "The temple on the hill was built during the reign of the Mysore kings (Raja Odeya), per the district tourism page; ancient inscriptions refer to the place as Karighatta. The name comes from a tradition in which devotees set fire to plants and trees on the hill during the Brahmotsava, which the temple did not endorse. Since 2012 community volunteers and the Forest Department have stopped it and planted saplings.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Karighatta",
+    "notes": "Temple hours differ between sources, so check locally. Reaching the top by auto from the base on the Srirangapatna-Bannur road is common. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Karighatta Hill Srinivasa Temple Srirangapatna",
+    "nearby": [
+     "nimishamba-temple-srirangapatna",
+     "mahadevapura-kashi-vishweshwara-temple",
+     "sangama-srirangapatna"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:KarighattaTemple.jpg",
+     "caption": "A shrine at the Karighatta temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karighatta_2.JPG",
+     "caption": "The Karighatta temple courtyard"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karighatta_aerial_view_of_temple.jpg",
+     "caption": "Karighatta temple seen from above"
+    }
+   ]
+  },
+  {
+   "id": "mahadevapura-kashi-vishweshwara-temple",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Mahadevapura Kashi Vishweshwara Temple",
+    "area": "Mahadevapura, 15 km east of Srirangapatna",
+    "circuit": "Kaveri riverside",
+    "tags": [
+     "temple",
+     "riverside",
+     "village"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 min",
+    "overview": "A riverside village on the right bank of the Kaveri about 15 km east of Srirangapatna. The Kashi Vishweshwara temple stands in front of the river and is a structure of the Mysore kings, with a Kashi Vishwanatha linga in the east-facing sanctum and a goddess in the south-facing one.",
+    "whyFamous": "The temple has a spacious prakara, tall dwara mantapa and an attractive gateway tower, and the open ground by the river holds Bindumadhava, Anjaneya and Channakeshava shrines. More temples stand inside the village. A jatra is held on Vaishakha Shuddha Pournima.",
+    "bestTime": "Cool months; the Vaishakha Pournima jatra for a lively visit.",
+    "notes": "The district tourism page calls it a good weekend resting spot. Facilities were not confirmed. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Mahadevapura Kashi Vishweshwara temple Srirangapatna Mandya",
+    "nearby": [
+     "karighatta-hill",
+     "nimishamba-temple-srirangapatna"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "balamuri-anicut",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Balamuri Anicut and Agasthyeshwara Temple",
+    "area": "Balamuri, 14 km west of Srirangapatna",
+    "circuit": "Kaveri riverside",
+    "tags": [
+     "anicut",
+     "river",
+     "temple",
+     "picnic"
+    ],
+    "crowd": "Light",
+    "duration": "1 hour",
+    "overview": "A riverside spot on the right bank of the Kaveri, 3 km north-west of Belagola and about 14 km west of Srirangapatna. The Balamuri anicut across the river keeps water in the bund throughout the year and feeds the Virija right canal for about 56 km.",
+    "whyFamous": "The local Agasthyeshwara temple is of the pre-Chola period, and a record of 1013 CE of Rajaraja Chola I mentions a grant to the god by a certain Dandanayaka. Old inscriptions call the place Balamba theertha.",
+    "bestTime": "Post-monsoon to winter, when water flows over the anicut.",
+    "notes": "Information comes from the district tourism page. Karnataka Tourism also lists 'Balmuri and Yedamuri Falls' 10-12 km from Srirangapatna as man-made check-dams on the Kaveri popular for swimming and picnics; swimming rules and safety were not confirmed, so ask locally and respect river conditions. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Balamuri Anicut Srirangapatna",
+    "nearby": [
+     "belagola-bhaktavatsala-temple",
+     "venugopala-swamy-temple-krs"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balmuri_Falls_(21371453730).jpg",
+     "caption": "Water spilling over the Balmuri weir"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balmuri_Waterfalls_(3835720635).jpg",
+     "caption": "The Kaveri at Balmuri"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balmuri_Falls_(21371671308).jpg",
+     "caption": "Balmuri on the Kaveri"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "belagola-bhaktavatsala-temple",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Belagola: Bhaktavatsala and Janardhana Temples",
+    "area": "Belagola, about 7 km from KRS Dam",
+    "circuit": "KRS and Belagola",
+    "tags": [
+     "Hoysala-era temples",
+     "village",
+     "circular sanctum"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 min",
+    "overview": "Belagola (also called Mandya Belagola to tell it from Shravana Belagola) is a village in Srirangapatna taluk, about 15 km north-north-west of Mysuru and 7 km from KRS. Two historically important temples stand close together, the Bhaktavatsala and the Janardhana.",
+    "whyFamous": "The Bhaktavatsala temple is notable for its circular sanctum plan, one of the few of its kind in South India.",
+    "bestTime": "Cool months; combine with the KRS visit.",
+    "notes": "The Mysuru agent left out 'Jalbagh Belagola' as being in Mandya district; this entry covers Belagola's temples. Only a short description was available. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Belagola Bhaktavatsala temple Srirangapatna Mandya",
+    "nearby": [
+     "venugopala-swamy-temple-krs",
+     "balamuri-anicut",
+     "krs-dam",
+     "brindavan-gardens"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "hulikere-tunnel",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Hulikere Tunnel",
+    "area": "Hulikere, near KRS backwaters",
+    "circuit": "KRS and Belagola",
+    "tags": [
+     "engineering heritage",
+     "Visvesvaraya",
+     "irrigation"
+    ],
+    "crowd": "Very quiet",
+    "duration": "30 min",
+    "overview": "A nearly 100-year-old tunnel designed by Sir M. Visvesvaraya to carry KRS backwater to the small farming village of Hulikere, after the dam's completion in 1932 limited water supply there.",
+    "whyFamous": "Farmers still depend on the tunnel for irrigation, making it a living piece of Visvesvaraya's engineering.",
+    "bestTime": "Any season; visible best after the rains.",
+    "notes": "The district tourism page gives only a short description and no precise location beyond 'Hulikere in Kalenahalli'. Treat this as a thin, niche stop and check the route locally. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Hulikere tunnel Mandya",
+    "nearby": [
+     "krs-dam",
+     "brindavan-gardens",
+     "belagola-bhaktavatsala-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "venugopala-swamy-temple-krs",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Venugopala Swamy Temple, Hosa Kannambadi",
+    "area": "Hosa Kannambadi, near KRS",
+    "circuit": "KRS and Belagola",
+    "tags": [
+     "Hoysala",
+     "relocated temple",
+     "KRS backwaters"
+    ],
+    "crowd": "Light to moderate",
+    "duration": "45 min",
+    "overview": "A Hoysala-style temple near Krishna Raja Sagara, rebuilt stone by stone after it spent decades underwater. The original 12th-century complex stood in Kannambadi village before the KRS dam submerged it by 1930.",
+    "whyFamous": "The temple resurfaced whenever the reservoir fell in drought years, notably around 2000. A restoration funded by the Khoday Foundation moved it about 1 km north of the old site; it was completed in December 2011 and is 9 km by road from Brindavan Gardens.",
+    "bestTime": "When the reservoir is low the old story is easiest to feel; any cool-season day works.",
+    "history": "The temple was built in the 12th century, around the time of the Chennakesava temple at Somanathapura. When the KRS project was conceived in 1909, the village of Kannambadi and its temples were condemned for submersion; the main idol was shifted to a new temple in the rehabilitated village, Hosa Kannambadi. The entire old village was under water by 1930. The Khoday Foundation relocated and restored the complex, documenting each slab, and finished in December 2011. The old complex covered about 50 acres.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Venugopala_Swamy_Temple",
+    "notes": "Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Venugopala Swamy Temple Hosa Kannambadi KRS",
+    "nearby": [
+     "krs-dam",
+     "brindavan-gardens",
+     "belagola-bhaktavatsala-temple",
+     "hulikere-tunnel"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venugopala_Swamy_Temple_(10325913155).jpg",
+     "caption": "The rebuilt Venugopala Swamy Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venugopala_Swamy_Temple_(10326031426).jpg",
+     "caption": "Temple courtyard with its lamp pillar"
+    }
+   ]
+  },
+  {
+   "id": "yoga-narasimha-temple-melukote",
+   "destinationId": "pandavapura-melukote",
+   "fields": {
+    "name": "Yoga Narasimha Temple, Melukote",
+    "area": "Yadugiri hill, Melukote",
+    "circuit": "Melukote hill",
+    "tags": [
+     "temple",
+     "hilltop",
+     "Vaishnava",
+     "viewpoint"
+    ],
+    "crowd": "Busy on festival days",
+    "duration": "1-1.5 hours",
+    "overview": "The hilltop temple of Yoga Narasimha crowns the Yadugiri hills at Melukote, overlooking the Kaveri valley. It is reached by a climb up worn steps from the town.",
+    "whyFamous": "Tradition holds that the image was installed by Prahlada himself, who is said to have done penance here. Krishnaraja Wodeyar III presented the deity with a gold crown. The hill, 3,589 ft high, makes Melukote the only settlement in Mandya district above 1,000 m.",
+    "bestTime": "Cool months and early morning; avoid midday heat on the steps.",
+    "history": "Melukote is on rocky hills known as Yadugiri, overlooking the Kaveri valley. According to the source, Ramanujacharya stayed in Melukote for about 12 to 14 years in the early 12th century, making it a centre of Sri Vaishnavism. The Yoga Narasimha temple follows Tenkalai traditions from Ramanuja's time; a court case later dealt with Vadakalai markings added to a 1970s tower.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Melukote",
+    "notes": "The Cheluvanarayana Swamy Temple and Melukote town are already a live place in RoamPlan (id melukote). Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Yoga Narasimha Swamy Temple Melukote",
+    "nearby": [
+     "melukote-dhanushkoti-pandava-gudi",
+     "melukote-academy-of-sanskrit-research",
+     "tonnur-lake",
+     "kunti-betta-pandavapura"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yoganarasimha_temple,_Melkote.jpg",
+     "caption": "The Yoga Narasimha temple on its rock"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melkote_Yoganarasimha_Temple.jpg",
+     "caption": "The hilltop shrine seen from below"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalyani_Melkote.jpg",
+     "caption": "Melkote town and its temple tank from the hill"
+    }
+   ]
+  },
+  {
+   "id": "melukote-dhanushkoti-pandava-gudi",
+   "destinationId": "pandavapura-melukote",
+   "fields": {
+    "name": "Dhanushkoti and Pandava Gudi, Melukote",
+    "area": "Yadugiri hill, Melukote",
+    "circuit": "Melukote hill",
+    "tags": [
+     "legend",
+     "caves",
+     "megalithic",
+     "hill walk"
+    ],
+    "crowd": "Light",
+    "duration": "30-45 min",
+    "overview": "Natural spots on the Melukote hill linked to the epics. Dhanushkoti is said to have formed where Rama's arrow struck to quench Sita's thirst, and the caves to the left of the road up to the Yoga Narasimha temple are called Pandava Gudi, with worn boulders said to be the Pandavas' plates.",
+    "whyFamous": "The hills also hold relics of the Megalithic culture. Recently found line drawings on a boulder and burials called Pandavara gavi show the area was a habitation of Megalithic people.",
+    "bestTime": "Cool months.",
+    "notes": "Based on the district tourism page; exact positions were not given beyond 'left of the road to the Yoganarasimha temple'. Treat as a short thin entry. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Pandava Gudi Melukote",
+    "nearby": [
+     "yoga-narasimha-temple-melukote",
+     "melukote-academy-of-sanskrit-research"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "melukote-academy-of-sanskrit-research",
+   "destinationId": "pandavapura-melukote",
+   "fields": {
+    "name": "Academy of Sanskrit Research, Melukote",
+    "area": "Melukote town",
+    "circuit": "Melukote town",
+    "tags": [
+     "library",
+     "manuscripts",
+     "culture"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 min",
+    "overview": "A research institution in Melukote that has collected thousands of Vedic and Sanskrit manuscripts.",
+    "whyFamous": "It adds a scholarly side to the pilgrim town, where Ramanujacharya made his base for years.",
+    "bestTime": "Working hours on weekdays; confirm locally.",
+    "notes": "Only one encyclopaedic mention was found, so visiting arrangements are unknown. Contact before visiting. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Academy of Sanskrit Research Melukote",
+    "nearby": [
+     "yoga-narasimha-temple-melukote",
+     "melukote-dhanushkoti-pandava-gudi"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "tonnur-lake",
+   "destinationId": "pandavapura-melukote",
+   "fields": {
+    "name": "Tonnur (Kere Thonnur) and its Lake",
+    "area": "Tonnur, about 10 km north-west of Pandavapura",
+    "circuit": "Tonnur and Pandavapura",
+    "tags": [
+     "lake",
+     "temples",
+     "Ramanujacharya",
+     "scenic village"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A village 10 km north-west of Pandavapura and about 15 km south of Melukote, known for green paddy fields, ancient temples and twin lakes. Many Kannada films were shot here and in neighbouring Shingapoore.",
+    "whyFamous": "Inscriptions call it Tonnanuru, Yadavapura and Padmagiri, and describe it as an ancient agrahara and educational centre. Tradition says Ramanujacharya stayed here for several years and that it was here, under his influence, that the Hoysala king Vishnuvardhana embraced Sri Vaishnavism.",
+    "bestTime": "Post-monsoon to winter, when the lakes and fields are full.",
+    "history": "Per the district tourism page, records of 1125 CE and 1128 CE refer to the place as a sub-capital during the reign of Hoysala Vishnuvardhana. The Ramanuja tradition holds that he stayed here for several years after travelling from Tamil Nadu through Ramanathapura, Mirle and Saligrama.",
+    "historySourceUrl": "https://mandya.nic.in/en/tourist-place/tonnuru-lake/",
+    "notes": "The district page calls it 'Tonnuru Lake' while Wikipedia lists it as Kere Thonnur; both are merged here. Temple names in the village were not confirmed. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Kere Thonnur lake Pandavapura",
+    "nearby": [
+     "kunti-betta-pandavapura",
+     "yoga-narasimha-temple-melukote"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tonnur_Lake_07.jpg",
+     "caption": "A stone carving at a temple near Tonnur Lake"
+    }
+   ]
+  },
+  {
+   "id": "kunti-betta-pandavapura",
+   "destinationId": "pandavapura-melukote",
+   "fields": {
+    "name": "Kunti Betta, Pandavapura",
+    "area": "Pandavapura",
+    "circuit": "Tonnur and Pandavapura",
+    "tags": [
+     "hill",
+     "Mahabharata legend",
+     "hiking",
+     "rocks"
+    ],
+    "crowd": "Light",
+    "duration": "1.5-2 hours",
+    "overview": "A complex of rocky hills near Pandavapura, not a single peak but many peaks over several miles, locally named Kunti Betta, Bheemana Betta (Onake Betta) and Bakasura Betta after legends of Kunti, Bheema and Bakasura.",
+    "whyFamous": "On Kunti Betta are a Shiva temple, a clear-water tank called Kunti Kola, Bheemana Bandi and Bheemana Pada, plus natural curiosities such as a 50-60 ft slide rock, a serpent's head and a boulder like a demon's mouth. There are steps up to the temple, and a meditation park of Shankarananda Swamy at the side.",
+    "bestTime": "Cool months and early mornings; avoid midday.",
+    "history": "Pandavapura means 'town of the Pandavas'; per Wikipedia, Puranas say the Pandavas stayed here during exile and Kunti favoured the hillock. The name 'French Rocks' dates to pre-Independence days, when the French army that came to help Tipu Sultan camped between two rocky hills.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Pandavapura",
+    "notes": "Wikipedia lists Kunthi Betta among Pandavapura's tourist spots; the district page gives the hill details. Climb with water, wear good footwear, and ask locally about access. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Kunti Betta Pandavapura",
+    "nearby": [
+     "tonnur-lake",
+     "yoga-narasimha-temple-melukote"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pandavapura_lake_with_Kunti_betta_(hill)_view.jpeg",
+     "caption": "Kunti Betta beyond the Pandavapura lake"
+    }
+   ]
+  },
+  {
+   "id": "muthathi",
+   "destinationId": "malavalli-muthathi",
+   "fields": {
+    "name": "Muthathi on the Kaveri",
+    "area": "Muthathi, about 45 km south-east of Malavalli",
+    "circuit": "Kaveri forest belt",
+    "tags": [
+     "river",
+     "forest",
+     "Kaveri Wildlife Sanctuary",
+     "Hanuman temple"
+    ],
+    "crowd": "Not confirmed; check locally",
+    "duration": "Half day",
+    "overview": "A settlement on the left bank of the Kaveri, inside the reserved forest belt of Basavanabetta and the Kaveri Wildlife Sanctuary. A small Anjaneya temple stands near the village, and the district page calls it a beautiful forest area.",
+    "whyFamous": "Tradition links the place to the Ramayana: Sita's nose ornament fell into the Kaveri, and Hanuman churned the water with his tail to recover it, giving the place its name and the title Muttettiraya to the presiding deity.",
+    "bestTime": "Post-monsoon to winter. Check forest department notices for closures.",
+    "notes": "A Star of Mysore report has noted that the Malavalli tahsildar barred tourists from Muthathi on 31 December and 1 January (year not given), and another report notes entry limits at nearby Sangama and Mekedatu after an elephant incident. Check locally for current rules and fees before travelling.",
+    "mapQuery": "Muthathi Malavalli Kaveri Wildlife Sanctuary",
+    "nearby": [
+     "chikkamuttatti-muttettiraya-temple",
+     "malavalli-town"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muthathi,Karnataka.jpg",
+     "caption": "The Kaveri at Muthathi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:River_Kaveri_at_Muthathi,_Karnataka.jpg",
+     "caption": "River Kaveri at Muthathi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muththathi.jpg",
+     "caption": "Forested hills at Muthathi"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "chikkamuttatti-muttettiraya-temple",
+   "destinationId": "malavalli-muthathi",
+   "fields": {
+    "name": "Chikkamuttatti Muttettiraya Temple",
+    "area": "Chikka Muttatti, near Muthathi",
+    "circuit": "Kaveri forest belt",
+    "tags": [
+     "temple",
+     "Hanuman",
+     "Garuda pillar",
+     "legend"
+    ],
+    "crowd": "Quiet; busy at the annual jatra",
+    "duration": "30 min",
+    "overview": "A small Hanuman temple at Chikka Muttatti by a mango grove on the same road as Muthathi. It has a stone Garuda pillar carved with Hanuman, worshipped by devotees.",
+    "whyFamous": "A Puranic tale says this is where Hanuman picked up Sita's fallen nose ornament. An annual jatra includes a Hulivahanotsava and the bayimane performed by the Dasayya.",
+    "bestTime": "Jatra time brings the most visitors; ask locally for dates.",
+    "notes": "Only the district tourism page describes it, and its exact position relative to Muthathi is vague. Thin entry. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Chikkamuttatti Muttettiraya Temple Malavalli",
+    "nearby": [
+     "muthathi"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "malavalli-town",
+   "destinationId": "malavalli-muthathi",
+   "fields": {
+    "name": "Malavalli Town and Market",
+    "area": "Malavalli",
+    "circuit": "Malavalli town and temples",
+    "tags": [
+     "town",
+     "market",
+     "Battle of Malavalli",
+     "history"
+    ],
+    "crowd": "Lively market days",
+    "duration": "1-2 hours",
+    "overview": "Malavalli is the taluk headquarters and a busy rural market town stretching for about 4 km. It has four hoblis and 186 villages and is the base for visits to Muthathi and Shivanasamudra.",
+    "whyFamous": "The town was the setting of the Battle of Malavalli on 27 March 1799, fought between Tipu Sultan's Mysore army and the East India Company force led by Arthur Wellesley, in which the local men fought fiercely.",
+    "bestTime": "Cool months; market days for local colour.",
+    "history": "Per Wikipedia, the Battle of Malavalli took place on 27 March 1799 during the Fourth Anglo-Mysore War, between Tipu Sultan's army and the British East India Company led by Arthur Wellesley. The town was ruled by the Nada Yajamaan family.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Malavalli",
+    "notes": "A general-interest base town; the main sights are the temples and sights listed in this destination. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Malavalli town Mandya",
+    "nearby": [
+     "marehalli-lakshmi-narasimha-temple",
+     "antaravalli",
+     "muthathi"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "marehalli-lakshmi-narasimha-temple",
+   "destinationId": "malavalli-muthathi",
+   "fields": {
+    "name": "Marehalli Lakshmi Narasimha Swamy Temple",
+    "area": "Marehalli, 2 km from Malavalli",
+    "circuit": "Malavalli town and temples",
+    "tags": [
+     "temple",
+     "Narasimha",
+     "Chola",
+     "greenery"
+    ],
+    "crowd": "Quiet to moderate",
+    "duration": "45 min",
+    "overview": "A prominent Narasimhaswamy temple of the Sri Vaishnava tradition, 2 km from Malavalli town, set in about 12 acres of greenery. The deity is known locally as Marehalli Mudukappa or Sowmya Narasimhaswamy, and the place was earlier called Gajaranya Kshetra.",
+    "whyFamous": "The complex has an Amrutheshwara temple at the entrance, a 40 ft Garuda pillar, 108 pillars and a navaranga leading to the sanctum. The deity sits with Lakshmi on his left lap, and believers say an Amruthakalasha lies beneath her lotus feet.",
+    "bestTime": "Mornings; any cool month.",
+    "history": "Per Wikipedia's Malavalli article, the temple was built in the 10th century and renovated by Rajaraja Chola I; legend says the sages Suyagna and Lambakarna performed yagnas here before Narasimha appeared to them in a dream.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Malavalli",
+    "notes": "Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Marehalli Lakshmi Narasimha Swamy Temple Malavalli",
+    "nearby": [
+     "malavalli-town",
+     "antaravalli"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "antaravalli",
+   "destinationId": "malavalli-muthathi",
+   "fields": {
+    "name": "Antaravalli Temples and Hill",
+    "area": "Antaravalli, 15 km north-east of Malavalli",
+    "circuit": "Malavalli town and temples",
+    "tags": [
+     "temple",
+     "hill",
+     "inscriptions",
+     "Chola"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-1.5 hours",
+    "overview": "A village 15 km north-east of Malavalli with a renovated Chola-period Someshwara temple outside the village, a hilltop Shambhulinga temple worshipped only on Thursdays and Sundays, and a tank called Majjige Kola on the hill.",
+    "whyFamous": "A Tamil record of about the 12th-13th century and two Kannada inscriptions, including some of Ballala II, are reported here. At the hill's foot is the Kuntha Bhairava Gudi, whose devotees carry festive images to their own villages.",
+    "bestTime": "Cool months; hill temple opens only on Thursdays and Sundays.",
+    "history": "Inscriptions call the place Antaravalli, Antravalli and Annadanapalli. Of the old Kailaseshwara, Chandramoulishwara and Rameshwara temples, only the Someshwara temple survives, with inscriptions of Ballala II.",
+    "historySourceUrl": "https://mandya.nic.in/en/tourist-place/antaravalli/",
+    "notes": "The district page lists it under adventure, historic and other. Visiting days and access are as stated there; check locally. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Antaravalli Malavalli",
+    "nearby": [
+     "malavalli-town",
+     "marehalli-lakshmi-narasimha-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "ganalu-falls",
+   "destinationId": "malavalli-muthathi",
+   "fields": {
+    "name": "Ganalu (Benki) Falls",
+    "area": "Near Halaguru",
+    "circuit": "Rivers and falls",
+    "tags": [
+     "waterfall",
+     "seasonal",
+     "offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A waterfall named as Ganalu falls, also called Benki falls, listed among the attractions around Halaguru and Malavalli.",
+    "whyFamous": "It is one of the lesser-known falls of the area, around the Shimsha and Kaveri country that also holds Shivanasamudra, Muthathi and Mekedatu.",
+    "bestTime": "Monsoon to early winter; falls may be dry later.",
+    "notes": "Thin entry: Wikipedia names it only in the Malavalli and Halaguru articles. No access, distance or flow details were found. Check locally before going. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Ganalu falls Benki falls Malavalli",
+    "nearby": [
+     "muthathi"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ganalu_Falls.jpg",
+     "caption": "Ganalu Falls"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kokkarebellur-bird-sanctuary",
+   "destinationId": "maddur-mandya",
+   "fields": {
+    "name": "Kokkarebellur Bird Sanctuary (Pelicanry)",
+    "area": "Kokkarebellur, Maddur taluk",
+    "circuit": "Birds and Jain heritage",
+    "tags": [
+     "birds",
+     "pelicans",
+     "painted stork",
+     "village sanctuary"
+    ],
+    "crowd": "Moderate in nesting season",
+    "duration": "1.5-2 hours",
+    "overview": "A village in Maddur taluk, between Mysuru and Bengaluru, where spot-billed pelicans and painted storks nest in the tamarind and fig trees of the village itself. It lies 800 m west of the Shimsha river, 12 km from Maddur town per Wikipedia (the district page says 18 km), and one of 21 breeding sites of these birds in India.",
+    "whyFamous": "The villagers treat the birds as harbingers of good luck, and the bird droppings give them rich manure. Under a scheme set up in 1976 by forest officer S. G. Neginhal, the Forest Department pays villagers for each tree used for nesting. The name comes from kokkare, the Kannada word for the painted stork.",
+    "bestTime": "Roughly October to March for the nesting colony; the birds arrive after the monsoon and leave around May. The district page gives January to July, so check locally.",
+    "history": "Per Wikipedia, T. C. Jerdon probably mentioned the pelicans in 1853. In 1976 the forest official S. G. Neginhal introduced a compensation scheme for villagers whose trees host nests, which began the long coexistence between the birds and the village. Spot-billed pelican and painted stork are both listed as Near Threatened on the IUCN Red List.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kokrebellur",
+    "notes": "The Mysuru agent left this site out as it is in Mandya district. A Mongabay India report of 2024 says bird numbers have fallen in recent years, so seasons may differ. Karnataka Tourism says there are no gate timings; local guides are common. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Kokkarebellur Bird Sanctuary Maddur",
+    "nearby": [
+     "aretippur-jain-monuments",
+     "maddur-narasimha-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Painted_Stork_@_Kokkrebellur.jpg",
+     "caption": "Painted storks nesting at Kokkarebellur"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spot_billed_pelican_2.jpg",
+     "caption": "Spot-billed pelican on a nesting tree"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spot_billed_pelican_3.jpg",
+     "caption": "Spot-billed pelicans in the village trees"
+    }
+   ]
+  },
+  {
+   "id": "aretippur-jain-monuments",
+   "destinationId": "maddur-mandya",
+   "fields": {
+    "name": "Aretippur (Arthipura) Jain Monuments",
+    "area": "Aretippur, 6 km from Maddur",
+    "circuit": "Birds and Jain heritage",
+    "tags": [
+     "Jain",
+     "Bahubali",
+     "Western Ganga",
+     "rock hill"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-1.5 hours",
+    "overview": "An ancient Jain site on a rocky hill near Kokkarebellur, about 6 km from Maddur. The hill carries a large monolithic Bahubali, carved Tirthankaras, ruined stone basadis and natural caves once used by monks.",
+    "whyFamous": "It is sometimes called a second Shravanabelagola. The district tourism page describes a 10-foot single-rock Bahubali on the hilltop and a natural pool on top of the big rock, with a Jaineshwara temple. The Archaeological Survey of India has also excavated Bahubali statues here, including a 13-ft one found in 2016.",
+    "bestTime": "Cool months and mornings; the rocks are hot at midday.",
+    "history": "Per Wikipedia, the site rose to prominence under the Western Ganga dynasty between roughly the 8th and 10th centuries; inscriptions in the Epigraphia Carnatica mention grants for temples, Tirthankara images and feeding monks. A 10th-century inscription records a grant to a Jain monk. By the 12th century its importance had declined with the rise of Shaiva and Vaishnava traditions.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Aretippur",
+    "notes": "The hill is called Kumbhi Betta in Wikipedia and Shravannappa Betta on the district tourism page; spelling of the village varies (Arthipura, Arethippur). The Maddur and Mandya articles mention the ASI excavations. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Aretippur Jain monuments Maddur Mandya",
+    "nearby": [
+     "kokkarebellur-bird-sanctuary",
+     "maddur-narasimha-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jain_Monument_in_Aretippur_20250718-101356.png",
+     "caption": "A Jain monument at Aretippur"
+    }
+   ]
+  },
+  {
+   "id": "maddur-narasimha-temple",
+   "destinationId": "maddur-mandya",
+   "fields": {
+    "name": "Narasimha Temple, Maddur",
+    "area": "Maddur town",
+    "circuit": "Maddur town and Shimsha",
+    "tags": [
+     "Hoysala",
+     "temple",
+     "Narasimha"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 min",
+    "overview": "A Hoysala-period temple in Maddur with a 7-ft image of Ugra Narasimha carved in black stone, described as among the best of its kind in the state.",
+    "whyFamous": "Maddur town, on the Shimsha river, is also famous for Maddur vada and for tender coconuts.",
+    "bestTime": "Daylight; any cool month.",
+    "notes": "Only the Maddur and tourist-attractions articles describe it, so this is a short entry. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Narasimha Temple Maddur Mandya",
+    "nearby": [
+     "varadaraja-temple-maddur",
+     "vaidyanathapura-temple-maddur",
+     "shivapura-satyagraha-soudha"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:KAM22_Maddur_-_Sri_Ugra_Narasimha_temple.jpg",
+     "caption": "Gopuram of the Ugra Narasimha temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:KAM22_Maddur_-_Nrsimha_sculpture.jpg",
+     "caption": "Painted Narasimha sculpture at the temple"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "varadaraja-temple-maddur",
+   "destinationId": "maddur-mandya",
+   "fields": {
+    "name": "Varadaraja Temple, Maddur",
+    "area": "Maddur town",
+    "circuit": "Maddur town and Shimsha",
+    "tags": [
+     "temple",
+     "Chola",
+     "Allalanatha",
+     "Vaishnava"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 min",
+    "overview": "An early Chola or pre-Chola temple in Maddur, famed for a 12-ft Allalanatha figure carved elaborately both front and back.",
+    "whyFamous": "A Kannada saying captures it: all other gods are seen from the front, but Allalanatha is to be seen from behind. Wikipedia says the temple was built by King Vishnuvardhana (earlier known as Bitti Deva), which sits oddly with the early dating, so treat the date as uncertain.",
+    "bestTime": "Daylight hours.",
+    "notes": "The sourced date and the builder attribution conflict inside the article; verify locally if you need them. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Varadaraja Temple Maddur Mandya",
+    "nearby": [
+     "maddur-narasimha-temple",
+     "vaidyanathapura-temple-maddur"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:KAM22_Maddur_Sri_Varadaraja_Swamy_Devasthana_Nethra_Narayanan.jpg",
+     "caption": "The Varadaraja Swamy temple at Maddur"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "vaidyanathapura-temple-maddur",
+   "destinationId": "maddur-mandya",
+   "fields": {
+    "name": "Vaidyanathapura Vidyanatheswara Temple and Shimsha",
+    "area": "Vaidyanathapura, Maddur taluk",
+    "circuit": "Maddur town and Shimsha",
+    "tags": [
+     "temple",
+     "Shimsha river",
+     "village"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 min",
+    "overview": "A village in Maddur taluk with the Vidyanatheswara temple, on the banks of the Shimsha river.",
+    "whyFamous": "It appears in the Maddur taluk listing of temples alongside the Narasimha and Varadaraja temples.",
+    "bestTime": "Daylight hours.",
+    "notes": "Thin entry: Wikipedia names the temple and village but gives no description. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Vaidyanathapura Maddur Mandya temple",
+    "nearby": [
+     "maddur-narasimha-temple",
+     "varadaraja-temple-maddur"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_view_of_Vaidyanatheshwara_Temple,_at_Vidyanathpura,_Maddur.JPG",
+     "caption": "Front view of the Vaidyanatheshwara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:River_Side_Entrance.JPG",
+     "caption": "Riverside entrance of the temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Temple.JPG",
+     "caption": "The temple shrine and courtyard"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "shivapura-satyagraha-soudha",
+   "destinationId": "maddur-mandya",
+   "fields": {
+    "name": "Shivapura Satyagraha Soudha",
+    "area": "Shivapura, 7 km from Maddur",
+    "circuit": "Maddur town and Shimsha",
+    "tags": [
+     "freedom movement",
+     "memorial",
+     "Gandhi era"
+    ],
+    "crowd": "Light",
+    "duration": "30 min",
+    "overview": "A memorial building at Shivapura, 7 km from Maddur beside the Mysuru-Bengaluru highway, commemorating the Shivapura Flag Satyagraha of 1938.",
+    "whyFamous": "On 26 April 1938 about 600 armed policemen faced a crowd of nearly 40,000 on a paddy field; the non-violent crowd held, and only the leaders were arrested. The memorial stands as a symbol of the freedom struggle in Karnataka.",
+    "bestTime": "Any day; easy highway stop.",
+    "notes": "Details are from the district tourism page and Wikipedia's Maddur article. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Shivapura Satyagraha Soudha Maddur",
+    "nearby": [
+     "maddur-narasimha-temple",
+     "hanumantha-nagara-atmalingeshwara-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "hanumantha-nagara-atmalingeshwara-temple",
+   "destinationId": "maddur-mandya",
+   "fields": {
+    "name": "Hanumantha Nagara Atmalingeshwara Temple",
+    "area": "Hanumantha Nagara, 16 km north-east of Maddur",
+    "circuit": "Maddur town and Shimsha",
+    "tags": [
+     "modern temple",
+     "Shiva",
+     "Anjaneya",
+     "tourist facilities"
+    ],
+    "crowd": "Fair at Shivaratri",
+    "duration": "45 min",
+    "overview": "A modern temple complex, completed in 1993, with a 90-ft entrance tower, a corridor of 32 pillars, a 70-ft hazara and a mirror-decorated shrine. It stands at Hanumantha Nagara, a hamlet of Karadakere village on the Mandya-K.M. Doddi-Bharathinagar road, 16 km north-east of Maddur.",
+    "whyFamous": "The place is named for its popular Anjaneya temple within the Atmalingeshwara complex. A fair is held at Shivaratri, and the prakara has guest houses.",
+    "bestTime": "Shivaratri for the fair; otherwise any cool month.",
+    "notes": "Wikipedia's Malavalli article calls the Atmalingeshwara Kshetra near Bharathinagar about 13 km from Malavalli, so it lies between the two taluks. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Hanumantha Nagara Atmalingeshwara Temple Karadakere Maddur",
+    "nearby": [
+     "shivapura-satyagraha-soudha",
+     "maddur-narasimha-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "guttalu-lake",
+   "destinationId": "maddur-mandya",
+   "fields": {
+    "name": "Guttalu Lake and Arkeshwara Temple",
+    "area": "Guttalu, Mandya city",
+    "circuit": "Mandya city and around",
+    "tags": [
+     "lake",
+     "city park",
+     "temple"
+    ],
+    "crowd": "Local visitors",
+    "duration": "45 min",
+    "overview": "A lake in Mandya city beside the Sri Arkeshwara temple at Guttalu, listed as scenic. The district tourism page suggests it could be promoted with boating and water sports.",
+    "whyFamous": "Another tourist article lists it as a hidden spot for picnics and photography.",
+    "bestTime": "Evenings and winter.",
+    "notes": "Thin entry. Facilities for boating were not confirmed. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Guttalu Lake Mandya",
+    "nearby": [
+     "konanahalli-lake",
+     "hosabudanuru-anantapadmanabha-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "konanahalli-lake",
+   "destinationId": "maddur-mandya",
+   "fields": {
+    "name": "Konanahalli Lake",
+    "area": "Konanahalli, near the Bengaluru-Mysuru highway",
+    "circuit": "Mandya city and around",
+    "tags": [
+     "lake",
+     "scenic",
+     "birdwatching"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 min",
+    "overview": "A lake about 500 m from the Bengaluru-Mysuru highway, listed on the district tourism page as scenic, with boating and water sports suggested as a way to promote it.",
+    "whyFamous": "A travel article calls it a quiet, lesser-known lake suited to walks and picnics.",
+    "bestTime": "Winter and post-monsoon.",
+    "notes": "Thin entry; the exact road access was not described in the sources. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Konanahalli Lake Mandya",
+    "nearby": [
+     "guttalu-lake"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "hosabudanuru-anantapadmanabha-temple",
+   "destinationId": "maddur-mandya",
+   "fields": {
+    "name": "Hosabudanuru Anantapadmanabha Temple",
+    "area": "Hosabudanuru, 5 km from Mandya",
+    "circuit": "Mandya city and around",
+    "tags": [
+     "Hoysala",
+     "temple",
+     "inscriptions",
+     "village"
+    ],
+    "crowd": "Quiet; jatra on Ananta Chaturdashi",
+    "duration": "45 min",
+    "overview": "A Hoysala-era village temple 5 km from Mandya with a tall four-armed Keshava image on a Garuda pedestal, a Dravidian shikhara and a projecting sukhanasi. A Kashi Vishwanatha temple nearby follows the same plan.",
+    "whyFamous": "A record of 1276 CE of Hoysala Narasimha III inside the navaranga registers a forest grant jointly given for the Keshava deity. The State Archaeology Department protects the temple, and a jatra is held on Ananta Chaturdashi.",
+    "bestTime": "Ananta Chaturdashi for the festival.",
+    "history": "Per the district tourism page, three inscriptions are reported from the village; the 1276 CE record of Narasimha III in the navaranga registers a grant of forest at Guttalu to Mahajans of Budanur.",
+    "historySourceUrl": "https://mandya.nic.in/en/tourist-place/hosabudanuru/",
+    "notes": "Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Hosabudanuru Anantapadmanabha Temple Mandya",
+    "nearby": [
+     "guttalu-lake",
+     "ganadalu-basaveshwara-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "ganadalu-basaveshwara-temple",
+   "destinationId": "maddur-mandya",
+   "fields": {
+    "name": "Ganadalu Basaveshwara Temple and Kalyani",
+    "area": "Ganadalu, 11 km from Mandya",
+    "circuit": "Mandya city and around",
+    "tags": [
+     "temple",
+     "stepwell",
+     "village"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 min",
+    "overview": "A village 11 km from Mandya with a Sri Basaveshwara temple, a Brahma temple and an ancient kalyani (stepped tank).",
+    "whyFamous": "A short, sourced entry from the district tourism listing, useful as a stop on a Mandya countryside trip.",
+    "bestTime": "Daylight hours.",
+    "notes": "Thin entry; no further description found. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Ganadalu Basaveshwara Temple Mandya",
+    "nearby": [
+     "hosabudanuru-anantapadmanabha-temple",
+     "guttalu-lake"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "hosaholalu-lakshminarayana-temple",
+   "destinationId": "kr-pete-hoysala",
+   "fields": {
+    "name": "Lakshminarayana Temple, Hosaholalu",
+    "area": "Hosaholalu, near K.R. Pet",
+    "circuit": "Hoysala temples",
+    "tags": [
+     "Hoysala",
+     "Vishnu",
+     "soapstone",
+     "trikuta"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A 13th-century Hoysala temple at Hosaholalu, 2 km west of Krishnarajapet on the Bherya road. It is a three-shrine temple of soapstone with only the central shrine carrying a tower, set on a raised platform.",
+    "whyFamous": "The base has six bands of friezes with scenes from the Ramayana, Mahabharata and Bhagavata Purana, and the walls carry about 120 panels, many of Vishnu. The tower projection over the vestibule is one of the most beautifully worked in Hoysala art, and the hall has jewel-like polished carving.",
+    "bestTime": "Mornings; any time except peak summer heat.",
+    "history": "The temple was built by King Vira Someshwara of the Hoysala empire in 1250 CE. It has no foundation inscription, so the date comes from the style, which resembles the contemporary monuments at Javagal, Nuggehalli and Somanathapura.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Lakshminarayana_Temple,_Hosaholalu",
+    "notes": "The main shrine is for Narayana, with Venugopala in the south shrine and Lakshmi Narasimha in the north. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Lakshminarayana Temple Hosaholalu Krishnarajpet",
+    "nearby": [
+     "govindanahalli-panchalingeshwara-temple",
+     "kikkeri-brahmeshvara-temple",
+     "aghalaya-malleshwara-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakshminarayana_Temple,_Hosaholalu_-_during_PHMSTBGP-2020_(143).jpg",
+     "caption": "The Lakshminarayana temple on its platform"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakshminarayana_Temple,_Hosaholalu_-_during_PHMSTBGP-2020_(156).jpg",
+     "caption": "The central shrine tower and plinth"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakshminarayana_Temple,_Hosaholalu_-_during_PHMSTBGP-2020_(1).jpg",
+     "caption": "Entrance gateway of the temple"
+    }
+   ]
+  },
+  {
+   "id": "govindanahalli-panchalingeshwara-temple",
+   "destinationId": "kr-pete-hoysala",
+   "fields": {
+    "name": "Panchalingeshwara Temple, Govindanahalli",
+    "area": "Govindanahalli, 4.9 km west of Kikkeri",
+    "circuit": "Kikkeri and Govindanahalli",
+    "tags": [
+     "Hoysala",
+     "panchakuta",
+     "Shiva",
+     "ASI monument"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 min",
+    "overview": "A Hoysala panchakuta (five-shrine, five-tower) temple of Shiva built around 1238 CE under King Vira Someshwara, in a small village 4.9 km west of Kikkeri.",
+    "whyFamous": "Panchakuta plans are rare in Hoysala architecture. The five shrines stand on a north-south axis with their sanctums facing east, joined by a long pillared hall, and the sculptor Ruvari Mallitamma is known to have contributed. It is protected as a monument of national importance by the ASI.",
+    "bestTime": "Mornings; avoid mid-summer afternoons.",
+    "history": "The temple was constructed around 1238 CE during the reign of the Hoysala king Vira Someshwara. According to art historian Gerard Foekema it is a rare example of a panchakuta construction in Hoysala architecture.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Panchalingeshwara_Temple,_Govindanahalli",
+    "notes": "Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Panchalingeshwara Temple Govindanahalli Mandya",
+    "nearby": [
+     "kikkeri-brahmeshvara-temple",
+     "hosaholalu-lakshminarayana-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_View_of_5_dome's_of_the_temple_(37214254644).jpg",
+     "caption": "The five towers of the Panchalingeshwara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panchlingeshvara_temple_at_Govindanahalli_in_the_Mandya_district_of_Karnataka_state_India_southwestern_relief_carvings.jpg",
+     "caption": "The shrines seen from the north-west"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nandi_(bull)_facing_right_shrine_in_Panchlingeshwara_temple_at_Govindanahalli.jpg",
+     "caption": "Nandi in the temple"
+    }
+   ]
+  },
+  {
+   "id": "kikkeri-brahmeshvara-temple",
+   "destinationId": "kr-pete-hoysala",
+   "fields": {
+    "name": "Brahmeshvara Temple, Kikkeri",
+    "area": "Kikkeri, 14 km north-west of K.R. Pet",
+    "circuit": "Kikkeri and Govindanahalli",
+    "tags": [
+     "Hoysala",
+     "Shiva",
+     "12th century",
+     "sculpture"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A 12th-century Hoysala temple of Shiva completed in 1171 CE, set directly on the ground rather than a platform, on the bank of the Kikkeri lake. It faces east and has an ekakuta (single-shrine) plan with a bulging navaranga hall.",
+    "whyFamous": "The temple brings together Shaivism, Vaishnavism and Shaktism, with aedicules on the outer wall in nagara, dravida, vesara and bhumija styles. A good part of its sculpture shows deliberate damage. The ruined Malleswara and Janardhana temples stand along the same lake bank.",
+    "bestTime": "Cooler months; mornings.",
+    "history": "Per Wikipedia, the temple was completed in 1171 CE by a woman named Bammave Nayakiti during King Narasimha I's rule; the older Malleswara temple at Kikkeri, completed in the late 11th to early 12th century, had water-logged foundations. Local lore speaks of a tribal chief called Keeka. The Mandya district page notes a ruined fort and sixteen inscriptions at Kikkeri.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Brahmeshvara_Temple,_Kikkeri",
+    "notes": "The district page gives Kikkeri as 14 km north-west of K.R. Pet and a hobli centre. The temple is managed by Karnataka's archaeology department. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Brahmeshvara Temple Kikkeri",
+    "nearby": [
+     "govindanahalli-panchalingeshwara-temple",
+     "hosaholalu-lakshminarayana-temple",
+     "thenginaghatta-hoysaleshwara-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Brahmeshvara_temple_-_SouthSide_View.jpg",
+     "caption": "The Brahmeshvara temple at Kikkeri"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brahmeshvara_Temple.jpg",
+     "caption": "South side of the temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brahmeshvara_Temple,_Kikkeri_(41).jpg",
+     "caption": "Pillared hall inside the temple"
+    }
+   ]
+  },
+  {
+   "id": "santebachalli-mahalingeshvara-temple",
+   "destinationId": "kr-pete-hoysala",
+   "fields": {
+    "name": "Mahalingeshvara Temple, Santebachalli",
+    "area": "Santebachalli, Mandya district",
+    "circuit": "Hoysala temples",
+    "tags": [
+     "Hoysala",
+     "Shiva",
+     "soapstone",
+     "small temple"
+    ],
+    "crowd": "Rarely visited",
+    "duration": "30-45 min",
+    "overview": "A 12th-century Hoysala-era Shiva temple at Sante Bachalli, a single-shrine (ekakuta) building with a closed hall, built of soapstone and protected by the state archaeology department.",
+    "whyFamous": "A small and little-visited Hoysala monument, described by Adam Hardy as a single vimana with closed mantapa.",
+    "bestTime": "Daylight hours.",
+    "notes": "The source gives only 'Mandya district'; the taluk was not confirmed (it is placed here for being a Hoysala temple of the same region), so verify the location before travelling. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Mahalingeshvara Temple Santebachalli Mandya",
+    "nearby": [
+     "hosaholalu-lakshminarayana-temple",
+     "kikkeri-brahmeshvara-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahalingeshwara_temple_at_Sante_Bachalli.JPG",
+     "caption": "The Mahalingeshwara temple at Sante Bachalli"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mantapa_leading_to_sanctum_in_Mahalingeshwara_temple_at_Sante_Bachalli.JPG",
+     "caption": "Mantapa leading to the sanctum"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "aghalaya-malleshwara-temple",
+   "destinationId": "kr-pete-hoysala",
+   "fields": {
+    "name": "Aghalaya Malleshwara Temple",
+    "area": "Aghalaya (Kaadumallapura), K.R. Pet taluk",
+    "circuit": "Hoysala temples",
+    "tags": [
+     "Shiva",
+     "village temple",
+     "ancient"
+    ],
+    "crowd": "Rarely visited",
+    "duration": "30 min",
+    "overview": "A village in Krishnarajapet taluk famous for its ancient Malleswara temple of Shiva. The old name was Kaadumallapura, sanskritised as Aghalaya.",
+    "whyFamous": "Agha means sin and laya means to destroy; the lord Malleshwara is believed to annihilate the sins of those who come, so the place got its name.",
+    "bestTime": "Daylight hours.",
+    "notes": "Thin entry: Wikipedia gives only the name, location and etymology. Hoysala architecture overviews list Aghalaya among Hoysala-period places, but no description of the temple was found. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Aghalaya Malleshwara Temple Krishnarajpet",
+    "nearby": [
+     "hosaholalu-lakshminarayana-temple",
+     "thenginaghatta-hoysaleshwara-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "thenginaghatta-hoysaleshwara-temple",
+   "destinationId": "kr-pete-hoysala",
+   "fields": {
+    "name": "Hoysaleswara Temple, Thenginaghatta",
+    "area": "Thenginaghatta village, K.R. Pet taluk",
+    "circuit": "Hoysala temples",
+    "tags": [
+     "Hoysala",
+     "ruined temple",
+     "inscription",
+     "offbeat"
+    ],
+    "crowd": "Almost none",
+    "duration": "30-45 min",
+    "overview": "A small, neglected Hoysala temple among wild bushes and banana plantations, with ancient sculptures lying amid debris. The inscription names it the Hoysaleswara temple.",
+    "whyFamous": "The epigraph says it was completed on 7 August 1133 CE in the reign of Hoysala Narasimha and credits several donors; it also records land gifts to the sculptor Bammoja, son of Haloja of Kikkeri.",
+    "bestTime": "Dry months; ask a local guide for the way.",
+    "history": "Per Wikipedia's Krishnarajpet article, the inscription gives completion as 7 August 1133 during the reign of the Hoysala king Narasimha, naming Hadacala Kavanna, Hadavala Kancha, Kaleya Nayaka, Chikkate and Heggade Munjayya as contributors to a temple and tank. The Mandya district page notes the same Bammoja of Kikkeri built the Hoysaleshwara temple at Tenginagatta.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Krishnarajpet",
+    "notes": "The temple is in poor condition; sculptures were reported strewn about, so go carefully and do not move stones. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Thenginaghatta Hoysaleswara Temple Krishnarajpet",
+    "nearby": [
+     "kikkeri-brahmeshvara-temple",
+     "aghalaya-malleshwara-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "hemagiri-hemavathi-anicut",
+   "destinationId": "kr-pete-hoysala",
+   "fields": {
+    "name": "Hemagiri and the Hemavathi Anicut",
+    "area": "Hemagiri, 8 km east of K.R. Pet",
+    "circuit": "Hemavathi river",
+    "tags": [
+     "hill",
+     "river",
+     "anicut",
+     "Venkataramana temple"
+    ],
+    "crowd": "Crowded at the January festival",
+    "duration": "1-2 hours",
+    "overview": "A small hill ringed by the Hemavathi river, 8 km east of Krishnarajapete, with a modern Venkataramanaswamy temple on top. A 415-m anicut was built across the river here in 1880 CE.",
+    "whyFamous": "In January a car festival and a ferry-raft (teppotsava) festival are held for the deity, and farmers arrive from across the state 15 days before for a cattle fair at Horimala. The district page calls this jatra a special attraction of the district.",
+    "bestTime": "January for the festival; post-monsoon for the river.",
+    "notes": "Tourist articles also list a small seasonal 'Hemagiri Falls' here; flow varies by season. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Hemagiri Hemavathi anicut Krishnarajpet",
+    "nearby": [
+     "thenginaghatta-hoysaleshwara-temple",
+     "kikkeri-brahmeshvara-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "saumyakeshava-temple-nagamangala",
+   "destinationId": "nagamangala",
+   "fields": {
+    "name": "Saumyakeshava Temple, Nagamangala",
+    "area": "Nagamangala town",
+    "circuit": "Hoysala temples",
+    "tags": [
+     "Hoysala",
+     "Vishnu",
+     "Keshava",
+     "ASI monument"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A 12th-century Hoysala temple of Vishnu in Nagamangala, 62 km from Mysuru on the Srirangapatna-Sira highway. The star-shaped central shrine stands on a platform of soapstone, and the Vijayanagara rulers later added the entrance and a seven-storey stucco-decorated tower.",
+    "whyFamous": "The temple is named for its serene six-ft image of Keshava on a Garuda pedestal. Its plain tower gives the temple an austere look, and it shows rare northern (nagara) features also seen at the Sadasiva temple in Nuggehalli. It is a monument of national importance.",
+    "bestTime": "Mornings; avoid summer afternoons.",
+    "history": "Nagamangala came to prominence under Hoysala king Vishnuvardhana, as a Vaishnava centre patronised by his queen Bommaladevi, and under Veera Ballala II it prospered as an agrahara. The temple has been supported by several dynasties.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Saumyakeshava_Temple,_Nagamangala",
+    "notes": "Wikipedia's Nagamangala article also lists a Yoganarasimha temple among the town's temples. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Saumyakeshava Temple Nagamangala",
+    "nearby": [
+     "bindiganavile-channakeshava-temple",
+     "basaralu-mallikarjuna-temple",
+     "kotebetta-kambada-narasimha-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saumyakeshava_temple_(rear_view_of_stellate_shrine)_at_Nagamangala.JPG",
+     "caption": "Rear of the stellate shrine at Nagamangala"
+    }
+   ]
+  },
+  {
+   "id": "bindiganavile-channakeshava-temple",
+   "destinationId": "nagamangala",
+   "fields": {
+    "name": "Bindiganavile Channakeshava Temple",
+    "area": "Bindiganavile, Nagamangala taluk",
+    "circuit": "Hoysala temples",
+    "tags": [
+     "Vaishnava",
+     "Garuda",
+     "village temple"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 min",
+    "overview": "A village and hobli headquarters in Nagamangala taluk, about 50 km from Mandya. Its Vaishnava temple is dedicated to Garuda worshipped as Vainatheyar, with Prasanna Channakeshava and Sowmyanayaki as the main deities.",
+    "whyFamous": "Another description calls the main shrine the Prasanna Channakeshava temple in Dravidian style.",
+    "bestTime": "Daylight hours.",
+    "notes": "Thin entry from Wikipedia's village article; the temple's age was not stated there. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Bindiganavile temple Nagamangala",
+    "nearby": [
+     "saumyakeshava-temple-nagamangala",
+     "basaralu-mallikarjuna-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bindignavile_temple.jpg",
+     "caption": "Temple gateway tower at Bindiganavile"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "basaralu-mallikarjuna-temple",
+   "destinationId": "nagamangala",
+   "fields": {
+    "name": "Mallikarjuna Temple, Basaralu",
+    "area": "Basaralu, near Nagamangala",
+    "circuit": "Hoysala temples",
+    "tags": [
+     "Hoysala",
+     "Shiva",
+     "trikuta",
+     "ASI monument"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A richly ornamented Hoysala temple of Shiva built about 1234 CE at Basaralu, close to Nagamangala and 65 km from Mysuru. It is a three-shrine temple with only the central tower, and a hall that blends open and closed forms.",
+    "whyFamous": "The wall carving matches the quality of Belur and Halebidu on a smaller scale, with six friezes including lions and horses and panels of a 16-armed Shiva dancing on a demon, Ravana lifting Kailash, and Arjuna's fish-target feat. The central dome is a 2 x 2 m sculpture, and the Hoysala crest is intact.",
+    "bestTime": "Mornings; any cool month.",
+    "history": "The temple was built by Harihara Dhannayaka around 1234 CE during the reign of the Hoysala king Vira Narasimha II, and is a protected monument of national importance.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mallikarjuna_Temple,_Basaralu",
+    "notes": "The early candidate list put Basaralu under Mandya taluk, while Wikipedia says it is close to Nagamangala; it is grouped here for proximity. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Mallikarjuna Temple Basaralu",
+    "nearby": [
+     "saumyakeshava-temple-nagamangala",
+     "bindiganavile-channakeshava-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_view_of_Mallikarjuna_temple_at_Basaralu,_Mandya_district.jpg",
+     "caption": "Front view of the Mallikarjuna temple at Basaralu"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Molding_frieze_and_wall_panel_relief_under_eves_in_the_Mallikarjuna_temple_at_Basaralu.JPG",
+     "caption": "Wall panels and friezes on the outer wall"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Molding_frieze_articulation_on_outer_wall_in_the_Mallikarjuna_temple_at_Basaralu.JPG",
+     "caption": "Frieze of elephants along the base"
+    }
+   ]
+  },
+  {
+   "id": "kotebetta-kambada-narasimha-temple",
+   "destinationId": "nagamangala",
+   "fields": {
+    "name": "Kotebetta Kambada Narasimha Swamy Temple",
+    "area": "Kotebetta, 8 km from Nagamangala",
+    "circuit": "Villages and Jain heritage",
+    "tags": [
+     "temple",
+     "village",
+     "Narasimha"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 min",
+    "overview": "A village in Nagamangala taluk, 8 km from Nagamangala and 40 km from Mandya, with the Kambada Narasimha Swamy temple.",
+    "whyFamous": "A short district-tourism entry for a village temple.",
+    "bestTime": "Daylight hours.",
+    "notes": "Thin entry: no description beyond the temple's name and distances was found. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Kotebetta Kambada Narasimha Swamy Temple Nagamangala",
+    "nearby": [
+     "saumyakeshava-temple-nagamangala",
+     "halathi-malleshwara-cave-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "adichunchanagiri-hill",
+   "destinationId": "nagamangala",
+   "fields": {
+    "name": "Adichunchanagiri Hill and Mahasamsthana Math",
+    "area": "Adichunchanagiri, 20 km north of Nagamangala",
+    "circuit": "Adichunchanagiri and Haltigiri",
+    "tags": [
+     "pilgrimage",
+     "math",
+     "hill",
+     "peacocks"
+    ],
+    "crowd": "Heavy on festival days",
+    "duration": "2-3 hours",
+    "overview": "A hill township and pilgrim centre about 20 km north of Nagamangala on a rocky hill at roughly 3,300 ft. It is the seat of the Mahasamsthana Math, one of two Gurupeethas of the Vokkaliga community.",
+    "whyFamous": "The math has a Siddha seat and an ancient temple complex. The hill is rich in tree species and has plenty of peacocks, and it has nine inscriptions, four at Chunchanahalli and five on the hill.",
+    "bestTime": "Cooler months; festival days draw large crowds.",
+    "history": "Per the district tourism page, inscriptions refer to the place as Chunchanakote (1205 CE), Chunchanahalli (1484 CE) and Adichunchanagiri (1896 CE), and it was part of the ancient Kalkuni nadu in Hoysala times. Tradition places its history in the Ramayana era.",
+    "historySourceUrl": "https://mandya.nic.in/en/tourist-place/adichunchanagiri/",
+    "notes": "Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Adichunchanagiri Mahasamsthana Math Nagamangala",
+    "nearby": [
+     "adichunchanagiri-peacock-sanctuary",
+     "halathi-malleshwara-cave-temple",
+     "saumyakeshava-temple-nagamangala"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adichunchanagiri_Hills.jpg",
+     "caption": "Adichunchanagiri hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adichunchanagiri.3.jpg",
+     "caption": "Temple tower at Adichunchanagiri"
+    }
+   ]
+  },
+  {
+   "id": "adichunchanagiri-peacock-sanctuary",
+   "destinationId": "nagamangala",
+   "fields": {
+    "name": "Adichunchanagiri Peacock Sanctuary (Mayuravana)",
+    "area": "Adichunchanagiri hills, Nagamangala taluk",
+    "circuit": "Adichunchanagiri and Haltigiri",
+    "tags": [
+     "wildlife",
+     "peafowl",
+     "birding",
+     "scrub forest"
+    ],
+    "crowd": "Light",
+    "duration": "1-2 hours",
+    "overview": "A small protected area in the Adichunchanagiri hills, set up in 1981 and covering about 0.94 sq km of granite outcrops and dry deciduous and thorn scrub. It is one of two sanctuaries in India declared specifically for the Indian peafowl.",
+    "whyFamous": "The area is an Important Bird Area with 59 dry-zone scrub species, including yellow-throated bulbul and small green-billed malkoha. Sloth bear, blackbuck, jungle cat and bonnet macaque are also recorded.",
+    "bestTime": "Early morning in the cooler months.",
+    "history": "Wikipedia says the sanctuary was established in 1981 and that, on 5 August 2024, the Union environment minister told the Lok Sabha that Adichunchanagiri and Choolannur in Kerala had been formally declared Peacock Sanctuaries.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Adichunchanagiri_Peacock_Wildlife_Sanctuary",
+    "notes": "Entry rules and timings were not found; ask the forest department and the math. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Adichunchanagiri Peacock Wildlife Sanctuary Nagamangala",
+    "nearby": [
+     "adichunchanagiri-hill",
+     "halathi-malleshwara-cave-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "halathi-malleshwara-cave-temple",
+   "destinationId": "nagamangala",
+   "fields": {
+    "name": "Halathi Hill and Malleshwara Cave Temple",
+    "area": "Halathi (Haltigiri), 9 km north-east of Nagamangala",
+    "circuit": "Adichunchanagiri and Haltigiri",
+    "tags": [
+     "hill",
+     "cave temple",
+     "steps",
+     "history"
+    ],
+    "crowd": "Quiet",
+    "duration": "1.5 hours",
+    "overview": "A sacred hill, Haltigiri, half a km from the village of Alati, 9 km north-east of Nagamangala, along the range on the Nagamangala-Tumkur road. A cave temple of Malleshwara stands on the peak, reached by steps climbing from east to west.",
+    "whyFamous": "A record of 1605 CE refers to a grant of 14 gulige honnu (a coin) for a mud bund to the Devarakatte tank and for a perpetual lamp.",
+    "bestTime": "Cool months; mornings.",
+    "history": "Per the district tourism page, a record from Nagamangala of 1173 CE mentions the place as Halatti, and a record of 1512 CE as Aletigrama; the local name is Halti.",
+    "historySourceUrl": "https://mandya.nic.in/en/tourist-place/halathi/",
+    "notes": "Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Halathi hill Malleshwara cave temple Nagamangala",
+    "nearby": [
+     "adichunchanagiri-hill",
+     "kotebetta-kambada-narasimha-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kambadahalli-panchakuta-basadi",
+   "destinationId": "nagamangala",
+   "fields": {
+    "name": "Panchakuta Basadi, Kambadahalli",
+    "area": "Kambadahalli, 18 km from Shravanabelagola",
+    "circuit": "Villages and Jain heritage",
+    "tags": [
+     "Jain",
+     "Western Ganga",
+     "basadi",
+     "ASI monument"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A Western Ganga Jain temple complex in Kambadahalli village on the Mandya-Shravanabelagola highway, 18 km from Shravanabelagola. It was built in two phases, first three shrines (trikuta) with tall towers, then two later shrines, all facing a Brahmadeva pillar.",
+    "whyFamous": "The central shrine holds Adhinatha, with Shantinatha and Neminatha in the side shrines. The architecture is described as a landmark of South Indian temple building and the temple is a national monument.",
+    "bestTime": "Daylight; cool months.",
+    "history": "Historian K. R. Srinivasan dates the temple to 900-1000 CE, while I. K. Sarma proposes the 8th century. Inscriptions show later renovations, including in Hoysala times. The village is named for the pillar (kamba) in front.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kambadahalli",
+    "notes": "Wikipedia's article does not state the taluk; it is placed in this destination for its location on the Shravanabelagola road, so confirm the route before going. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Panchakuta Basadi Kambadahalli",
+    "nearby": [
+     "kotebetta-kambada-narasimha-temple",
+     "saumyakeshava-temple-nagamangala"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panchakuta_Basadi_(4).jpg",
+     "caption": "The Panchakuta Basadi at Kambadahalli"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panchakuta_Basadi_(16).jpg",
+     "caption": "A Tirthankara image in a shrine"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panchakuta_Basadi_(24).jpg",
+     "caption": "Side wall and pillared hall"
+    }
+   ]
+  },
+  {
+   "id": "sasalu-shiva-temples",
+   "destinationId": "kr-pete-hoysala",
+   "fields": {
+    "name": "Sasalu Someshwara and Shambhulingeshwara Temples",
+    "area": "Sasalu village, near Kikkeri",
+    "circuit": "Kikkeri and Govindanahalli",
+    "tags": [
+     "Shiva temples",
+     "village walk",
+     "Hoysala region"
+    ],
+    "crowd": "Very quiet",
+    "duration": "45 min",
+    "overview": "A small village with two Shiva temples, the Someshwara temple at the centre of the village and the Shambhulingeshwara temple about 1 km to the east, reached by a walkway through greenery. Several other village temples are listed too.",
+    "whyFamous": "Wikipedia calls the whole locality very silent and photogenic. Sasalu is named among the pre-14th-century monuments found within about 15 km of Kikkeri.",
+    "bestTime": "Cool months.",
+    "notes": "Thin entry. The Wikipedia village page does not date the temples; the Kikkeri temple article cites Sasalu as one of the pre-14th-century sites near Kikkeri. Taluk not stated in the sources. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Sasalu Someshwara temple Mandya",
+    "nearby": [
+     "kikkeri-brahmeshvara-temple",
+     "govindanahalli-panchalingeshwara-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "belakavadi-shambhulingeshwara-temple",
+   "destinationId": "malavalli-muthathi",
+   "fields": {
+    "name": "Belakavadi Temples and Megalithic Site",
+    "area": "Belakavadi, 20 km south-west of Malavalli",
+    "circuit": "Kaveri forest belt",
+    "tags": [
+     "Kaveri",
+     "temples",
+     "megalithic",
+     "village"
+    ],
+    "crowd": "Very quiet",
+    "duration": "45 min",
+    "overview": "A village on the left bank of the Kaveri, 20 km south-west of Malavalli, with a river-bank Ishwara temple of about the 15th century, a Veerabhadra temple of about the 14th century and a Shambhulingeshwara temple that received grants in six Vijayanagara-period inscriptions.",
+    "whyFamous": "Megalithic-age pottery was found on the river bank, and the Karnataka Tourism page names Belakavadi among the district's prehistoric settlements. Hoysala records show it as a centre of administration.",
+    "bestTime": "Cool months.",
+    "history": "Per Wikipedia, Hoysala records mark Belakavadi as a central administrative place; red, black and coloured pottery of the Megalithic age and a probable mud burial were noted in the 1945-46 archaeology report; all six inscriptions are of the Vijayanagara period.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Belakavadi",
+    "notes": "Thin entry from Wikipedia; visiting arrangements were not described. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Belakavadi Malavalli Mandya",
+    "nearby": [
+     "malavalli-town",
+     "muthathi"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "arakere-temples-srirangapatna",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Arakere Village Temples",
+    "area": "Arakere, Srirangapatna taluk",
+    "circuit": "KRS and Belagola",
+    "tags": [
+     "village temples",
+     "Srirangapatna taluk"
+    ],
+    "crowd": "Very quiet",
+    "duration": "30 min",
+    "overview": "A village in Srirangapatna taluk whose listed landmarks include the Maraleshwara, Chennakeshava, Bisilumaramma and Yoga Narasimha temples and an annual Bisilu Maramma festival.",
+    "whyFamous": "Wikipedia lists these shrines as the village's landmarks; no further details are given.",
+    "bestTime": "Festival time for activity; otherwise any day.",
+    "notes": "Thin entry: only a list of landmarks was found, with no dates or descriptions. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Arakere Srirangapatna Mandya temples",
+    "nearby": [
+     "belagola-bhaktavatsala-temple",
+     "krs-dam"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "payana-vintage-car-museum",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Payana Vintage Vehicle Museum",
+    "area": "Bangalore-Mysore Expressway, Mandya district",
+    "circuit": "KRS and Belagola",
+    "tags": [
+     "museum",
+     "vintage cars",
+     "expressway stop",
+     "opened 2024"
+    ],
+    "crowd": "Moderate on weekends",
+    "duration": "1 hour",
+    "overview": "An automotive museum on the Bangalore-Mysore Expressway in Mandya district, opened in 2024 and founded by Dr D. Veerendra Heggade. It displays a collection of 69 vehicles.",
+    "whyFamous": "The collection includes a 1925 Fiat 501, jeeps used in World War II and a 1949 Daimler DE 36 that belonged to the Maharaja of Mysore, along with motorcycles, scooters and carts.",
+    "bestTime": "Any day; a convenient stop on the expressway.",
+    "notes": "The Mysuru agent left this out as being in Mandya district. Travel sources disagree on timings, fees and child entry (a fee of about Rs 50 for adults is commonly reported), so confirm before going. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Payana Museum Bangalore Mysore Expressway Mandya",
+    "nearby": [
+     "krs-dam",
+     "brindavan-gardens",
+     "arakere-temples-srirangapatna"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Payana_Museum,_Karnataka_(2025)_10.jpg",
+     "caption": "The Payana museum building"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Payana_Museum,_Karnataka_(2025)_02.jpg",
+     "caption": "A double-decker bus outside the museum"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Payana_Museum,_Karnataka_(2025)_57.jpg",
+     "caption": "A vintage car on display"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  }
+ ]
+}
