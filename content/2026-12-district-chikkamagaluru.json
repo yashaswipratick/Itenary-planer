@@ -1,0 +1,982 @@
+{
+ "destinations": [
+  {
+   "id": "sringeri-kigga",
+   "fields": {
+    "name": "Sringeri and Kigga",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Chikkamagaluru",
+    "tagline": "Sharada Peetham town on the Tunga, with Kigga's falls and Koppa's river temples",
+    "summary": "The Sringeri side of Chikkamagaluru district is the wettest part of the Malnad: forested hills, the Tunga river and some of the heaviest rain in the state (the Kigga hobli recorded 6,968 mm in 2018, per Wikipedia). Sringeri is the seat of the Sringeri Sharada Peetham, with the Vidyashankara temple beside the river. Sirimane Falls lies near Kigga, a short drive away, while Hariharapura in Koppa taluk and Simhanagadde near Narasimharajapura are quieter pilgrimage stops. The Sharada Peetha temple, Kigga's Rishyashringeshwara temple and Kigga village are already listed under Chikmagalur.",
+    "bestTime": "October to February for dry weather and open falls. June to September brings very heavy rain, leeches and slippery paths; check locally before driving to the falls.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sringeri"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sringeri,_Sri_Vidyashankara_Temple.jpg",
+    "caption": "The Vidyashankara temple at Sringeri"
+   }
+  },
+  {
+   "id": "kalasa-kudremukh",
+   "fields": {
+    "name": "Kalasa and Kudremukh",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Chikkamagaluru",
+    "tagline": "Kalasa's Shiva temple, Bhadra river country and the trails to Kudremukh",
+    "summary": "Kalasa is a temple town on the Bhadra river, in the Malnad foothills below the Kudremukh range. It has the Kalaseshwara temple and the Chandranatha Jain basadi, and is the base for Horanadu, Hanumana Gundi Falls and Kudremukh National Park (listed under Chikmagalur). This destination adds the places around them: Kadambi Falls, the Kyatanamakki hills, the Kudremukh peak trek, rafting on the Bhadra and the riverside site at Khandya.",
+    "bestTime": "October to February for treks and clear views. Monsoon (June to September) is very wet, with leeches and closed trails; trekking permits are needed for Kudremukh, so check the forest department before planning.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kalasa"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_Kudremukha.jpg",
+    "caption": "The grassy slopes of Kudremukha"
+   }
+  },
+  {
+   "id": "mudigere-charmadi",
+   "fields": {
+    "name": "Mudigere and Charmadi",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Chikkamagaluru",
+    "tagline": "Charmadi Ghat, Ballalarayana Durga and the Hoysala villages of Mudigere taluk",
+    "summary": "Mudigere taluk is coffee and pepper country on the Mangaluru road, where the Charmadi Ghat climbs from the coast to the Malnad. Ballalarayana Durga, a hill fort trek, and the Bandaje Arbi waterfall sit on the ghat side. The taluk is also tied to early Hoysala history through Angadi (Sosevur), with smaller temples at Marle and Devaramane. Belavadi's Veeranarayana temple is already listed under Chikmagalur.",
+    "bestTime": "October to February for treks and clear weather. Monsoon (June to September) brings more than 7,000 mm of rain on the ghat, with fog, landslide risk and slippery trails.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mudigere"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charmadi_Ghat_(30939383822).jpg",
+    "caption": "A bend on the Charmadi Ghat with the hills beyond"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "seethalayyanagiri",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Seethalayyanagiri",
+    "area": "Mullayanagiri road, Chikkamagaluru",
+    "circuit": "Mullayanagiri and Baba Budan Range",
+    "tags": [
+     "hill",
+     "temple",
+     "Shiva",
+     "viewpoint"
+    ],
+    "crowd": "Light on weekdays; busy during the annual fair",
+    "duration": "1-2 hours",
+    "overview": "A hill-top Shiva shrine, the Seetala Mallikarjuna temple, on the road from Chikkamagaluru towards Mullayanagiri. It sits below Mullayanagiri and makes an easy first stop on the drive up.",
+    "whyFamous": "The district's own tourism page describes it as a Shiva shrine with the Seetala Mallikarjuna temple and an annual fair, below Mullayyanagiri. A travel listing puts its height at about 5,000 ft.",
+    "bestTime": "October to February; mornings for clear views.",
+    "notes": "Elevation and fair dates are from travel listings; check locally for temple timings and for road conditions on the Mullayanagiri road.",
+    "mapQuery": "Seethalayyanagiri, Chikkamagaluru",
+    "nearby": [
+     "kavikal-gandi-viewpoint",
+     "chikmagalur-coffee-museum"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kavikal-gandi-viewpoint",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Kavikal Gandi Viewpoint (Horseshoe Viewpoint)",
+    "area": "Baba Budan Giri road",
+    "circuit": "Mullayanagiri and Baba Budan Range",
+    "tags": [
+     "viewpoint",
+     "hills",
+     "short walk"
+    ],
+    "crowd": "Quiet outside weekends",
+    "duration": "30-60 min",
+    "overview": "A hill viewpoint on the Mullayanagiri to Baba Budangiri road, also called the Horseshoe Viewpoint. Karnataka Tourism lists it among Chikkamagaluru's viewpoints.",
+    "whyFamous": "A travel account says it is reached by climbing about 50 steps from a check post on the road, and that it gives wide views over the Baba Budan hills.",
+    "bestTime": "October to February; morning or late afternoon.",
+    "notes": "The step count and check post come from a travel article; the road passes through forest department checkposts, so carry ID and check locally for any vehicle limits.",
+    "mapQuery": "Kavikal Gandi viewpoint, Baba Budangiri road, Chikkamagaluru",
+    "nearby": [
+     "seethalayyanagiri"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "chikmagalur-coffee-museum",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Coffee Museum, Chikkamagaluru",
+    "area": "Dasarahalli, Chikkamagaluru",
+    "circuit": "Mullayanagiri and Baba Budan Range",
+    "tags": [
+     "museum",
+     "coffee",
+     "family"
+    ],
+    "crowd": "Quiet",
+    "duration": "45-60 min",
+    "overview": "A small museum run by the Coffee Board of India near Chikkamagaluru town, covering coffee growing, processing, roasting and tasting.",
+    "whyFamous": "Karnataka Tourism promotes it as India's first coffee museum, in the district where coffee was first grown in India (per Wikipedia).",
+    "bestTime": "Any time of year; weekdays.",
+    "notes": "Travel sites give conflicting hours (some list weekends closed, others only Sundays) and an entry fee of about 20 rupees. Check with the Coffee Board before going.",
+    "mapQuery": "Coffee Museum, Dasarahalli, Chikkamagaluru",
+    "nearby": [
+     "seethalayyanagiri"
+    ],
+    "history": "Wikipedia notes that coffee was first cultivated in India in Chikmagalur.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "hiremagalur-kodandarama-temple",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Kodandarama Temple, Hiremagalur",
+    "area": "Hiremagalur, Chikkamagaluru",
+    "circuit": "Mullayanagiri and Baba Budan Range",
+    "tags": [
+     "temple",
+     "Rama",
+     "town"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 min",
+    "overview": "A Rama temple at Hiremagalur on the edge of Chikkamagaluru, listed on the district's places of interest page under the town.",
+    "whyFamous": "The Chikkamagaluru district website names the Kodandarama Swamy temple at Hiremagalur as a sight of the town.",
+    "bestTime": "Any time of year; mornings.",
+    "notes": "Thin entry: the district page names the temple without dates or details. Check locally for timings.",
+    "mapQuery": "Kodandarama Swamy Temple, Hiremagalur, Chikkamagaluru",
+    "nearby": [
+     "chikmagalur-coffee-museum"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "rambhapuri-peetha",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Rambhapuri Peetha",
+    "area": "Balehonnur, Chikkamagaluru district",
+    "circuit": "Mullayanagiri and Baba Budan Range",
+    "tags": [
+     "monastery",
+     "Veerashaiva",
+     "pilgrimage"
+    ],
+    "crowd": "Quiet except at festivals",
+    "duration": "45-60 min",
+    "overview": "A Veerashaiva pilgrimage centre on the west bank of the Bhadra river near Balehonnur.",
+    "whyFamous": "The district website lists it as a Veerashaiva centre on the Bhadra's western bank, with free lodging and food, near the Segodu coffee research station.",
+    "bestTime": "October to February.",
+    "notes": "Facilities are as described on the district website; check locally before relying on lodging or meals.",
+    "mapQuery": "Rambhapuri Peetha, Balehonnur",
+    "nearby": []
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "shanti-falls-kemmangundi",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Shanti Falls, Kemmangundi",
+    "area": "Kemmangundi",
+    "circuit": "Kemmangundi and Bhadra",
+    "tags": [
+     "waterfall",
+     "trek",
+     "hills"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A small waterfall on the trail between Raj Bhavan and Z Point at Kemmangundi.",
+    "whyFamous": "Wikipedia notes that Shanthi Falls is on the way on the roughly 45 minute steep uphill walk from Raj Bhavan to Z Point.",
+    "bestTime": "Monsoon and just after (July to November) for flow; October to February for walking.",
+    "notes": "Flow drops sharply in the dry months. Kemmangundi paths can be slippery in the rains; check locally for access.",
+    "mapQuery": "Shanthi Falls, Kemmangundi",
+    "nearby": [
+     "bhadra-dam-lakkavalli"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "bhadra-dam-lakkavalli",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Bhadra Dam (Lakkavalli)",
+    "area": "Lakkavalli, Tarikere",
+    "circuit": "Kemmangundi and Bhadra",
+    "tags": [
+     "dam",
+     "reservoir",
+     "Bhadra"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A large earth and masonry dam on the Bhadra river at Lakkavalli, on the Tarikere and Bhadravathi border, forming the Bhadra reservoir beside the wildlife sanctuary.",
+    "whyFamous": "Wikipedia gives the dam as commissioned in 1965, 59.13 m high and 1,708 m long at the crest, used for irrigation and about 39.2 MW of hydropower.",
+    "bestTime": "After the monsoon (October to December) when the reservoir is full.",
+    "notes": "Access to the dam area and viewpoints is controlled by the irrigation authority; check locally. The Bhadra Wildlife Sanctuary is listed separately under Chikmagalur.",
+    "mapQuery": "Bhadra Dam, Lakkavalli",
+    "nearby": [
+     "shanti-falls-kemmangundi",
+     "deviramma-betta-bindiga"
+    ],
+    "history": "Per Wikipedia, the dam was commissioned in 1965 and is a composite earth and masonry structure on the Bhadra river, a tributary of the Tungabhadra.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bhadra_Dam"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhadra_Reservoir_Project.jpg",
+     "caption": "The Bhadra Dam with its spillway gates open"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evening_at_Bhadra_Reservoir_-_panoramio.jpg",
+     "caption": "The Bhadra Reservoir shore in the evening"
+    }
+   ]
+  },
+  {
+   "id": "deviramma-betta-bindiga",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Deviramma Betta (Bindiga Deviramma Hill)",
+    "area": "Mallenahalli, near Bindiga",
+    "circuit": "Kemmangundi and Bhadra",
+    "tags": [
+     "hill",
+     "temple",
+     "festival",
+     "trek"
+    ],
+    "crowd": "Extremely crowded on the single open day; otherwise closed",
+    "duration": "3-5 hours",
+    "overview": "A hill-top temple of the goddess Deviramma near Mallenahalli and Bindiga, about 30 km from Chikkamagaluru town. The hill is open to the public once a year, around Deepavali.",
+    "whyFamous": "Wikipedia lists Deviramma Betta among the district's hill stations. News reports describe an annual climb on Naraka Chaturdashi (Deepavali) when tens of thousands of devotees walk a rocky path, barefoot.",
+    "bestTime": "Only on the annual festival day or days, announced by the district administration.",
+    "notes": "News reports: the hill is normally open just one day a year; in 2025 authorities opened it for two days (19 and 20 October); a 2024 climb saw injuries on slippery rock. A 2026 date of 8 November appears in one listing only. Check official notices; do not attempt the hill outside the announced days.",
+    "mapQuery": "Deviramma Betta, Mallenahalli, Chikkamagaluru",
+    "nearby": [
+     "bhadra-dam-lakkavalli"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:DEVIRAMMA_TEMPLE.jpg",
+     "caption": "The Deviramma temple on the hilltop"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deviramma_Betta_Trek.jpg",
+     "caption": "Hills seen from the Deviramma Betta trek"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deviramma_Betta.jpg",
+     "caption": "Visitors at the Deviramma Betta viewpoint"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "yagati-mallikarjuna-temple",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Mallikarjuna Temple, Yagati",
+    "area": "Yagati, Kadur taluk",
+    "circuit": "Kadur and the Eastern Plains",
+    "tags": [
+     "temple",
+     "Hoysala",
+     "village"
+    ],
+    "crowd": "Quiet",
+    "duration": "45-60 min",
+    "overview": "A Shiva temple at Yagati, a village hobli in Kadur taluk about 60 km east of Chikkamagaluru town.",
+    "whyFamous": "Wikipedia's district article says the Hoysala king Veera Ballala II built the Mallikarjuna Swamy temple at Yagati; the Yagati article calls the Mallikarjuna temple the village's native deity.",
+    "bestTime": "October to February.",
+    "notes": "Thin entry from two Wikipedia pages. Check locally for timings and for the condition of the temple.",
+    "mapQuery": "Mallikarjuna Temple, Yagati, Kadur",
+    "nearby": [
+     "sakharayapatna"
+    ],
+    "history": "Wikipedia's Chikmagalur district article states that Veera Ballala II (1173 to 1220 CE) built the Shri Mallikarjuna Swamy Temple at Yagati in Kadur taluk.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "sakharayapatna",
+   "destinationId": "chikmagalur",
+   "fields": {
+    "name": "Sakharayapatna (Sakrepatna)",
+    "area": "Kadur taluk",
+    "circuit": "Kadur and the Eastern Plains",
+    "tags": [
+     "village",
+     "history",
+     "lake"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A village in Kadur taluk tied to the origin of Chikkamagaluru's name.",
+    "whyFamous": "Wikipedia's district article says the town of Chikmagalur was given as dowry to the younger daughter of Sakharaya, the legendary chieftain of Sakrepatna, hence the name.",
+    "bestTime": "October to February.",
+    "notes": "Thin entry. Kadur taluk's Sakharayapatna hobli is one of the wetter parts of the taluk (1,130 mm in 2022 per Wikipedia). Check locally; there is little formal tourism infrastructure.",
+    "mapQuery": "Sakharayapatna, Kadur taluk",
+    "nearby": [
+     "yagati-mallikarjuna-temple"
+    ],
+    "history": "Wikipedia's district article records the dowry legend of the chieftain Sakharaya; it also gives an alternative theory naming the chieftain Rukmangada. Treat both as tradition.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "vidyashankara-temple-sringeri",
+   "destinationId": "sringeri-kigga",
+   "fields": {
+    "name": "Vidyashankara Temple, Sringeri",
+    "area": "Sringeri",
+    "circuit": "Sringeri Town",
+    "tags": [
+     "temple",
+     "Vijayanagara",
+     "architecture",
+     "pilgrimage"
+    ],
+    "crowd": "Busy on weekends and festival days",
+    "duration": "1-1.5 hours",
+    "overview": "A stone temple beside the Sringeri Sharada Peetham compound, built over the samadhi of the teacher Vidyashankara and combining Hoysala and Dravidian styles.",
+    "whyFamous": "The Sringeri Peetham describes it as a monument built entirely of stone combining Hoysala and Dravidian styles. Tradition dates it to 1338 CE.",
+    "bestTime": "October to February; early morning for fewer crowds.",
+    "notes": "Dress modestly; footwear rules apply at the Peetham. Check locally for darshan timings.",
+    "mapQuery": "Vidyashankara Temple, Sringeri",
+    "nearby": [
+     "torana-ganapathi-temple-sringeri",
+     "sirimane-falls"
+    ],
+    "history": "Wikipedia's Sringeri Sharada Peetham article says the Vijayanagara rulers began the temple soon after the empire's start in 1336 and that it was completed in 1338; another source notes the present structure dates to 1356 from inscriptions, so 1338 is the traditional date. It stands over the samadhi of Vidyashankara, the guru of Vidyaranya.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sringeri_Sharada_Peetham",
+    "officialUrl": "https://sringeri.net/temples/sri-vidyashankara"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vidyashankara_Temple_at_Shringeri_2019_(4).jpg",
+     "caption": "The Vidyashankara temple at Sringeri"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sringeri,_Sri_Vidyashankara_Temple.jpg",
+     "caption": "The Vidyashankara temple and its courtyard"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sringeri_Vidyashankara_Temple._An_Architectural_marvel.jpg",
+     "caption": "Carved wall and tower of the Vidyashankara temple"
+    }
+   ]
+  },
+  {
+   "id": "torana-ganapathi-temple-sringeri",
+   "destinationId": "sringeri-kigga",
+   "fields": {
+    "name": "Torana Ganapathi Temple, Sringeri",
+    "area": "Sringeri",
+    "circuit": "Sringeri Town",
+    "tags": [
+     "temple",
+     "Ganesha"
+    ],
+    "crowd": "Moderate",
+    "duration": "20-30 min",
+    "overview": "A Ganesha shrine at Sringeri, listed by a travel guide among the town's temples.",
+    "whyFamous": "A travel listing gives it as open daily from 6 am to 8 pm and as a stop for pilgrims visiting the Sharada temple.",
+    "bestTime": "Any time of year; early morning.",
+    "notes": "Single travel-guide source for the entry; the listed hours are not confirmed by the temple. Check locally.",
+    "mapQuery": "Torana Ganapathi Temple, Sringeri",
+    "nearby": [
+     "vidyashankara-temple-sringeri"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "sirimane-falls",
+   "destinationId": "sringeri-kigga",
+   "fields": {
+    "name": "Sirimane Falls",
+    "area": "Kigga, near Sringeri",
+    "circuit": "Kigga and the Falls",
+    "tags": [
+     "waterfall",
+     "viewpoint",
+     "family"
+    ],
+    "crowd": "Busy at weekends in the monsoon",
+    "duration": "1-1.5 hours",
+    "overview": "A waterfall near Kigga, about 5 km from Kigga village and roughly 10 km from Sringeri, reached by a short walkway with viewpoints.",
+    "whyFamous": "Wikipedia says the falls feed coffee estates and paddy fields downstream, and an entry fee supports the walkways and a small hydro plant that powers houses in Kigga.",
+    "bestTime": "July to November for water; October to February for comfortable visits.",
+    "notes": "A 2022 travel blog said the falls had been closed about nine months for road works before reopening that year; hours quoted (Karnataka Tourism 9 am to 6 pm, blog 8:30 am to 5 pm) differ. Authorities sometimes restrict waterfalls in heavy rain; check locally.",
+    "mapQuery": "Sirimane Falls, Kigga, Sringeri",
+    "nearby": [
+     "vidyashankara-temple-sringeri"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Srimane_Falls,_Sringeri.jpg",
+     "caption": "Sirimane Falls near Sringeri"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sirimane_Falls.jpg",
+     "caption": "Water cascading at Sirimane Falls"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "hariharapura-sharadamba-peetha",
+   "destinationId": "sringeri-kigga",
+   "fields": {
+    "name": "Hariharapura Sharadamba Matha",
+    "area": "Hariharapura, Koppa taluk",
+    "circuit": "Koppa and Narasimharajapura",
+    "tags": [
+     "temple",
+     "matha",
+     "river",
+     "pilgrimage"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A riverside village on the Tunga with a matha of goddess Sharadamba, an old Hara (Shiva) temple upstream and a suspension footbridge to Chitrakoota.",
+    "whyFamous": "Wikipedia says the village takes its name from the Hari and Hara temples across from each other, and mentions a 110-year-old bridge across the Tunga and a pedestrian hanging bridge.",
+    "bestTime": "October to February.",
+    "notes": "Check locally for darshan timings. The Wikipedia page credits the old bridge to M. Visvesvaraya as a belief.",
+    "mapQuery": "Hariharapura Sharadamba Temple, Koppa",
+    "nearby": [],
+    "history": "Wikipedia says the Hariharapura matha is linked to Adi Shankaracharya's visit, when he is said to have installed a Sri Chakra and Sharadamba, giving rise to the Sharada Lakshmi Narasimha Peetha. This is tradition. The Hara temple is said to be renovated by the Keladi kings.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hariharapura"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "simhanagadde-jwalamalini-kshetra",
+   "destinationId": "sringeri-kigga",
+   "fields": {
+    "name": "Simhanagadde Jwalamalini Kshetra",
+    "area": "Simhanagadde, Narasimharajapura",
+    "circuit": "Koppa and Narasimharajapura",
+    "tags": [
+     "Jain",
+     "pilgrimage",
+     "temple"
+    ],
+    "crowd": "Quiet except at festivals",
+    "duration": "45-60 min",
+    "overview": "A Jain pilgrimage site at Simhanagadde near Narasimharajapura, known as an atishaya kshetra of the goddess Jwalamalini.",
+    "whyFamous": "Wikipedia's Narasimharajapura article says the kshetra is famed as the place of miracles of Jwalamalini Devi, the yakshini of the eighth tirthankara, Chandraprabha.",
+    "bestTime": "October to February.",
+    "notes": "Thin entry from Wikipedia and the Jain Tirth Darshan site it links to. Check locally for timings.",
+    "mapQuery": "Simhanagadde Jwalamalini Kshetra, Narasimharajapura",
+    "nearby": []
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kalaseshwara-temple-kalasa",
+   "destinationId": "kalasa-kudremukh",
+   "fields": {
+    "name": "Kalaseshwara Temple, Kalasa",
+    "area": "Kalasa",
+    "circuit": "Kalasa Town",
+    "tags": [
+     "temple",
+     "Shiva",
+     "pilgrimage"
+    ],
+    "crowd": "Moderate; busy at festivals",
+    "duration": "45-60 min",
+    "overview": "The Shiva temple of Kalasa, a town on the Bhadra river, and the main temple of the town.",
+    "whyFamous": "Wikipedia lists the Kalaseshwara temple, dedicated to Shiva, among Kalasa's temples; Karnataka Tourism has its own page for it. A travel account says the linga is pot-shaped, giving the town its name.",
+    "bestTime": "October to February.",
+    "notes": "The pot-shaped linga and the title Dakshina Kashi come from travel accounts, not from a dated source. Check locally for timings.",
+    "mapQuery": "Kalaseshwara Temple, Kalasa",
+    "nearby": [
+     "chandranatha-basadi-kalasa",
+     "kadambi-falls"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "chandranatha-basadi-kalasa",
+   "destinationId": "kalasa-kudremukh",
+   "fields": {
+    "name": "Chandranatha Jain Basadi, Kalasa",
+    "area": "Kalasa",
+    "circuit": "Kalasa Town",
+    "tags": [
+     "Jain",
+     "basadi",
+     "heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 min",
+    "overview": "A Jain temple in Kalasa dedicated to Chandranatha, the eighth tirthankara.",
+    "whyFamous": "Wikipedia names the Chandranatha Jain Basadi as one of Kalasa's two best-known temples and links the region's history to the Jain Santara dynasty.",
+    "bestTime": "October to February.",
+    "notes": "Check locally before visiting; basadis may close at midday.",
+    "mapQuery": "Chandranatha Jain Basadi, Kalasa",
+    "nearby": [
+     "kalaseshwara-temple-kalasa"
+    ],
+    "history": "Deccan Herald reported that no documents prove when the basadi was built, though a Jain seer estimated 12th century or later; a medieval inscription on a miniature Chandranatha image there records an installation dated 1512 CE (2019 find).",
+    "historySourceUrl": "https://www.deccanherald.com/india/karnataka/jain-inscription-discovered-in-kalasa-760555"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kadambi-falls",
+   "destinationId": "kalasa-kudremukh",
+   "fields": {
+    "name": "Kadambi Falls",
+    "area": "Kudremukh National Park, near Kalasa",
+    "circuit": "Falls, Treks and the Bhadra",
+    "tags": [
+     "waterfall",
+     "forest",
+     "seasonal"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A seasonal waterfall inside Kudremukh National Park near the Sringeri to Kudremukh road.",
+    "whyFamous": "Wikipedia's district article lists it among the waterfalls; a travel article describes it as a secluded seasonal fall of about 30 ft into a rocky pool.",
+    "bestTime": "July to November when there is water.",
+    "notes": "Inside the national park, so forest department rules apply; the 30 ft figure is from a single travel article. Check locally for access.",
+    "mapQuery": "Kadambi Falls, Kudremukh",
+    "nearby": [
+     "kyatanamakki-hill",
+     "kalaseshwara-temple-kalasa"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kyatanamakki-hill",
+   "destinationId": "kalasa-kudremukh",
+   "fields": {
+    "name": "Kyatanamakki Hills",
+    "area": "Kalasa taluk",
+    "circuit": "Falls, Treks and the Bhadra",
+    "tags": [
+     "hills",
+     "offroad",
+     "viewpoint"
+    ],
+    "crowd": "Quiet",
+    "duration": "2-4 hours",
+    "overview": "Rolling hills in Kalasa taluk, known for off-road drives and views.",
+    "whyFamous": "Wikipedia lists Kyatanamakki hill station among Kalasa's other places; a travel listing describes off-roading on its rolling hills.",
+    "bestTime": "October to February.",
+    "notes": "Thin entry. Roads are rough; check locally for access and for whether a 4x4 is needed.",
+    "mapQuery": "Kyatanamakki, Kalasa",
+    "nearby": [
+     "kadambi-falls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kyatanmakki_another_View.jpg",
+     "caption": "The grassy hills at Kyatanamakki"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kudremukh-peak-trek",
+   "destinationId": "kalasa-kudremukh",
+   "fields": {
+    "name": "Kudremukh Peak Trek",
+    "area": "Kudremukh National Park, Kalasa taluk",
+    "circuit": "Falls, Treks and the Bhadra",
+    "tags": [
+     "trek",
+     "peak",
+     "grassland",
+     "permit"
+    ],
+    "crowd": "Capped by permits",
+    "duration": "Full day",
+    "overview": "The trek to Kudremukh peak (the horse-face mountain) across shola grassland in Kudremukh National Park.",
+    "whyFamous": "Wikipedia says the peak is Karnataka's second highest after Mullayanagiri, at 1,894 m, and that the name means horse-faced.",
+    "bestTime": "October to February, with the grass green after the rains.",
+    "notes": "Trekking needs an advance online permit from the forest department; 2026 reports say trekking reopened on 1 June with booking via the Aranya Vihar site, a daily cap of 50 for the peak and a guide for each group of ten (single travel blog; verify). Entry checks at the Mullodi or Samse gate. Check the forest department before you plan.",
+    "mapQuery": "Kudremukh Peak, Karnataka",
+    "nearby": [
+     "kadambi-falls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_Kudremukha.jpg",
+     "caption": "The grassy slopes of Kudremukha"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kudremukh_(24523383780).jpg",
+     "caption": "Shola and grassland valleys below Kudremukh"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kudremukh_(24792634946).jpg",
+     "caption": "Ridges of the Kudremukh range"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "magundi-bhadra-rafting",
+   "destinationId": "kalasa-kudremukh",
+   "fields": {
+    "name": "Magundi Bhadra River Stretch",
+    "area": "Between Balehonnur and Kalasa",
+    "circuit": "Falls, Treks and the Bhadra",
+    "tags": [
+     "river",
+     "rafting",
+     "water sports"
+    ],
+    "crowd": "Seasonal",
+    "duration": "2-3 hours",
+    "overview": "A stretch of the Bhadra between Balehonnur and Kalasa with rapids used for rafting and swimming.",
+    "whyFamous": "The district website lists the Magundi river rafting stretch as a place of interest, with rapids suited to rafting and water sports.",
+    "bestTime": "Monsoon and just after, when the river is fuller.",
+    "notes": "Thin entry from the district site. Operators and safety rules vary and the river is dangerous when in spate; check locally.",
+    "mapQuery": "Magundi, Bhadra river, Chikkamagaluru",
+    "nearby": [
+     "khandya-kudure-abbi"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "khandya-kudure-abbi",
+   "destinationId": "kalasa-kudremukh",
+   "fields": {
+    "name": "Khandya Kudure Abbi",
+    "area": "Bhadra river, Chikkamagaluru district",
+    "circuit": "Falls, Treks and the Bhadra",
+    "tags": [
+     "river",
+     "temple",
+     "geology"
+    ],
+    "crowd": "Quiet",
+    "duration": "45-60 min",
+    "overview": "A site on the Bhadra with Markandeya and Janardhana temples, noted for stones shaped like horseshoe prints.",
+    "whyFamous": "The district website lists Khandya-Kudure Abbi as a Bhadra riverside place of interest with these two temples and stones shaped like horseshoe prints.",
+    "bestTime": "October to February.",
+    "notes": "Thin entry from the district website only; exact location is not given there, so confirm the spot locally before travelling.",
+    "mapQuery": "Khandya, Chikkamagaluru",
+    "nearby": [
+     "magundi-bhadra-rafting"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "charmadi-ghat-mudigere",
+   "destinationId": "mudigere-charmadi",
+   "fields": {
+    "name": "Charmadi Ghat",
+    "area": "Mudigere taluk, NH 173",
+    "circuit": "Charmadi Ghat",
+    "tags": [
+     "ghat",
+     "drive",
+     "viewpoint",
+     "Western Ghats"
+    ],
+    "crowd": "Moderate; heavy truck traffic",
+    "duration": "1-2 hours",
+    "overview": "The ghat road on NH 173 climbing from Charmadi village on the Dakshina Kannada side to Kottigehara in Mudigere taluk, with twelve hairpin bends.",
+    "whyFamous": "Wikipedia says the ghat rises from 153 m at Charmadi to 970 m near Kottigehara and, on a clear day, shows the Mangaluru coastline from the top.",
+    "bestTime": "October to February for views; monsoon brings more than 7,000 mm of rain, fog and landslide risk.",
+    "notes": "The road is narrow and the ghat sees landslides in heavy rain; check locally for closures or restrictions before driving.",
+    "mapQuery": "Charmadi Ghat",
+    "nearby": [
+     "ballalarayana-durga",
+     "bandaje-arabi-falls"
+    ],
+    "history": "Wikipedia describes the ghat as the motorable link between Dakshina Kannada and Chikmagalur district on the Mangaluru to Kadur highway, with 12 hairpin bends.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Charmadi_Ghat"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charmadi_Ghat_(30939638322).jpg",
+     "caption": "The Charmadi Ghat road bending through forest"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charmadi_Ghat_(30939383822).jpg",
+     "caption": "A bend on the Charmadi Ghat with the hills beyond"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:..._view_from_Charmadi_Ghat_(30961882962).jpg",
+     "caption": "View of forested hills from the Charmadi Ghat"
+    }
+   ]
+  },
+  {
+   "id": "ballalarayana-durga",
+   "destinationId": "mudigere-charmadi",
+   "fields": {
+    "name": "Ballalarayana Durga",
+    "area": "Sunkasale, Mudigere taluk",
+    "circuit": "Charmadi Ghat",
+    "tags": [
+     "fort",
+     "trek",
+     "viewpoint"
+    ],
+    "crowd": "Light",
+    "duration": "Half day",
+    "overview": "A hill fort trek on the Kottigehara to Kalasa route, about 10 km from Sunkasale, with a viewpoint called Rani Jhari.",
+    "whyFamous": "Wikipedia's Charmadi Ghat article says the fort is atop a hill about 10 km from Sunkasale and can be reached from Sunkasale (shorter) or from Bandaje (longer).",
+    "bestTime": "September to February.",
+    "notes": "Travel guides report that forest department permission and a guide are needed, via the Belthangady range office or the Karnataka Eco-Tourism site, and that camping rules vary; sources conflict, so check with the range office. Fort age claims online vary; none are verified here.",
+    "mapQuery": "Ballalarayana Durga, Sunkasale",
+    "nearby": [
+     "bandaje-arabi-falls",
+     "charmadi-ghat-mudigere"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "bandaje-arabi-falls",
+   "destinationId": "mudigere-charmadi",
+   "fields": {
+    "name": "Bandaje Arbi Falls",
+    "area": "Charmadi Ghat",
+    "circuit": "Charmadi Ghat",
+    "tags": [
+     "waterfall",
+     "trek"
+    ],
+    "crowd": "Light",
+    "duration": "Half day with trek",
+    "overview": "A waterfall on the Charmadi ghat side, usually reached by trekking, often combined with Ballalarayana Durga.",
+    "whyFamous": "Wikipedia's Charmadi Ghat article gives the fall as about 200 feet and says arbi means waterfall in Tulu. Karnataka Tourism notes it as an extension to the Ballalarayana Durga trek.",
+    "bestTime": "July to December for water; check access in monsoon.",
+    "notes": "Forest permission is reported to be required; the route from the fort is about 3.8 km (about 2.5 hours) per one trek site. Check locally and with the forest office.",
+    "mapQuery": "Bandaje Arbi Falls",
+    "nearby": [
+     "ballalarayana-durga"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "angadi-sosevur",
+   "destinationId": "mudigere-charmadi",
+   "fields": {
+    "name": "Angadi (Sosevur)",
+    "area": "Angadi, Mudigere taluk",
+    "circuit": "Hoysala Villages",
+    "tags": [
+     "Hoysala",
+     "legend",
+     "temple",
+     "village"
+    ],
+    "crowd": "Quiet",
+    "duration": "45-60 min",
+    "overview": "A village with a cluster of old temples, identified with Sosevur, where tradition places the origin of the Hoysala dynasty.",
+    "whyFamous": "Wikipedia says that, according to legend, Sala killed a tiger at Sosevur, now identified with Angadi, the scene that became the Hoysala crest. The district website mentions the Vasanthika Parameshwari temple.",
+    "bestTime": "October to February.",
+    "notes": "Karnataka Tourism describes Angadi as a cluster of six temples. Check locally for timings.",
+    "mapQuery": "Angadi Vasanthika Temple, Mudigere",
+    "nearby": [
+     "marle-hoysala-temples"
+    ],
+    "history": "Wikipedia's district article records the legend as tradition. The Sala story is generally treated as folklore.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "marle-hoysala-temples",
+   "destinationId": "mudigere-charmadi",
+   "fields": {
+    "name": "Marle Temples",
+    "area": "Marle, Mudigere taluk",
+    "circuit": "Hoysala Villages",
+    "tags": [
+     "temple",
+     "Hoysala",
+     "tank"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 min",
+    "overview": "Two temples, Channakeshava and Siddheshwara, beside an old tank at Marle.",
+    "whyFamous": "The district website says the two Hoysala-period temples date to 1150 CE and stand beside an ancient tank.",
+    "bestTime": "October to February.",
+    "notes": "Thin entry. The 1150 date is from the district website only and not independently checked. Check locally for access.",
+    "mapQuery": "Marle, Mudigere",
+    "nearby": [
+     "angadi-sosevur"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "devaramane-kalabhairaveshwara",
+   "destinationId": "mudigere-charmadi",
+   "fields": {
+    "name": "Kalabhairaveshwara Temple, Devaramane",
+    "area": "Devaramane, Mudigere taluk",
+    "circuit": "Hoysala Villages",
+    "tags": [
+     "temple",
+     "village",
+     "hilltop"
+    ],
+    "crowd": "Quiet",
+    "duration": "45-60 min",
+    "overview": "A temple of Kalabhairaveshwara in Devaramane village, about 20 km from Mudigere.",
+    "whyFamous": "Wikipedia says the village is renowned for its Kalabhairaveshwara temple.",
+    "bestTime": "October to February.",
+    "notes": "Wikipedia and a local page warn that the access road is rough and in poor condition; a travel write-up gives an age of 11th century, which is unverified. Check locally.",
+    "mapQuery": "Kalabhairaveshwara Temple, Devaramane, Mudigere",
+    "nearby": [
+     "marle-hoysala-temples"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple_of_kalabhairava,_skyline_from_Devaramane,_Guthi_village,_July_5,_2011.jpg",
+     "caption": "The Kalabhairava temple at Devaramane"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Devaramane_hills.jpg",
+     "caption": "The hills around Devaramane"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "shankara-falls-mudigere",
+   "destinationId": "mudigere-charmadi",
+   "fields": {
+    "name": "Shankar Falls",
+    "area": "Near Mudigere",
+    "circuit": "Charmadi Ghat",
+    "tags": [
+     "waterfall"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A waterfall near Mudigere, listed among the district's falls.",
+    "whyFamous": "Wikipedia's Mudigere article says Shankara Falls is located near Mudigere, and the district article lists it among the waterfalls.",
+    "bestTime": "July to November when there is water.",
+    "notes": "Thin entry; exact location and access are not documented in the sources read. Check locally.",
+    "mapQuery": "Shankar Falls, Mudigere",
+    "nearby": [
+     "charmadi-ghat-mudigere"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  }
+ ]
+}
