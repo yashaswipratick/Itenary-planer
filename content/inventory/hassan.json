@@ -1,0 +1,605 @@
+[
+ {
+  "name": "Hoysaleswara Temple, Halebidu",
+  "altNames": [],
+  "taluk": "Halebidu",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "halebidu-hoysaleswara-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hoysaleswara_Temple"
+ },
+ {
+  "name": "Kedareshwara Temple, Halebidu",
+  "altNames": [],
+  "taluk": "Halebidu",
+  "kind": "hoysala",
+  "status": "written",
+  "reason": "kedareshwara-temple-halebidu",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kedareshwara_Temple,_Halebidu"
+ },
+ {
+  "name": "Halebidu Jain Basadis (Basadihalli)",
+  "altNames": [],
+  "taluk": "Halebidu",
+  "kind": "jain",
+  "status": "written",
+  "reason": "halebidu-jain-basadis",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jain_temples,_Halebidu"
+ },
+ {
+  "name": "ASI Archaeological Museum, Halebidu",
+  "altNames": [],
+  "taluk": "Halebidu",
+  "kind": "museum",
+  "status": "written",
+  "reason": "halebidu-archaeological-museum",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Chennakeshava Temple, Belur",
+  "altNames": [],
+  "taluk": "Belur",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "belur-chennakeshava-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chennakeshava_Temple,_Belur"
+ },
+ {
+  "name": "Yagachi Dam",
+  "altNames": [],
+  "taluk": "Near Belur",
+  "kind": "dam",
+  "status": "written",
+  "reason": "yagachi-dam-belur",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Yagachi_River"
+ },
+ {
+  "name": "Vattehole Dam",
+  "altNames": [],
+  "taluk": "Lakkenahalli, between Belur and Alur",
+  "kind": "dam",
+  "status": "written",
+  "reason": "vattehole-dam",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Yagachi_River"
+ },
+ {
+  "name": "Hasanamba Temple",
+  "altNames": [],
+  "taluk": "Hassan town",
+  "kind": "temple",
+  "status": "written",
+  "reason": "hasanamba-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hasanamba_Temple"
+ },
+ {
+  "name": "Bucesvara Temple, Koravangala",
+  "altNames": [],
+  "taluk": "Koravangala, near Hassan",
+  "kind": "hoysala",
+  "status": "written",
+  "reason": "bucheshwara-temple-koravangala",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bucesvara_Temple,_Koravangala"
+ },
+ {
+  "name": "Lakshmi Devi Temple, Doddagaddavalli",
+  "altNames": [],
+  "taluk": "Doddagaddavalli, between Hassan and Halebidu",
+  "kind": "hoysala",
+  "status": "written",
+  "reason": "lakshmi-devi-temple-doddagaddavalli",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lakshmi_Devi_Temple,_Doddagaddavalli"
+ },
+ {
+  "name": "Nageshvara-Chennakeshava Temples, Mosale",
+  "altNames": [],
+  "taluk": "Mosale, near Hassan",
+  "kind": "hoysala",
+  "status": "written",
+  "reason": "mosale-nageshvara-chennakeshava-temples",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nageshvara-Chennakeshava_Temple_complex,_Mosale"
+ },
+ {
+  "name": "Parvatamma Betta",
+  "altNames": [],
+  "taluk": "Alur taluk",
+  "kind": "hill",
+  "status": "written",
+  "reason": "parvatamma-betta-alur",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Kenchamba Temple, Harihalli",
+  "altNames": [],
+  "taluk": "Kenchammana Hosakote, Alur taluk",
+  "kind": "temple",
+  "status": "written",
+  "reason": "kenchamba-temple-alur",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Gommateshwara (Bahubali) Statue, Vindhyagiri",
+  "altNames": [],
+  "taluk": "Shravanabelagola",
+  "kind": "jain",
+  "status": "written",
+  "reason": "gommateshwara-statue-shravanabelagola",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shravanabelagola"
+ },
+ {
+  "name": "Odegal Basadi",
+  "altNames": [],
+  "taluk": "Vindhyagiri, Shravanabelagola",
+  "kind": "jain",
+  "status": "written",
+  "reason": "odegal-basadi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Odegal_basadi"
+ },
+ {
+  "name": "Tyagada Brahmadeva Pillar",
+  "altNames": [],
+  "taluk": "Vindhyagiri, Shravanabelagola",
+  "kind": "jain",
+  "status": "written",
+  "reason": "tyagada-brahmadeva-pillar",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tyagada_Brahmadeva_Pillar"
+ },
+ {
+  "name": "Chandragiri Hill",
+  "altNames": [],
+  "taluk": "Shravanabelagola",
+  "kind": "jain",
+  "status": "written",
+  "reason": "chandragiri-hill-shravanabelagola",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chandragiri_Hill"
+ },
+ {
+  "name": "Chavundaraya Basadi",
+  "altNames": [],
+  "taluk": "Chandragiri, Shravanabelagola",
+  "kind": "jain",
+  "status": "written",
+  "reason": "chavundaraya-basadi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chavundaraya_Basadi"
+ },
+ {
+  "name": "Chandragupta Basadi",
+  "altNames": [],
+  "taluk": "Chandragiri, Shravanabelagola",
+  "kind": "jain",
+  "status": "written",
+  "reason": "chandragupta-basadi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chandragupta_basadi"
+ },
+ {
+  "name": "Parshvanatha Basadi (Kamatha), Chandragiri",
+  "altNames": [],
+  "taluk": "Chandragiri, Shravanabelagola",
+  "kind": "jain",
+  "status": "written",
+  "reason": "parshvanatha-basadi-chandragiri",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Parshvanatha_basadi,_Shravanabelgola"
+ },
+ {
+  "name": "Akkana Basadi",
+  "altNames": [],
+  "taluk": "Shravanabelagola town",
+  "kind": "jain",
+  "status": "written",
+  "reason": "akkana-basadi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Akkana_Basadi"
+ },
+ {
+  "name": "Jain Matha, Shravanabelagola",
+  "altNames": [],
+  "taluk": "Shravanabelagola town",
+  "kind": "jain",
+  "status": "written",
+  "reason": "jain-matha-shravanabelagola",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jain_Matha,_Shravanabelgola"
+ },
+ {
+  "name": "Shantinatha Basadi, Jinanathapura",
+  "altNames": [],
+  "taluk": "Jinanathapura, near Shravanabelagola",
+  "kind": "jain",
+  "status": "written",
+  "reason": "jinanathapura-shantinatha-basadi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shantinatha_Basadi,_Jinanathapura"
+ },
+ {
+  "name": "Ishvara Temple, Arsikere",
+  "altNames": [],
+  "taluk": "Arsikere town",
+  "kind": "hoysala",
+  "status": "written",
+  "reason": "ishvara-temple-arsikere",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ishvara_Temple,_Arasikere"
+ },
+ {
+  "name": "Sahasrakuta Jinalaya, Arsikere",
+  "altNames": [],
+  "taluk": "Arsikere town",
+  "kind": "jain",
+  "status": "written",
+  "reason": "sahasrakuta-jinalaya-arsikere",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Arsikere"
+ },
+ {
+  "name": "Chikka Tirupati (Malekallu Tirupati)",
+  "altNames": [],
+  "taluk": "About 3 km from Arsikere",
+  "kind": "hill",
+  "status": "written",
+  "reason": "chikka-tirupati-malekallu",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Jenukallu Siddeshwara Betta",
+  "altNames": [],
+  "taluk": "Arsikere",
+  "kind": "hill",
+  "status": "written",
+  "reason": "jenukallu-siddeshwara-betta-arsikere",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Lakshminarasimha Temple, Haranahalli",
+  "altNames": [],
+  "taluk": "Haranahalli",
+  "kind": "hoysala",
+  "status": "written",
+  "reason": "haranahalli-lakshminarasimha-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lakshminarasimha_Temple,_Haranhalli"
+ },
+ {
+  "name": "Someshvara Temple, Haranahalli",
+  "altNames": [],
+  "taluk": "Haranahalli",
+  "kind": "hoysala",
+  "status": "written",
+  "reason": "haranahalli-someshvara-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Someshvara_Temple,_Haranhalli"
+ },
+ {
+  "name": "Lakshminarasimha Temple, Javagal",
+  "altNames": [],
+  "taluk": "Javagal",
+  "kind": "hoysala",
+  "status": "written",
+  "reason": "javagal-lakshminarasimha-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lakshminarasimha_Temple,_Javagal"
+ },
+ {
+  "name": "Chennakeshava Temple, Hullekere",
+  "altNames": [],
+  "taluk": "Hullekere",
+  "kind": "hoysala",
+  "status": "written",
+  "reason": "hullekere-chennakeshava-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chennakeshava_Temple,_Hullekere"
+ },
+ {
+  "name": "Lakshmi Narasimha Temple, Nuggehalli",
+  "altNames": [],
+  "taluk": "Nuggehalli, Channarayapatna",
+  "kind": "hoysala",
+  "status": "written",
+  "reason": "nuggehalli-lakshmi-narasimha-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lakshmi_Narasimha_Temple,_Nuggehalli"
+ },
+ {
+  "name": "Sadashiva Temple, Nuggehalli",
+  "altNames": [],
+  "taluk": "Nuggehalli, Channarayapatna",
+  "kind": "hoysala",
+  "status": "written",
+  "reason": "nuggehalli-sadashiva-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sadasiva_Temple,_Nuggehalli"
+ },
+ {
+  "name": "Chennakeshava Temple, Anekere",
+  "altNames": [],
+  "taluk": "Anekere, Channarayapatna",
+  "kind": "hoysala",
+  "status": "written",
+  "reason": "anekere-chennakeshava-temple",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Narayanaswamy Temple, Aane Kannambadi",
+  "altNames": [],
+  "taluk": "Aane Kannambadi, near Holenarasipura",
+  "kind": "hoysala",
+  "status": "written",
+  "reason": "aane-kannambadi-narayanaswamy-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Aane_Kannambadi"
+ },
+ {
+  "name": "Lakshmi Narasimha Temple, Holenarasipura",
+  "altNames": [],
+  "taluk": "Holenarasipura town",
+  "kind": "temple",
+  "status": "written",
+  "reason": "holenarasipura-lakshmi-narasimha-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Holenarasipura"
+ },
+ {
+  "name": "Ramadevara Katte",
+  "altNames": [],
+  "taluk": "Holenarasipura",
+  "kind": "check dam",
+  "status": "written",
+  "reason": "ramadevara-katte-holenarasipura",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Holenarasipura"
+ },
+ {
+  "name": "Bettada Ranganathaswamy Temple, Mavinakere",
+  "altNames": [],
+  "taluk": "Mavinakere, Holenarasipura",
+  "kind": "hill",
+  "status": "written",
+  "reason": "mavinakere-bettada-ranganathaswamy-temple",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Subramanya Temple, Ramanathapura",
+  "altNames": [],
+  "taluk": "Ramanathapura, Arkalgud",
+  "kind": "temple",
+  "status": "written",
+  "reason": "ramanathapura-subramanya-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Arkalgud"
+ },
+ {
+  "name": "Rameshwara Temple, Ramanathapura",
+  "altNames": [],
+  "taluk": "Ramanathapura, Arkalgud",
+  "kind": "hoysala",
+  "status": "written",
+  "reason": "ramanathapura-rameshwara-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Arkalgud"
+ },
+ {
+  "name": "Konanur Hanging Bridge",
+  "altNames": [],
+  "taluk": "Konanur-Kattepura, Arkalgud",
+  "kind": "bridge",
+  "status": "written",
+  "reason": "konanur-hanging-bridge",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Kattepura Check Dam",
+  "altNames": [],
+  "taluk": "Kattepura, Arkalgud",
+  "kind": "check dam",
+  "status": "written",
+  "reason": "kattepura-check-dam",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Arkalgud"
+ },
+ {
+  "name": "Rudrapatna, the Village of Music",
+  "altNames": [],
+  "taluk": "Rudrapatna, Arkalgud",
+  "kind": "village",
+  "status": "written",
+  "reason": "rudrapatna-chennakeshava-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Rudrapatna"
+ },
+ {
+  "name": "Arakeshwara Temple, Arkalgud",
+  "altNames": [],
+  "taluk": "Arkalgud town",
+  "kind": "temple",
+  "status": "written",
+  "reason": "arkalgud-arakeshwara-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Arkalgud"
+ },
+ {
+  "name": "Bettada Bhairaveshwara Temple",
+  "altNames": [],
+  "taluk": "Near Mekanagadde, Sakleshpur taluk",
+  "kind": "temple",
+  "status": "written",
+  "reason": "betta-bhairaveshwara-temple-sakleshpur",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jenukallu_betta,_Sakleshpura"
+ },
+ {
+  "name": "Manjehalli Falls",
+  "altNames": [],
+  "taluk": "Near Sakleshpur",
+  "kind": "waterfall",
+  "status": "written",
+  "reason": "manjehalli-falls",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Onbathu Gudda (Ombattu Gudda)",
+  "altNames": [],
+  "taluk": "Sakleshpur taluk",
+  "kind": "trek",
+  "status": "written",
+  "reason": "onbathu-gudda",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Murkan Gudda",
+  "altNames": [],
+  "taluk": "Bisle Ghat, Sakleshpur taluk",
+  "kind": "peak",
+  "status": "written",
+  "reason": "murkan-gudda",
+  "sourceUrl": "see notes"
+ },
+ {
+  "name": "Shravanabelagola Jain Monuments (Bhandari Basadi)",
+  "altNames": [],
+  "taluk": "Channarayapatna",
+  "kind": "heritage",
+  "status": "merged-into:gommateshwara-statue-shravanabelagola",
+  "reason": "Covered by the individual Shravanabelagola basadi entries; Bhandari Basadi not independently confirmed in sources read",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shravanabelagola"
+ },
+ {
+  "name": "Belavadi Veera Narayana Temple",
+  "altNames": [],
+  "taluk": "Arsikere (candidate)",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Already live in chikmagalur and in Chikkamagaluru district, not Hassan",
+  "sourceUrl": "https://roamplan-api.onrender.com/api/destinations/chikmagalur/places"
+ },
+ {
+  "name": "Aralaguppe Kalleshwara Temple",
+  "altNames": [],
+  "taluk": "Arsikere (candidate)",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Aralaguppe is in Tumakuru district, not Hassan; not verified in Hassan sources",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hassan_district"
+ },
+ {
+  "name": "Hemavathi Dam Gorur / Shettihalli Rosary Church / Yedakumeri / Ettina Bhuja / Magajahalli Falls / Manjarabad Fort / Bisle",
+  "altNames": [],
+  "taluk": "Hassan, Sakleshpur",
+  "kind": "various",
+  "status": "merged-into:live-sakleshpur",
+  "reason": "Already live in destination sakleshpur; not re-added",
+  "sourceUrl": "https://roamplan-api.onrender.com/api/destinations/sakleshpur/places"
+ },
+ {
+  "name": "Gorur Ramaswamy Temple",
+  "altNames": [],
+  "taluk": "Hassan",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Low-confidence candidate with no source naming a temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hassan_district"
+ },
+ {
+  "name": "Vatehole Dam",
+  "altNames": [],
+  "taluk": "Sakleshpur (candidate)",
+  "kind": "dam",
+  "status": "merged-into:vattehole-dam",
+  "reason": "Corrected taluk to Belur",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Yagachi_River"
+ },
+ {
+  "name": "Maharaja Park Alur",
+  "altNames": [],
+  "taluk": "Alur",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "Single weak listing only",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hassan_district"
+ },
+ {
+  "name": "Hirisave Jain Basadi / Chowdeswari and Channakeshava temples",
+  "altNames": [],
+  "taluk": "Channarayapatna",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "Wikipedia only names a Chowdeswari and Channakeshava temple at Hirisave with no detail; no source for a Jain basadi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hirisave"
+ },
+ {
+  "name": "Channarayapatna Chennakeshava Temple (12th-13th c.)",
+  "altNames": [],
+  "taluk": "Channarayapatna",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Only a row in List of Hoysala temples; no detail",
+  "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Hoysala_temples"
+ },
+ {
+  "name": "Agrahara Beluguli Keshaveshwara Temple (1209)",
+  "altNames": [],
+  "taluk": "Hassan district",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Only a row in List of Hoysala temples; taluk and visit details unconfirmed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Hoysala_temples"
+ },
+ {
+  "name": "Adagur Lakshminarasimha, Honnavara Chennakeshava, Arakere, Chachattnahalli temples",
+  "altNames": [],
+  "taluk": "Hassan district",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Only rows in List of Hoysala temples with no visiting information",
+  "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Hoysala_temples"
+ },
+ {
+  "name": "Nagapuri Fortress / Arsikere sloth bear sanctuary",
+  "altNames": [],
+  "taluk": "Arsikere",
+  "kind": "wildlife",
+  "status": "left-out",
+  "reason": "2019 approval and later designation reported but notification date and access could not be verified; fortress attribution to Hyder Ali is a single claim",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Arsikere"
+ },
+ {
+  "name": "Haranahalli old fort, Bannavara fort, Undiganalu temples, Subrahmanya Ane Betta, Siddarameshwara Gadduge",
+  "altNames": [],
+  "taluk": "Arsikere",
+  "kind": "various",
+  "status": "left-out",
+  "reason": "Single-line mentions in the Arsikere article only",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Arsikere"
+ },
+ {
+  "name": "Neminatha Basadi Holenarasipura",
+  "altNames": [],
+  "taluk": "Holenarasipura",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "Wikipedia dates it to 915 AD built by Chavundaraya, which is inconsistent (Chavundaraya was active in the 980s); not verified",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Holenarasipura"
+ },
+ {
+  "name": "Shri Vijaya Durga Kshetra, Marasu",
+  "altNames": [],
+  "taluk": "Alur",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Single line in Alur article",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Alur,_Hassan"
+ },
+ {
+  "name": "Hassan District Museum",
+  "altNames": [],
+  "taluk": "Hassan",
+  "kind": "museum",
+  "status": "left-out",
+  "reason": "Mentioned only in one blog list (Deccan Herald via search snippet); details unverified",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hassan_district"
+ },
+ {
+  "name": "Kaginahare Fort/Viewpoint, Pandavar Gudda",
+  "altNames": [],
+  "taluk": "Sakleshpur",
+  "kind": "viewpoint",
+  "status": "left-out",
+  "reason": "Only listing sites; no encyclopaedic source; Pandavar Gudda is the Bettada Bhairaveshwara hill",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hassan_district"
+ },
+ {
+  "name": "Kukke Subramanya Temple",
+  "altNames": [],
+  "taluk": "Sakleshpur (mention)",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Dakshina Kannada district",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hassan_district"
+ },
+ {
+  "name": "Sakleshwara Swamy temple, Hadlu Falls, Agni Gudda, Jenukallu, Donigal, Shiradi",
+  "altNames": [],
+  "taluk": "Sakleshpur",
+  "kind": "various",
+  "status": "merged-into:live-sakleshpur",
+  "reason": "Already live",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hassan_district"
+ }
+]

@@ -1,0 +1,1852 @@
+{
+ "destinations": [
+  {
+   "id": "hassan",
+   "fields": {
+    "name": "Hassan, Belur, Halebidu and Shravanabelagola",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Hassan",
+    "tagline": "Hoysala capitals at Belur and Halebidu, the Bahubali hill at Shravanabelagola and quiet temples around Hassan",
+    "summary": "Hassan is the district headquarters and the base for the Hoysala heartland. Belur, with the Chennakeshava temple, and Halebidu, the later capital with the Hoysaleswara temple, Kedareshwara temple and three Jain basadis, are two of the three Hoysala sites inscribed by UNESCO in 2023. South-east of Hassan, Shravanabelagola is one of India's major Jain pilgrimage towns, with the 981 CE Gommateshwara statue on Vindhyagiri and a cluster of basadis on Chandragiri. Smaller Hoysala temples at Koravangala, Doddagaddavalli and Mosale lie within a short drive of Hassan, and the annually opened Hasanamba temple stands in town.",
+    "bestTime": "October to February is cool and dry and best for temple touring and for the hill climbs at Shravanabelagola. March to May is hot; June to September is wet, though the countryside is green and crowds are thin. Hasanamba temple opens to the public only for about two weeks around Deepavali.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hoysaleswara_Temple"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ChennakesavaTemple-Belur-Karnataka-JM03.jpg",
+    "caption": "The Chennakeshava temple in Belur"
+   }
+  },
+  {
+   "id": "arsikere-javagal",
+   "fields": {
+    "name": "Arsikere and Javagal",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Hassan",
+    "tagline": "Early and late Hoysala temples in the dry north-east of the district",
+    "summary": "The Arsikere side of Hassan district, on the way to Tumakuru and Chikkamagaluru, holds some of the most inventive Hoysala temples: the star-plan Ishvara temple in Arsikere town, the twin temples of Haranahalli and the lavishly carved Lakshminarasimha temple at Javagal, with Hullekere's 1163 Chennakeshava temple and the hilltop Malekallu Tirupati nearby. Most can be seen in a long day from Hassan, Halebidu or Belur.",
+    "bestTime": "October to February. The area is drier and hotter than the Belur-Halebidu side, so go early in the day in March to May; the Malekallu hill climb is best in cool weather.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ishvara_Temple,_Arasikere"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frontal_view_of_Ishvara_temple_at_Arasikere.JPG",
+    "caption": "The domed hall of the Ishvara temple in Arsikere"
+   }
+  },
+  {
+   "id": "south-hassan",
+   "fields": {
+    "name": "Holenarasipura, Arkalgud and Channarayapatna",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Hassan",
+    "tagline": "Hemavathi and Kaveri river country: Nuggehalli's Hoysala temples, a hanging bridge and old check dams",
+    "summary": "South of Hassan, the Hemavathi and Kaveri rivers shape a quieter set of sights. Nuggehalli near Channarayapatna has two 13th-century Hoysala temples by the commander Bommanna Dandanayaka. Holenarasipura offers a Narasimha temple, a hill shrine at Mavinakere and the Ramadevara Katte check dam. Around Arkalgud, Ramanathapura on the Kaveri has Subramanya and Hoysala-era Rameshwara temples, with the Konanur hanging bridge and Kattepura check dam nearby, and Rudrapatna is known as a village of musicians.",
+    "bestTime": "October to February for temples and river visits. The Kaveri and Hemavathi are fullest, and their bridges and check dams most scenic, from July to October, but swollen rivers can restrict access; check locally.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Holenarasipura"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shri_Lakshmi_Narasimha_Temple,_Nuggehalli.jpg",
+    "caption": "The Lakshmi Narasimha temple at Nuggehalli"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "halebidu-hoysaleswara-temple",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Hoysaleswara Temple, Halebidu",
+    "area": "Halebidu",
+    "circuit": "Halebidu",
+    "tags": [
+     "Heritage",
+     "Hoysala",
+     "UNESCO",
+     "Temple",
+     "Shiva"
+    ],
+    "crowd": "Busy; peak at weekends",
+    "duration": "1.5-2.5 hrs",
+    "overview": "A 12th-century twin Shiva temple in the former Hoysala capital, Halebidu, covered in about 340 large reliefs; part of the 2023 UNESCO World Heritage Site Sacred Ensembles of the Hoysalas.",
+    "whyFamous": "The largest Shaiva temple the Hoysalas built, carved of soapstone, with friezes of the Ramayana, Mahabharata and Bhagavata Purana and an unusual twin-sanctum plan.",
+    "bestTime": "October to February; go early or late for softer light on the carvings.",
+    "notes": "About 30 km from Hassan and 16 km from Belur. Dress modestly and remove footwear inside. Travel guides report temple hours of about 6:30 am to 6 pm and an ASI site museum next door open about 9 am to 5 pm, closed on Fridays; the Kedareshwara temple and the Jain basadis are a short walk or drive away. Check locally for timings, tickets and photography rules; these change.",
+    "mapQuery": "Hoysaleswara Temple, Halebidu, Karnataka",
+    "nearby": [
+     "kedareshwara-temple-halebidu",
+     "halebidu-jain-basadis",
+     "halebidu-archaeological-museum",
+     "belur-chennakeshava-temple",
+     "lakshmi-devi-temple-doddagaddavalli"
+    ],
+    "history": "Building began around 1121 CE under King Vishnuvardhana of the Hoysala Empire, with the king's grant of land recorded in a nearby inscription dated 1121. The twin temple is dedicated to Hoysaleswara (the king) and Shantaleswara (the queen Shantala Devi), with two Nandi shrines and a 7-foot Surya statue. Halebidu (Dorasamudra) was plundered in the early 14th century and became known as Halebidu, meaning old camp; the temple's towers are lost, and it is protected and restored by the Archaeological Survey of India.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hoysaleswara_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoysaleswara_Temple_Halebid_Karnataka_by_Sumita_Roy_Dutta_DSCN6261_38.jpg",
+     "caption": "Pillars and the carved temple platform at Halebidu"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoysaleswara_Temple_Halebid_Karnataka_by_Sumita_Roy_Dutta_DSCN6301_03.jpg",
+     "caption": "The Hoysaleswara temple and its perforated stone screens"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoysaleswara_Temple_Halebid_Karnataka_by_Sumita_Roy_Dutta_DSCN6261_28.jpg",
+     "caption": "A turned pillar in the Hoysaleswara temple"
+    }
+   ]
+  },
+  {
+   "id": "kedareshwara-temple-halebidu",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Kedareshwara Temple, Halebidu",
+    "area": "Halebidu",
+    "circuit": "Halebidu",
+    "tags": [
+     "Hoysala",
+     "Temple",
+     "Shiva",
+     "ASI"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 minutes",
+    "overview": "A small soapstone Shiva temple a short distance from the Hoysaleswara temple, with three shrines on a raised star-shaped platform and finely worked wall friezes.",
+    "whyFamous": "Built by the Hoysala king Veera Ballala II and his queen Ketaladevi, it is well known for friezes and panels showing both Shaiva and Vaishnava stories, and the platform lets visitors walk around and see the wall reliefs up close.",
+    "bestTime": "October to February; late afternoon light suits the carvings.",
+    "notes": "Next to the Jain basadi complex and a few minutes from the Hoysaleswara temple. One travel guide gives hours of about 8 am to 5:30 pm; check locally.",
+    "mapQuery": "Kedareshwara Temple, Halebidu, Karnataka",
+    "nearby": [
+     "halebidu-hoysaleswara-temple",
+     "halebidu-jain-basadis",
+     "halebidu-archaeological-museum"
+    ],
+    "history": "Wikipedia records that the temple was built by Hoysala king Veera Ballala II (reigned 1173-1220 CE) and Queen Ketaladevi, with Ishwara (Shiva) as the main deity. Art historian Adam Hardy places its construction before 1219 CE. It is a trikuta (three-shrine) temple of soapstone on a jagati platform, and is protected by the Archaeological Survey of India as a monument of national importance.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kedareshwara_Temple,_Halebidu"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kedareshwar_Temple.jpg",
+     "caption": "The Kedareshwara temple on its platform"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kedareshwara_temple_at_Halebidu_1.JPG",
+     "caption": "Kedareshwara temple at Halebidu"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Profile_of_Kedareshwara_temple_at_Halebidu.JPG",
+     "caption": "Profile of the Kedareshwara temple"
+    }
+   ]
+  },
+  {
+   "id": "halebidu-jain-basadis",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Halebidu Jain Basadis (Basadihalli)",
+    "area": "Halebidu",
+    "circuit": "Halebidu",
+    "tags": [
+     "Jain",
+     "Hoysala",
+     "Heritage",
+     "Basadi",
+     "Stepwell"
+    ],
+    "crowd": "Quiet",
+    "duration": "45-60 minutes",
+    "overview": "A group of three Hoysala Jain temples, to Parshvanatha, Adinatha and Shantinatha, beside the Kedareshwara temple and the old Dwarasamudra lake, with a stepwell called Hulikere Kalyani.",
+    "whyFamous": "The Parshvanatha basadi is known for its large navaranga hall and lathe-turned pillars; together the three show the Jain side of the Hoysala capital, where Jain and Hindu temples stood side by side.",
+    "bestTime": "October to February.",
+    "notes": "The complex is also called Basadihalli. A Bahubali monolith once inside the Adinatha basadi is now displayed outside the Halebidu museum. Wikipedia says the basadis are listed by the ASI under its Adarsh Smarak scheme. Check locally for timings, tickets and photography rules; these change.",
+    "mapQuery": "Jain Basadi, Halebidu, Karnataka",
+    "nearby": [
+     "kedareshwara-temple-halebidu",
+     "halebidu-hoysaleswara-temple",
+     "halebidu-archaeological-museum"
+    ],
+    "history": "The Parshvanatha basadi was built in 1133 CE by Boppadeva, son of the minister Gangaraja, in Vishnuvardhana's reign, and its deity is called Vijaya Parshvanatha. The Shantinatha basadi dates to about 1192 CE under Veera Ballala II, and the smallest, Adinatha, to the 12th century. The capital was sacked in 1311 and again in 1326.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Jain_temples,_Halebidu"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pillared_mukhamantapa_(entrance_porch)_of_the_Parshvanatha_basadi_(1133_AD)_at_Halebidu.JPG",
+     "caption": "Pillared porch of the Parshvanatha basadi (1133)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lathe_turned_pillars_support_ceiling_of_closed_mantapa_in_the_Parshvanatha_basadi_at_Halebidu.JPG",
+     "caption": "Lathe-turned pillars in the Parshvanatha basadi hall"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoysala_Sri_Vijaya_Parshvanatha_Basadi_-_Halebeedu_01.jpg",
+     "caption": "Vijaya Parshvanatha basadi"
+    }
+   ]
+  },
+  {
+   "id": "halebidu-archaeological-museum",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "ASI Archaeological Museum, Halebidu",
+    "area": "Halebidu",
+    "circuit": "Halebidu",
+    "tags": [
+     "Museum",
+     "ASI",
+     "Hoysala",
+     "Sculpture"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 minutes",
+    "overview": "A small Archaeological Survey of India site museum beside the Hoysaleswara temple, showing sculpture and fragments recovered from Halebidu and nearby sites.",
+    "whyFamous": "It is where the Bahubali monolith from the Adinatha basadi is now displayed, and it holds sculpture that no longer stands in the temples.",
+    "bestTime": "Any time; useful in the heat of midday.",
+    "notes": "Listings report hours of about 9 am to 5 pm, closed on Fridays, with a very small ticket (ASI museum tickets are reported to start from around Rs 5). Confirm locally; this entry rests on a Wikipedia mention and event-listing pages, with no official page found.",
+    "mapQuery": "ASI Archaeological Museum, Halebidu, Karnataka",
+    "nearby": [
+     "halebidu-hoysaleswara-temple",
+     "kedareshwara-temple-halebidu",
+     "halebidu-jain-basadis"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "belur-chennakeshava-temple",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Chennakeshava Temple, Belur",
+    "area": "Belur",
+    "circuit": "Belur",
+    "tags": [
+     "Heritage",
+     "Hoysala",
+     "UNESCO",
+     "Temple",
+     "Vishnu"
+    ],
+    "crowd": "Busy; peak at weekends and festivals",
+    "duration": "1.5-2.5 hrs",
+    "overview": "A 12th-century Hoysala temple to Vishnu in Belur, still in daily worship, part of the 2023 UNESCO World Heritage Site Sacred Ensembles of the Hoysalas.",
+    "whyFamous": "The temple is famous for its carved friezes of dancers, musicians and the epics. It has been in worship without a break since 1117, unlike Halebidu, and sits in a walled complex with several shrines.",
+    "bestTime": "October to February; go early, as the temple is busiest from mid-morning.",
+    "notes": "An active temple: dress modestly, remove footwear, follow photography rules. About 35 km from Hassan and 16 km from Halebidu. One travel guide reports hours of about 7:30 am to 7:30 or 8 pm with the sanctum closed for a break in the afternoon; Check locally for timings, tickets and photography rules; these change.",
+    "mapQuery": "Chennakeshava Temple, Belur, Karnataka",
+    "nearby": [
+     "halebidu-hoysaleswara-temple",
+     "yagachi-dam-belur",
+     "vattehole-dam"
+    ],
+    "history": "King Vishnuvardhana commissioned the temple in 1117 CE, and it was built over three generations, taking 103 years to finish. Belur was an early Hoysala capital; the capital later moved to Halebidu. The temple was plundered and damaged in 14th-century raids, repaired under the Vijayanagara Empire (a seven-storey brick gateway in 1397) and again in later centuries; the tower over the sanctum was removed in the 19th century. Unlike Halebidu's temple, worship here continues.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chennakeshava_Temple,_Belur"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ChennakesavaTemple-Belur-Karnataka-JM03.jpg",
+     "caption": "The Chennakeshava temple on its raised platform"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chennakesava_Temple_(South_entrance),_Belur_01.jpg",
+     "caption": "The south entrance and its carved stairway"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bell_inside_courtyard.jpg",
+     "caption": "A bell in the temple courtyard"
+    }
+   ]
+  },
+  {
+   "id": "yagachi-dam-belur",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Yagachi Dam",
+    "area": "Near Belur",
+    "circuit": "Belur",
+    "tags": [
+     "Dam",
+     "Reservoir",
+     "Water sports",
+     "Viewpoint"
+    ],
+    "crowd": "Quiet on weekdays; busier at weekends",
+    "duration": "1-2 hours",
+    "overview": "A reservoir on the Yagachi river, about 2.5 km from Belur, set among coconut and farm country and known for its boating and water sports.",
+    "whyFamous": "An easy break from temple touring at Belur and Halebidu, with a KSTDC hotel and water sports listed by Karnataka Tourism.",
+    "bestTime": "Monsoon to December for a full reservoir; the dam filled in late May in 2025.",
+    "notes": "Activities and operators change; check locally for water sports and any entry fee. A KSTDC Hotel Mayura Yagachi is listed on karnatakatourism.org.",
+    "mapQuery": "Yagachi Dam, Belur, Karnataka",
+    "nearby": [
+     "belur-chennakeshava-temple",
+     "vattehole-dam"
+    ],
+    "history": "According to Wikipedia the dam was built in 2001 across the Yagachi, a tributary of the Hemavati that rises in the Baba Budan range, and is about 1,280 m long. The reservoir supplies irrigation and drinking water to Belur, Chikkamagaluru, Arsikere and Hassan.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Yagachi_River"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boating_at_Yagachi_Dam.JPG",
+     "caption": "Boating at Yagachi Dam"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capture_water_sport.JPG",
+     "caption": "Water sports at Yagachi Dam"
+    }
+   ]
+  },
+  {
+   "id": "vattehole-dam",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Vattehole Dam",
+    "area": "Lakkenahalli, between Belur and Alur",
+    "circuit": "Belur",
+    "tags": [
+     "Dam",
+     "Reservoir",
+     "Scenic",
+     "Monsoon"
+    ],
+    "crowd": "Very quiet",
+    "duration": "1 hour",
+    "overview": "A small irrigation dam on the Vattehole (Votehole) stream, a tributary of the Yagachi, between Belur and Alur.",
+    "whyFamous": "Wikipedia's Alur article says it looks especially beautiful in the monsoon, and it is a quiet stop on the Belur-Alur road.",
+    "bestTime": "Monsoon and just after, July to October.",
+    "notes": "About 12 km from Belur and 16 km from Alur per Wikipedia. Little tourist infrastructure; check locally for access.",
+    "mapQuery": "Vattehole Dam, Belur taluk, Hassan",
+    "nearby": [
+     "yagachi-dam-belur",
+     "belur-chennakeshava-temple"
+    ],
+    "history": "Wikipedia's Yagachi River article says the Votehole dam, near Lakkenahalli in Belur taluk, was completed in 1984 and has canals on both banks. The candidate list placed it in Sakleshpur taluk; the sources put it in Belur taluk.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Yagachi_River"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "hasanamba-temple",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Hasanamba Temple",
+    "area": "Hassan town",
+    "circuit": "Hassan and Around",
+    "tags": [
+     "Temple",
+     "Shakti",
+     "Pilgrimage",
+     "Festival"
+    ],
+    "crowd": "Extremely crowded in the open fortnight; closed the rest of the year",
+    "duration": "2-4 hours in the festival; 30 minutes outside it",
+    "overview": "The temple of the goddess Hasanamba, after whom Hassan is named, opened to devotees only once a year around Deepavali.",
+    "whyFamous": "The sanctum is opened for about two weeks each year, and by tradition a ghee lamp left burning and rice offered when it closes are found still lit and warm a year later.",
+    "bestTime": "Only during the annual opening around Deepavali (late October to early November).",
+    "notes": "The Hasanamba Jatra festival is held around Deepavali, with public darshan for roughly two weeks (the 2026 listing gave 30 October to 10 November). Dates move with the festival calendar and are announced each year, so confirm with the Hassan district administration. Outside that window only the outer premises can be seen.",
+    "mapQuery": "Hasanamba Temple, Hassan, Karnataka",
+    "nearby": [
+     "bucheshwara-temple-koravangala",
+     "mosale-nageshvara-chennakeshava-temples",
+     "lakshmi-devi-temple-doddagaddavalli"
+    ],
+    "history": "Wikipedia says tradition credits a local chieftain, Sanjeeva Krishnappa Nayaka, with building the temple in the 12th century, though the exact date is unknown. The goddess is worshipped in anthills inside the temple, and an unusual image shows Ravana with nine heads playing the veena. The name Hassan is explained as coming from Hasana, 'smiling', after the goddess.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hasanamba_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Hassanaamba_Temple,_Hassan_(2015).jpg",
+     "caption": "The Hasanamba temple in Hassan"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siddeshwara_Swamy_temple.jpg",
+     "caption": "Siddeshwara Swamy shrine in the Hasanamba temple complex"
+    }
+   ]
+  },
+  {
+   "id": "bucheshwara-temple-koravangala",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Bucesvara Temple, Koravangala",
+    "area": "Koravangala, near Hassan",
+    "circuit": "Hassan and Around",
+    "tags": [
+     "Hoysala",
+     "Temple",
+     "ASI",
+     "Shiva",
+     "Surya"
+    ],
+    "crowd": "Very quiet",
+    "duration": "45-60 minutes",
+    "overview": "A 12th-century twin temple in a village north-east of Hassan, with two sanctums facing each other, one to Shiva and one to Surya, joined by a hall.",
+    "whyFamous": "Considered a flag-bearer of Hoysala architecture, it has carved panels of the Ramayana, Mahabharata and Bhagavata Purana and is protected by the ASI as a monument of national importance.",
+    "bestTime": "October to February.",
+    "notes": "About 12 km north-east of Hassan and 35 km south-west of Halebidu. Villages have little visitor infrastructure; Check locally for timings, tickets and photography rules; these change.",
+    "mapQuery": "Bucheshwara Temple, Koravangala, Karnataka",
+    "nearby": [
+     "hasanamba-temple",
+     "lakshmi-devi-temple-doddagaddavalli",
+     "mosale-nageshvara-chennakeshava-temples"
+    ],
+    "history": "An inscription records that the temple was built in 1173 CE by a wealthy officer called Buci (Buchiraja) and marks the coronation of Veera Ballala II. Koravangala was a major town with at least six temples by an artificial lake; the Govindesvara and Nakesvara temples to its north were built by Buci's older brothers 15 to 20 years earlier.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bucesvara_Temple,_Koravangala"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_profile_of_Bucesvara_temple_at_Koravangala_1.JPG",
+     "caption": "Profile of the Bucesvara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_baluster_at_lateral_entrance_into_open_mantapa_of_the_Bucesvara_temple_at_Koravangala.JPG",
+     "caption": "Elephant baluster at a side entrance of the open mantapa"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiling_design_in_Bucheshwara_temple,Koravangala,Hassan,Karnataka,India.jpg",
+     "caption": "Carved ceiling in the Bucesvara temple"
+    }
+   ]
+  },
+  {
+   "id": "lakshmi-devi-temple-doddagaddavalli",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Lakshmi Devi Temple, Doddagaddavalli",
+    "area": "Doddagaddavalli, between Hassan and Halebidu",
+    "circuit": "Hassan and Around",
+    "tags": [
+     "Hoysala",
+     "Temple",
+     "Goddess",
+     "Early Hoysala"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A four-shrine temple of 1113 CE beside a reservoir, one of the earliest known Hoysala-style temples, dedicated to Mahalakshmi with shrines to Kali and Shiva.",
+    "whyFamous": "Unusual for its four shrines around a shared hall, its nine shrines in all within a square compound and its north-Indian style towers.",
+    "bestTime": "October to February.",
+    "notes": "About 20 km north-west of Hassan, 16 km south of Halebidu and 25 km from Belur, so it fits on the way between them. An active temple; dress modestly.",
+    "mapQuery": "Lakshmi Devi Temple, Doddagaddavalli, Karnataka",
+    "nearby": [
+     "halebidu-hoysaleswara-temple",
+     "hasanamba-temple",
+     "bucheshwara-temple-koravangala"
+    ],
+    "history": "The temple was built in 1113 CE by a wealthy merchant, Kalhana Ravuta, and his wife Sahaja Devi, during King Vishnuvardhana's reign. The east shrine holds Mahalakshmi, the north Kali and the west Shiva; the south shrine, once Vishnu's, is empty after vandalism. The village appears as Gadumballi in old inscriptions.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Lakshmi_Devi_Temple,_Doddagaddavalli"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Close_up_view_of_shrines_at_Lakshmi_Devi_temple_complex_at_Doddagaddavalli.JPG",
+     "caption": "Shrines of the Lakshmi Devi temple complex"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Chatuskuta_shrine_towers_over_bounding_wall_in_the_Lakshmi_Devi_temple_at_Doddagaddavalli.JPG",
+     "caption": "Towers of the four-shrine temple over the compound wall"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Primary_Gate_of_Lakshmi_Devi_Temple,_Doddagaddavalli.jpg",
+     "caption": "Main gate of the temple"
+    }
+   ]
+  },
+  {
+   "id": "mosale-nageshvara-chennakeshava-temples",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Nageshvara-Chennakeshava Temples, Mosale",
+    "area": "Mosale, near Hassan",
+    "circuit": "Hassan and Around",
+    "tags": [
+     "Hoysala",
+     "Temple",
+     "ASI",
+     "Twin temples"
+    ],
+    "crowd": "Very quiet",
+    "duration": "45 minutes",
+    "overview": "A pair of nearly identical Hoysala temples side by side in a village south of Hassan, one for Shiva (Nageshvara) and one for Vishnu (Chennakeshava).",
+    "whyFamous": "A 'perfect twin' in a rural setting with richly decorated interiors and ceilings; the Deccan Herald notes the only other twin temples of this kind are at Marale in Chikkamagaluru district.",
+    "bestTime": "October to February.",
+    "notes": "About 10 km south of Hassan. Sources disagree on the taluk; it is treated here as near Hassan. Check locally for timings, tickets and photography rules; these change.",
+    "mapQuery": "Nageshvara Chennakeshava Temples, Mosale, Hassan",
+    "nearby": [
+     "hasanamba-temple",
+     "bucheshwara-temple-koravangala"
+    ],
+    "history": "The foundation stone is missing and inscriptions do not date the temples; the style suggests they were complete before 1250 CE, and Foekema places them around 1200 CE under Veera Ballala II. Both are protected by the ASI as monuments of national importance.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Nageshvara-Chennakeshava_Temple_complex,_Mosale"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nageshvara_(near)_and_Chennakeshava_(far)_temples_at_Mosale.JPG",
+     "caption": "Nageshvara (near) and Chennakeshava (far) temples"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Twin_Temples_Nageshswara_&_Chenna_Kesava_Temple_-_Mosale.jpg",
+     "caption": "The twin temples at Mosale"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_Side_Corner_View_of_Nageshswara_&_Chenna_Kesava_Temple-_Mosale.jpg",
+     "caption": "North-side corner view of the twin temples"
+    }
+   ]
+  },
+  {
+   "id": "parvatamma-betta-alur",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Parvatamma Betta",
+    "area": "Alur taluk",
+    "circuit": "Hassan and Around",
+    "tags": [
+     "Hill",
+     "Trek",
+     "Temple",
+     "Offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "2-3 hours",
+    "overview": "A hill with a temple on top near Alur, noted by Wikipedia's Alur article as a nature spot popular with trekkers.",
+    "whyFamous": "A small local trek close to Hassan town.",
+    "bestTime": "October to February.",
+    "notes": "Thin entry resting on the Wikipedia article on Alur only; exact location and trail conditions are not given there, so ask locally before heading out.",
+    "mapQuery": "Parvatamma Betta, Alur, Hassan",
+    "nearby": [
+     "kenchamba-temple-alur"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kenchamba-temple-alur",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Kenchamba Temple, Harihalli",
+    "area": "Kenchammana Hosakote, Alur taluk",
+    "circuit": "Hassan and Around",
+    "tags": [
+     "Temple",
+     "Shakti",
+     "Saptamatrika",
+     "Legend"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A village temple of Kenchamba, locally revered as a Shakti seat and linked with the Saptamatrika (Seven Mothers) story that is also told at Hassan.",
+    "whyFamous": "Local tradition says the goddess Brahmi, one of the Matrikas, killed the demons Raktabijasura and Andhaka here, and that the red soil comes from their blood; hence the name Kenchamba, 'red mother'.",
+    "bestTime": "October to February.",
+    "notes": "Thin entry based on the Wikipedia article on Alur; the legend is local tradition, not recorded history.",
+    "mapQuery": "Kenchamba Temple, Kenchammana Hosakote, Hassan",
+    "nearby": [
+     "parvatamma-betta-alur",
+     "hasanamba-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "gommateshwara-statue-shravanabelagola",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Gommateshwara (Bahubali) Statue, Vindhyagiri",
+    "area": "Shravanabelagola",
+    "circuit": "Shravanabelagola",
+    "tags": [
+     "Jain",
+     "Pilgrimage",
+     "Monolith",
+     "Hill climb",
+     "Heritage"
+    ],
+    "crowd": "Busy at weekends and festivals; very large crowds at Mahamastakabhisheka",
+    "duration": "2-3 hours",
+    "overview": "A 58-foot monolithic statue of Bahubali (Gommateshwara) carved from a rock at the top of Vindhyagiri hill, reached by a long stair of rock-cut steps.",
+    "whyFamous": "Described by Wikipedia as among the world's largest monolithic statues, it draws pilgrims from across India; every twelve years the Mahamastakabhisheka anoints it with water, turmeric, sugarcane juice, sandalwood paste and flowers.",
+    "bestTime": "October to February; early morning avoids heat and crowds.",
+    "notes": "Travel guides report about 600 to 700 steps; entry is reported as free and footwear is left at a stand for a small fee, with palanquin porters for those who cannot climb. Reported hours vary (about 6:30 am to 6 pm, with a midday break in some listings); check locally. Not suited to anyone with knee or heart problems.",
+    "mapQuery": "Gommateshwara Statue, Vindhyagiri, Shravanabelagola",
+    "nearby": [
+     "odegal-basadi",
+     "tyagada-brahmadeva-pillar",
+     "chandragiri-hill-shravanabelagola",
+     "akkana-basadi",
+     "jain-matha-shravanabelagola"
+    ],
+    "history": "An inscription at the base dates the statue to 981 CE and credits the king and his minister and general Chavundaraya, who had it made for his mother. Chavundaraya also built the Akhanda Bagilu gateway, with a Gajalakshmi panel, in a gap between boulders. The hill rises about 438 feet above ground. The most recent Mahamastakabhisheka was held in February 2018, and Wikipedia gives the next as 2030.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Shravanabelagola"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gommateshwara,_Shravanabelagola.jpg",
+     "caption": "Gommateshwara at Shravanabelagola"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vindhyagiri_hill,_Shravanabelagola,_Karnataka_(2026)_87.jpg",
+     "caption": "The statue rising above the Vindhyagiri enclosure"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vindhyagiri_hill,_Shravanabelagola,_Karnataka_(2026)_81.jpg",
+     "caption": "The enclosure wall on Vindhyagiri hill"
+    }
+   ]
+  },
+  {
+   "id": "odegal-basadi",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Odegal Basadi",
+    "area": "Vindhyagiri, Shravanabelagola",
+    "circuit": "Shravanabelagola",
+    "tags": [
+     "Jain",
+     "Basadi",
+     "Granite",
+     "Vindhyagiri"
+    ],
+    "crowd": "Quiet",
+    "duration": "20-30 minutes",
+    "overview": "The largest basadi on Vindhyagiri, a plain granite temple with three sanctuaries around a common hall, set near the Gommateshwara statue.",
+    "whyFamous": "Named for the stone props (odega) set against its base walls, it holds dark schist images of Rishabhanatha, Neminatha and Shantinatha.",
+    "bestTime": "Combine with the Gommateshwara climb; October to February.",
+    "notes": "Alternative name Vadegal Basadi. Footwear rules apply on the hill.",
+    "mapQuery": "Odegal Basadi, Vindhyagiri, Shravanabelagola",
+    "nearby": [
+     "gommateshwara-statue-shravanabelagola",
+     "tyagada-brahmadeva-pillar"
+    ],
+    "history": "Wikipedia dates the granite temple to the 14th century and says it is the principal trikuta Jain temple on Vindhyagiri; inscriptions on the rock outside its first entrance are older than the building.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Odegal_basadi"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odegal_basadi_(cropped).jpg",
+     "caption": "Odegal Basadi with its stone props and steps"
+    }
+   ]
+  },
+  {
+   "id": "tyagada-brahmadeva-pillar",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Tyagada Brahmadeva Pillar",
+    "area": "Vindhyagiri, Shravanabelagola",
+    "circuit": "Shravanabelagola",
+    "tags": [
+     "Jain",
+     "Western Ganga",
+     "Pillar",
+     "Inscription"
+    ],
+    "crowd": "Quiet",
+    "duration": "15 minutes",
+    "overview": "A 2.3-metre carved free-standing pillar in front of the enclosure of the Gommateshwara statue, with an old Kannada inscription of about 983 CE.",
+    "whyFamous": "A fine example of a Western Ganga free-standing pillar, with floral creepers on the shaft and a base relief of the minister Chamundaraya and his guru Nemichandra.",
+    "bestTime": "Visit on the Gommateshwara climb.",
+    "notes": "Also spelled Chhagada Brahmadeva Pillar. Close to the Gommateshwara statue; no separate ticket reported.",
+    "mapQuery": "Tyagada Brahmadeva Pillar, Shravanabelagola",
+    "nearby": [
+     "gommateshwara-statue-shravanabelagola",
+     "odegal-basadi"
+    ],
+    "history": "The pillar was commissioned by Chamundaraya around 983 CE, and the inscription on its north face, in old Kannada, confirms his part in it according to B. L. Rice. About 1700 it was enclosed so that only part of its length is visible from the side.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Tyagada_Brahmadeva_Pillar"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Top_portion_of_the_enclosure_that_houses_the_Tyagada_Brahmadeva_pillar_on_Vindyagiri_hill_at_Shravanabelagola.jpg",
+     "caption": "Top of the enclosure that houses the Tyagada Brahmadeva pillar"
+    }
+   ]
+  },
+  {
+   "id": "chandragiri-hill-shravanabelagola",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Chandragiri Hill",
+    "area": "Shravanabelagola",
+    "circuit": "Shravanabelagola",
+    "tags": [
+     "Jain",
+     "Hill",
+     "Basadi",
+     "Chandragupta Maurya"
+    ],
+    "crowd": "Quieter than Vindhyagiri",
+    "duration": "1.5-2 hours",
+    "overview": "The smaller of Shravanabelagola's two hills, about 200 feet above the ground, with a walled cluster of Jain basadis, memorial inscriptions and a smaller statue of Bharata.",
+    "whyFamous": "Jain tradition links the hill to the Mauryan emperor Chandragupta and his teacher Bhadrabahu, who are said to have meditated here; it holds 14 basadis and many monuments.",
+    "bestTime": "October to February; the granite gets very hot at midday.",
+    "notes": "Also called Chikkabetta. The climb is shorter and easier than Vindhyagiri; footwear is not worn on the hill. Check locally for timings.",
+    "mapQuery": "Chandragiri Hill, Shravanabelagola",
+    "nearby": [
+     "chavundaraya-basadi",
+     "chandragupta-basadi",
+     "parshvanatha-basadi-chandragiri",
+     "gommateshwara-statue-shravanabelagola"
+    ],
+    "history": "Wikipedia says the recorded history starts around 300 BC with Bhadrabahu and Chandragupta Maurya, and that of 106 memorials at Shravanabelagola, 92 are on this hill. Its basadis include the Chavundaraya, Chandragupta, Parshvanatha and Shantinatha temples; also found are the Bhadrabahu cave and a damaged soapstone statue of Bharata.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chandragiri_Hill"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chandragiri_hill_temple_complex_01.jpg",
+     "caption": "The temple complex on Chandragiri hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chandragiri_hill_temple_complex_04.jpg",
+     "caption": "Basadis on Chandragiri hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chandragiri_hills_from_Vindhyagiri_-_Shravanabelagola_(1).jpg",
+     "caption": "Chandragiri hill seen from Vindhyagiri"
+    }
+   ]
+  },
+  {
+   "id": "chavundaraya-basadi",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Chavundaraya Basadi",
+    "area": "Chandragiri, Shravanabelagola",
+    "circuit": "Shravanabelagola",
+    "tags": [
+     "Jain",
+     "Basadi",
+     "Western Ganga",
+     "ASI"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "The largest and finest of the basadis on Chandragiri, a two-storey Dravidian-style temple of Neminatha built in 982 CE.",
+    "whyFamous": "Also called Sruta-tirtha because the 10th-century Jain teacher Nemichandra is said to have composed the Gommatsara here.",
+    "bestTime": "October to February.",
+    "notes": "Also spelled Chamundaraya Basadi. A monument of national importance protected by the ASI.",
+    "mapQuery": "Chavundaraya Basadi, Chandragiri, Shravanabelagola",
+    "nearby": [
+     "chandragiri-hill-shravanabelagola",
+     "chandragupta-basadi",
+     "parshvanatha-basadi-chandragiri"
+    ],
+    "history": "Chavundaraya built it in 982 CE during the reign of the Ganga king Marasimha II and his son Jinadeva completed it; a Parshvanatha image on the upper floor was installed in 985 CE. It was improved in the 12th century and has a pillared porch of about that date. It measures roughly 68 by 36 feet.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chavundaraya_Basadi"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chavundaraya_Basadi_(Front_view),_Shravanabelagola.jpg",
+     "caption": "Front of the Chavundaraya Basadi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chavundaraya_Basadi_(Rear_view),_Shravanabelagola.jpg",
+     "caption": "Rear view of the basadi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marvellous_Chavundaraya_Basadi.jpg",
+     "caption": "The basadi in evening light"
+    }
+   ]
+  },
+  {
+   "id": "chandragupta-basadi",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Chandragupta Basadi",
+    "area": "Chandragiri, Shravanabelagola",
+    "circuit": "Shravanabelagola",
+    "tags": [
+     "Jain",
+     "Basadi",
+     "Chandragupta Maurya",
+     "Screens"
+    ],
+    "crowd": "Quiet",
+    "duration": "20 minutes",
+    "overview": "One of the smaller and older basadis on Chandragiri, with three cells and finely pierced stone screens carved with scenes from the lives of Bhadrabahu and Chandragupta Maurya.",
+    "whyFamous": "Tradition says the Mauryan emperor Chandragupta himself had it built; the carved screens are the main attraction.",
+    "bestTime": "October to February.",
+    "notes": "Listed by the ASI among the Shravanabelagola monuments.",
+    "mapQuery": "Chandragupta Basadi, Chandragiri, Shravanabelagola",
+    "nearby": [
+     "chandragiri-hill-shravanabelagola",
+     "chavundaraya-basadi",
+     "parshvanatha-basadi-chandragiri"
+    ],
+    "history": "Wikipedia notes the screens and doorway date to about the middle of the 12th century and the sculptor named Dasoja may be the same who carved bracket figures at the Chennakesava temple in Belur; parts of the building may go back to the 9th or 10th century. The attribution to Chandragupta is tradition.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chandragupta_basadi"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chandragupta_Basadi_(Entrance),_Shravanabelagola_03.jpg",
+     "caption": "Entrance of the Chandragupta Basadi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chandragupta_Basadi_(scenes_from_the_lives_of_Srutakevali_Bhadrabahu_and_Emperor_Chandragupta),_Shravanabelagola_06.jpg",
+     "caption": "Pierced screen with scenes from the lives of Bhadrabahu and Chandragupta"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chandragupta_Basadi_(scenes_from_the_lives_of_Srutakevali_Bhadrabahu_and_Emperor_Chandragupta),_Shravanabelagola_07.jpg",
+     "caption": "Another section of the carved screens"
+    }
+   ]
+  },
+  {
+   "id": "parshvanatha-basadi-chandragiri",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Parshvanatha Basadi (Kamatha), Chandragiri",
+    "area": "Chandragiri, Shravanabelagola",
+    "circuit": "Shravanabelagola",
+    "tags": [
+     "Jain",
+     "Basadi",
+     "Manastambha",
+     "Monolith"
+    ],
+    "crowd": "Quiet",
+    "duration": "20 minutes",
+    "overview": "A basadi on Chandragiri with an 18-foot monolithic Parshvanatha under a seven-hooded serpent and a 65.5-foot manastambha in front.",
+    "whyFamous": "Considered the most important basadi on Chandragiri for its architecture, with a fine carved hood and lotus pedestal on the main image.",
+    "bestTime": "October to February.",
+    "notes": "Also called Kamatha Parshvanatha Basadi.",
+    "mapQuery": "Parshvanatha Basadi, Chandragiri, Shravanabelagola",
+    "nearby": [
+     "chandragiri-hill-shravanabelagola",
+     "chavundaraya-basadi",
+     "chandragupta-basadi"
+    ],
+    "history": "An inscription on a pillar places the temple in the 11th-12th century; the manastambha was erected by Puttayya during the reign of Chikka Devaraja of Mysore (1645-1704).",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Parshvanatha_basadi,_Shravanabelgola"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parshvanatha_Basti_and_Mahastambha,_Shravanabelagola_01.jpg",
+     "caption": "Parshvanatha basadi and the manastambha"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parshvanatha_Basti_and_Chandragupra_basadi,_Shravanabelagola_07.jpg",
+     "caption": "Parshvanatha basadi beside the Chandragupta basadi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parshvanatha_Basti_(View_from_entrance),_Shravanabelagola.jpg",
+     "caption": "Parshvanatha basadi seen from the entrance"
+    }
+   ]
+  },
+  {
+   "id": "akkana-basadi",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Akkana Basadi",
+    "area": "Shravanabelagola town",
+    "circuit": "Shravanabelagola",
+    "tags": [
+     "Jain",
+     "Hoysala",
+     "Basadi",
+     "ASI"
+    ],
+    "crowd": "Quiet",
+    "duration": "20-30 minutes",
+    "overview": "A Hoysala Jain temple of 1181 in the town of Shravanabelagola, dedicated to Parshvanatha, with a plain exterior and a five-foot Parshvanatha under a seven-hooded serpent.",
+    "whyFamous": "Its name means 'elder sister's temple', after its builder Achiyakka; it is an example of Hoysala Jain architecture in soapstone.",
+    "bestTime": "October to February.",
+    "notes": "In the lanes of the town below the hills; easy to combine with the Jain Matha.",
+    "mapQuery": "Akkana Basadi, Shravanabelagola",
+    "nearby": [
+     "jain-matha-shravanabelagola",
+     "gommateshwara-statue-shravanabelagola"
+    ],
+    "history": "The basadi was built in 1181 CE during the reign of Veera Ballala II by Achiyakka (Achala Devi), wife of the Brahmin minister Chandramouli. It is an ekakuta structure with a closed hall, protected by the ASI.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Akkana_Basadi"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_entrance_with_half_pillars_on_porch_in_Akkana_Basadi_at_Shravanabelagola.jpg",
+     "caption": "Entrance porch with half pillars at Akkana Basadi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Close_up_of_sikhara_(tower)_over_shrine_at_Akkana_Basadi.jpg",
+     "caption": "Tower over the shrine"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carved_throne_with_pedestal_on_which_stands_Saint_Paraswnath_at_Akkana_Basadi.jpg",
+     "caption": "Carved throne of the Parshvanatha image"
+    }
+   ]
+  },
+  {
+   "id": "jain-matha-shravanabelagola",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Jain Matha, Shravanabelagola",
+    "area": "Shravanabelagola town",
+    "circuit": "Shravanabelagola",
+    "tags": [
+     "Jain",
+     "Matha",
+     "Bhattaraka",
+     "Pilgrimage"
+    ],
+    "crowd": "Quiet outside festival times",
+    "duration": "30 minutes",
+    "overview": "The monastery and Bhattaraka seat of Digambara Jainism at Shravanabelagola, headed by the Charukirti Bhattaraka.",
+    "whyFamous": "A centre of Jain learning and administration for the temples and manuscripts of the town, with affiliated institutions elsewhere.",
+    "bestTime": "October to February.",
+    "notes": "A living religious institution: dress modestly, ask before photographing, and check locally whether visitors are admitted and when.",
+    "mapQuery": "Jain Matha, Shravanabelagola",
+    "nearby": [
+     "akkana-basadi",
+     "gommateshwara-statue-shravanabelagola"
+    ],
+    "history": "Wikipedia says an inscription records the matha, founded in 982 CE by Chavundaraya, the general and minister of the Ganga ruler Marasimha II. It later became the seat of the Bhattaraka tradition.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Jain_Matha,_Shravanabelgola"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jain_Matha_(6).jpg",
+     "caption": "The Jain Matha building"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jain_Matha_(13).jpg",
+     "caption": "Mural in the Jain Matha"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jain_Matha_(15).jpg",
+     "caption": "Painted wall panels in the matha"
+    }
+   ]
+  },
+  {
+   "id": "jinanathapura-shantinatha-basadi",
+   "destinationId": "hassan",
+   "fields": {
+    "name": "Shantinatha Basadi, Jinanathapura",
+    "area": "Jinanathapura, near Shravanabelagola",
+    "circuit": "Shravanabelagola",
+    "tags": [
+     "Jain",
+     "Hoysala",
+     "Basadi",
+     "Soapstone"
+    ],
+    "crowd": "Very quiet",
+    "duration": "30 minutes",
+    "overview": "A small Hoysala Jain temple in the village of Jinanathapura, with richly carved outer panels unlike most plain Jain basadis.",
+    "whyFamous": "Its bold exterior relief resembles Hindu Hoysala temples more than austere basadis such as Akkana Basadi.",
+    "bestTime": "October to February.",
+    "notes": "A few kilometres from Shravanabelagola. Little infrastructure; check locally for access.",
+    "mapQuery": "Shantinatha Basadi, Jinanathapura, Karnataka",
+    "nearby": [
+     "akkana-basadi",
+     "gommateshwara-statue-shravanabelagola"
+    ],
+    "history": "Wikipedia says the village was founded by Ganga Raja in the early 12th century and dates the basadi to about 1117 CE, but the same article names the builder as Recana, a minister of Ballala II (reigned 1173-1220), so the date is uncertain. It is a single-shrine soapstone temple on a platform with a Kannada inscription on the Shantinatha image.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Shantinatha_Basadi,_Jinanathapura"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shantinatha_Basadi_(Entrance),_Jinanathapura,_Hassan_district_01.jpg",
+     "caption": "Entrance of the Shantinatha basadi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shantinatha_Basadi_(Side_view),_Jinanathapura,_Hassan_district_08.jpg",
+     "caption": "Side view of the basadi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shantinatha_Basadi,_Jinanathapura_(4).jpg",
+     "caption": "Carved outer wall panels"
+    }
+   ]
+  },
+  {
+   "id": "ishvara-temple-arsikere",
+   "destinationId": "arsikere-javagal",
+   "fields": {
+    "name": "Ishvara Temple, Arsikere",
+    "area": "Arsikere town",
+    "circuit": "Arsikere",
+    "tags": [
+     "Hoysala",
+     "Temple",
+     "ASI",
+     "Shiva",
+     "Star plan"
+    ],
+    "crowd": "Quiet",
+    "duration": "45-60 minutes",
+    "overview": "An early 13th-century Shiva temple in Arsikere with a 16-pointed star-shaped hall and a five-tiered tower, among the most intricate Hoysala plans.",
+    "whyFamous": "Art historian Dhaky ranks it among the most notable Hoysala temples; the open hall stands on 21 pillars, with elephants carved on 13 of them.",
+    "bestTime": "October to February.",
+    "notes": "About 41 km east of Hassan. Also called Kalameshwara or Chandramouleshwara in local lists. A simpler double temple stands just north. Check locally for timings, tickets and photography rules; these change.",
+    "mapQuery": "Ishvara Temple, Arsikere, Karnataka",
+    "nearby": [
+     "sahasrakuta-jinalaya-arsikere",
+     "chikka-tirupati-malekallu",
+     "jenukallu-siddeshwara-betta-arsikere"
+    ],
+    "history": "No inscription gives its foundation date, but inscriptions show it existed by about 1220 CE under Narasimha II, and the Shiva linga was called Kattamesvara. It was one of a complex of many temples, most later destroyed. It is protected by the ASI as a monument of national importance.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ishvara_Temple,_Arasikere"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_view_of_Ishvara_Temple,_Arsikere_02.jpg",
+     "caption": "Front of the Ishvara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:North-side_view_of_Ishvara_Temple,_Arsikere_04.jpg",
+     "caption": "North-side view of the Ishvara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frontal_view_of_Ishvara_temple_at_Arasikere.JPG",
+     "caption": "The domed hall of the Ishvara temple"
+    }
+   ]
+  },
+  {
+   "id": "sahasrakuta-jinalaya-arsikere",
+   "destinationId": "arsikere-javagal",
+   "fields": {
+    "name": "Sahasrakuta Jinalaya, Arsikere",
+    "area": "Arsikere town",
+    "circuit": "Arsikere",
+    "tags": [
+     "Jain",
+     "Hoysala",
+     "Ruin",
+     "Basadi"
+    ],
+    "crowd": "Very quiet",
+    "duration": "20 minutes",
+    "overview": "A ruined Hoysala Jain temple of 1220 CE, about 200 metres south-west of the Ishvara temple.",
+    "whyFamous": "Its name refers to a thousand small Jina images, part of the Jain heritage of the old town.",
+    "bestTime": "October to February.",
+    "notes": "Only ruins remain; combine with the Ishvara temple.",
+    "mapQuery": "Sahasrakuta Jinalaya, Arsikere, Karnataka",
+    "nearby": [
+     "ishvara-temple-arsikere"
+    ],
+    "history": "Wikipedia's Arsikere article dates the Hoysala building to 1220 CE and says it was built by Recharasa, a minister of Veera Ballala II; the Ishvara temple article calls it ruined and mutilated.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Arsikere"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "chikka-tirupati-malekallu",
+   "destinationId": "arsikere-javagal",
+   "fields": {
+    "name": "Chikka Tirupati (Malekallu Tirupati)",
+    "area": "About 3 km from Arsikere",
+    "circuit": "Arsikere",
+    "tags": [
+     "Hill",
+     "Temple",
+     "Vishnu",
+     "Pilgrimage",
+     "Steps"
+    ],
+    "crowd": "Busy during the annual fair",
+    "duration": "1.5-2 hours",
+    "overview": "A hilltop Venkataramana Swamy (Balaji) temple near Arsikere, reached by about 1,300 steps, also called Malekallu Tirupati.",
+    "whyFamous": "The local counterpart of Tirupati, with an annual Maharathotsava car festival and views over the plains.",
+    "bestTime": "October to February.",
+    "notes": "Wikipedia's Arsikere article gives the 1,300-step climb and the car festival on Shuddha Dwadashi; no further history found. Check locally for dates.",
+    "mapQuery": "Malekallu Tirupati, Arsikere, Karnataka",
+    "nearby": [
+     "ishvara-temple-arsikere",
+     "jenukallu-siddeshwara-betta-arsikere"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "jenukallu-siddeshwara-betta-arsikere",
+   "destinationId": "arsikere-javagal",
+   "fields": {
+    "name": "Jenukallu Siddeshwara Betta",
+    "area": "Arsikere",
+    "circuit": "Arsikere",
+    "tags": [
+     "Hill",
+     "Temple",
+     "Shiva",
+     "Offbeat"
+    ],
+    "crowd": "Quiet; busy on full-moon days",
+    "duration": "1-2 hours",
+    "overview": "A hill with a Siddeshwara temple on Arsikere's edge, with a jatra on every full-moon day.",
+    "whyFamous": "A local pilgrimage and short hill walk. Not to be confused with the Jenukallu Gudda peak at Sakleshpur.",
+    "bestTime": "October to February.",
+    "notes": "Thin entry from the Wikipedia article on Arsikere; ask locally about the route.",
+    "mapQuery": "Jenukallu Siddeshwara Betta, Arsikere",
+    "nearby": [
+     "ishvara-temple-arsikere",
+     "chikka-tirupati-malekallu"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "haranahalli-lakshminarasimha-temple",
+   "destinationId": "arsikere-javagal",
+   "fields": {
+    "name": "Lakshminarasimha Temple, Haranahalli",
+    "area": "Haranahalli",
+    "circuit": "Haranahalli and Javagal",
+    "tags": [
+     "Hoysala",
+     "Temple",
+     "Vishnu",
+     "ASI"
+    ],
+    "crowd": "Very quiet",
+    "duration": "45 minutes",
+    "overview": "A three-shrine Vishnu temple of the 1230s, with one tower over the middle shrine and Vaishnava panels on its walls, on a raised walkable platform.",
+    "whyFamous": "A mature Vesara-style Hoysala temple; the three-storey bhadravalokana detail resembles that at Halebidu.",
+    "bestTime": "October to February.",
+    "notes": "About 35 km from Hassan and Halebidu. Also spelled Haranhalli. Check locally for timings, tickets and photography rules; these change.",
+    "mapQuery": "Lakshminarasimha Temple, Haranahalli, Karnataka",
+    "nearby": [
+     "haranahalli-someshvara-temple",
+     "javagal-lakshminarasimha-temple"
+    ],
+    "history": "Wikipedia says it and the Someshvara temple were finished in the 1230s by three wealthy brothers, Peddanna Heggade, Sovanna and Kesanna. It was originally dedicated to Kesava and later renamed. It is protected by the state archaeology department.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Lakshminarasimha_Temple,_Haranhalli"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakshminarasimha_temple_at_Haranhalli.JPG",
+     "caption": "Lakshminarasimha temple at Haranahalli"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horizontal_frieze_treatment_in_Lakshminarasimha_temple_at_Haranhalli.jpg",
+     "caption": "Horizontal friezes on the temple base"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakshminarasimha_Temple_in_Haranhalli.jpg",
+     "caption": "The temple from the side"
+    }
+   ]
+  },
+  {
+   "id": "haranahalli-someshvara-temple",
+   "destinationId": "arsikere-javagal",
+   "fields": {
+    "name": "Someshvara Temple, Haranahalli",
+    "area": "Haranahalli",
+    "circuit": "Haranahalli and Javagal",
+    "tags": [
+     "Hoysala",
+     "Temple",
+     "Shiva",
+     "ASI"
+    ],
+    "crowd": "Very quiet",
+    "duration": "30-45 minutes",
+    "overview": "A Shiva temple at the eastern end of Haranahalli, about 300 m east of the Lakshminarasimha temple, built in the same decade.",
+    "whyFamous": "More damaged than its neighbour but with notable Shaiva, Vaishnava and Shakta panels and well-worked interior ceiling decoration.",
+    "bestTime": "October to February.",
+    "notes": "Haranahalli is also recorded in inscriptions as Hiriya Somanathapura.",
+    "mapQuery": "Someshvara Temple, Haranahalli, Karnataka",
+    "nearby": [
+     "haranahalli-lakshminarasimha-temple",
+     "javagal-lakshminarasimha-temple"
+    ],
+    "history": "Wikipedia says the temple was completed in 1234 CE and shares its patrons with the Lakshminarasimha temple. It is a single shrine made to look like three, with two lateral shrine-like structures.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Someshvara_Temple,_Haranhalli"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Someshvara_temple_at_Haranahalli.JPG",
+     "caption": "Someshvara temple at Haranahalli"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Someshvara_temple_at_Haranahalli_1.JPG",
+     "caption": "The temple and its platform"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Somesvara_Temple_in_Haranhalli.jpg",
+     "caption": "The tower and porch"
+    }
+   ]
+  },
+  {
+   "id": "javagal-lakshminarasimha-temple",
+   "destinationId": "arsikere-javagal",
+   "fields": {
+    "name": "Lakshminarasimha Temple, Javagal",
+    "area": "Javagal",
+    "circuit": "Haranahalli and Javagal",
+    "tags": [
+     "Hoysala",
+     "Temple",
+     "Vishnu",
+     "Ramayana",
+     "ASI"
+    ],
+    "crowd": "Very quiet",
+    "duration": "45-60 minutes",
+    "overview": "A mid-13th-century three-shrine Vishnu temple with over 100 carved panels outside and inside, many showing Ramayana scenes.",
+    "whyFamous": "Admired for lavish sculpture, including signed work by the sculptor Mallitamma.",
+    "bestTime": "October to February.",
+    "notes": "About 20 km north-east of Halebidu and 50 km from Hassan. Check locally for timings, tickets and photography rules; these change.",
+    "mapQuery": "Lakshminarasimha Temple, Javagal, Karnataka",
+    "nearby": [
+     "haranahalli-lakshminarasimha-temple",
+     "haranahalli-someshvara-temple",
+     "hullekere-chennakeshava-temple"
+    ],
+    "history": "Completed between 1250 and 1260 CE under King Vira Someshwara. The foundation inscription is missing, but panel signatures of the sculptor Mallitamma suggest it was finished by about 1260. The three shrines hold Lakshminarasimha, Sridhara and Venugopala.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Lakshminarasimha_Temple,_Javagal"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakshminarasimha-Temple-Javagal-Exterior-wall-panel_JM36.jpg",
+     "caption": "Carved panels on an outer wall"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_LakshmiNarasimha_Temple_-_Javagal_Front_Side.jpg",
+     "caption": "Front of the Lakshminarasimha temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_LakshmiNarasimha_Temple_-_Javagal_West_Side_View.jpg",
+     "caption": "West side of the temple"
+    }
+   ]
+  },
+  {
+   "id": "hullekere-chennakeshava-temple",
+   "destinationId": "arsikere-javagal",
+   "fields": {
+    "name": "Chennakeshava Temple, Hullekere",
+    "area": "Hullekere",
+    "circuit": "Haranahalli and Javagal",
+    "tags": [
+     "Hoysala",
+     "Temple",
+     "Vishnu"
+    ],
+    "crowd": "Very quiet",
+    "duration": "30 minutes",
+    "overview": "A small Vishnu temple of 1163 with a single shrine and tower, in the village of Hullekere about 22 km from Arsikere.",
+    "whyFamous": "A compact, well-kept soapstone example of an ekakuta Hoysala temple, with the Hoysala emblem of a warrior and lion on the tower.",
+    "bestTime": "October to February.",
+    "notes": "Few visitors; ask locally for the exact route.",
+    "mapQuery": "Chennakeshava Temple, Hullekere, Karnataka",
+    "nearby": [
+     "javagal-lakshminarasimha-temple",
+     "haranahalli-lakshminarasimha-temple"
+    ],
+    "history": "Wikipedia says it was built in 1163 CE by a minister of the Hoysala king Narasimha I, and is protected by the state archaeology department.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chennakeshava_Temple,_Hullekere"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Chennakeshava_temple_at_Hullekere.JPG",
+     "caption": "The Chennakeshava temple at Hullekere"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Close_up_of_decorative_relief_on_parapet_wall_in_Chennakeshava_temple_at_Hullekere.JPG",
+     "caption": "Relief frieze on the parapet wall"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mukhamantapa_with_elephant_baluster_in_Chennakeshava_temple_at_Hullekere.JPG",
+     "caption": "Porch with elephant baluster"
+    }
+   ]
+  },
+  {
+   "id": "nuggehalli-lakshmi-narasimha-temple",
+   "destinationId": "south-hassan",
+   "fields": {
+    "name": "Lakshmi Narasimha Temple, Nuggehalli",
+    "area": "Nuggehalli, Channarayapatna",
+    "circuit": "Channarayapatna",
+    "tags": [
+     "Hoysala",
+     "Temple",
+     "Vishnu",
+     "Mallitamma"
+    ],
+    "crowd": "Very quiet",
+    "duration": "45-60 minutes",
+    "overview": "A richly decorated three-shrine Vishnu temple of 1246 built by a Hoysala commander, in the town once called Vijaya Somanathapura.",
+    "whyFamous": "Known for its Vaishnava, Shaiva and Shakta reliefs and for signed work by the artist Mallitamma.",
+    "bestTime": "October to February.",
+    "notes": "About 50 km from Hassan on the Tiptur-Channarayapatna road. The Sadashiva temple is a short walk away.",
+    "mapQuery": "Lakshmi Narasimha Temple, Nuggehalli, Karnataka",
+    "nearby": [
+     "nuggehalli-sadashiva-temple",
+     "anekere-chennakeshava-temple"
+    ],
+    "history": "Built in 1246 CE by Bommanna Dandanayaka, a commander under Vira Someshwara, in soapstone on a platform. The shrines hold Keshava, Lakshmi Narasimha and Venugopala. Nuggehalli became an agrahara, a place of learning, in his time.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Lakshmi_Narasimha_Temple,_Nuggehalli"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shri_Lakshmi_Narasimha_Temple,_Nuggehalli.jpg",
+     "caption": "The Lakshmi Narasimha temple at Nuggehalli"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakshmi_Narasimha_temple_at_Nuggehalli.JPG",
+     "caption": "Three towers of the temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_East_View_of_Lakshmi_Narasimha_Temple,_Nuggehalli_05.jpg",
+     "caption": "South-east view of the temple"
+    }
+   ]
+  },
+  {
+   "id": "nuggehalli-sadashiva-temple",
+   "destinationId": "south-hassan",
+   "fields": {
+    "name": "Sadashiva Temple, Nuggehalli",
+    "area": "Nuggehalli, Channarayapatna",
+    "circuit": "Channarayapatna",
+    "tags": [
+     "Hoysala",
+     "Temple",
+     "Shiva",
+     "Nagara"
+    ],
+    "crowd": "Very quiet",
+    "duration": "30 minutes",
+    "overview": "A Shiva temple combining a stellate Hoysala plan with a north-Indian style tower, plain outside but with a large linga and Nandi inside.",
+    "whyFamous": "One of the best examples of the Hoysala Nagara style, with an octagonal star plan and a quasi-Bhumija tower.",
+    "bestTime": "October to February.",
+    "notes": "East of the Lakshmi Narasimha temple, near the old reservoir.",
+    "mapQuery": "Sadashiva Temple, Nuggehalli, Karnataka",
+    "nearby": [
+     "nuggehalli-lakshmi-narasimha-temple"
+    ],
+    "history": "Completed about 1249 CE by Bommanna Dandanayaka under Vira Someshwara, in green chloritic schist on a platform; its walls are plain, without sculptural decoration.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sadasiva_Temple,_Nuggehalli"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sadashiva_temple_at_Nuggehalli.JPG",
+     "caption": "The Sadashiva temple at Nuggehalli"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sadasiva_temple_at_Nuggehalli_-_Hassan_district_of_Karnataka_state_India_view_of_entire_temple.jpg",
+     "caption": "View of the whole Sadashiva temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Closed_mantapa_with_lathe_turned_pillars_facing_the_sanctum_in_the_Sadashiva_temple_at_Nuggehalli.JPG",
+     "caption": "Closed hall with lathe-turned pillars facing the sanctum"
+    }
+   ]
+  },
+  {
+   "id": "anekere-chennakeshava-temple",
+   "destinationId": "south-hassan",
+   "fields": {
+    "name": "Chennakeshava Temple, Anekere",
+    "area": "Anekere, Channarayapatna",
+    "circuit": "Channarayapatna",
+    "tags": [
+     "Hoysala",
+     "Temple",
+     "Vishnu",
+     "Offbeat"
+    ],
+    "crowd": "Very quiet",
+    "duration": "30 minutes",
+    "overview": "A Hoysala-era Chennakeshava temple in the village of Anekere, near Hassan.",
+    "whyFamous": "One of the early dated Hoysala temples of the region, listed with the year 1119.",
+    "bestTime": "October to February.",
+    "notes": "Thin entry: the 1119 date comes from the Wikipedia List of Hoysala temples and the village article only says the temple is Hoysala; no architectural detail was verified. The village's Maramma car festival is held on the second Tuesday after Ugadi.",
+    "mapQuery": "Chennakeshava Temple, Anekere, Hassan",
+    "nearby": [
+     "nuggehalli-lakshmi-narasimha-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Chennakesava_Temple,_Anekere,_Channarayapatna_01.jpg",
+     "caption": "The Chennakesava temple at Anekere"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_West_View_of_Chennakesava_Temple,_Anekere,_Channarayapatna_03.jpg",
+     "caption": "South-west view of the temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_view_of_the_temple_and_courtyard_-Chennakesava_Temple,_Anekere,_Channarayapatna_05.jpg",
+     "caption": "Front of the temple and courtyard"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "aane-kannambadi-narayanaswamy-temple",
+   "destinationId": "south-hassan",
+   "fields": {
+    "name": "Narayanaswamy Temple, Aane Kannambadi",
+    "area": "Aane Kannambadi, near Holenarasipura",
+    "circuit": "Holenarasipura",
+    "tags": [
+     "Hoysala",
+     "Temple",
+     "Vishnu",
+     "Offbeat"
+    ],
+    "crowd": "Very quiet",
+    "duration": "30 minutes",
+    "overview": "A 12th-century Hoysala temple on the Hassan-Mysuru road, with idols of Keshava (Narayanaswamy), Lakshminarasimha and Gopalakrishna.",
+    "whyFamous": "One of the lesser-known Hoysala temples, with Ganapati and Mahishasuramardini on its outer walls.",
+    "bestTime": "October to February.",
+    "notes": "About 25 km from Holenarasipura on the state highway.",
+    "mapQuery": "Narayanaswamy Temple, Aane Kannambadi, Karnataka",
+    "nearby": [
+     "holenarasipura-lakshmi-narasimha-temple",
+     "ramadevara-katte-holenarasipura"
+    ],
+    "history": "Wikipedia dates it to the 12th century and notes an inscription of 1244 CE recording the village's grant as an agrahara. The list of Hoysala temples gives 1120.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Aane_Kannambadi"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "holenarasipura-lakshmi-narasimha-temple",
+   "destinationId": "south-hassan",
+   "fields": {
+    "name": "Lakshmi Narasimha Temple, Holenarasipura",
+    "area": "Holenarasipura town",
+    "circuit": "Holenarasipura",
+    "tags": [
+     "Temple",
+     "Vishnu",
+     "Hemavathi",
+     "Heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A temple on the banks of the Hemavathi with three sanctums, to Lakshmi Narasimha, Venugopala and Chennakeshava.",
+    "whyFamous": "The town is named after the river (Hole) and the deity Narasimha.",
+    "bestTime": "October to February.",
+    "notes": "Dress modestly and remove footwear.",
+    "mapQuery": "Lakshmi Narasimha Temple, Holenarasipura, Karnataka",
+    "nearby": [
+     "ramadevara-katte-holenarasipura",
+     "mavinakere-bettada-ranganathaswamy-temple"
+    ],
+    "history": "Wikipedia calls it a 16th-century landmark; a Deccan Herald piece describes it as about 650 years old in Chola style, so the dating is uncertain. The town's origins go back to Hoysala times, and local chiefs ruled it from 1547 to 1667.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Holenarasipura"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "ramadevara-katte-holenarasipura",
+   "destinationId": "south-hassan",
+   "fields": {
+    "name": "Ramadevara Katte",
+    "area": "Holenarasipura",
+    "circuit": "Holenarasipura",
+    "tags": [
+     "Check dam",
+     "River",
+     "Scenic",
+     "Offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "An old check dam across the Hemavathi near Holenarasipura, a scenic spot when the river is high.",
+    "whyFamous": "A roughly 150-year-old dam built by the Maharaja of Mysore with British engineers, according to Wikipedia; a signboard cited by Deccan Herald gives 1870.",
+    "bestTime": "After the monsoon, August to November, when water flows over it.",
+    "notes": "Also spelled Rama Devara Katte or Ramadevara Betta in other listings. Do not enter the river; check locally for access and flow.",
+    "mapQuery": "Ramadevara Katte, Holenarasipura, Karnataka",
+    "nearby": [
+     "holenarasipura-lakshmi-narasimha-temple",
+     "mavinakere-bettada-ranganathaswamy-temple"
+    ],
+    "history": "Wikipedia's Holenarasipura article describes it as a 150-year-old check dam built under the Maharaja of Mysore with British engineers.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Holenarasipura"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "mavinakere-bettada-ranganathaswamy-temple",
+   "destinationId": "south-hassan",
+   "fields": {
+    "name": "Bettada Ranganathaswamy Temple, Mavinakere",
+    "area": "Mavinakere, Holenarasipura",
+    "circuit": "Holenarasipura",
+    "tags": [
+     "Hill",
+     "Temple",
+     "Vishnu",
+     "Viewpoint",
+     "Windmills"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-1.5 hours",
+    "overview": "A hilltop shrine of Ranganatha (Vishnu) with views over green country and windmills.",
+    "whyFamous": "A simple hill temple and viewpoint above Holenarasipura.",
+    "bestTime": "Monsoon and after for greenery; October to February for clear air.",
+    "notes": "Wikipedia's Holenarasipura article describes the shrine; a Deccan Herald piece mentions a Ranganatha cave temple at Mavinakere. Dates were not found.",
+    "mapQuery": "Bettada Ranganathaswamy Temple, Mavinakere, Hassan",
+    "nearby": [
+     "holenarasipura-lakshmi-narasimha-temple",
+     "ramadevara-katte-holenarasipura"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "ramanathapura-subramanya-temple",
+   "destinationId": "south-hassan",
+   "fields": {
+    "name": "Subramanya Temple, Ramanathapura",
+    "area": "Ramanathapura, Arkalgud",
+    "circuit": "Arkalgud and the Kaveri",
+    "tags": [
+     "Temple",
+     "Kaveri",
+     "Subramanya",
+     "Serpent rituals"
+    ],
+    "crowd": "Busy on Sundays and festival days",
+    "duration": "45 minutes",
+    "overview": "A 17th-century Subramanya temple on the bank of the Kaveri, known for serpent-related rituals.",
+    "whyFamous": "A pilgrimage village with a large annual jatra, near Hoysala-era temples.",
+    "bestTime": "October to February.",
+    "notes": "The Rameshwara temple, Konanur bridge and Kattepura dam are within a few kilometres.",
+    "mapQuery": "Subramanya Temple, Ramanathapura, Karnataka",
+    "nearby": [
+     "ramanathapura-rameshwara-temple",
+     "konanur-hanging-bridge",
+     "kattepura-check-dam"
+    ],
+    "history": "Wikipedia's Arkalgud article describes it as a prominent 17th-century shrine on the Kaveri.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Arkalgud"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "ramanathapura-rameshwara-temple",
+   "destinationId": "south-hassan",
+   "fields": {
+    "name": "Rameshwara Temple, Ramanathapura",
+    "area": "Ramanathapura, Arkalgud",
+    "circuit": "Arkalgud and the Kaveri",
+    "tags": [
+     "Hoysala",
+     "Temple",
+     "Shiva",
+     "Kaveri"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A small Hoysala-style Shiva temple on the Kaveri bank, with a Hoysala crest.",
+    "whyFamous": "A single-shrine Hoysala temple, listed as 13th-century, in a quiet river setting.",
+    "bestTime": "October to February.",
+    "notes": "Check locally for access.",
+    "mapQuery": "Rameshwara Temple, Ramanathapura, Karnataka",
+    "nearby": [
+     "ramanathapura-subramanya-temple",
+     "konanur-hanging-bridge"
+    ],
+    "history": "Wikipedia's Arkalgud article calls it an ekakuta Hoysala-style temple with the Hoysala crest; the list of Hoysala temples gives the 13th century.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Arkalgud"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "konanur-hanging-bridge",
+   "destinationId": "south-hassan",
+   "fields": {
+    "name": "Konanur Hanging Bridge",
+    "area": "Konanur-Kattepura, Arkalgud",
+    "circuit": "Arkalgud and the Kaveri",
+    "tags": [
+     "Bridge",
+     "Kaveri",
+     "Scenic",
+     "Offbeat"
+    ],
+    "crowd": "Quiet; busier at weekends",
+    "duration": "30-60 minutes",
+    "overview": "A footbridge across the Kaveri between Konanur and Kattepura, about 5 km from Ramanathapura.",
+    "whyFamous": "Described by Wikipedia as the second largest hanging bridge in Karnataka; villagers use it to cross the river.",
+    "bestTime": "After the monsoon when the Kaveri is full; October to February.",
+    "notes": "Wikipedia's Arkalgud article calls it the second largest hanging bridge in Karnataka; that ranking is repeated by travel sites but not independently confirmed here. The bridge is in daily local use; follow any load limit signs, avoid it in flood, and check locally for its condition.",
+    "mapQuery": "Konanur Hanging Bridge, Hassan",
+    "nearby": [
+     "kattepura-check-dam",
+     "ramanathapura-subramanya-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kattepura-check-dam",
+   "destinationId": "south-hassan",
+   "fields": {
+    "name": "Kattepura Check Dam",
+    "area": "Kattepura, Arkalgud",
+    "circuit": "Arkalgud and the Kaveri",
+    "tags": [
+     "Check dam",
+     "Kaveri",
+     "Heritage",
+     "Scenic"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A 17th-century check dam across the Kaveri at Kattepura, from which canals still take off.",
+    "whyFamous": "Wikipedia says it is among the earliest check dams on the Kaveri, built by the Wodeyars of Mysore.",
+    "bestTime": "After the monsoon, August to November.",
+    "notes": "About 9 km from Ramanathapura. Keep clear of the water; check locally.",
+    "mapQuery": "Kattepura Check Dam, Hassan",
+    "nearby": [
+     "konanur-hanging-bridge",
+     "ramanathapura-subramanya-temple"
+    ],
+    "history": "Wikipedia's Arkalgud article describes it as a scenic 17th-century check dam, believed to be the first across the Kaveri, with channels (the Kattepura and Ramanathapura channels) taking off from the Krishnarajakatte anicut.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Arkalgud"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "rudrapatna-chennakeshava-temple",
+   "destinationId": "south-hassan",
+   "fields": {
+    "name": "Rudrapatna, the Village of Music",
+    "area": "Rudrapatna, Arkalgud",
+    "circuit": "Arkalgud and the Kaveri",
+    "tags": [
+     "Village",
+     "Music",
+     "Kaveri",
+     "Temple"
+    ],
+    "crowd": "Very quiet",
+    "duration": "1 hour",
+    "overview": "A village on the Kaveri known for Carnatic musicians, with a Chennakeshava temple said to be over a thousand years old.",
+    "whyFamous": "A large share of Karnataka's Carnatic musicians trace their roots here, including the Rudrapatnam Brothers, according to Wikipedia.",
+    "bestTime": "October to February.",
+    "notes": "The 'thousand years' age of the temple is a claim in the village article, not dated here; ask locally to enter.",
+    "mapQuery": "Rudrapatna, Arkalgud, Hassan",
+    "nearby": [
+     "ramanathapura-subramanya-temple",
+     "kattepura-check-dam"
+    ],
+    "history": "Wikipedia's Rudrapatna article says the village was settled by migrants from Tirunelveli district and was long a seat of Vedic and musical learning.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Rudrapatna"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "arkalgud-arakeshwara-temple",
+   "destinationId": "south-hassan",
+   "fields": {
+    "name": "Arakeshwara Temple, Arkalgud",
+    "area": "Arkalgud town",
+    "circuit": "Arkalgud and the Kaveri",
+    "tags": [
+     "Temple",
+     "Shiva",
+     "Legend",
+     "Town"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "The town temple of Arakeshwara in Arkalgud, whose name legend ties to Arkapuri.",
+    "whyFamous": "According to tradition the sage Gautama did penance to Surya and installed the idol of Arakeshwara here.",
+    "bestTime": "October to February.",
+    "notes": "Thin entry; the temple is mentioned only as the source of the town's name.",
+    "mapQuery": "Arakeshwara Temple, Arkalgud, Karnataka",
+    "nearby": [
+     "ramanathapura-subramanya-temple"
+    ],
+    "history": "Wikipedia's Arkalgud article says the town was founded in 1568 CE by Krishnappa Nayaka, taken by Mysore's Kanthirava Narasaraja in 1647 and held finally by Chikkadevaraja Wodeyar in 1694.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Arkalgud"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "betta-bhairaveshwara-temple-sakleshpur",
+   "destinationId": "sakleshpur",
+   "fields": {
+    "name": "Bettada Bhairaveshwara Temple",
+    "area": "Near Mekanagadde, Sakleshpur taluk",
+    "circuit": "Bisle Ghat & Peaks",
+    "tags": [
+     "Temple",
+     "Shiva",
+     "Trek",
+     "Pandavas",
+     "Hill"
+    ],
+    "crowd": "Quiet except on trek days",
+    "duration": "1-2 hours",
+    "overview": "A hill temple of Shiva, about 35 km from Sakleshpur, said by local belief to date from the Pandavas' exile and about 600 years old.",
+    "whyFamous": "It is the traditional starting point of the trek to Jenukallu Gudda, the highest peak in Hassan district.",
+    "bestTime": "October to February.",
+    "notes": "Sources disagree on the exact village (Mekanagadde or Maragunda). Check locally for forest rules on treks.",
+    "mapQuery": "Bettada Bhairaveshwara Temple, Mekanagadde, Sakleshpur",
+    "nearby": [
+     "jenukallu-gudda",
+     "hongadahalla"
+    ],
+    "history": "Wikipedia's Jenukallu betta article names the temple near Mekanagadde as the start of the Jenukallu trek. Travel sources give 600 to 700 years and the Pandava story; these are tradition.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Jenukallu_betta,_Sakleshpura"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "manjehalli-falls",
+   "destinationId": "sakleshpur",
+   "fields": {
+    "name": "Manjehalli Falls",
+    "area": "Near Sakleshpur",
+    "circuit": "Waterfalls",
+    "tags": [
+     "Waterfall",
+     "Monsoon",
+     "Offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A waterfall less than 10 km from Sakleshpur, with a drop of about 20 feet, flowing strongly after the monsoon.",
+    "whyFamous": "One of the waterfalls Karnataka Tourism lists for Sakleshpur.",
+    "bestTime": "June to October, strongest just after the monsoon.",
+    "notes": "Some visitors call it Abbi Falls, a name also used for Magajahalli Falls (already listed); sources disagree. Do not swim; check locally for access and safety.",
+    "mapQuery": "Manjehalli Falls, Sakleshpur",
+    "nearby": [
+     "magajahalli-falls-abbi",
+     "hadlu-falls-sakleshpur"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "onbathu-gudda",
+   "destinationId": "sakleshpur",
+   "fields": {
+    "name": "Onbathu Gudda (Ombattu Gudda)",
+    "area": "Sakleshpur taluk",
+    "circuit": "Bisle Ghat & Peaks",
+    "tags": [
+     "Trek",
+     "Hill",
+     "Western Ghats"
+    ],
+    "crowd": "Quiet",
+    "duration": "Half day",
+    "overview": "A trekking hill in the Sakleshpur ghats, listed by Karnataka Tourism among the area's popular treks.",
+    "whyFamous": "One of several peaks in the Bisle Ghat range for trekkers.",
+    "bestTime": "October to February.",
+    "notes": "Thin entry: Karnataka Tourism names it with no detail. Treks in reserve forest often need permits; check locally with the forest department or a registered guide.",
+    "mapQuery": "Onbathu Gudda, Sakleshpur",
+    "nearby": [
+     "agni-gudda",
+     "jenukallu-gudda"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "murkan-gudda",
+   "destinationId": "sakleshpur",
+   "fields": {
+    "name": "Murkan Gudda",
+    "area": "Bisle Ghat, Sakleshpur taluk",
+    "circuit": "Bisle Ghat & Peaks",
+    "tags": [
+     "Peak",
+     "Hill",
+     "Western Ghats"
+    ],
+    "crowd": "Very quiet",
+    "duration": "Half day",
+    "overview": "A peak in the Bisle Ghat range, named with Devarbetta in Wikipedia's Hassan district article.",
+    "whyFamous": "One of the high ghat summits above the Bisle forest.",
+    "bestTime": "October to February.",
+    "notes": "Thin entry; Karnataka Tourism lists it as Moorkannu Gudda together with Hadlu Falls. Access and permits unconfirmed; check locally.",
+    "mapQuery": "Murkan Gudda, Bisle Ghat, Sakleshpur",
+    "nearby": [
+     "bisle-view-point",
+     "hadlu-falls-sakleshpur"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  }
+ ]
+}
