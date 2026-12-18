@@ -1,0 +1,413 @@
+[
+ {
+  "name": "Devanahalli Fort",
+  "altNames": [
+   "Devanahalli Kote"
+  ],
+  "taluk": "Devanahalli",
+  "kind": "fort",
+  "status": "written",
+  "reason": "devanahalli-fort",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Devanahalli_Fort"
+ },
+ {
+  "name": "Kote Venugopalaswamy Temple",
+  "altNames": [],
+  "taluk": "Devanahalli",
+  "kind": "temple",
+  "status": "written",
+  "reason": "kote-venugopalaswamy-temple-devanahalli",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Devanahalli"
+ },
+ {
+  "name": "Tipu Sultan Birthplace",
+  "altNames": [
+   "Tippu's Birth Place",
+   "Khas Bagh"
+  ],
+  "taluk": "Devanahalli",
+  "kind": "memorial",
+  "status": "written",
+  "reason": "tipu-sultan-birthplace-devanahalli",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Devanahalli_Fort"
+ },
+ {
+  "name": "Statue of Prosperity",
+  "altNames": [
+   "Kempegowda Statue"
+  ],
+  "taluk": "Devanahalli",
+  "kind": "statue",
+  "status": "written",
+  "reason": "statue-of-prosperity-kempegowda",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Statue_of_Prosperity"
+ },
+ {
+  "name": "Avati Betta",
+  "altNames": [
+   "Avalabetta"
+  ],
+  "taluk": "Devanahalli",
+  "kind": "hill",
+  "status": "written",
+  "reason": "avati-betta-hill",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-place/avati-betta/"
+ },
+ {
+  "name": "Thimmaraya Swamy Temple, Avati",
+  "altNames": [],
+  "taluk": "Devanahalli",
+  "kind": "temple",
+  "status": "written",
+  "reason": "thimmaraya-swamy-temple-avati",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-place/thimmaraya-swamy-temple/"
+ },
+ {
+  "name": "Avati Lake",
+  "altNames": [
+   "Avathi Lake"
+  ],
+  "taluk": "Devanahalli",
+  "kind": "lake",
+  "status": "written",
+  "reason": "avati-lake",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-place/avati-lake/"
+ },
+ {
+  "name": "Kundana Betta",
+  "altNames": [],
+  "taluk": "Devanahalli",
+  "kind": "hill",
+  "status": "written",
+  "reason": "kundana-betta",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-place/kundana-betta-2/"
+ },
+ {
+  "name": "Shirdi Sai Baba Temple",
+  "altNames": [],
+  "taluk": "Devanahalli",
+  "kind": "temple",
+  "status": "written",
+  "reason": "shirdi-sai-baba-temple-devanahalli",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-places/"
+ },
+ {
+  "name": "Vrukshodyana Tree Park",
+  "altNames": [
+   "Savukanahalli"
+  ],
+  "taluk": "Devanahalli",
+  "kind": "park",
+  "status": "written",
+  "reason": "vrukshodyana-tree-park-devanahalli",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-places/"
+ },
+ {
+  "name": "Ghati Subramanya Temple",
+  "altNames": [
+   "Ghati Subrahmanya"
+  ],
+  "taluk": "Doddaballapura",
+  "kind": "temple",
+  "status": "written",
+  "reason": "ghati-subramanya-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ghati_Subramanya"
+ },
+ {
+  "name": "Makalidurga",
+  "altNames": [
+   "Makali Durga"
+  ],
+  "taluk": "Doddaballapura",
+  "kind": "trek",
+  "status": "written",
+  "reason": "makalidurga",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Makalidurga"
+ },
+ {
+  "name": "Gundamagere Lake",
+  "altNames": [
+   "Gundumgere"
+  ],
+  "taluk": "Doddaballapura",
+  "kind": "lake",
+  "status": "written",
+  "reason": "gundamagere-lake",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-place/gundumgere-lake-2/"
+ },
+ {
+  "name": "Hullukudi Betta",
+  "altNames": [
+   "Hulukudi"
+  ],
+  "taluk": "Doddaballapura",
+  "kind": "hill",
+  "status": "written",
+  "reason": "hullukudi-betta",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-place/hullukudi-betta-2/"
+ },
+ {
+  "name": "Bete Ranganatha Temple, Hulikunte",
+  "altNames": [],
+  "taluk": "Doddaballapura",
+  "kind": "temple",
+  "status": "written",
+  "reason": "bete-ranganatha-temple-hulikunte",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hulikunte"
+ },
+ {
+  "name": "Chikka Madhure Shani Mahatma Temple",
+  "altNames": [
+   "Kanaswadi"
+  ],
+  "taluk": "Doddaballapura",
+  "kind": "temple",
+  "status": "written",
+  "reason": "chikka-madhure-shani-mahatma-temple",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-place/sri-shanimahathma-temple-chikka-madhure/"
+ },
+ {
+  "name": "Hosakote Lake",
+  "altNames": [
+   "Hoskote Lake"
+  ],
+  "taluk": "Hoskote",
+  "kind": "lake",
+  "status": "written",
+  "reason": "hosakote-lake",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-place/hosakote-lake-2/"
+ },
+ {
+  "name": "Dharmesvara Temple, Kondrahalli",
+  "altNames": [],
+  "taluk": "Hoskote",
+  "kind": "temple",
+  "status": "written",
+  "reason": "dharmesvara-temple-kondrahalli",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharmesvara_Temple"
+ },
+ {
+  "name": "Kalabhairaveshwara Temple, Jadigenahalli",
+  "altNames": [],
+  "taluk": "Hoskote",
+  "kind": "temple",
+  "status": "written",
+  "reason": "kalabhairaveshwara-temple-jadigenahalli",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jadigenahalli"
+ },
+ {
+  "name": "Sapta Matere Temple, Jadigenahalli",
+  "altNames": [],
+  "taluk": "Hoskote",
+  "kind": "temple",
+  "status": "written",
+  "reason": "sapta-matere-temple-jadigenahalli",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-places/page/3/"
+ },
+ {
+  "name": "Kalkunte Ranganatha Swamy Temple",
+  "altNames": [
+   "Kalakunte"
+  ],
+  "taluk": "Hoskote",
+  "kind": "temple",
+  "status": "written",
+  "reason": "kalkunte-ranganatha-swamy-temple",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-place/kalkunte-ranganath-swamy-temple/"
+ },
+ {
+  "name": "Shivagange",
+  "altNames": [
+   "Dakshina Kashi"
+  ],
+  "taluk": "Nelamangala",
+  "kind": "hill",
+  "status": "written",
+  "reason": "shivagange",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shivagange"
+ },
+ {
+  "name": "Nijagal Siddara Betta",
+  "altNames": [
+   "Nijgal"
+  ],
+  "taluk": "Nelamangala",
+  "kind": "hill fort",
+  "status": "written",
+  "reason": "nijagal-siddara-betta",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-place/nijgal-siddara-betta/"
+ },
+ {
+  "name": "Manne (Manyapura)",
+  "altNames": [
+   "Maanyapura"
+  ],
+  "taluk": "Nelamangala",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "manne-manyapura",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-place/manne-maanyapura/"
+ },
+ {
+  "name": "Uddana Veerabhadra Swamy Temple",
+  "altNames": [],
+  "taluk": "Nelamangala",
+  "kind": "temple",
+  "status": "written",
+  "reason": "uddana-veerabhadra-swamy-temple-nelamangala",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-place/uddana-veerabhadra-swamy-temple/"
+ },
+ {
+  "name": "Mahima Ranganatha Swamy Temple",
+  "altNames": [
+   "Mahimapura"
+  ],
+  "taluk": "Nelamangala",
+  "kind": "temple",
+  "status": "written",
+  "reason": "mahima-ranganatha-swamy-temple",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-place/mahima-ranganath-swamy-temple/"
+ },
+ {
+  "name": "Veerabhadra Swamy Temple, Devarahosahalli",
+  "altNames": [],
+  "taluk": "Nelamangala",
+  "kind": "temple",
+  "status": "written",
+  "reason": "veerabhadra-temple-devarahosahalli",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-place/veerabhadra-swamy-temple-devarahoshalli/"
+ },
+ {
+  "name": "Ramalingeshwara Temple, Baradi Betta",
+  "altNames": [],
+  "taluk": "Nelamangala",
+  "kind": "temple",
+  "status": "written",
+  "reason": "ramalingeshwara-temple-baradi-betta",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-place/ramalingeshwara-temple-baradi-betta/"
+ },
+ {
+  "name": "Chandramouleshwara, Siddalingeshwara, Nanjundeshwara temples and Sarovara (Devanahalli fort town)",
+  "altNames": [],
+  "taluk": "Devanahalli",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "merged into notes of kote-venugopalaswamy-temple-devanahalli; only named in the Wikipedia Devanahalli article, no detail beyond a line each",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Devanahalli"
+ },
+ {
+  "name": "Nandi Hills",
+  "altNames": [
+   "Nandidurg"
+  ],
+  "taluk": "-",
+  "kind": "hill",
+  "status": "left-out",
+  "reason": "Chikkaballapur district (Wikipedia), not Bengaluru Rural; belongs to the Chikkaballapur pack",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nandi_Hills,_India"
+ },
+ {
+  "name": "Bhoga Nandishwara Temple",
+  "altNames": [],
+  "taluk": "-",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Nandi village, Chikkaballapur district; only generic listing here",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nandi_Hills,_India"
+ },
+ {
+  "name": "Muddenahalli",
+  "altNames": [
+   "Visvesvaraya birthplace"
+  ],
+  "taluk": "-",
+  "kind": "village",
+  "status": "left-out",
+  "reason": "Wikipedia: in Chikkaballapur district",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Muddenahalli"
+ },
+ {
+  "name": "Vidurashwatha",
+  "altNames": [],
+  "taluk": "Gauribidanur",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "Gauribidanur taluk is Chikkaballapur district",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gauribidanur"
+ },
+ {
+  "name": "Rangasthala Ranganathaswamy Temple",
+  "altNames": [],
+  "taluk": "-",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Sources place it near Chikkaballapur (Thippenahalli), not Doddaballapura",
+  "sourceUrl": "https://www.tirthayatra.org/rangasthala/"
+ },
+ {
+  "name": "Peresandra Shiva Temple",
+  "altNames": [],
+  "taluk": "Doddaballapura",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Unconfirmed: no page found naming it; candidate dropped as likely invented",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-places/"
+ },
+ {
+  "name": "Thippagondanahalli Reservoir",
+  "altNames": [
+   "T G Halli",
+   "Chamarajasagara"
+  ],
+  "taluk": "-",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "Wikipedia gives no taluk (35 km west of Bangalore, Magadi road); likely Bengaluru South/Magadi side, so not clearly in this district and may overlap the Urban pack",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Thippagondanahalli_Reservoir"
+ },
+ {
+  "name": "Kempegowda International Airport",
+  "altNames": [],
+  "taluk": "Devanahalli",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "Airport, not a visit destination (listed on district page); statue park covered instead",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-place/kempegowda-international-airport/"
+ },
+ {
+  "name": "Hoskote town temples (Saptamatha, Kashi Vishwanath, Eshwara, Narasimha, Someshwara, Avimukteshwara, Varadaraja, Vithoba)",
+  "altNames": [],
+  "taluk": "Hoskote",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Only named in travel listicles with no history, no map/encyclopaedic confirmation",
+  "sourceUrl": "https://tripxl.com/blog/places-to-visit-in-hoskote/"
+ },
+ {
+  "name": "Gottipura Research Forest (IWST field station)",
+  "altNames": [],
+  "taluk": "Hoskote",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "Research station; single listicle source, not a visitor site",
+  "sourceUrl": "https://tripxl.com/blog/places-to-visit-in-hoskote/"
+ },
+ {
+  "name": "Doddaballapura Adinarayana and Venkataramana temples, Venugopalaswamy temple, Doddaballapur Fort",
+  "altNames": [],
+  "taluk": "Doddaballapura",
+  "kind": "temple/fort",
+  "status": "left-out",
+  "reason": "Only travel-listicle mentions (Wikipedia names the Adinarayana temple only for a 1598 record); no confirming source for visit-worthy detail",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Doddaballapura"
+ },
+ {
+  "name": "Palar River riverside / local markets (Hoskote)",
+  "altNames": [],
+  "taluk": "Hoskote",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "Generic listicle items with no visit value",
+  "sourceUrl": "https://tripxl.com/blog/places-to-visit-in-hoskote/"
+ }
+]
