@@ -1,0 +1,2002 @@
+{
+ "destinations": [
+  {
+   "id": "chamarajanagar-town",
+   "fields": {
+    "name": "Chamarajanagar Town and Surroundings",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Chamarajanagar",
+    "tagline": "The district headquarters, its royal-era Shiva temple, Ganga and Hoysala shrines, Jain hills and the Suvarnavathi lakes",
+    "summary": "Chamarajanagar is the southernmost town of Karnataka and the headquarters of the district. It was earlier called Arikottara and was renamed after Chamaraja Wodeyar IX of Mysuru, who is said to have been born here. The town has the large Chamarajeshwara Shiva temple, a Hoysala-period Jain basadi and a hill temple reached by steps. Within a short drive are the Western Ganga temples of Narasamangala and Hole Alur, the Jain pilgrimage hill of Kanakagiri at Maleyur, and the twin Suvarnavathi and Chikkahole reservoirs on the road to Tamil Nadu, with forest rest-house country at Bedaguli and Boodipadaga beyond.",
+    "bestTime": "October to February is cool and dry for temple and hill visits. The Chamarajeshwara car festival falls in the Ashada month (usually July). The reservoirs look best soon after the monsoon; the forest-edge areas need Forest Department permission and are best avoided in heavy rain.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arakeshvara_temple_at_Hole_Alur.JPG",
+    "caption": "The Arakeshvara temple at Hole Alur"
+   }
+  },
+  {
+   "id": "yelandur-br-hills",
+   "fields": {
+    "name": "Yelandur and BR Hills",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Chamarajanagar",
+    "tagline": "A Vijayanagara-era temple town and the Biligiri Rangana Hills, where the Western and Eastern Ghats meet",
+    "summary": "Yelandur is a small taluk town with the 16th-century Gaurishwara temple, famous for its entrance hall hung with granite chains, and the bungalow of Diwan Purnaiah, the Mysore prime minister who held the town as a jagir. From here a road climbs to the Biligiriranga Hills (BR Hills), a tiger reserve of about 540 sq km at the meeting point of the Western and Eastern Ghats. The hill is topped by the Biligiri Ranganatha Swamy temple, and the forest holds the Soliga tribal settlements, the K Gudi safari camp, the Dodda Sampige tree and the Honnametti highlands.",
+    "bestTime": "October to February is the clearest season; the forest is green after the monsoon but safari access can be restricted. The temple's big car festival is held in April. Check the Forest Department and Jungle Lodges for current gate times, vehicle rules and any seasonal closure before travelling.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Biligiriranga_Hills"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biligiriranga_Hills,_B_R_Hills_-_during_PHMSTBGP-2020_(12).jpg",
+    "caption": "The steps to the Biligiri Ranganatha temple, BR Hills"
+   }
+  },
+  {
+   "id": "kollegal-shivanasamudra",
+   "fields": {
+    "name": "Kollegal and Shivanasamudra",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Chamarajanagar",
+    "tagline": "The silk town, the Madhya Ranga island temples on the Kaveri, hill shrines and a Tibetan monastery",
+    "summary": "Kollegal, in the east of the district, is known for handloom silk and as the gateway to the Kaveri country around Shivanasamudra and the Male Mahadeshwara Hills. Its taluk holds the island of Shivanasamudra, home to the Madhya Ranga Ranganathaswamy temple and the Someshwara temple with its Prasanna Meenakshi shrine, the small hill shrines of Maradi Gudda, Chilakavadi and Kunthur, and the Kaveri island village of Yedakuri. About 40 km from Kollegal lies the Tibetan settlement of Dhondenling, with the Dzogchen monastery. The two famous falls of Gaganachukki and Bharachukki are covered under Shivanasamudra Falls in the Mysuru destination.",
+    "bestTime": "October to February is the most comfortable season. After the monsoon the Kaveri runs high and the falls and island are at their most dramatic, but river and viewpoint access can be restricted; the Kaveri area is hot from March to May.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kollegal"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dzogchen_Monastery_(Hidden_Gem_of_Karnataka).jpg",
+    "caption": "Dzogchen Monastery at Dhondenling"
+   }
+  },
+  {
+   "id": "mm-hills-hanur",
+   "fields": {
+    "name": "Male Mahadeshwara Hills and Hanur",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Chamarajanagar",
+    "tagline": "A major Shiva pilgrimage hill, the Hanur forests and the Cauvery border country down to Hogenakkal",
+    "summary": "Hanur, the youngest taluk of Chamarajanagar district, holds the Male Mahadeshwara (MM) Hills, a pilgrimage centre that draws huge crowds to the temple of Mahadeshwara, a saint worshipped as an incarnation of Shiva. The hills lie inside the Male Mahadeshwara Wildlife Sanctuary, notified in 2013, and link to the Cauvery Wildlife Sanctuary along the Tamil Nadu border. Beyond the temple are the Ponnachi highlands, the fort hill of Bandalli, the Gundal dam and, at the far end, the Cauvery gorge at Hogenakkal and the Gopinatham forest camp.",
+    "bestTime": "October to February is the most comfortable time. MM Hills becomes extremely crowded during the Ugadi, Shivaratri and Deepavali jatras, each with huge numbers of devotees. For forest stays and wildlife, winter to early summer works; Hogenakkal is best soon after the monsoon when the river is full.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Male_Mahadeshwara_Hills"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Male_Mahadeswara_Temple_(49988691058).jpg",
+    "caption": "The Male Mahadeshwara temple gopura"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "huligina-maradi-hill-temple",
+   "destinationId": "bandipur",
+   "fields": {
+    "name": "Huligina Maradi Hill Temple",
+    "area": "Huligina Maradi, Gundlupet taluk",
+    "circuit": "Gundlupet Hills and Villages",
+    "tags": [
+     "Temple",
+     "Hill",
+     "Vijayanagara",
+     "Less visited"
+    ],
+    "crowd": "Quiet outside festival days",
+    "duration": "45-60 min",
+    "overview": "A hillock temple of Srinivasa (Venkataramana) with a panoramic view of the countryside from the top. The hill is also called Vyaghrachala, Huligadri and Dakshina Seshadri.",
+    "whyFamous": "It is a small Vijayanagara-style hill shrine to Vishnu as Venkataramana, called the 'Dakshina Seshadri' in local tradition, a short drive from Terakanambi.",
+    "bestTime": "October to March, in the morning.",
+    "history": "A Deccan Herald travel piece says the Prasanna Venkataramanaswamy temple on top of the hill was built in 1629 AD in the Vijayanagara style, with three cells in a row (Padmavathi on the left and a metal utsava murthi on the right), and that the hill is about seven km from Terakanambi. Wikipedia lists the alternative names Huligadri, Dakshina Seshadri and Vyaghrachala, and the Karnataka Government district portal lists the shrine as the Hulugana Muradi Venkataramanaswamy temple, in the Dravidian style with carved stone pillars.",
+    "historySourceUrl": "https://www.deccanherald.com/content/585007/a-journey-rich-stories.html",
+    "notes": "A working temple; timings are not posted in any source found, so go in the morning and check locally. The name is spelled Huligina Maradi, Hulugana Muradi and Huligina Muradi in different sources.",
+    "mapQuery": "Huligina Maradi Venkataramana Swamy Temple, Gundlupet",
+    "nearby": [
+     "terakanambi-temples",
+     "triyambakeshwara-temple-triyambakapura"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shri_Huligina_Muradi_Venkataramana_Swamy_Temple_and_around_(47).jpg",
+     "caption": "The Venkataramana temple complex at Huligina Maradi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shri_Huligina_Muradi_Venkataramana_Swamy_Temple_and_around_(116).jpg",
+     "caption": "Vishnu reclining on Adishesha, relief on the temple wall"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shri_Huligina_Muradi_Venkataramana_Swamy_Temple_and_around_(41).jpg",
+     "caption": "Entrance of the hill temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shri_Huligina_Muradi_Venkataramana_Swamy_Temple_and_around_(108).jpg",
+     "caption": "View over the countryside from the hill"
+    }
+   ]
+  },
+  {
+   "id": "triyambakeshwara-temple-triyambakapura",
+   "destinationId": "bandipur",
+   "fields": {
+    "name": "Triyambakeshwara Temple, Triyambakapura",
+    "area": "Thriyambakapuri, near Terakanambi",
+    "circuit": "Gundlupet Hills and Villages",
+    "tags": [
+     "Temple",
+     "Shiva",
+     "Vijayanagara",
+     "Heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 min",
+    "overview": "A Shiva temple with a 12.2-metre lamp pillar facing the main gate, a pillared navaranga carved with dance poses and a consort shrine to Parvathi next to the main temple.",
+    "whyFamous": "A little-known Vijayanagara-style Shiva temple, about 2.5 km from Terakanambi, with a tall lamp pillar and a well-carved pillared hall.",
+    "bestTime": "October to March, in the morning.",
+    "history": "The Deccan Herald piece says the temple is believed to have been built between 1250 and 1350 AD, is a classic example of the Vijayanagara style, and is assigned to Bukka Raya II of the Sangama dynasty; the ardha mantapa and garbha griha are said to be Hoysala work. The Karnataka Government district portal describes it as showing Dravidian architecture with finely carved pillars and a tall tower.",
+    "historySourceUrl": "https://www.deccanherald.com/content/585007/a-journey-rich-stories.html",
+    "notes": "The Deccan Herald article is an older travel piece; the temple spelling varies (Triyambakeshwara, Thriyambakeshwara, Traymbhakeshwara). A working temple, so dress modestly and check timings locally.",
+    "mapQuery": "Triyambakeshwara Temple, Thriyambakapuri, Terakanambi",
+    "nearby": [
+     "terakanambi-temples",
+     "huligina-maradi-hill-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "parvathi-betta-gundlupet",
+   "destinationId": "bandipur",
+   "fields": {
+    "name": "Parvathi Betta",
+    "area": "About 10 km from Gundlupet",
+    "circuit": "Gundlupet Hills and Villages",
+    "tags": [
+     "Hill",
+     "Temple",
+     "Less visited"
+    ],
+    "crowd": "Very quiet",
+    "duration": "1 hour",
+    "overview": "A rocky hillock with a temple dedicated to Someshwara and Parvathi on top.",
+    "whyFamous": "Local belief holds that Shanumkha (Kartikeya) performed penance on this hill after killing the demon Tarakasura; the hill is named after Parvathi.",
+    "bestTime": "October to March.",
+    "notes": "Thin entry: the only source found is a Deccan Herald travel article, which places the hill about 10 km from Gundlupet. No timings, fees or access details were found, so ask locally.",
+    "mapQuery": "Parvathi Betta, Gundlupet",
+    "nearby": [
+     "vijayanarayana-temple-gundlupet",
+     "terakanambi-temples"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "hanchipura-anjaneya-temple",
+   "destinationId": "bandipur",
+   "fields": {
+    "name": "Hanchipura Anjaneya Temple",
+    "area": "Hanchipura, near Kallahalli and Kabballi",
+    "circuit": "Gundlupet Hills and Villages",
+    "tags": [
+     "Temple",
+     "Hanuman",
+     "Village",
+     "Heritage"
+    ],
+    "crowd": "Very quiet",
+    "duration": "30 min",
+    "overview": "A village temple with an Anjaneya (Hanuman) image shown with the Abhaya hasta (hand raised in blessing), said to be among the tallest of its kind in the area.",
+    "whyFamous": "The image is attributed to the 750 Hanuman images erected by Vysaraja, the royal guru of the Vijayanagara rulers, in 1510 AD.",
+    "bestTime": "October to March.",
+    "history": "A Deccan Herald travel article reports that the Anjaneya image at Hanchipura, near Kallahalli, is attributed to one of the 750 images erected by Vysaraja in 1510 AD. The same trip visited the adjacent villages of Kabballi (12 km from Gundlupet) and Kallahalli (3 km from Kabballi), where small temples and two memorial stones for a king and a tiger can be seen.",
+    "historySourceUrl": "https://www.deccanherald.com/content/585007/a-journey-rich-stories.html",
+    "notes": "Thin entry resting on one travel article. No timings or access details found; ask locally.",
+    "mapQuery": "Hanchipura Anjaneya Temple, Gundlupet taluk",
+    "nearby": [
+     "terakanambi-temples",
+     "parvathi-betta-gundlupet"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "rameshwara-temple-gundlupet",
+   "destinationId": "bandipur",
+   "fields": {
+    "name": "Rameshwara Temple, Gundlupet",
+    "area": "About 1.5 km north-east of Vijayanarayana Temple",
+    "circuit": "Gundlupet",
+    "tags": [
+     "Temple",
+     "Ruins",
+     "Inscriptions",
+     "Hoysala-Vijayanagara"
+    ],
+    "crowd": "Very quiet",
+    "duration": "30 min",
+    "overview": "A ruined Shiva temple built of granite with a brick tower, with several Kannada inscriptions on the base moulding. It is said to resemble the Vaidyeshvara temple at Talakadu.",
+    "whyFamous": "A dated 14th-century temple, built in 1337 by Kumara Kampana, close to the town's better-known Vijayanarayana temple.",
+    "bestTime": "October to March.",
+    "history": "Kannada Wikipedia's article on Gundlupet says the Rameshwara temple, now dilapidated, lies about 1.5 km north-east of the Vijayanarayana temple and was built in 1337 by Kumara Kampana. It has a square sanctum, a vestibule and a four-pillared navaranga; it is built of granite with a brick tower and has many Kannada inscriptions on the base mouldings. The same article says Chikkadevaraja Wodeyar of Mysuru enlarged the Vijayapura fort in the 1670s and built the Paravasudeva temple over his father's cremation place; that temple has since fallen into ruin and its images were moved to the Vijayanarayana temple.",
+    "historySourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%97%E0%B3%81%E0%B2%82%E0%B2%A1%E0%B3%8D%E0%B2%B2%E0%B3%81%E0%B2%AA%E0%B3%87%E0%B2%9F%E0%B3%86",
+    "notes": "Thin entry from a single Kannada Wikipedia article; its present condition and access are not described, so check locally.",
+    "mapQuery": "Rameshwara Temple, Gundlupet",
+    "nearby": [
+     "vijayanarayana-temple-gundlupet",
+     "terakanambi-temples"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "chamarajeshwara-temple-chamarajanagar",
+   "destinationId": "chamarajanagar-town",
+   "fields": {
+    "name": "Chamarajeshwara Temple",
+    "area": "Chamarajanagar town centre",
+    "circuit": "Chamarajanagar Town",
+    "tags": [
+     "Temple",
+     "Shiva",
+     "Dravidian",
+     "Royal patronage"
+    ],
+    "crowd": "Busy at the car festival; calm otherwise",
+    "duration": "45-60 min",
+    "overview": "The large Dravidian-style Shiva temple in the middle of Chamarajanagar, with a five-tier gopura about 70 feet high topped by five brass kalashas. At the entrance Ganesha stands on the left and Chamundeshwari on the right, with a large Nandi facing the shrine.",
+    "whyFamous": "The town's landmark and the temple that gave Chamarajanagar its name. Its annual car festival in the month of Ashada draws newly married couples, who throw a pair of bananas at the chariot for good fortune, and many devotees from Tamil Nadu.",
+    "bestTime": "Early morning or evening; the car festival falls in Ashada (usually July).",
+    "history": "Deccan Herald reports that Mummadi Krishnaraja Wadiyar had the temple built in 1826 in memory of his father Chamaraja Wadiyar, who was born here in 1774; the town, earlier Arikutara, was renamed Chamarajanagar after him. (Wikipedia's district article gives 1825 and calls the father Chamaraja Wodeyar IX, so sources differ by a year.) The linga was presented by the Sringeri Matha and named Chamarajeshwara, and a Kempananjamba idol was installed beside it in memory of the king's mother. An inscription on a large slab by the Janana Mantap records the birthplace of the Maharaja. The temple has a mukha mantapa and a Nandi mantapa, all carved with gods and goddesses. The first car festival was held on Ashada Purnima in 1836; the historic chariot was burnt in 2017 and, according to the 2020 report, no procession had been held since; a later Deccan Herald headline says the Rathotsava was celebrated again after five years.",
+    "historySourceUrl": "https://www.deccanherald.com/india/karnataka/a-magnificent-temple-with-royal-patronage-753204.html",
+    "notes": "Third-party listings give darshan hours of roughly 5:30-12:00 and 6:30-9:30 pm; these are unofficial, so check locally. The car festival was interrupted after the chariot was damaged in 2017 and a later Deccan Herald headline reports it resumed after five years; check the date and whether it is held in the year you visit. Dress modestly.",
+    "mapQuery": "Chamarajeshwara Temple, Chamarajanagar",
+    "nearby": [
+     "karivaradaraja-betta-chamarajanagar",
+     "vijaya-parshvanatha-basadi-chamarajanagar",
+     "haralukote-anjaneya-temple-chamarajanagar"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "karivaradaraja-betta-chamarajanagar",
+   "destinationId": "chamarajanagar-town",
+   "fields": {
+    "name": "Karivaradarajaswamy Hill",
+    "area": "South-west of Chamarajanagar town",
+    "circuit": "Chamarajanagar Town",
+    "tags": [
+     "Hill",
+     "Temple",
+     "Steps",
+     "Medicinal garden"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A hill with a temple of Karivaradarajaswamy reached by a flight of 815 steps. A garden of medicinal plants lies on the hill.",
+    "whyFamous": "The district portal calls it a landmark of Chamarajanagar with religious, natural and sporting value; the temple has a 2.5-foot Hoysala-period image of Karivaradarajaswamy.",
+    "bestTime": "Early morning, October to February.",
+    "notes": "Thin entry from the Karnataka Government district tourism portal (chamrajnagar.nic.in) only. No timings found; the 815-step count is the portal's.",
+    "mapQuery": "Karivaradaraja Betta, Chamarajanagar",
+    "nearby": [
+     "chamarajeshwara-temple-chamarajanagar",
+     "vijaya-parshvanatha-basadi-chamarajanagar"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "vijaya-parshvanatha-basadi-chamarajanagar",
+   "destinationId": "chamarajanagar-town",
+   "fields": {
+    "name": "Vijaya Parshvanatha Basadi",
+    "area": "Near the private bus stand, Chamarajanagar",
+    "circuit": "Chamarajanagar Town",
+    "tags": [
+     "Jain",
+     "Basadi",
+     "Hoysala",
+     "12th century"
+    ],
+    "crowd": "Very quiet",
+    "duration": "20-30 min",
+    "overview": "A Jain temple of the Hoysala period with a seated Parshvanatha image about five feet high in padmasana. A second Parshvanatha temple stands in the Jain street of the town.",
+    "whyFamous": "One of the oldest dated buildings in the town: an inscription of about 1116-1117 AD links it to a Hoysala general.",
+    "bestTime": "Morning.",
+    "history": "Wikipedia's Chamarajanagar article says the Vijaya Parsvanath Basadi was constructed by Punisadandanayaka, a commander of the Hoysala king, in 1117 AD. The Jain Heritage Centres page records an inscription of 1116 AD saying the temple is of the 12th century and was built by Punasimaiah, military chief of the Hoysala king Vishnuvardhana. The two sources differ by a year and in the king's name.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar",
+    "notes": "The Jain Heritage Centres page says the Mahavir Bhavan (built 1973) beside the second Parshvanatha temple offers boarding and lodging. Wikipedia also notes the town has two Jain basadis. Check access timings locally.",
+    "mapQuery": "Vijaya Parshwanatha Temple, Chamarajanagar",
+    "nearby": [
+     "chamarajeshwara-temple-chamarajanagar",
+     "karivaradaraja-betta-chamarajanagar"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "haralukote-anjaneya-temple-chamarajanagar",
+   "destinationId": "chamarajanagar-town",
+   "fields": {
+    "name": "Haralukote Anjaneya Temple",
+    "area": "Haralukote, about 5 km east of the town",
+    "circuit": "Chamarajanagar Town",
+    "tags": [
+     "Temple",
+     "Hanuman",
+     "Old temple"
+    ],
+    "crowd": "Quiet",
+    "duration": "20-30 min",
+    "overview": "A Hanuman (Anjaneya) temple in Haralukote, east of Chamarajanagar.",
+    "whyFamous": "Wikipedia's Chamarajanagar article calls it the oldest of the town's temples (the Chamarajeshwara temple being the biggest).",
+    "bestTime": "Any time, mornings.",
+    "notes": "Thin entry. Kannada Wikipedia places Haralukote about 5 km east of the town and says a Kannada prose work and a text series on the place's history and legend exist; no architectural description or visitor details were found.",
+    "mapQuery": "Haralukote Anjaneya Swamy Temple, Chamarajanagar",
+    "nearby": [
+     "chamarajeshwara-temple-chamarajanagar"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "narasamangala-rameshwara-temple",
+   "destinationId": "chamarajanagar-town",
+   "fields": {
+    "name": "Rameshvara Temple, Narasamangala",
+    "area": "Narasamangala, about 24 km south-west of Chamarajanagar",
+    "circuit": "Ganga and Hoysala Heritage",
+    "tags": [
+     "Temple",
+     "Western Ganga",
+     "ASI",
+     "Heritage"
+    ],
+    "crowd": "Very quiet",
+    "duration": "45 min",
+    "overview": "A Western Ganga Shiva temple with an eleven-metre brick-and-stucco tower standing on a two-metre moulded platform. Inside are a six-foot black-stone linga, a large nine-pillared hall and finely carved sculpture.",
+    "whyFamous": "A 9th-century Ganga temple, protected by the Archaeological Survey of India, with sculpture of Nataraja, the Seven Mothers (Saptamatrikas) and a Ganga king seated with his queen, plus Hoysala grant inscriptions.",
+    "bestTime": "Morning, October to February.",
+    "history": "Wikipedia says the Rameshvara temple was built during the 9th-century rule of the Western Ganga dynasty of Talakadu. Its vimana is 11 m tall on a 2 m high platform, with a sanctum, a narrow closed hall and a large closed hall, in a fundamentally Dravidian style. Two Kannada inscription tablets (1291-1343 AD) record grants by the Hoysala king Veera Ballala III to the local deity Ramanathadeva. The district portal adds that the black-stone linga is 6 ft high and 12 ft in circumference, the navaranga has nine columns, the tower resembles Mahabalipuram sculpture, and a colossal Ganapati and seven-mother panels stand inside. Kannada Wikipedia says the Government of India declared it a national monument in 1958.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Rameshvara_Temple,_Narasamangala",
+    "notes": "Sources disagree on the district: the ASI page mirrored on Vikaspedia files it under Mandya district, while Wikipedia, the district portal and Kannada Wikipedia list it in Chamarajanagar; the taluk is not stated in any source found. Check the exact location on a map before travelling.",
+    "mapQuery": "Ramesvara Temple, Narasamangala",
+    "nearby": [
+     "arakeshwara-temple-hole-alur",
+     "divyalingeshwara-temple-haradanahalli"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rameshvara_temple_(9th_century)_at_Narasamangala.JPG",
+     "caption": "The Rameshvara temple, a 9th-century Western Ganga temple at Narasamangala"
+    }
+   ]
+  },
+  {
+   "id": "arakeshwara-temple-hole-alur",
+   "destinationId": "chamarajanagar-town",
+   "fields": {
+    "name": "Arakeshvara Temple, Hole Alur",
+    "area": "Hole Alur village",
+    "circuit": "Ganga and Hoysala Heritage",
+    "tags": [
+     "Temple",
+     "Western Ganga",
+     "ASI",
+     "10th century"
+    ],
+    "crowd": "Very quiet",
+    "duration": "30-45 min",
+    "overview": "A simple Western Ganga Shiva temple with a sanctum, a vestibule, a large closed hall and a detached Nandi mantapa facing east. Reliefs of drummers and dancers frame the doorway.",
+    "whyFamous": "Dated to about 949 AD, it is said to commemorate King Butuga II's victory over the Cholas at the battle of Takkolam, and its pillar reliefs depict that victory. It is protected as a monument of national importance by the ASI.",
+    "bestTime": "Morning, October to February.",
+    "history": "According to Wikipedia, citing the historian Sarma, the temple dates from the middle of the 10th century under the Western Ganga dynasty and was constructed by Butuga II around 949 AD to celebrate his victory over the Cholas of Tanjore at Takkolam, in a battle between the Chola crown prince Rajaditya and Butaga II, a vassal of the Rashtrakuta emperor Krishna III. It seems to have been renovated later. Reliefs on the doorway show male drummers and dancers (which Sarma says have no contemporary equal), the round pillars of the Nandimantapa and mahamantapa show the victory scenes, and the ceiling of the closed hall has an ashtadikpalaka grid around a dancing Shiva.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Arakeshvara_Temple,_Hole_Alur",
+    "notes": "Wikipedia's coordinates place the village roughly 7 km north-east of Chamarajanagar town in a straight line. The district portal lists the temple only as a historic Shiva temple, so visiting hours and access are unknown; check locally.",
+    "mapQuery": "Arakeshwara Temple, Hole Alur, Chamarajanagar",
+    "nearby": [
+     "narasamangala-rameshwara-temple",
+     "divyalingeshwara-temple-haradanahalli"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arakeshvara_temple_at_Hole_Alur.JPG",
+     "caption": "The Arakeshvara temple at Hole Alur"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiling_relief_sculpture_in_the_Arakeshwara_temple_at_Hole_Alur.JPG",
+     "caption": "Ceiling relief inside the temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nandi_mantapa_facing_shrine_in_the_Arakeshwara_temple_at_Hole_Alur.JPG",
+     "caption": "The detached Nandi mantapa facing the shrine"
+    }
+   ]
+  },
+  {
+   "id": "divyalingeshwara-temple-haradanahalli",
+   "destinationId": "chamarajanagar-town",
+   "fields": {
+    "name": "Divyalingeshwara Temple, Haradanahalli",
+    "area": "Haradanahalli, about 5 km south-east of Chamarajanagar",
+    "circuit": "Ganga and Hoysala Heritage",
+    "tags": [
+     "Temple",
+     "Hoysala",
+     "Shiva",
+     "Birthplace of a saint"
+    ],
+    "crowd": "Very quiet",
+    "duration": "30 min",
+    "overview": "A Shiva temple in the old fort town of Haradanahalli, with a garuda pillar and a Nandi about 105 feet from the sanctum.",
+    "whyFamous": "Kannada Wikipedia says it was built in the 13th century under the Hoysala king Veeraballala, and that the village is the birthplace of the saint Edeyur Siddalingeshwara.",
+    "bestTime": "Morning.",
+    "history": "Kannada Wikipedia's district article says Haradanahalli, a hobli centre south-east of Chamarajanagar, was ruled by the Hoysalas, the Vijayanagara kings and the Mysore kings; a fort once stood here and is now in ruins. The temple, built in the 13th century in the time of Hoysala Veeraballala, has a beautifully made linga in the sanctum; its raja gopura collapsed in the monsoon of 2001. The village is also the birthplace of the saint Edeyur Siddalingeshwara.",
+    "historySourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%9A%E0%B2%BE%E0%B2%AE%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B2%A8%E0%B2%97%E0%B2%B0_%E0%B2%9C%E0%B2%BF%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%86",
+    "notes": "Thin entry from one Kannada Wikipedia article; no visiting details found. Check locally.",
+    "mapQuery": "Divyalingeshwara Temple, Haradanahalli, Chamarajanagar",
+    "nearby": [
+     "arakeshwara-temple-hole-alur",
+     "narasamangala-rameshwara-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "ummathur-historic-village",
+   "destinationId": "chamarajanagar-town",
+   "fields": {
+    "name": "Ummathur",
+    "area": "On the Kollegal-Nanjangud road",
+    "circuit": "Ganga and Hoysala Heritage",
+    "tags": [
+     "Village",
+     "Heritage",
+     "Jain basadi",
+     "Vijayanagara"
+    ],
+    "crowd": "Very quiet",
+    "duration": "30-45 min",
+    "overview": "A village with several old temples, among them a Jain basadi.",
+    "whyFamous": "Wikipedia says it was once the capital of the Ummathur Province of the Vijayanagara Empire.",
+    "bestTime": "Any time; mornings.",
+    "history": "Wikipedia says Ummathur was once a capital of the Ummathur Province of the Vijayanagara Empire and has several notable old temples, including a Jain basadi. The Deccan Herald piece on Terakanambi adds that Terakanambi was the secondary capital of the Ummathur chiefs.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ummathur",
+    "notes": "Thin entry: the sources do not name the individual temples or give visiting details. Ask locally for the basadi.",
+    "mapQuery": "Ummathur, Chamarajanagar",
+    "nearby": [
+     "narasamangala-rameshwara-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kanakagiri-jain-tirtha-maleyur",
+   "destinationId": "chamarajanagar-town",
+   "fields": {
+    "name": "Kanakagiri Jain Tirtha (Maleyur)",
+    "area": "Kanakagiri hill, about 3 km from Maleyur",
+    "circuit": "Kanakagiri and Maleyur",
+    "tags": [
+     "Jain",
+     "Pilgrimage",
+     "Hill",
+     "Inscriptions"
+    ],
+    "crowd": "Quiet; busier at festivals",
+    "duration": "1.5-2 hours",
+    "overview": "A Jain pilgrimage hill with a Parshvanatha temple, enclosed in a fort, on a hillock reached by 350 steps. A rock cavern holds about fourteen Tirthankara images in low relief, and 24 sets of Tirthankara footprints stand in small shrines along the hill.",
+    "whyFamous": "The temple houses five main deities together - Parshvanatha, Padmavati, Jwalamalini, Kushmandini and the Kshetrapala Brahma Yaksha - and is said to be the only Jain centre where the Kalasarpadosha parihara puja is performed. An 18-foot monolithic Bahubali image stands in the complex.",
+    "bestTime": "October to February; early morning for the steps and the view.",
+    "history": "Wikipedia says Kanakagiri was a major Jain centre known anciently as Hemanga Desha; tradition holds that Acharya Pujyapada founded a monastery here in the 5th century, and the Parshvanatha temple is said to date to the Western Ganga dynasty. An inscription of 909 CE mentions grants to the temple and one of 916 CE records that the Western Ganga king Nitimarga had a Jain temple built. A 1117 CE inscription records a grant by Gangaraja, a general of the Hoysala king Vishnuvardhana, to the Jain pontiff Meghacandra-Siddhanta-deva. Hoysala, Vijayanagara and Wodeyar rulers also patronised the temple. The first Mahamastakabhisheka of the 18-foot Bahubali statue was held in the Athishaya Mahotsava of 16 January to 5 February 2017. Deccan Herald says a Mysore queen, Deverammanni, gave the temple a snake-hood idol of Dharanendra and Padmavati after finding relief from kalasarpadosha here.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kanakagiri_Jain_tirth",
+    "notes": "Sources place it about 3 km from Maleyur, 53 km from Mysuru (Wikipedia, Deccan Herald) and about 23-25 km from Chamarajanagar (district portal and Kannada Wikipedia). A Jain mutt at the foot of the hill offers accommodation with prior booking, per Deccan Herald. Do not confuse it with Kanakagiri in Koppal district. Dress modestly; check temple timings locally.",
+    "mapQuery": "Kanakagiri Jain Tirth, Maleyur, Chamarajanagar",
+    "nearby": [
+     "adishwara-basadi-maleyur"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jaina_Temple_ruins_on_Kanakagiri.jpg",
+     "caption": "Jain temple ruins on Kanakagiri hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adinatha_in_one_of_the_temples_on_Kanakagiri.jpg",
+     "caption": "A Tirthankara image on Kanakagiri"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahubali_at_Kanakagiri.jpg",
+     "caption": "Bahubali image at Kanakagiri"
+    }
+   ]
+  },
+  {
+   "id": "adishwara-basadi-maleyur",
+   "destinationId": "chamarajanagar-town",
+   "fields": {
+    "name": "Adishwara (Adinatha) Basadi, Maleyur",
+    "area": "Maleyur, 3 km from Kanakagiri",
+    "circuit": "Kanakagiri and Maleyur",
+    "tags": [
+     "Jain",
+     "Basadi",
+     "Village temple"
+    ],
+    "crowd": "Very quiet",
+    "duration": "20 min",
+    "overview": "The village Jain temple of Adishwara Swamy (Adinatha) at Maleyur, at the foot of Kanakagiri.",
+    "whyFamous": "Deccan Herald names it as the home of the Adishwara Swamy Basadi, another place of Jain heritage near Kanakagiri; Wikipedia lists the Adinatha Swamy Basadi, Maleyuru, among nearby places.",
+    "bestTime": "Morning.",
+    "notes": "Thin entry: no date, architecture or visiting hours found in the sources. Combine with the Kanakagiri visit and ask locally.",
+    "mapQuery": "Adinatha Swamy Basadi, Maleyur, Chamarajanagar",
+    "nearby": [
+     "kanakagiri-jain-tirtha-maleyur"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "suvarnavathi-reservoir",
+   "destinationId": "chamarajanagar-town",
+   "fields": {
+    "name": "Suvarnavathi Reservoir",
+    "area": "Near Attugulipura, on the Chamarajanagar-Coimbatore highway",
+    "circuit": "Suvarnavathi Lakes and Forest",
+    "tags": [
+     "Reservoir",
+     "Dam",
+     "Picnic",
+     "Wildlife edge"
+    ],
+    "crowd": "Quiet; weekends see local picnickers",
+    "duration": "1-2 hours",
+    "overview": "An earthen dam across the Suvarnavathi river beside the highway, with a reservoir backed by forest where wildlife is sometimes seen.",
+    "whyFamous": "It irrigates farmland in Chamarajanagar, Yelandur and Kollegal taluks and is the closest scenic reservoir to the district headquarters. Its backwaters lead on to the Boodipadaga forest area.",
+    "bestTime": "Just after the monsoon, when the reservoir is full; it can run low by summer.",
+    "history": "Wikipedia says the dam was built in 1977 across the Suvarnavathi (also called Honnuhole) near Attugulipura, adjacent to National Highway 948, and is about 14 km from Chamarajanagar; the district portal says 1977 too. The Suvarnavathi and the neighbouring Chikkahole reservoir are called the twin reservoirs. Wikipedia notes the main water source is rain in the Punanjanur forest and that wild animals drink from the reservoir.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Suvarnavathi_River",
+    "notes": "Distances vary by source (about 14-18 km from Chamarajanagar); the numbers for dam length and height also differ between Wikipedia and Kannada Wikipedia, so they are left out. Kannada Wikipedia says accommodation is available at the irrigation department's premises; confirm before relying on it.",
+    "mapQuery": "Suvarnavathi Reservoir, Chamarajanagar",
+    "nearby": [
+     "chikkahole-reservoir",
+     "boodipadaga-forest-rest-house",
+     "bedaguli-forest-chamarajanagar"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "chikkahole-reservoir",
+   "destinationId": "chamarajanagar-town",
+   "fields": {
+    "name": "Chikkahole Reservoir",
+    "area": "Next to Suvarnavathi, on the Chamarajanagar-Satyamangala highway",
+    "circuit": "Suvarnavathi Lakes and Forest",
+    "tags": [
+     "Reservoir",
+     "Park",
+     "Picnic"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A medium dam run by the Cauvery irrigation department, with a spacious park and pleasant surroundings.",
+    "whyFamous": "A quick picnic stop paired with the Suvarnavathi reservoir; it supplies water to Chamarajanagar, Yelandur and Kollegal taluks.",
+    "bestTime": "After the monsoon.",
+    "history": "The district portal says Chikkahole is 16 km from Chamarajanagar and is a good picnic spot. Wikipedia describes it as the Chikkahole Dam, about 3 km from the Suvarnavathi reservoir and linked to it by a channel; overflow from Chikkahole used to help fill Suvarnavathi.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Suvarnavathi_River",
+    "notes": "Thin entry from the district portal and Wikipedia. Check whether the park is open and whether entry rules apply.",
+    "mapQuery": "Chikkahole Reservoir, Chamarajanagar",
+    "nearby": [
+     "suvarnavathi-reservoir",
+     "boodipadaga-forest-rest-house"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "bellatta-reservoir-birds",
+   "destinationId": "chamarajanagar-town",
+   "fields": {
+    "name": "Bellatta Reservoir",
+    "area": "Edge of the Biligiriranga Hills forest",
+    "circuit": "Suvarnavathi Lakes and Forest",
+    "tags": [
+     "Reservoir",
+     "Birds",
+     "Forest edge"
+    ],
+    "crowd": "Very quiet",
+    "duration": "1-2 hours",
+    "overview": "A reservoir on the forest edge of the Biligiriranga Hills whose backwaters attract animals and birds.",
+    "whyFamous": "Kannada Wikipedia calls it a rich bird area where varied Indian and foreign birds gather, good for photographers and researchers.",
+    "bestTime": "Winter, early morning (when migrant birds are present).",
+    "notes": "Thin entry from a single Kannada Wikipedia paragraph. No access, permission or timing details found; the forest-edge location suggests checking with the Forest Department.",
+    "mapQuery": "Bellatta Reservoir, Chamarajanagar",
+    "nearby": [
+     "suvarnavathi-reservoir"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "bedaguli-forest-chamarajanagar",
+   "destinationId": "chamarajanagar-town",
+   "fields": {
+    "name": "Bedaguli",
+    "area": "About 50 km from Chamarajanagar, on the road to Satyamangalam",
+    "circuit": "Suvarnavathi Lakes and Forest",
+    "tags": [
+     "Forest",
+     "Tribal hamlets",
+     "Coffee",
+     "Offbeat"
+    ],
+    "crowd": "Almost empty",
+    "duration": "Half day",
+    "overview": "An evergreen forest area on the edge of the Nilgiri range at the Karnataka-Tamil Nadu boundary, with hamlets (hadis) of forest tribes and coffee plantations dating from the European era.",
+    "whyFamous": "The district portal calls it an evergreen wildlife sanctuary and says the tribal hamlets and their songs introduce visitors to the local culture.",
+    "bestTime": "October to February.",
+    "notes": "Entry needs Forest Department permission, per Kannada Wikipedia, which also says a Forest Department guest house about a hundred years old stands here. Check current rules and road conditions with the Chamarajanagar forest office; do not travel through the forest at night.",
+    "mapQuery": "Bedaguli, Chamarajanagar",
+    "nearby": [
+     "boodipadaga-forest-rest-house",
+     "suvarnavathi-reservoir"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "boodipadaga-forest-rest-house",
+   "destinationId": "chamarajanagar-town",
+   "fields": {
+    "name": "Boodipadaga",
+    "area": "Backwaters of the Suvarnavathi reservoir",
+    "circuit": "Suvarnavathi Lakes and Forest",
+    "tags": [
+     "Forest",
+     "Grassland",
+     "Wildlife",
+     "Offbeat"
+    ],
+    "crowd": "Almost empty",
+    "duration": "Half day",
+    "overview": "A forest rest-house area in the backwaters of the Suvarnavathi reservoir, with vast grassy plains and residential houses built in the Mysore Maharaja and British periods.",
+    "whyFamous": "A favourite of wildlife photographers and researchers; the district portal calls it a famous wildlife sanctuary area and Kannada Wikipedia says it is part of the Biligiriranga Hills wildlife sanctuary.",
+    "bestTime": "October to February.",
+    "notes": "Distances differ: the district portal says 65 km from Chamarajanagar town, Kannada Wikipedia says 30 km. Access is inside a protected area, so get Forest Department permission before going.",
+    "mapQuery": "Boodipadaga, Chamarajanagar",
+    "nearby": [
+     "suvarnavathi-reservoir",
+     "bedaguli-forest-chamarajanagar"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "gaurishwara-temple-yelandur",
+   "destinationId": "yelandur-br-hills",
+   "fields": {
+    "name": "Gaurishwara Temple and Bale Mantapa, Yelandur",
+    "area": "Yelandur town",
+    "circuit": "Yelandur Town",
+    "tags": [
+     "Temple",
+     "Shiva",
+     "Vijayanagara",
+     "Stone carving"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 min",
+    "overview": "A Shiva temple whose grand entrance has no gopura but a hall called the Bale Mantapa (bangle hall), with four corners hung with monolithic stone chains of linked rings. The walls carry relief scenes from the Puranas and epics.",
+    "whyFamous": "The stone rings, carved in one piece, give the entrance its name 'Bale Mantapa'. Reliefs show Andhakasura's slaying, Narasimha, Dakshinamurthy and Sharabha, Bhairava, Kalinga Mardana Krishna and Vali and Sugriva.",
+    "bestTime": "Morning light on the carved hall; October to February.",
+    "history": "Wikipedia says the temple was built by Singedepa Devabhupala, a local chief of the Hadinadu chiefdom and a feudatory of the 16th-century Vijayanagara Empire, in 1550 AD. The Yelandur article says it was rebuilt in 1654-55 by Muddabhupa, grandson of Devabhupala, because the old temple had become dilapidated. Kannada Wikipedia says the entrance hall (mukha mantapa) was built by Muddaraja in 1654 along with shrines containing five lingas. The plan has a sanctum with a linga, a closed hall holding images of Vishnu, Shanmukha, Parvati, Mahishasuramardini, Bhairava, Durga, Virabhadra and Ganapati, and an open hall on granite pillars. The Karnataka district portal lists it as a protected heritage monument.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gaurishvara_Temple,_Yelandur",
+    "notes": "A working temple; dress modestly and check timings locally. Wikipedia also mentions a 17th-century Kannada inscription at the temple.",
+    "mapQuery": "Gaurishwara Temple, Yelandur",
+    "nearby": [
+     "varahaswamy-temple-yelandur",
+     "diwan-purnaiah-house-yelandur"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahadwara_(grand_entrance)_to_Gaurishvara_temple_at_Yelandur.JPG",
+     "caption": "The Bale Mantapa entrance of the Gaurishvara temple at Yelandur"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wall_relief_in_Gaurishvara_temple_at_Yelandur.JPG",
+     "caption": "Wall relief at the Gaurishvara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yelandur_temple_2.jpg",
+     "caption": "Front view of the entrance hall"
+    }
+   ]
+  },
+  {
+   "id": "varahaswamy-temple-yelandur",
+   "destinationId": "yelandur-br-hills",
+   "fields": {
+    "name": "Varahaswamy Temple, Yelandur",
+    "area": "Yelandur town",
+    "circuit": "Yelandur Town",
+    "tags": [
+     "Temple",
+     "Vishnu",
+     "Holi procession"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 min",
+    "overview": "A rare temple to Varaha, the boar incarnation of Vishnu. A small Ganesha idol in the south-west corner is the most worshipped image in the town.",
+    "whyFamous": "Wikipedia calls it a very rare temple of its kind and says a procession of Lord Varaha is held every year on the day of Holi.",
+    "bestTime": "Holi day (spring) for the procession; otherwise mornings.",
+    "notes": "Thin entry from the Yelandur Wikipedia article only. Wikipedia also says the small Ganesha image 'is growing in the shape of Ganesha'; that is a local belief, not a verified claim. Check access locally.",
+    "mapQuery": "Varahaswamy Temple, Yelandur",
+    "nearby": [
+     "gaurishwara-temple-yelandur",
+     "diwan-purnaiah-house-yelandur"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "diwan-purnaiah-house-yelandur",
+   "destinationId": "yelandur-br-hills",
+   "fields": {
+    "name": "Diwan Purnaiah's Bungalow (Museum), Yelandur",
+    "area": "Yelandur town",
+    "circuit": "Yelandur Town",
+    "tags": [
+     "Heritage",
+     "Museum",
+     "Mysore history",
+     "Bungalow"
+    ],
+    "crowd": "Very quiet",
+    "duration": "30-45 min",
+    "overview": "The bungalow of Diwan Purnaiah, built in an unusual style, which the State Archaeology Department was renovating into a museum on his life, reign and the district's history.",
+    "whyFamous": "Purnaiah served as Diwan (prime minister) of Mysore and received Yelandur as a jagir in 1807; the bungalow is a monument of that estate.",
+    "bestTime": "Daytime; check whether the museum is open.",
+    "history": "Wikipedia's Yelandur estate article says Yelandur was granted as a jagir to Dewan Purnaiah on 27 November 1807, consisting of 46 villages, with Krishna Charya Purnaiya as first jagirdar; the estate was held by his descendants until the Inams Abolition Act of 1954. The district portal says Mummadi Krishnaraja Odeyar gave Yalandur and the bungalow to him in 1807 after his retirement and that the State Archaeological Heritage Department was converting it into a museum. Wikipedia's town article says Krishnaraja Wodeyar III gifted the jagir.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Yelandur_estate",
+    "notes": "Sources differ on who granted the jagir (the British East India Company in one article, Krishnaraja Wodeyar III in another). The museum conversion was in progress according to the portal; whether it is open now is unknown, so check locally.",
+    "mapQuery": "Diwan Purnaiah Bungalow, Yelandur",
+    "nearby": [
+     "gaurishwara-temple-yelandur",
+     "varahaswamy-temple-yelandur"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "biligiri-ranganatha-swamy-temple",
+   "destinationId": "yelandur-br-hills",
+   "fields": {
+    "name": "Biligiri Ranganatha Swamy Temple",
+    "area": "Biligiriranga Hills (BR Hills)",
+    "circuit": "BR Hills Temple and Forest",
+    "tags": [
+     "Temple",
+     "Vishnu",
+     "Hill",
+     "Soliga"
+    ],
+    "crowd": "Busy at the April car festival; quiet otherwise",
+    "duration": "1-1.5 hours",
+    "overview": "An ancient Dravidian temple at the edge of a bare white cliff, reached by a steep flight of steps. The deity is shown in a standing posture, with Ranganayaki in the adjoining shrine and figures of Ramanuja and the Alvars inside. A railed path outside leads to the cliff edge for a view over the forested valley.",
+    "whyFamous": "The hill and the whole sanctuary take their name from this temple. Every year or two the Soliga tribe presents the deity with a very large pair of leather sandals.",
+    "bestTime": "October to February; the car festival is in April.",
+    "history": "Karnataka Tourism says the sanctuary takes its name from the ancient Ranganatha Swamy temple at the edge of a precipice, whose deity is Venkatesha known as Ranganatha. Deccan Herald says the shrine is more than 500 years old, the deity being Biligiri Ranganathaswamy named for the colour of the cliff. Wikipedia says an annual festival is held in April, and that once in two years the Soliga tribe presents a 1-foot-9-inch slipper made of skin to the deity. Kannada Wikipedia says the temple is of Dravidian style with a navaranga and mukha mantapa, that the festival chariot goes out in Vaishakha (April), that a copper-plate records a grant of 1667 by Muddaraja of Hadinadu and that Diwan Purnaiah gave two villages for the temple's service. It also records a belief that Tipu Sultan visited the hills on a hunting expedition and patronised the temple. The hill has a Gangadhareshwara temple as well, per Kannada Wikipedia.",
+    "historySourceUrl": "https://karnatakatourism.org/tour-item/biligiri-ranganathaswamy-tiger-reserve-and-wildlife-sanctuary",
+    "notes": "The temple is inside the BRT Tiger Reserve, so vehicle entry is regulated: a December 2025 report describes enforcement against private SUVs entering the reserve and sources disagree on gate hours (Karnataka Tourism says entry only between 6 am and 6 pm). Confirm current rules with the Forest Department or Jungle Lodges. Dress modestly; the steps are steep and the premises were reported littered, so carry out your litter. The Karnataka Government district portal lists the temple as Biligiri Ranganathaswamy Temple.",
+    "mapQuery": "Biligiri Ranganatha Swamy Temple, BR Hills",
+    "nearby": [
+     "brt-tiger-reserve-and-wildlife-sanctuary",
+     "dodda-sampige-mara-br-hills",
+     "k-gudi-kyathadevaragudi",
+     "honnametti-attikhane"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biligiriranga_Hills,_B_R_Hills_-_during_PHMSTBGP-2020_(12).jpg",
+     "caption": "The steps up to the Biligiri Ranganatha temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biligiriranga_Hills,_B_R_Hills_-_during_PHMSTBGP-2020_(2).jpg",
+     "caption": "Temple roofline at BR Hills"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biligiriranga_Hills,_B_R_Hills_-_during_PHMSTBGP-2020_(3).jpg",
+     "caption": "Temple chariot at BR Hills"
+    }
+   ]
+  },
+  {
+   "id": "brt-tiger-reserve-and-wildlife-sanctuary",
+   "destinationId": "yelandur-br-hills",
+   "fields": {
+    "name": "BRT Tiger Reserve and Wildlife Sanctuary",
+    "area": "Biligiriranga Hills, Yelandur, Kollegal and Chamarajanagar taluks",
+    "circuit": "BR Hills Temple and Forest",
+    "tags": [
+     "Wildlife",
+     "Tiger reserve",
+     "Elephants",
+     "Birding"
+    ],
+    "crowd": "Quiet; safari slots limited",
+    "duration": "Half day to 2 days",
+    "overview": "A 539.52 sq km protected area where the Western and Eastern Ghats meet, with scrub, deciduous, riverine, evergreen, shola and grassland habitats. Elephants are the most conspicuous mammals, with gaur, sambar, chital, leopards and, with luck, tigers; more than 250 bird species are recorded.",
+    "whyFamous": "It is a wildlife corridor linking the Western and Eastern Ghats and was declared a tiger reserve in January 2011. A 2017 survey found 62 tigers, and Wikipedia calls it the only forest east of the main Western Ghats in this part of the peninsula with elephants in large numbers.",
+    "bestTime": "October to May for sightings; the forest is lush after the monsoon.",
+    "history": "Wikipedia says a sanctuary of 322.4 sq km was created around the temple on 27 June 1974 and enlarged to 539.52 sq km on 14 January 1987, then declared a tiger reserve in January 2011. The highest hill in the range is Kattari Betta at about 1,800 m. The name Biligiri means 'white hill'. Deccan Herald adds that Mysuru's rulers once chose this area for hunting.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Biligiriranga_Hills",
+    "notes": "Karnataka Tourism says Jungle Lodges & Resorts, with the Forest Department, runs jeep safaris twice a day (6-8 am and 4-6:30 pm) and that entry is permitted only between 6 am and 6 pm, but other guides give different times and a December 2025 report describes state-wide enforcement against private vehicles inside tiger reserves. Safaris and stays at K Gudi need advance booking; confirm everything with the forest office. Illegal resorts inside the reserve have been ordered stopped, so book only licensed stays.",
+    "mapQuery": "BRT Tiger Reserve, BR Hills, Chamarajanagar",
+    "nearby": [
+     "biligiri-ranganatha-swamy-temple",
+     "k-gudi-kyathadevaragudi",
+     "dodda-sampige-mara-br-hills",
+     "honnametti-attikhane",
+     "jodigere-grasslands-br-hills"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biligiriranga_Hills,_B_R_Hills_-_during_PHMSTBGP-2020_(14).jpg",
+     "caption": "Forest and hills at BR Hills"
+    }
+   ]
+  },
+  {
+   "id": "k-gudi-kyathadevaragudi",
+   "destinationId": "yelandur-br-hills",
+   "fields": {
+    "name": "K Gudi (Kyathadevara Gudi)",
+    "area": "BRT Tiger Reserve, about 30 km from Chamarajanagar",
+    "circuit": "BR Hills Temple and Forest",
+    "tags": [
+     "Safari",
+     "Jungle Lodges",
+     "Soliga",
+     "Wildlife"
+    ],
+    "crowd": "Quiet; stays need advance booking",
+    "duration": "Half day or overnight",
+    "overview": "The forest hamlet that serves as the base for safaris in the BRT reserve, at about 1,450 m. It has a Jungle Lodges camp, a Forest Department guest house and open-vehicle safaris.",
+    "whyFamous": "A hamlet of the Soliga tribe named after the tiny shrine of Kyathadevaraya, a form of Shiva. The Karnataka Government portal also points to Soliga settlements at Kannare Colony and Bhutani Podu.",
+    "bestTime": "October to May.",
+    "history": "Deccan Herald says the hamlet houses a small population of the native Soliga tribe and takes its name from the Kyathadevaraya shrine, and that Mysuru's rulers chose this area for hunting expeditions. The district portal gives the altitude as 1,450 m and the distance as 30 km from Chamarajanagar town.",
+    "historySourceUrl": "https://www.deccanherald.com/content/464501/wilderness-white-hills.html",
+    "notes": "Karnataka Tourism says mahouts bathe their elephants in a pond near the Jungle Lodges campus and that a sunset viewpoint is nearby. The portal says a stay here must be booked in advance and mobile coverage is very limited per a tourism listing; confirm safari times and fees with Jungle Lodges and Resorts, which operates it.",
+    "mapQuery": "K Gudi Wilderness Camp, BR Hills",
+    "nearby": [
+     "brt-tiger-reserve-and-wildlife-sanctuary",
+     "biligiri-ranganatha-swamy-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delonix_regia_-_Gulmohars_Blooming_Entrance_K_Gudi_Camp_BR_Hills_May24_A7CR_00050.jpg",
+     "caption": "Flowering gulmohars at the K Gudi camp entrance"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_K_Gudi_BR_Hills_Karnataka_May24_A7CR_00054.jpg",
+     "caption": "The lake at K Gudi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delonix_regia_and_Buildings_K_Gudi_BR_Hills_Karnataka_May24_A7CR_00056.jpg",
+     "caption": "Camp buildings at K Gudi"
+    }
+   ]
+  },
+  {
+   "id": "kanchikote-fort-br-hills",
+   "destinationId": "yelandur-br-hills",
+   "fields": {
+    "name": "Kanchikote Fort Ruins",
+    "area": "BR Hills",
+    "circuit": "BR Hills Temple and Forest",
+    "tags": [
+     "Fort ruins",
+     "History",
+     "Offbeat"
+    ],
+    "crowd": "Almost nobody",
+    "duration": "1 hour",
+    "overview": "The ruins of an old fort in the BR Hills range.",
+    "whyFamous": "Karnataka Tourism says it was built by Gangaraja of Shivanasamudra in the 15th-16th centuries.",
+    "bestTime": "October to February.",
+    "history": "Karnataka Tourism's page on the BRT sanctuary lists the ruins of an old fort called Kanchikote 'stated to have been built by the Gangaraja of Shivanasamudra (during the 15th-16th centuries)'. Kannada Wikipedia's BR Hills article also says history records that Gangaraja of Shivanasamudra built the Kanchi fort, about 19 km from the temple village, and that ruins remain.",
+    "historySourceUrl": "https://karnatakatourism.org/tour-item/biligiri-ranganathaswamy-tiger-reserve-and-wildlife-sanctuary",
+    "notes": "Thin entry. No location, access or condition details were found. It is inside the tiger reserve, so enquire with the Forest Department before trying to reach it.",
+    "mapQuery": "Kanchikote, BR Hills, Chamarajanagar",
+    "nearby": [
+     "biligiri-ranganatha-swamy-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "vivekananda-girijana-kalyana-kendra-br-hills",
+   "destinationId": "yelandur-br-hills",
+   "fields": {
+    "name": "Vivekananda Girijana Kalyana Kendra (VGKK)",
+    "area": "BR Hills",
+    "circuit": "BR Hills Temple and Forest",
+    "tags": [
+     "Soliga",
+     "Tribal culture",
+     "Education",
+     "Museum"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 min",
+    "overview": "A tribal welfare centre in BR Hills that, according to Karnataka Tourism, displays preserved tribal information and the biodiversity of the region.",
+    "whyFamous": "Kannada Wikipedia says it was established in 1981 to build confidence among the Soliga tribal people, help them overcome anaemia and support their social and educational progress.",
+    "bestTime": "Daytime, any season.",
+    "notes": "Thin entry from Karnataka Tourism and Kannada Wikipedia. Opening hours, entry rules and exhibits were not found; call or ask locally. Treat it as a working community institution rather than an attraction.",
+    "mapQuery": "Vivekananda Girijana Kalyana Kendra, BR Hills",
+    "nearby": [
+     "biligiri-ranganatha-swamy-temple",
+     "dodda-sampige-mara-br-hills"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arecanut_leaf_plate_press_machine_VGKK_BR_Hills.jpg",
+     "caption": "Arecanut leaf plate making at VGKK, BR Hills"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "dodda-sampige-mara-br-hills",
+   "destinationId": "yelandur-br-hills",
+   "fields": {
+    "name": "Dodda Sampige Mara (Big Champak Tree)",
+    "area": "BR Hills forest, about 10 km from the temple",
+    "circuit": "BR Hills Highlands",
+    "tags": [
+     "Ancient tree",
+     "Soliga",
+     "Forest",
+     "Sacred"
+    ],
+    "crowd": "Very quiet",
+    "duration": "30-45 min",
+    "overview": "A huge champak (Michelia champaca) tree in the forest, worshipped by the Soliga tribe. Its three main branches are taken to stand for Brahma, Vishnu and Maheshwara.",
+    "whyFamous": "Karnataka Tourism describes it as a unique attraction believed to be over 2,000 years old.",
+    "bestTime": "October to February.",
+    "history": "Karnataka Tourism says the tree is a large Michelia champaka believed to be over 2,000 years old and worshipped by the Soliga tribe. Kannada Wikipedia says the site lies in the BR Hills forest where the Bhargavi river runs through a lovely valley, that tradition has Parashurama doing penance on this mountain to atone for killing his mother, and that the Soligas worship the tree as their guardian deity.",
+    "historySourceUrl": "https://karnatakatourism.org/tour-item/biligiri-ranganathaswamy-tiger-reserve-and-wildlife-sanctuary",
+    "notes": "The age is a belief, not a measured date. The tree is inside the reserve; travel to it is usually through a guided safari or with a local guide. Ask at K Gudi or the temple for access.",
+    "mapQuery": "Dodda Sampige Mara, BR Hills",
+    "nearby": [
+     "biligiri-ranganatha-swamy-temple",
+     "k-gudi-kyathadevaragudi",
+     "honnametti-attikhane"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "honnametti-attikhane",
+   "destinationId": "yelandur-br-hills",
+   "fields": {
+    "name": "Honnametti, Attikhane and Kattari Betta",
+    "area": "High ridge of the Biligiri range",
+    "circuit": "BR Hills Highlands",
+    "tags": [
+     "Trek",
+     "Highest point",
+     "Coffee estates",
+     "Soliga"
+    ],
+    "crowd": "Almost nobody",
+    "duration": "Full day",
+    "overview": "The high ridge area between the highest mountain ranges that divide the Biligiri range from north to south. A trekking trail climbs to Honnametti, the highest point of the range, where a boulder gives a metallic clang when struck.",
+    "whyFamous": "The Soliga people believe the Honnametti Kallu boulder contains gold. Europeans cultivated coffee here in the 18th-19th centuries, and the Karnataka district portal says climbing the 1,700 m Kattibetta is a thrilling experience.",
+    "bestTime": "October to February.",
+    "history": "The district portal says Europeans cultivated coffee plantations at Honnameti Attikhane in the 18th-19th centuries. Karnataka Tourism adds that there are many trekking trails, one up to Honnametti, the highest point of the range, and describes the Honnametti Kallu as a boulder on the hilltop that clangs when struck and is believed by the Soliga tribes to hold gold. Kannada Wikipedia says Attikhane village is in Kollegal taluk, that Kattari Betta (1,816 m) there is the highest hill in the district and that streams from its foot form the Suvarnavathi river.",
+    "historySourceUrl": "https://karnatakatourism.org/tour-item/biligiri-ranganathaswamy-tiger-reserve-and-wildlife-sanctuary",
+    "notes": "Heights differ: about 1,700 m (district portal), 1,800 m (Wikipedia) and 1,816 m (Kannada Wikipedia). This is a protected forest, so treks need Forest Department permission and a local guide; a trek is also not recommended in the rains or at night.",
+    "mapQuery": "Honnametti, BR Hills, Chamarajanagar",
+    "nearby": [
+     "jodigere-grasslands-br-hills",
+     "dodda-sampige-mara-br-hills",
+     "brt-tiger-reserve-and-wildlife-sanctuary"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honnametti_estate.jpg",
+     "caption": "Honnametti estate and grassland"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:BR_Hills_panorama.jpg",
+     "caption": "Panorama of the BR Hills slopes"
+    }
+   ]
+  },
+  {
+   "id": "jodigere-grasslands-br-hills",
+   "destinationId": "yelandur-br-hills",
+   "fields": {
+    "name": "Jodigere Grasslands",
+    "area": "Biligiri Ranga Hills sanctuary, around 1,600 m",
+    "circuit": "BR Hills Highlands",
+    "tags": [
+     "Grassland",
+     "Shola forest",
+     "Wildlife",
+     "Offbeat"
+    ],
+    "crowd": "Almost nobody",
+    "duration": "Half day",
+    "overview": "Vast open grassland with patches of shola forest at about 1,600 m, where wild animals roam freely in the open.",
+    "whyFamous": "The district portal calls it 'Karnataka's Jurassic Park' and a rare place where wild animals frolic in grasslands.",
+    "bestTime": "October to February.",
+    "notes": "The district portal and Kannada Wikipedia describe it as part of the Biligiri Ranga Hills wildlife sanctuary, with entry needing Forest Department permission. Access arrangements were not found; ask at K Gudi or the forest office.",
+    "mapQuery": "Jodigere, BR Hills, Chamarajanagar",
+    "nearby": [
+     "honnametti-attikhane",
+     "k-gudi-kyathadevaragudi"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kollegal-silk-weaving",
+   "destinationId": "kollegal-shivanasamudra",
+   "fields": {
+    "name": "Kollegal Silk Weaving",
+    "area": "Kollegal town",
+    "circuit": "Kollegal Town and Hills",
+    "tags": [
+     "Silk",
+     "Handloom",
+     "Crafts",
+     "Shopping"
+    ],
+    "crowd": "Local market crowds",
+    "duration": "1-2 hours",
+    "overview": "Kollegal is known as a silk town, with handloom silk saris and silk reeling and weaving carried out in and around the town. The weavers' trade draws silk traders from across the state.",
+    "whyFamous": "Kannada Wikipedia calls Kollegal 'Reshme Nagari' (the silk city), famous for silk saris woven on handlooms.",
+    "bestTime": "Any time; markets are busiest on festival and wedding seasons.",
+    "history": "Kannada Wikipedia's Kollegal article records that the town and its surroundings were under the Madras Presidency until 1956 and were then added to Karnataka on a linguistic basis. It says the name Kollegal is believed to come from two sages, Kauhala and Gaalava, who developed the area. It also notes the taluk was split and a new Hanur taluk created in the 2010s.",
+    "historySourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B3%8A%E0%B2%B3%E0%B3%8D%E0%B2%B3%E0%B3%87%E0%B2%97%E0%B2%BE%E0%B2%B2",
+    "notes": "Thin entry: no source found names specific weaving streets, cooperatives or showrooms, so ask locally for a weaver or the handloom cooperative; buy only certified silk if you want to be sure of authenticity. A cultureandheritage.org feature also lists a 'Silk and Rural Heritage Circuit' as a tourism idea for the Kollegal area.",
+    "mapQuery": "Silk handloom weavers, Kollegal",
+    "nearby": [
+     "kollegal-town-temples",
+     "maradi-gudda-kollegal"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kollegal-town-temples",
+   "destinationId": "kollegal-shivanasamudra",
+   "fields": {
+    "name": "Kollegal Town Temples",
+    "area": "Kollegal town",
+    "circuit": "Kollegal Town and Hills",
+    "tags": [
+     "Temples",
+     "Chola-period",
+     "Town walk"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A group of town temples including the Lakshmi Narayana Swamy temple, the Maraleshwara Swamy temple, the Kashi Vishweshwara temple and the Chowdeshwari temple.",
+    "whyFamous": "Kannada Wikipedia describes the Lakshmi Narayana Swamy temple as dating from the Chola period; a cultureandheritage.org feature says these temples remain active centres of local worship.",
+    "bestTime": "Morning.",
+    "notes": "Thin entry from two secondary sources, with no dates, architecture or timings beyond the Chola-period label; ask locally which temples are open to visitors and dress modestly.",
+    "mapQuery": "Lakshmi Narayana Swamy Temple, Kollegal",
+    "nearby": [
+     "kollegal-silk-weaving",
+     "maradi-gudda-kollegal"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "maradi-gudda-kollegal",
+   "destinationId": "kollegal-shivanasamudra",
+   "fields": {
+    "name": "Maradi Gudda",
+    "area": "Kollegal town",
+    "circuit": "Kollegal Town and Hills",
+    "tags": [
+     "Hill",
+     "Temple",
+     "Viewpoint",
+     "Local"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A small hill beside Kollegal with a temple of Maradi Ranganatha.",
+    "whyFamous": "A local hill shrine; a local tourism blog describes the Maradi Ranganatha temple here, and Wikipedia lists the hill among Kollegal's sights.",
+    "bestTime": "Morning, October to February.",
+    "notes": "Thin entry: the only description is a hobbyist blog with a garbled legend, so none is repeated here. Ask locally for access and timings.",
+    "mapQuery": "Maradi Gudda, Kollegal",
+    "nearby": [
+     "kollegal-town-temples",
+     "chilakavadi-shambulingeshwara-betta"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maradigudda_at_the_heart_of_Kollegal_City.jpg",
+     "caption": "Maradi Gudda at the heart of Kollegal"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birds_Eyeview_of_Kollegal_City_from_Maradigudda.jpg",
+     "caption": "Kollegal seen from Maradi Gudda"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "chilakavadi-shambulingeshwara-betta",
+   "destinationId": "kollegal-shivanasamudra",
+   "fields": {
+    "name": "Chilakavadi Shambulingeshwara Hill",
+    "area": "Chilakavadi, about 12 km from Kollegal",
+    "circuit": "Kollegal Town and Hills",
+    "tags": [
+     "Hill shrine",
+     "Cave",
+     "Pilgrimage",
+     "Offbeat"
+    ],
+    "crowd": "Very quiet",
+    "duration": "1 hour",
+    "overview": "A hill with a Shambulingeshwara shrine and a cave associated with the Shivayogi Nijaguna.",
+    "whyFamous": "Kannada Wikipedia's district article lists it as a hill shrine of the Kollegal area, 12 km from the town, with the cave of the saint-poet Nijaguna Shivayogi.",
+    "bestTime": "Morning, October to February.",
+    "notes": "Thin, single-source entry (Kannada Wikipedia district article). No visiting details found; ask locally.",
+    "mapQuery": "Chilakavadi Shambulingeshwara Betta, Kollegal",
+    "nearby": [
+     "maradi-gudda-kollegal",
+     "kunthur-prabhudeva-betta"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kunthur-prabhudeva-betta",
+   "destinationId": "kollegal-shivanasamudra",
+   "fields": {
+    "name": "Kunthur Prabhudeva Hill",
+    "area": "Kunthur, about 10 km from Kollegal",
+    "circuit": "Kollegal Town and Hills",
+    "tags": [
+     "Hill shrine",
+     "Pilgrimage",
+     "Offbeat"
+    ],
+    "crowd": "Very quiet",
+    "duration": "1 hour",
+    "overview": "A small hill associated with the Virashaiva saint Allama Prabhudeva, with a Mariamma temple in the village.",
+    "whyFamous": "Kannada Wikipedia's Kollegal and district articles list a Prabhudeva hill at Kunthur, 10 km from Kollegal, and a Kunthur Maramma temple.",
+    "bestTime": "Morning, October to February.",
+    "notes": "Thin, single-source entry; no visiting details found, so ask locally.",
+    "mapQuery": "Kunthur Prabhudeva Betta, Kollegal",
+    "nearby": [
+     "chilakavadi-shambulingeshwara-betta",
+     "siddeshwara-kshetra-hondarabalu"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "siddeshwara-kshetra-hondarabalu",
+   "destinationId": "kollegal-shivanasamudra",
+   "fields": {
+    "name": "Hondarabalu Siddeshwara Kshetra",
+    "area": "Hondarabalu, about 3 km from Kollegal",
+    "circuit": "Kollegal Town and Hills",
+    "tags": [
+     "Cave",
+     "Shrine",
+     "Offbeat"
+    ],
+    "crowd": "Very quiet",
+    "duration": "45 min",
+    "overview": "A small Siddeshwara shrine in the Hondarabalu hills, with caves said to have three entrances.",
+    "whyFamous": "Kannada Wikipedia lists it as a nearby sight about 3 km from Kollegal, with caves that have three doors.",
+    "bestTime": "Morning, October to February.",
+    "notes": "Thin, single-source entry; no timings or access details found. Ask locally and do not enter caves alone.",
+    "mapQuery": "Hondarabalu Siddeshwara, Kollegal",
+    "nearby": [
+     "kunthur-prabhudeva-betta",
+     "kurubana-katte-manteswamy"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kurubana-katte-manteswamy",
+   "destinationId": "kollegal-shivanasamudra",
+   "fields": {
+    "name": "Kurubana Katte Manteswamy Shrine",
+    "area": "Kurubana Katte, about 8 km from Kollegal",
+    "circuit": "Kollegal Town and Hills",
+    "tags": [
+     "Shrine",
+     "Pilgrimage",
+     "Folk tradition"
+    ],
+    "crowd": "Quiet; busy on festival days",
+    "duration": "30 min",
+    "overview": "A shrine of the folk saint Manteswamy at Kurubana Katte.",
+    "whyFamous": "Listed among the Kollegal area's pilgrimage kshetras by Kannada Wikipedia, which places it 8 km from the town.",
+    "bestTime": "Morning.",
+    "notes": "Thin, single-source entry; no legend or timings found. Ask locally.",
+    "mapQuery": "Kurubana Katte Manteswamy, Kollegal",
+    "nearby": [
+     "siddeshwara-kshetra-hondarabalu",
+     "kollegal-town-temples"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kanakagiri-mallikarjuna-temple-doddindavadi",
+   "destinationId": "kollegal-shivanasamudra",
+   "fields": {
+    "name": "Kanakagiri Kshetra, Doddindavadi",
+    "area": "Doddindavadi, about 9 km from Kollegal",
+    "circuit": "Kollegal Town and Hills",
+    "tags": [
+     "Hill shrine",
+     "Shiva",
+     "Offbeat"
+    ],
+    "crowd": "Very quiet",
+    "duration": "45 min",
+    "overview": "A hill shrine with a Parvathi-Mallikarjuna temple at Doddindavadi.",
+    "whyFamous": "Kannada Wikipedia's district article lists it as a Kanakagiri Kshetra 9 km from Kollegal. It is a different place from the Jain Kanakagiri at Maleyur.",
+    "bestTime": "Morning, October to February.",
+    "notes": "Thin, single-source entry; no visiting details found. Do not confuse it with the Jain Kanakagiri near Maleyur (Chamarajanagar taluk).",
+    "mapQuery": "Kanakagiri, Doddindavadi, Kollegal",
+    "nearby": [
+     "kurubana-katte-manteswamy",
+     "kunthur-prabhudeva-betta"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "madhyaranganatha-temple-shivanasamudra",
+   "destinationId": "kollegal-shivanasamudra",
+   "fields": {
+    "name": "Madhya Ranganathaswamy Temple, Shivanasamudra",
+    "area": "Shivanasamudra island, on the Kaveri",
+    "circuit": "Cauvery and Shivanasamudra",
+    "tags": [
+     "Temple",
+     "Vishnu",
+     "Kaveri island",
+     "Tri-Ranga"
+    ],
+    "crowd": "Busy on Vaikuntha Ekadashi; quiet otherwise",
+    "duration": "45-60 min",
+    "overview": "A Dravidian-style Ranganatha temple with a seven-tiered rajagopura, a spacious courtyard and a flagstaff and lamp pillar. The reclining deity is carved from a single black salagrama stone about 9 feet long and 5 feet high.",
+    "whyFamous": "It is the 'Middle Ranga' of the three Ranganatha shrines on the Kaveri (the Tri-Ranga kshetras), and the idol is revered as Jaganmohana Ranganathaswamy.",
+    "bestTime": "Early morning; Vaikuntha Ekadashi and the annual Brahmotsava are the major festivals.",
+    "history": "The hindu-blog page (2026) says the temple is in Shivanasamudra village of Kollegal taluk, in the traditional Dravidian style, with the deity shown reclining on Adishesha, as a youthful form of the Lord, and that the main festivals are Vaikuntha Ekadashi, the annual Brahmotsava, Rama Navami and Narasimha Jayanti. The cultureandheritage.org feature describes it as the centrepiece of the island and a shrine of more than a thousand years of worship, but gives no date or builder; no dated source was found, so no construction date is stated.",
+    "historySourceUrl": "https://www.hindu-blog.com/2026/06/shivanasamudra-madhya-ranga-sri.html",
+    "notes": "Sources disagree on the taluk: hindu-blog and the Chamarajanagar district portal file the temple under Kollegal, while the Mandya district portal files it under Malavalli (Mandya district). Check the exact location on a map. The falls themselves are described in the Shivanasamudra Falls entry in the Mysuru destination. Check the Brahmotsava date locally.",
+    "mapQuery": "Madhya Ranganathaswamy Temple, Shivanasamudra",
+    "nearby": [
+     "someshwara-prasanna-meenakshi-temple-shivanasamudra",
+     "dargah-mardane-gaib-shivanasamudra",
+     "sathyagala-temples"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "someshwara-prasanna-meenakshi-temple-shivanasamudra",
+   "destinationId": "kollegal-shivanasamudra",
+   "fields": {
+    "name": "Someshwara Temple and Prasanna Meenakshi Shrine, Shivanasamudra",
+    "area": "Shivanasamudra island",
+    "circuit": "Cauvery and Shivanasamudra",
+    "tags": [
+     "Temple",
+     "Shiva",
+     "Shakta",
+     "Kaveri island"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 min",
+    "overview": "A Shiva temple dedicated to Someshwara close to the Madhya Ranga temple, with a shrine to the goddess Prasanna Meenakshi inside the same complex.",
+    "whyFamous": "Local tradition holds it to be older than the Ranganatha temple, and the cultureandheritage.org feature says Adi Shankaracharya is believed to have installed a Sri Chakra here.",
+    "bestTime": "Morning.",
+    "history": "cultureandheritage.org says the Someshwara temple is believed by local tradition to be even older than the Ranganathaswamy temple, is traditionally associated with Adi Shankaracharya, who is believed to have installed a Sri Chakra here, and contains the Prasanna Meenakshi shrine. Kannada Wikipedia's district article lists the Someshwara, Marikamma and Madhyaranga Venkataramana temples at Shivanasamudra. These are traditions, not dated records.",
+    "historySourceUrl": "https://cultureandheritage.org/discovering-kollegal-and-shivanasamudras-ancient-temples-where-worship-has-continued-uninterrupted-for-over-a-thousand-years",
+    "notes": "Dated records were not found; the age and Shankaracharya associations are local belief as reported in a heritage feature. The district portal lists it as the Chakranthia Prasanna Meenakshi and Someshwara temple.",
+    "mapQuery": "Someshwara Temple, Shivanasamudra",
+    "nearby": [
+     "madhyaranganatha-temple-shivanasamudra",
+     "dargah-mardane-gaib-shivanasamudra"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "dargah-mardane-gaib-shivanasamudra",
+   "destinationId": "kollegal-shivanasamudra",
+   "fields": {
+    "name": "Dargah of Hazrat Mardane Gaib and the Bharachukki Viewpoint",
+    "area": "Near Shivanasamudra, Kollegal taluk",
+    "circuit": "Cauvery and Shivanasamudra",
+    "tags": [
+     "Dargah",
+     "Viewpoint",
+     "Bharachukki",
+     "Pilgrimage"
+    ],
+    "crowd": "Busy on festival days; quiet otherwise",
+    "duration": "45 min",
+    "overview": "A Sufi dargah on the Kaveri side near Shivanasamudra, close to the viewpoint for the Bharachukki falls.",
+    "whyFamous": "The chamarajanagaronline.com listing names it as the Dargah of Hazrat Mardane Gaib and puts the Bara Chukki falls about 3 km from it, in Kollegal taluk. Kannada Wikipedia's district article also lists a dargah about 20 km from Kollegal.",
+    "bestTime": "Morning; after the monsoon for the falls.",
+    "notes": "Thin entry from a local listing and Kannada Wikipedia. The falls (Gaganachukki and Bharachukki) are covered in the Shivanasamudra Falls entry in the Mysuru destination. Access to the viewpoints and river steps changes with the water level and the Forest and district administration's rules: check locally and do not enter the water.",
+    "mapQuery": "Hazrat Mardane Gaib Dargah, Shivanasamudra",
+    "nearby": [
+     "madhyaranganatha-temple-shivanasamudra",
+     "someshwara-prasanna-meenakshi-temple-shivanasamudra",
+     "yedakuri-island-village"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "sathyagala-temples",
+   "destinationId": "kollegal-shivanasamudra",
+   "fields": {
+    "name": "Sathyagala Temples",
+    "area": "Sathegala village, on the road to Shivanasamudra",
+    "circuit": "Cauvery and Shivanasamudra",
+    "tags": [
+     "Village",
+     "Temples",
+     "Vaishnava",
+     "Dargah"
+    ],
+    "crowd": "Very quiet",
+    "duration": "45 min",
+    "overview": "A village on the way to Shivanasamudra with the Kote Varadharaja Perumal temple and an old Madhyarangam temple whose main deity is Renganatha Swamy. Two dargahs stand on the road to the falls, and a large ancient tree at a tree-worship temple is next to the village school.",
+    "whyFamous": "Wikipedia says the village became famous because the Sri Vaishnava teacher Vedanta Desikan stayed here in the 14th century, when he carried rare manuscripts, among them the Sruti-prakasha, away from the invaders to Srirangam in 1327.",
+    "bestTime": "Morning.",
+    "history": "Wikipedia's Sathyagala article says the village attained fame because Vedanta Desikan stayed here in the 14th century, while saving rare manuscripts such as the Sruti-prakasha, a commentary on Ramanuja's Sri Bhashya, from the invaders on the way to Srirangam in 1327.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sathyagala",
+    "notes": "Wikipedia gives the 2011 census population of 13,074. The sources do not give opening hours; ask locally.",
+    "mapQuery": "Sathegala, Kollegal",
+    "nearby": [
+     "madhyaranganatha-temple-shivanasamudra",
+     "dargah-mardane-gaib-shivanasamudra"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "yedakuri-island-village",
+   "destinationId": "kollegal-shivanasamudra",
+   "fields": {
+    "name": "Yedakuri Island Village",
+    "area": "Yedakuri, about 14 km from Kollegal",
+    "circuit": "Cauvery and Shivanasamudra",
+    "tags": [
+     "Island",
+     "Village",
+     "Kaveri",
+     "Offbeat"
+    ],
+    "crowd": "Almost nobody",
+    "duration": "1-2 hours",
+    "overview": "A village on an island in the Kaveri, reached by crossing the river.",
+    "whyFamous": "Kannada Wikipedia calls it the only island village in Chamarajanagar district.",
+    "bestTime": "October to February; avoid when the river is in spate.",
+    "notes": "Thin, single-source entry. The crossing method, timings and safety are not described; ask locally, and do not cross the river when it is high.",
+    "mapQuery": "Yedakuri, Kollegal",
+    "nearby": [
+     "dargah-mardane-gaib-shivanasamudra"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "dzogchen-monastery-dhondenling",
+   "destinationId": "kollegal-shivanasamudra",
+   "fields": {
+    "name": "Dzogchen Monastery, Dhondenling",
+    "area": "Dhondenling Tibetan settlement, about 40 km from Kollegal",
+    "circuit": "Shrines and Monastery",
+    "tags": [
+     "Monastery",
+     "Tibetan",
+     "Buddhist",
+     "Culture"
+    ],
+    "crowd": "Quiet",
+    "duration": "1.5-2 hours",
+    "overview": "A large Tibetan Buddhist monastery of the Nyingma (Dzogchen) tradition within the Dhondenling settlement. Karnataka Tourism says it has five monasteries in its complex and more than 200 monks, at about 3,345 ft above sea level.",
+    "whyFamous": "A peaceful, colourful monastery complex described by Karnataka Tourism as a day-trip-friendly hidden gem, set in a Tibetan community that was established in the 1970s.",
+    "bestTime": "October to March.",
+    "history": "Karnataka Tourism says construction of the Dzogchen monastery began in 1984, was completed in 1991 and the complex was inaugurated in 1992. The Central Tibetan Relief Committee says the Dhondenling settlement was established in 1974 on 3,121.14 acres, about 40 km from Kollegal.",
+    "historySourceUrl": "https://karnatakatourism.org/en/attractions/dzogchen-monastery-hidden-gem-of-karnataka",
+    "notes": "The monastery's own visiting page says visitors need permission from the monastery office, and that foreign nationals need a Protected Area Permit, which it says can take three to five months to arrange. Check the official page and write in advance before travelling. Dress modestly and be quiet inside the prayer hall; photography rules vary.",
+    "officialUrl": "https://dzogchen.org.in/visiting-monastery",
+    "mapQuery": "Dzogchen Monastery, Dhondenling, Kollegal",
+    "nearby": []
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dzogchen_Monastery_(Hidden_Gem_of_Karnataka).jpg",
+     "caption": "Dzogchen Monastery at Dhondenling"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zaps06,_Entrance_to_Dzogchen_Monastery,_Dhondenling.jpg",
+     "caption": "Entrance to the Dzogchen Monastery"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zaps06,_Young_Monks_in_Dzogchen_Monastery,_Dhondenling.jpg",
+     "caption": "Young monks at the monastery"
+    }
+   ]
+  },
+  {
+   "id": "chikkalluru-siddappaji-kshetra",
+   "destinationId": "kollegal-shivanasamudra",
+   "fields": {
+    "name": "Chikkalluru Siddappaji Kshetra",
+    "area": "Chikkalluru, about 27 km from Kollegal",
+    "circuit": "Shrines and Monastery",
+    "tags": [
+     "Pilgrimage",
+     "Folk tradition",
+     "Jatra",
+     "Village"
+    ],
+    "crowd": "Very busy during the January jatra",
+    "duration": "45 min",
+    "overview": "A pilgrimage kshetra of the saint Siddappaji at Chikkalluru.",
+    "whyFamous": "Kannada Wikipedia lists it as a Kollegal-area pilgrimage place and says a jatra is held each January.",
+    "bestTime": "The January jatra, if you want the festival; otherwise a quiet morning.",
+    "notes": "Thin, single-source entry. Wikipedia's Bandalli article lists Chikkaluru about 25 km from Bandalli. Festival dates and arrangements are not given; check locally.",
+    "mapQuery": "Chikkalluru Siddappaji, Kollegal",
+    "nearby": [
+     "uganiya-vasavadi-veerabhadreshwara-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "budabalu-gudihatti-venkataramana-temple",
+   "destinationId": "kollegal-shivanasamudra",
+   "fields": {
+    "name": "Budabalu Gudihatti Venkataramana Temple",
+    "area": "Budabalu, about 18 km from Kollegal",
+    "circuit": "Shrines and Monastery",
+    "tags": [
+     "Temple",
+     "Vishnu",
+     "Village shrine"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 min",
+    "overview": "A Venkataramana temple at Budabalu in Kollegal taluk.",
+    "whyFamous": "Kannada Wikipedia's district article lists the Gudihatti Venkataramana temple here and says it is called 'Chikka Tirupati' (the small Tirupati).",
+    "bestTime": "Morning.",
+    "notes": "Thin, single-source entry; no date or architecture found. Ask locally for timings.",
+    "mapQuery": "Gudihatti Venkataramana Temple, Budabalu",
+    "nearby": [
+     "uganiya-vasavadi-veerabhadreshwara-temple",
+     "chikkalluru-siddappaji-kshetra"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "uganiya-vasavadi-veerabhadreshwara-temple",
+   "destinationId": "kollegal-shivanasamudra",
+   "fields": {
+    "name": "Uganiya Vasavadi Veerabhadreshwara Temple",
+    "area": "Uganiya, about 12 km from Kollegal",
+    "circuit": "Shrines and Monastery",
+    "tags": [
+     "Temple",
+     "Shiva",
+     "Village shrine"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 min",
+    "overview": "A Veerabhadreshwara temple at Uganiya, with a Vasavadi shrine.",
+    "whyFamous": "Listed by Kannada Wikipedia's district article as a Veerabhadreshwara temple in the Kollegal area, 12 km from the town.",
+    "bestTime": "Morning.",
+    "notes": "Thin, single-source entry; no legend, date or visiting details found. Ask locally.",
+    "mapQuery": "Veerabhadreshwara Temple, Uganiya, Kollegal",
+    "nearby": [
+     "budabalu-gudihatti-venkataramana-temple",
+     "chikkalluru-siddappaji-kshetra"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "male-mahadeshwara-temple",
+   "destinationId": "mm-hills-hanur",
+   "fields": {
+    "name": "Male Mahadeshwara Temple",
+    "area": "Male Mahadeshwara Hills (MM Hills), Hanur taluk",
+    "circuit": "MM Hills Pilgrimage",
+    "tags": [
+     "Temple",
+     "Shiva",
+     "Pilgrimage",
+     "Eastern Ghats"
+    ],
+    "crowd": "Extremely crowded at festivals; calmer on ordinary weekdays",
+    "duration": "2-3 hours",
+    "overview": "A major hill temple in dense forest, dedicated to the saint Male Mahadeshwara, regarded as an incarnation of Shiva. Local tradition says the self-manifested linga in the sanctum is the saint still at his penance.",
+    "whyFamous": "Wikipedia says the temple draws lakhs of pilgrims from Karnataka and parts of Tamil Nadu and Kerala. Folk songs tell how the saint rode a tiger and worked miracles in these hills.",
+    "bestTime": "Weekdays outside festival periods; avoid the Ugadi, Shivaratri and Deepavali jatras unless you want the festival.",
+    "history": "Wikipedia says the hill temple is traced to a Kuruba landlord, Junje Gowda, and that the saint Mahadeshwara is believed to have lived in the 15th century, coming here to perform penance about 600 years ago. The temple area is 155.57 acres and the hill is about 3,000 feet high. Deccan Herald reports that the Deepavali jatra, a three-day festival, drew about three lakh devotees in one year, with a Maharathotsava led by the Salur Math seer and a 108-girl arati by Bedagampana-community girls. The Shivaratri jatra, a six-day event, earned the temple authority Rs 3.24 crore in one year. Kannada Wikipedia mentions that the hill complex is called the 'seven (or 77) hills' of Mahadeshwara.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Male_Mahadeshwara_Hills",
+    "notes": "Karnataka Tourism describes the shrine as having a history of more than six centuries. Entry and darshan arrangements (queues, special tickets, accommodation) change around the big jatras and the temple has at times restricted devotees' entry for a few days during festivals, so check the temple authority's current notice before travelling. Roads inside the sanctuary are used by elephants; do not travel through the forest after dark. Dress modestly; accommodation is limited and books out at festivals.",
+    "mapQuery": "Male Mahadeshwara Temple, MM Hills, Chamarajanagar",
+    "nearby": [
+     "male-mahadeshwara-wildlife-sanctuary",
+     "nagamale-mm-hills",
+     "ponnachi-betta-hanur"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Male_Mahadeswara_Temple_(49988691058).jpg",
+     "caption": "The gopura of the Male Mahadeshwara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Male_Mahadeswara_Temple_(49988690768).jpg",
+     "caption": "The temple illuminated at night"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Male_Mahadeswara_Temple_(49989456437).jpg",
+     "caption": "Chariot procession at the temple"
+    }
+   ]
+  },
+  {
+   "id": "male-mahadeshwara-wildlife-sanctuary",
+   "destinationId": "mm-hills-hanur",
+   "fields": {
+    "name": "Male Mahadeshwara Wildlife Sanctuary",
+    "area": "MM Hills, Hanur taluk",
+    "circuit": "MM Hills Pilgrimage",
+    "tags": [
+     "Wildlife",
+     "Elephants",
+     "Tigers",
+     "Dry forest"
+    ],
+    "crowd": "Quiet away from the temple",
+    "duration": "Half day",
+    "overview": "A 906 sq km sanctuary of dry and moist deciduous forest on the hills around the temple. It holds elephants, gaur, leopards and a growing number of tigers, plus sambar, chital, dhole, four-horned antelope and sloth bear, and the Kollegal ground gecko, discovered in the area in 2013.",
+    "whyFamous": "It is the large forest block that links the Biligiriranga Hills with the Cauvery river and the Tamil Nadu border. The area was notified as a sanctuary in 2013, after which tiger numbers have been reported to rise steadily.",
+    "bestTime": "October to May.",
+    "history": "Wikipedia says the sanctuary was established in 2013 with an area of 906.187 sq km out of a total area of 1,224 sq km. The Male Mahadeshwara Hills article says the sanctuary decision was taken at the Karnataka Wildlife Board meeting of 15 December 2012 and approved on 7 May 2013.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Male_Mahadeshwara_Wildlife_Sanctuary",
+    "notes": "Wikipedia notes that lantana has invaded large areas around the hills. Entering the forest away from the temple road needs Forest Department permission; check locally. No safari scheme was confirmed in any source found.",
+    "mapQuery": "Male Mahadeshwara Wildlife Sanctuary, Hanur",
+    "nearby": [
+     "male-mahadeshwara-temple",
+     "ponnachi-betta-hanur",
+     "cauvery-wildlife-sanctuary-mm-hills-range"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_forested_valley_adjoining_MM_Hills.jpg",
+     "caption": "A forested valley adjoining MM Hills"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_view_of_M_M_Hills_Wildlife_Sanctuary.jpg",
+     "caption": "A view of the MM Hills sanctuary"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Madeshwara_8.jpg",
+     "caption": "Dry deciduous forest of the sanctuary"
+    }
+   ]
+  },
+  {
+   "id": "nagamale-mm-hills",
+   "destinationId": "mm-hills-hanur",
+   "fields": {
+    "name": "Nagamale and Salur Math",
+    "area": "Near MM Hills, Hanur taluk",
+    "circuit": "MM Hills Pilgrimage",
+    "tags": [
+     "Math",
+     "Shrine",
+     "Pilgrimage"
+    ],
+    "crowd": "Quiet except during jatras",
+    "duration": "45 min",
+    "overview": "The Nagamalai (Nagamale) shrine and the Salur Math are two religious sites in the MM Hills area.",
+    "whyFamous": "Kannada Wikipedia's articles on MM Hills and Hanur list them with the temple, and Deccan Herald says the Salur Math seer leads the temple's Maharathotsava car festival.",
+    "bestTime": "Morning.",
+    "notes": "Thin entry: the sources found name these sites but do not describe them, so no further facts are given. Ask locally for directions and access.",
+    "mapQuery": "Nagamale, Male Mahadeshwara Hills",
+    "nearby": [
+     "male-mahadeshwara-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "ponnachi-betta-hanur",
+   "destinationId": "mm-hills-hanur",
+   "fields": {
+    "name": "Ponnachi Betta",
+    "area": "Ponnachi, eastern edge of the MM Hills forest",
+    "circuit": "MM Hills Pilgrimage",
+    "tags": [
+     "Highest point",
+     "Evergreen forest",
+     "Soliga",
+     "Offbeat"
+    ],
+    "crowd": "Almost nobody",
+    "duration": "Full day",
+    "overview": "The highest point of the MM Hills range, rising 1,514 metres above sea level. The forest here changes from dry deciduous on most of the hills to evergreen at Ponnachi.",
+    "whyFamous": "Wikipedia names it as the highest mountain in the centre of the Cauvery Wildlife Sanctuary. The village of Ponnachi at its foot has a mainly Soliga population and, according to Wikipedia, lies at the last point where the Kaveri separates Karnataka and Tamil Nadu.",
+    "bestTime": "October to February.",
+    "notes": "Thin entry from Wikipedia. The hill is inside protected forest; the sources give no trail, so any visit needs Forest Department permission and a local guide.",
+    "mapQuery": "Ponnachi, Hanur, Chamarajanagar",
+    "nearby": [
+     "male-mahadeshwara-temple",
+     "male-mahadeshwara-wildlife-sanctuary"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ponnachi_trekking.jpg",
+     "caption": "Trekkers on the grassy slope at Ponnachi"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "bandalli-fort-and-betta",
+   "destinationId": "mm-hills-hanur",
+   "fields": {
+    "name": "Bandalli Fort and Hill",
+    "area": "Bandalli, about 25 km from Kollegal",
+    "circuit": "Hanur Hills and Forts",
+    "tags": [
+     "Fort",
+     "Trek",
+     "Viewpoint",
+     "Offbeat"
+    ],
+    "crowd": "Almost nobody",
+    "duration": "Full day",
+    "overview": "A hill fort at about 1,300 m on a large rock, protected by three levels of walls on the trekkable side. On top are a few stone structures and a kalyani (well) that holds cold water even in summer.",
+    "whyFamous": "A Deccan Herald trek report calls the views from the ramparts some of the best in the region, taking in the MM Hills and the Biligiri Rangana Hills. The last few metres are over a sloping boulder, which a guide said was oiled in times of attack to make intruders slip.",
+    "bestTime": "October to February, starting early.",
+    "history": "Deccan Herald says very little is known about the history of the fort, so no builder or date is given here. The report also describes a Bettanayya temple a little over a kilometre north of the fort, built in the gap between two boulders with a large Nandi in front.",
+    "historySourceUrl": "https://www.deccanherald.com/content/207898/bandallis-forgotten-fort.html",
+    "notes": "The trek report says reaching the fort takes three to four hours and the descent is steep. Elephants from the Chikkayalur reserve forest use a waterhole near the Bettanayya temple. A local guide is advised and Wikipedia says the trek needs permission through the Kaveri Vanya Dhama office at Bandalli; confirm with the Forest Department, start early and be back before dark. Parts of the walls have been vandalised by treasure seekers.",
+    "mapQuery": "Bandalli Fort, Chamarajanagar",
+    "nearby": [
+     "gundal-dam-hanur",
+     "ponnachi-betta-hanur"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "gundal-dam-hanur",
+   "destinationId": "mm-hills-hanur",
+   "fields": {
+    "name": "Gundal Dam",
+    "area": "Gundal village, Hanur taluk",
+    "circuit": "Hanur Hills and Forts",
+    "tags": [
+     "Reservoir",
+     "Picnic",
+     "Scenic"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A reservoir across the Gundal river, a tributary of the Kaveri, serving irrigation and water supply for nearby farmland and villages.",
+    "whyFamous": "The district portal lists it among the district's scenic spots; Kannada Wikipedia says it lies about 27 km from Kollegal and has a tourist bungalow.",
+    "bestTime": "After the monsoon, October to January.",
+    "notes": "Thin entry from the district portal and Kannada Wikipedia. Wikipedia's Kollegal article gives a different distance (about 15 km), so confirm. Whether the bungalow can be booked today is unknown; check locally.",
+    "mapQuery": "Gundal Dam, Hanur, Chamarajanagar",
+    "nearby": [
+     "bandalli-fort-and-betta",
+     "male-mahadeshwara-wildlife-sanctuary"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "hogenakkal-falls-karnataka-side",
+   "destinationId": "mm-hills-hanur",
+   "fields": {
+    "name": "Hogenakkal Falls (Karnataka Side)",
+    "area": "Cauvery gorge on the Karnataka-Tamil Nadu border",
+    "circuit": "Cauvery Border Forests",
+    "tags": [
+     "Waterfall",
+     "Coracle",
+     "Kaveri",
+     "Border"
+    ],
+    "crowd": "Very crowded at weekends in season",
+    "duration": "Half day",
+    "overview": "A set of cascades where the Kaveri breaks into several channels over ancient rock and rises as mist. Round bamboo-and-hide coracles take visitors close to the falls. The forest on the Karnataka bank leads to Gopinatham.",
+    "whyFamous": "Called the 'Niagara of India' in Karnataka Tourism and Kannada Wikipedia. The name means 'smoky rocks' (hoge: smoke, kal: rock), from the spray that rises over the rock.",
+    "bestTime": "Soon after the monsoon (roughly September to December), when the river is full; boating is allowed only in the dry season when the flow is low.",
+    "history": "Wikipedia says the falls lie on the border between Dharmapuri district of Tamil Nadu and Chamarajanagar district of Karnataka, that the carbonatite rocks here are about 2 billion years old (1,994 plus or minus 76 million years), and that Sangam literature mentions it as Thalaineer aruvi. Coracles about 2.24 m across carry up to eight people.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hogenakkal_Falls",
+    "notes": "Kannada Wikipedia says the river's ownership at this point is disputed between Tamil Nadu and Karnataka. Wikipedia says boating is allowed in the dry season only; Karnataka Tourism lists two road routes from Bengaluru of about 130 km and 150 km, both through Tamil Nadu, while Kannada Wikipedia gives a Kollegal-MM Hills-Gopinatham route, with Hogenakkal 47 km from MM Hills. Entry rules, bans after floods and fees change often; check locally, and never swim near the falls.",
+    "mapQuery": "Hogenakkal Falls",
+    "nearby": [
+     "gopinatham-mystery-trails",
+     "cauvery-wildlife-sanctuary-mm-hills-range"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hogenakkal_Falls_8.jpg",
+     "caption": "Hogenakkal Falls with a rainbow"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Another_view_of_a_waterfall_in_Hogenakkal.jpg",
+     "caption": "Water cascading at Hogenakkal"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hogenakkal_Falls_2A.jpg",
+     "caption": "The Kaveri among the rocks at Hogenakkal"
+    }
+   ]
+  },
+  {
+   "id": "gopinatham-mystery-trails",
+   "destinationId": "mm-hills-hanur",
+   "fields": {
+    "name": "Gopinatham and the Mystery Trail Camp",
+    "area": "Gopinatham, Cauvery Wildlife Sanctuary",
+    "circuit": "Cauvery Border Forests",
+    "tags": [
+     "Eco-camp",
+     "Trek",
+     "Border forest",
+     "Jungle Lodges"
+    ],
+    "crowd": "Very quiet",
+    "duration": "Overnight",
+    "overview": "A border hamlet of thick scrub forest and a Jungle Lodges camp in the Cauvery Wildlife Sanctuary, with a water body next to the camp and a chain of hills in view. Nature walks and a night trail are offered.",
+    "whyFamous": "Wikipedia notes the village as the birthplace of the outlaw Veerappan and says a 12 km trekking trail and a government trekking camp were set up near it. The Hogenakkal falls are about 12 km away, and a memorial stands at Yekehalla for DCF P. Srinivas, killed by Veerappan.",
+    "bestTime": "Monsoon for green forest; post-monsoon for Hogenakkal.",
+    "history": "Wikipedia says the village is 146 km from Chamarajanagar and the forest memorial at Yekehalla commemorates DCF P. Srinivas, who was beheaded by Veerappan after being lured to the spot on the pretext of a surrender.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gopinatham",
+    "notes": "Distances differ: Wikipedia puts Hogenakkal 12 km from the village, Jungle Lodges about 13 km from the camp. The camp is run by Jungle Lodges and Resorts; its tariff is dynamic and the stay package includes forest entry. Operation of the camp and trekking in the sanctuary changes, so confirm with Jungle Lodges or the forest office before travelling.",
+    "mapQuery": "Mystery Trails Camp, Gopinatham",
+    "nearby": [
+     "hogenakkal-falls-karnataka-side",
+     "cauvery-wildlife-sanctuary-mm-hills-range"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gopinatham_Lake_-_panoramio.jpg",
+     "caption": "Lake at Gopinatham"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paragola_at_GMT_Camp_-_panoramio.jpg",
+     "caption": "Pavilion at the Mystery Trail Camp"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Children_Park_at_GMT_Camp_-_panoramio.jpg",
+     "caption": "Children's play area at the camp"
+    }
+   ]
+  },
+  {
+   "id": "cauvery-wildlife-sanctuary-mm-hills-range",
+   "destinationId": "mm-hills-hanur",
+   "fields": {
+    "name": "Cauvery Wildlife Sanctuary (Chamarajanagar Section)",
+    "area": "Border forests along the Kaveri, Hanur and MM Hills ranges",
+    "circuit": "Cauvery Border Forests",
+    "tags": [
+     "Wildlife",
+     "Kaveri",
+     "Border forest",
+     "Sanctuary"
+    ],
+    "crowd": "Almost empty",
+    "duration": "Full day or overnight",
+    "overview": "The part of the large Cauvery Wildlife Sanctuary that lies in Chamarajanagar district, covering the Hanur and MM Hills forest ranges along the Kaveri. The river forms the Karnataka-Tamil Nadu boundary for about 73 km here, with dense forest on both banks.",
+    "whyFamous": "Wikipedia lists Hogenakkal, Mekedatu and the Sangama (confluence of the Arkavathi) as the important places along the stretch. The sanctuary was first established on 14 January 1987 and expanded in 2013.",
+    "bestTime": "October to May.",
+    "history": "Wikipedia says the sanctuary was established on 14 January 1987 with 510.52 sq km and expanded to its present area of about 1,027 sq km in 2013, across Mandya, Chamarajanagar and Bengaluru South districts. Its four ranges include Hanur and MM Hills. Elevation ranges from 125 m to 1,514 m at Ponnachi Betta.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Cauvery_Wildlife_Sanctuary",
+    "notes": "The Kanakapura and Mekedatu part of the same sanctuary is in the Kanakapura and Mekedatu destination. Wikipedia gives two different areas for the sanctuary (510.52 sq km at declaration and about 1,027 sq km now), reflecting the 2013 expansion. Access inside the sanctuary needs Forest Department permission; check locally.",
+    "mapQuery": "Cauvery Wildlife Sanctuary, Hanur",
+    "nearby": [
+     "hogenakkal-falls-karnataka-side",
+     "gopinatham-mystery-trails",
+     "male-mahadeshwara-wildlife-sanctuary"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:River_Cauvery_at_Cauvery_Wildlife_sanctuary_AparnaK.jpg",
+     "caption": "The Kaveri flowing through the Cauvery Wildlife Sanctuary"
+    }
+   ]
+  }
+ ]
+}

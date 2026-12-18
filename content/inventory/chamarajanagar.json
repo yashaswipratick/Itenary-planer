@@ -1,0 +1,881 @@
+[
+ {
+  "name": "Huligina Maradi Hill Temple",
+  "altNames": [],
+  "taluk": "Gundlupet",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://www.deccanherald.com/content/585007/a-journey-rich-stories.html",
+  "id": "huligina-maradi-hill-temple"
+ },
+ {
+  "name": "Triyambakeshwara Temple, Triyambakapura",
+  "altNames": [],
+  "taluk": "Gundlupet",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://www.deccanherald.com/content/585007/a-journey-rich-stories.html",
+  "id": "triyambakeshwara-temple-triyambakapura"
+ },
+ {
+  "name": "Parvathi Betta",
+  "altNames": [],
+  "taluk": "Gundlupet",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://www.deccanherald.com/content/585007/a-journey-rich-stories.html",
+  "id": "parvathi-betta-gundlupet"
+ },
+ {
+  "name": "Hanchipura Anjaneya Temple",
+  "altNames": [],
+  "taluk": "Gundlupet",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://www.deccanherald.com/content/585007/a-journey-rich-stories.html",
+  "id": "hanchipura-anjaneya-temple"
+ },
+ {
+  "name": "Rameshwara Temple, Gundlupet",
+  "altNames": [],
+  "taluk": "Gundlupet",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%97%E0%B3%81%E0%B2%82%E0%B2%A1%E0%B3%8D%E0%B2%B2%E0%B3%81%E0%B2%AA%E0%B3%87%E0%B2%9F%E0%B3%86",
+  "id": "rameshwara-temple-gundlupet"
+ },
+ {
+  "name": "Chamarajeshwara Temple",
+  "altNames": [],
+  "taluk": "Chamarajanagar",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://www.deccanherald.com/india/karnataka/a-magnificent-temple-with-royal-patronage-753204.html",
+  "id": "chamarajeshwara-temple-chamarajanagar"
+ },
+ {
+  "name": "Karivaradarajaswamy Hill",
+  "altNames": [],
+  "taluk": "Chamarajanagar",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chamrajnagar.nic.in/en/tourist-places/",
+  "id": "karivaradaraja-betta-chamarajanagar"
+ },
+ {
+  "name": "Vijaya Parshvanatha Basadi",
+  "altNames": [],
+  "taluk": "Chamarajanagar",
+  "kind": "jain",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar",
+  "id": "vijaya-parshvanatha-basadi-chamarajanagar"
+ },
+ {
+  "name": "Haralukote Anjaneya Temple",
+  "altNames": [],
+  "taluk": "Chamarajanagar",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar",
+  "id": "haralukote-anjaneya-temple-chamarajanagar"
+ },
+ {
+  "name": "Rameshvara Temple, Narasamangala",
+  "altNames": [],
+  "taluk": "Chamarajanagar (per Kannada Wikipedia district article)",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Rameshvara_Temple,_Narasamangala",
+  "id": "narasamangala-rameshwara-temple"
+ },
+ {
+  "name": "Arakeshvara Temple, Hole Alur",
+  "altNames": [],
+  "taluk": "Chamarajanagar (village not placed by taluk in sources)",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Arakeshvara_Temple,_Hole_Alur",
+  "id": "arakeshwara-temple-hole-alur"
+ },
+ {
+  "name": "Divyalingeshwara Temple, Haradanahalli",
+  "altNames": [],
+  "taluk": "Chamarajanagar",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%9A%E0%B2%BE%E0%B2%AE%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B2%A8%E0%B2%97%E0%B2%B0_%E0%B2%9C%E0%B2%BF%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%86",
+  "id": "divyalingeshwara-temple-haradanahalli"
+ },
+ {
+  "name": "Ummathur",
+  "altNames": [],
+  "taluk": "Chamarajanagar",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ummathur",
+  "id": "ummathur-historic-village"
+ },
+ {
+  "name": "Kanakagiri Jain Tirtha (Maleyur)",
+  "altNames": [],
+  "taluk": "Chamarajanagar",
+  "kind": "jain",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kanakagiri_Jain_tirth",
+  "id": "kanakagiri-jain-tirtha-maleyur"
+ },
+ {
+  "name": "Adishwara (Adinatha) Basadi, Maleyur",
+  "altNames": [],
+  "taluk": "Chamarajanagar",
+  "kind": "jain",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kanakagiri_Jain_tirth",
+  "id": "adishwara-basadi-maleyur"
+ },
+ {
+  "name": "Suvarnavathi Reservoir",
+  "altNames": [],
+  "taluk": "Chamarajanagar",
+  "kind": "dam",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Suvarnavathi_River",
+  "id": "suvarnavathi-reservoir"
+ },
+ {
+  "name": "Chikkahole Reservoir",
+  "altNames": [],
+  "taluk": "Chamarajanagar",
+  "kind": "dam",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chamrajnagar.nic.in/en/tourist-places/",
+  "id": "chikkahole-reservoir"
+ },
+ {
+  "name": "Bellatta Reservoir",
+  "altNames": [],
+  "taluk": "Chamarajanagar",
+  "kind": "lake",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%9A%E0%B2%BE%E0%B2%AE%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B2%A8%E0%B2%97%E0%B2%B0_%E0%B2%9C%E0%B2%BF%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%86",
+  "id": "bellatta-reservoir-birds"
+ },
+ {
+  "name": "Bedaguli",
+  "altNames": [],
+  "taluk": "Chamarajanagar",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chamrajnagar.nic.in/en/tourist-places/",
+  "id": "bedaguli-forest-chamarajanagar"
+ },
+ {
+  "name": "Boodipadaga",
+  "altNames": [],
+  "taluk": "Chamarajanagar",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chamrajnagar.nic.in/en/tourist-places/",
+  "id": "boodipadaga-forest-rest-house"
+ },
+ {
+  "name": "Gaurishwara Temple and Bale Mantapa, Yelandur",
+  "altNames": [],
+  "taluk": "Yelandur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gaurishvara_Temple,_Yelandur",
+  "id": "gaurishwara-temple-yelandur"
+ },
+ {
+  "name": "Varahaswamy Temple, Yelandur",
+  "altNames": [],
+  "taluk": "Yelandur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Yelandur",
+  "id": "varahaswamy-temple-yelandur"
+ },
+ {
+  "name": "Diwan Purnaiah's Bungalow (Museum), Yelandur",
+  "altNames": [],
+  "taluk": "Yelandur",
+  "kind": "museum",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chamrajnagar.nic.in/en/tourist-places/",
+  "id": "diwan-purnaiah-house-yelandur"
+ },
+ {
+  "name": "Biligiri Ranganatha Swamy Temple",
+  "altNames": [],
+  "taluk": "Yelandur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/tour-item/biligiri-ranganathaswamy-tiger-reserve-and-wildlife-sanctuary",
+  "id": "biligiri-ranganatha-swamy-temple"
+ },
+ {
+  "name": "BRT Tiger Reserve and Wildlife Sanctuary",
+  "altNames": [],
+  "taluk": "Yelandur / Chamarajanagar / Kollegal",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Biligiriranga_Hills",
+  "id": "brt-tiger-reserve-and-wildlife-sanctuary"
+ },
+ {
+  "name": "K Gudi (Kyathadevara Gudi)",
+  "altNames": [],
+  "taluk": "Chamarajanagar",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chamrajnagar.nic.in/en/tourist-places/",
+  "id": "k-gudi-kyathadevaragudi"
+ },
+ {
+  "name": "Kanchikote Fort Ruins",
+  "altNames": [],
+  "taluk": "Yelandur",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/tour-item/biligiri-ranganathaswamy-tiger-reserve-and-wildlife-sanctuary",
+  "id": "kanchikote-fort-br-hills"
+ },
+ {
+  "name": "Vivekananda Girijana Kalyana Kendra (VGKK)",
+  "altNames": [],
+  "taluk": "Yelandur",
+  "kind": "cultural",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/tour-item/biligiri-ranganathaswamy-tiger-reserve-and-wildlife-sanctuary",
+  "id": "vivekananda-girijana-kalyana-kendra-br-hills"
+ },
+ {
+  "name": "Dodda Sampige Mara (Big Champak Tree)",
+  "altNames": [],
+  "taluk": "Yelandur",
+  "kind": "other",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/tour-item/biligiri-ranganathaswamy-tiger-reserve-and-wildlife-sanctuary",
+  "id": "dodda-sampige-mara-br-hills"
+ },
+ {
+  "name": "Honnametti, Attikhane and Kattari Betta",
+  "altNames": [],
+  "taluk": "Kollegal",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chamrajnagar.nic.in/en/tourist-place/honnameti-attikhane/",
+  "id": "honnametti-attikhane"
+ },
+ {
+  "name": "Jodigere Grasslands",
+  "altNames": [],
+  "taluk": "Chamarajanagar",
+  "kind": "nature",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chamrajnagar.nic.in/en/tourist-place/jodigere-karnatakas-jurassic-park/",
+  "id": "jodigere-grasslands-br-hills"
+ },
+ {
+  "name": "Kollegal Silk Weaving",
+  "altNames": [],
+  "taluk": "Kollegal",
+  "kind": "craft",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B3%8A%E0%B2%B3%E0%B3%8D%E0%B2%B3%E0%B3%87%E0%B2%97%E0%B2%BE%E0%B2%B2",
+  "id": "kollegal-silk-weaving"
+ },
+ {
+  "name": "Kollegal Town Temples",
+  "altNames": [],
+  "taluk": "Kollegal",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://cultureandheritage.org/discovering-kollegal-and-shivanasamudras-ancient-temples-where-worship-has-continued-uninterrupted-for-over-a-thousand-years",
+  "id": "kollegal-town-temples"
+ },
+ {
+  "name": "Maradi Gudda",
+  "altNames": [],
+  "taluk": "Kollegal",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://besttourismplacesinkollegal.blogspot.com/2022/07/best-tourism-places-in-kollegal.html",
+  "id": "maradi-gudda-kollegal"
+ },
+ {
+  "name": "Chilakavadi Shambulingeshwara Hill",
+  "altNames": [],
+  "taluk": "Kollegal",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%9A%E0%B2%BE%E0%B2%AE%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B2%A8%E0%B2%97%E0%B2%B0_%E0%B2%9C%E0%B2%BF%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%86",
+  "id": "chilakavadi-shambulingeshwara-betta"
+ },
+ {
+  "name": "Kunthur Prabhudeva Hill",
+  "altNames": [],
+  "taluk": "Kollegal",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%9A%E0%B2%BE%E0%B2%AE%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B2%A8%E0%B2%97%E0%B2%B0_%E0%B2%9C%E0%B2%BF%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%86",
+  "id": "kunthur-prabhudeva-betta"
+ },
+ {
+  "name": "Hondarabalu Siddeshwara Kshetra",
+  "altNames": [],
+  "taluk": "Kollegal",
+  "kind": "cave",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%9A%E0%B2%BE%E0%B2%AE%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B2%A8%E0%B2%97%E0%B2%B0_%E0%B2%9C%E0%B2%BF%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%86",
+  "id": "siddeshwara-kshetra-hondarabalu"
+ },
+ {
+  "name": "Kurubana Katte Manteswamy Shrine",
+  "altNames": [],
+  "taluk": "Kollegal",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%9A%E0%B2%BE%E0%B2%AE%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B2%A8%E0%B2%97%E0%B2%B0_%E0%B2%9C%E0%B2%BF%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%86",
+  "id": "kurubana-katte-manteswamy"
+ },
+ {
+  "name": "Kanakagiri Kshetra, Doddindavadi",
+  "altNames": [],
+  "taluk": "Kollegal",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%9A%E0%B2%BE%E0%B2%AE%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B2%A8%E0%B2%97%E0%B2%B0_%E0%B2%9C%E0%B2%BF%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%86",
+  "id": "kanakagiri-mallikarjuna-temple-doddindavadi"
+ },
+ {
+  "name": "Madhya Ranganathaswamy Temple, Shivanasamudra",
+  "altNames": [],
+  "taluk": "Kollegal (per hindu-blog and the Chamarajanagar district portal; the Mandya portal files it under Malavalli)",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://www.hindu-blog.com/2026/06/shivanasamudra-madhya-ranga-sri.html",
+  "id": "madhyaranganatha-temple-shivanasamudra"
+ },
+ {
+  "name": "Someshwara Temple and Prasanna Meenakshi Shrine, Shivanasamudra",
+  "altNames": [],
+  "taluk": "Kollegal (per the Chamarajanagar district portal and cultureandheritage.org)",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://cultureandheritage.org/discovering-kollegal-and-shivanasamudras-ancient-temples-where-worship-has-continued-uninterrupted-for-over-a-thousand-years",
+  "id": "someshwara-prasanna-meenakshi-temple-shivanasamudra"
+ },
+ {
+  "name": "Dargah of Hazrat Mardane Gaib and the Bharachukki Viewpoint",
+  "altNames": [],
+  "taluk": "Kollegal",
+  "kind": "shrine",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://www.chamarajanagaronline.in/guide/tourism-in-chamrajnagar",
+  "id": "dargah-mardane-gaib-shivanasamudra"
+ },
+ {
+  "name": "Sathyagala Temples",
+  "altNames": [],
+  "taluk": "Kollegal",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sathyagala",
+  "id": "sathyagala-temples"
+ },
+ {
+  "name": "Yedakuri Island Village",
+  "altNames": [],
+  "taluk": "Kollegal",
+  "kind": "village",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%9A%E0%B2%BE%E0%B2%AE%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B2%A8%E0%B2%97%E0%B2%B0_%E0%B2%9C%E0%B2%BF%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%86",
+  "id": "yedakuri-island-village"
+ },
+ {
+  "name": "Dzogchen Monastery, Dhondenling",
+  "altNames": [],
+  "taluk": "Kollegal",
+  "kind": "monastery",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/en/attractions/dzogchen-monastery-hidden-gem-of-karnataka",
+  "id": "dzogchen-monastery-dhondenling"
+ },
+ {
+  "name": "Chikkalluru Siddappaji Kshetra",
+  "altNames": [],
+  "taluk": "Kollegal",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%9A%E0%B2%BE%E0%B2%AE%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B2%A8%E0%B2%97%E0%B2%B0_%E0%B2%9C%E0%B2%BF%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%86",
+  "id": "chikkalluru-siddappaji-kshetra"
+ },
+ {
+  "name": "Budabalu Gudihatti Venkataramana Temple",
+  "altNames": [],
+  "taluk": "Kollegal",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%9A%E0%B2%BE%E0%B2%AE%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B2%A8%E0%B2%97%E0%B2%B0_%E0%B2%9C%E0%B2%BF%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%86",
+  "id": "budabalu-gudihatti-venkataramana-temple"
+ },
+ {
+  "name": "Uganiya Vasavadi Veerabhadreshwara Temple",
+  "altNames": [],
+  "taluk": "Kollegal",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%9A%E0%B2%BE%E0%B2%AE%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B2%A8%E0%B2%97%E0%B2%B0_%E0%B2%9C%E0%B2%BF%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%86",
+  "id": "uganiya-vasavadi-veerabhadreshwara-temple"
+ },
+ {
+  "name": "Male Mahadeshwara Temple",
+  "altNames": [],
+  "taluk": "Hanur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Male_Mahadeshwara_Hills",
+  "id": "male-mahadeshwara-temple"
+ },
+ {
+  "name": "Male Mahadeshwara Wildlife Sanctuary",
+  "altNames": [],
+  "taluk": "Hanur",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Male_Mahadeshwara_Wildlife_Sanctuary",
+  "id": "male-mahadeshwara-wildlife-sanctuary"
+ },
+ {
+  "name": "Nagamale and Salur Math",
+  "altNames": [],
+  "taluk": "Hanur",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://kn.wikipedia.org/wiki/%E0%B2%AE%E0%B2%B2%E0%B3%86_%E0%B2%AE%E0%B2%B9%E0%B2%A6%E0%B3%87%E0%B2%B6%E0%B3%8D%E0%B2%B5%E0%B2%B0_%E0%B2%AC%E0%B3%86%E0%B2%9F%E0%B3%8D%E0%B2%9F",
+  "id": "nagamale-mm-hills"
+ },
+ {
+  "name": "Ponnachi Betta",
+  "altNames": [],
+  "taluk": "Hanur",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ponnachi",
+  "id": "ponnachi-betta-hanur"
+ },
+ {
+  "name": "Bandalli Fort and Hill",
+  "altNames": [],
+  "taluk": "Kollegal (per Wikipedia and Deccan Herald; the Hanur taluk is a recent split)",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://www.deccanherald.com/content/207898/bandallis-forgotten-fort.html",
+  "id": "bandalli-fort-and-betta"
+ },
+ {
+  "name": "Gundal Dam",
+  "altNames": [],
+  "taluk": "Hanur",
+  "kind": "dam",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chamrajnagar.nic.in/en/tourist-place/gundal-dam/",
+  "id": "gundal-dam-hanur"
+ },
+ {
+  "name": "Hogenakkal Falls (Karnataka Side)",
+  "altNames": [],
+  "taluk": "Hanur (border with Tamil Nadu)",
+  "kind": "waterfall",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hogenakkal_Falls",
+  "id": "hogenakkal-falls-karnataka-side"
+ },
+ {
+  "name": "Gopinatham and the Mystery Trail Camp",
+  "altNames": [],
+  "taluk": "Hanur",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gopinatham",
+  "id": "gopinatham-mystery-trails"
+ },
+ {
+  "name": "Cauvery Wildlife Sanctuary (Chamarajanagar Section)",
+  "altNames": [],
+  "taluk": "Hanur",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Cauvery_Wildlife_Sanctuary",
+  "id": "cauvery-wildlife-sanctuary-mm-hills-range"
+ },
+ {
+  "name": "Bandipur National Park",
+  "altNames": [
+   "Bandipur Tiger Reserve"
+  ],
+  "taluk": "Gundlupet",
+  "kind": "wildlife",
+  "status": "merged-into:bandipur-national-park",
+  "reason": "Already a live place in the bandipur destination; not duplicated.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Gopalaswamy Betta",
+  "altNames": [
+   "Himavad Gopalaswamy Betta"
+  ],
+  "taluk": "Gundlupet",
+  "kind": "temple",
+  "status": "merged-into:himavad-gopalaswamy-betta",
+  "reason": "Already live in bandipur.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Hangala",
+  "altNames": [],
+  "taluk": "Gundlupet",
+  "kind": "village",
+  "status": "merged-into:himavad-gopalaswamy-betta",
+  "reason": "Only a village on the road to the hill; no separate attraction found.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Vijayanarayana Temple, Gundlupet",
+  "altNames": [],
+  "taluk": "Gundlupet",
+  "kind": "temple",
+  "status": "merged-into:vijayanarayana-temple-gundlupet",
+  "reason": "Already live.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Terakanambi temples",
+  "altNames": [],
+  "taluk": "Gundlupet",
+  "kind": "temple",
+  "status": "merged-into:terakanambi-temples",
+  "reason": "Already live.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Moolasthaneswara Temple, Terakanambi",
+  "altNames": [],
+  "taluk": "Gundlupet",
+  "kind": "temple",
+  "status": "merged-into:terakanambi-temples",
+  "reason": "Part of the live Terakanambi temples entry.",
+  "sourceUrl": "https://www.deccanherald.com/content/585007/a-journey-rich-stories.html"
+ },
+ {
+  "name": "Gundlupet flower fields",
+  "altNames": [],
+  "taluk": "Gundlupet",
+  "kind": "other",
+  "status": "merged-into:gundlupet-flower-fields",
+  "reason": "Already live.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Biligiriranga Swamy Temple Wildlife Sanctuary",
+  "altNames": [
+   "BR Hills",
+   "BRT Tiger Reserve"
+  ],
+  "taluk": "Chamarajanagar",
+  "kind": "wildlife",
+  "status": "merged-into:brt-tiger-reserve-and-wildlife-sanctuary",
+  "reason": "Same place as the written BRT entry.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Biligirirangana Betta",
+  "altNames": [
+   "BR Hills"
+  ],
+  "taluk": "Chamarajanagar",
+  "kind": "hill",
+  "status": "merged-into:biligiri-ranganatha-swamy-temple",
+  "reason": "Hill and temple covered together.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Male Mahadeshwara Hills",
+  "altNames": [
+   "MM Hills"
+  ],
+  "taluk": "Hanur",
+  "kind": "temple",
+  "status": "merged-into:male-mahadeshwara-temple",
+  "reason": "Written as the temple entry.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Hogenakal Falls",
+  "altNames": [
+   "Hogenakkal"
+  ],
+  "taluk": "Hanur",
+  "kind": "falls",
+  "status": "merged-into:hogenakkal-falls-karnataka-side",
+  "reason": "Written as the Karnataka-side entry.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Gaganachukki Falls",
+  "altNames": [],
+  "taluk": "Kollegal",
+  "kind": "falls",
+  "status": "merged-into:shivanasamudra-falls",
+  "reason": "Live in the mysuru destination; Gaganachukki and Bharachukki are part of that entry.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Barachukki Falls",
+  "altNames": [
+   "Bharachukki"
+  ],
+  "taluk": "Kollegal",
+  "kind": "falls",
+  "status": "merged-into:shivanasamudra-falls",
+  "reason": "Same; the viewpoint is mentioned in the dargah entry.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Shivanasamudra Falls",
+  "altNames": [],
+  "taluk": "Kollegal / Malavalli",
+  "kind": "falls",
+  "status": "merged-into:shivanasamudra-falls",
+  "reason": "Already live under mysuru; sources disagree whether it is Mandya or Chamarajanagar.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Kaveri Wildlife Sanctuary",
+  "altNames": [
+   "Cauvery Wildlife Sanctuary"
+  ],
+  "taluk": "Hanur",
+  "kind": "wildlife",
+  "status": "merged-into:cauvery-wildlife-sanctuary-mm-hills-range",
+  "reason": "Chamarajanagar section written; the Kanakapura part is live elsewhere.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Yelandur Heritage",
+  "altNames": [
+   "Yelandur"
+  ],
+  "taluk": "Yelandur",
+  "kind": "heritage",
+  "status": "merged-into:gaurishwara-temple-yelandur",
+  "reason": "Covered by the Yelandur entries.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Bale Mantapa (Gowrishwara)",
+  "altNames": [],
+  "taluk": "Yelandur",
+  "kind": "temple",
+  "status": "merged-into:gaurishwara-temple-yelandur",
+  "reason": "Same temple.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Honnametti Temple",
+  "altNames": [
+   "Honnametti"
+  ],
+  "taluk": "Kollegal",
+  "kind": "temple",
+  "status": "merged-into:honnametti-attikhane",
+  "reason": "Same area; Attikhane and Kattari Betta also merged.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Kattari Betta",
+  "altNames": [],
+  "taluk": "Kollegal",
+  "kind": "hill",
+  "status": "merged-into:honnametti-attikhane",
+  "reason": "Same ridge.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Mardane Gaib dargah",
+  "altNames": [],
+  "taluk": "Kollegal",
+  "kind": "shrine",
+  "status": "merged-into:dargah-mardane-gaib-shivanasamudra",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Amachavadi hero stones",
+  "altNames": [],
+  "taluk": "Chamarajanagar",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "Only a name in one list, no description found.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Panyada Hundi temple",
+  "altNames": [],
+  "taluk": "Chamarajanagar",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Name only in a source; no facts available.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Begur",
+  "altNames": [],
+  "taluk": "Gundlupet",
+  "kind": "village",
+  "status": "left-out",
+  "reason": "Village stub with no attraction described.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Kaggalada Hundi",
+  "altNames": [],
+  "taluk": "Gundlupet",
+  "kind": "village",
+  "status": "left-out",
+  "reason": "Name only; no facts.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Hanur Bettalli Maramma temple",
+  "altNames": [],
+  "taluk": "Hanur",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Only a mention of a five-day jatra in Kannada Wikipedia; too thin to write.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Kundura Betta",
+  "altNames": [],
+  "taluk": "Gundlupet",
+  "kind": "hill",
+  "status": "left-out",
+  "reason": "Single search snippet, nothing verifiable.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Aero-sports at Gundlupet",
+  "altNames": [],
+  "taluk": "Gundlupet",
+  "kind": "activity",
+  "status": "left-out",
+  "reason": "An activity listing, not a place.",
+  "sourceUrl": "https://karnatakatourism.org/en/experiences/aero-sports-at-gundlupet/"
+ },
+ {
+  "name": "Mysuru-Bandipur forest drive",
+  "altNames": [],
+  "taluk": "Gundlupet",
+  "kind": "activity",
+  "status": "left-out",
+  "reason": "An activity, not a place.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Kalale",
+  "altNames": [],
+  "taluk": "outside district",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "Not in Chamarajanagar district.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Palar blast memorial",
+  "altNames": [],
+  "taluk": "Hanur",
+  "kind": "memorial",
+  "status": "left-out",
+  "reason": "Single mention, no visitor information.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Gajanur",
+  "altNames": [],
+  "taluk": "Kollegal",
+  "kind": "unknown",
+  "status": "left-out",
+  "reason": "Requested, but not found in any source consulted; nothing invented.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ },
+ {
+  "name": "Heggavadi",
+  "altNames": [],
+  "taluk": "Chamarajanagar",
+  "kind": "village",
+  "status": "left-out",
+  "reason": "Village stub, no attraction found.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+ }
+]
