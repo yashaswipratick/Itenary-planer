@@ -1,0 +1,884 @@
+[
+ {
+  "name": "Shivappa Nayaka Palace",
+  "altNames": [
+   "Shivappa Nayaka Palace Museum"
+  ],
+  "taluk": "Shivamogga",
+  "kind": "museum",
+  "status": "written",
+  "placeId": "shivappa-nayaka-palace-shivamogga",
+  "destination": "shivamogga",
+  "reason": "",
+  "sourceUrl": "https://shimoga.nic.in/culture-heritage/"
+ },
+ {
+  "name": "Kote Seetharamanjaneya Temple",
+  "altNames": [
+   "Kote Anjaneya"
+  ],
+  "taluk": "Shivamogga",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "kote-seetharamanjaneya-temple",
+  "destination": "shivamogga",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shimoga_district"
+ },
+ {
+  "name": "Sacred Heart Church",
+  "altNames": [
+   "Sacred Heart Church Shivamogga"
+  ],
+  "taluk": "Shivamogga",
+  "kind": "heritage",
+  "status": "written",
+  "placeId": "sacred-heart-church-shivamogga",
+  "destination": "shivamogga",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shimoga_district"
+ },
+ {
+  "name": "Sakrebailu Elephant Camp",
+  "altNames": [
+   "Sakrebyle Elephant Camp"
+  ],
+  "taluk": "Shivamogga",
+  "kind": "wildlife",
+  "status": "written",
+  "placeId": "sakrebailu-elephant-camp",
+  "destination": "shivamogga",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/en/destinations/shivamogga"
+ },
+ {
+  "name": "Tyavarekoppa Lion and Tiger Safari",
+  "altNames": [
+   "Tavarekoppa",
+   "Shimoga Lion Safari"
+  ],
+  "taluk": "Shivamogga",
+  "kind": "wildlife",
+  "status": "written",
+  "placeId": "tyavarekoppa-lion-tiger-safari",
+  "destination": "shivamogga",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tyavarekoppa_Lion_and_Tiger_Safari"
+ },
+ {
+  "name": "Gajanur Dam (Tunga Dam)",
+  "altNames": [
+   "Tunga Dam"
+  ],
+  "taluk": "Shivamogga",
+  "kind": "dam",
+  "status": "written",
+  "placeId": "gajanur-dam",
+  "destination": "shivamogga",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shimoga_district"
+ },
+ {
+  "name": "Koodli (Tunga-Bhadra Confluence)",
+  "altNames": [
+   "Koodli",
+   "Koodali",
+   "Tunga Bhadra Sangama"
+  ],
+  "taluk": "Shivamogga",
+  "kind": "heritage",
+  "status": "written",
+  "placeId": "koodli-sangama",
+  "destination": "shivamogga",
+  "reason": "",
+  "sourceUrl": "https://shimoga.nic.in/culture-heritage/"
+ },
+ {
+  "name": "Mattur (Sanskrit Village)",
+  "altNames": [
+   "Mattur",
+   "Hosahalli"
+  ],
+  "taluk": "Shivamogga",
+  "kind": "village",
+  "status": "written",
+  "placeId": "mattur-sanskrit-village",
+  "destination": "shivamogga",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/en/destinations/shivamogga"
+ },
+ {
+  "name": "Shettihalli Wildlife Sanctuary",
+  "altNames": [],
+  "taluk": "Shivamogga",
+  "kind": "wildlife",
+  "status": "written",
+  "placeId": "shettihalli-wildlife-sanctuary",
+  "destination": "shivamogga",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shettihalli_Wildlife_Sanctuary"
+ },
+ {
+  "name": "Bhadra Dam (Lakkavalli)",
+  "altNames": [
+   "Lakkavalli Dam"
+  ],
+  "taluk": "Bhadravathi",
+  "kind": "dam",
+  "status": "written",
+  "placeId": "bhadra-dam",
+  "destination": "shivamogga",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bhadra_Dam"
+ },
+ {
+  "name": "Lakshmi Narasimha Temple, Bhadravati",
+  "altNames": [
+   "Bhadravathi Lakshminarasimha Temple"
+  ],
+  "taluk": "Bhadravathi",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "bhadravati-lakshmi-narasimha-temple",
+  "destination": "shivamogga",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lakshmi_Narasimha_Temple,_Bhadravati"
+ },
+ {
+  "name": "Jog Falls",
+  "altNames": [
+   "Gersoppa Falls",
+   "Joga Falls",
+   "Jogada Gundi"
+  ],
+  "taluk": "Sagara",
+  "kind": "falls",
+  "status": "written",
+  "placeId": "jog-falls",
+  "destination": "jog-sagar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shimoga_district"
+ },
+ {
+  "name": "Linganamakki Dam",
+  "altNames": [
+   "Sharavathi Dam",
+   "Linganamakki Reservoir"
+  ],
+  "taluk": "Sagara",
+  "kind": "dam",
+  "status": "written",
+  "placeId": "linganamakki-dam",
+  "destination": "jog-sagar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shimoga_district"
+ },
+ {
+  "name": "Sharavathi Valley Wildlife Sanctuary",
+  "altNames": [
+   "Sharavathi Wildlife Sanctuary"
+  ],
+  "taluk": "Sagara",
+  "kind": "wildlife",
+  "status": "written",
+  "placeId": "sharavathi-valley-wildlife-sanctuary",
+  "destination": "jog-sagar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sharavathi_LTM_Wildlife_Sanctuary"
+ },
+ {
+  "name": "Sigandur Chowdeshwari Temple",
+  "altNames": [
+   "Sigandur",
+   "Sigandur Cable Bridge",
+   "Holebagilu"
+  ],
+  "taluk": "Sagara",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "sigandur-chowdeshwari-temple",
+  "destination": "jog-sagar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sigandur"
+ },
+ {
+  "name": "Honnemaradu",
+  "altNames": [
+   "Honnemardu"
+  ],
+  "taluk": "Sagara",
+  "kind": "lake",
+  "status": "written",
+  "placeId": "honnemaradu",
+  "destination": "jog-sagar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sagara,_Karnataka"
+ },
+ {
+  "name": "Keladi Rameshwara Temple and Museum",
+  "altNames": [
+   "Keladi",
+   "Keladi Museum",
+   "Keladi Shivappa Nayaka Museum"
+  ],
+  "taluk": "Sagara",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "keladi-rameshwara-temple",
+  "destination": "jog-sagar",
+  "reason": "",
+  "sourceUrl": "https://shimoga.nic.in/culture-heritage/"
+ },
+ {
+  "name": "Ikkeri Aghoreshwara Temple",
+  "altNames": [
+   "Ikkeri"
+  ],
+  "taluk": "Sagara",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "ikkeri-aghoreshwara-temple",
+  "destination": "jog-sagar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ikkeri"
+ },
+ {
+  "name": "Varadamoola",
+  "altNames": [
+   "Varadamula"
+  ],
+  "taluk": "Sagara",
+  "kind": "other",
+  "status": "written",
+  "placeId": "varadamoola",
+  "destination": "jog-sagar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sagara,_Karnataka"
+ },
+ {
+  "name": "Dabbe Falls",
+  "altNames": [
+   "Dabbe Waterfalls",
+   "Dabbe Abbi"
+  ],
+  "taluk": "Sagara",
+  "kind": "falls",
+  "status": "written",
+  "placeId": "dabbe-falls",
+  "destination": "jog-sagar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shimoga_district"
+ },
+ {
+  "name": "Nadakalasi Hoysala Temples",
+  "altNames": [
+   "Kalasi",
+   "Nadakalasi",
+   "Nadakalase"
+  ],
+  "taluk": "Sagara",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "nadakalasi-temples",
+  "destination": "jog-sagar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sagara,_Karnataka"
+ },
+ {
+  "name": "Sagara Marikamba Temple",
+  "altNames": [
+   "Marikamba Temple Sagara"
+  ],
+  "taluk": "Sagara",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "sagara-marikamba-temple",
+  "destination": "jog-sagar",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sagara,_Karnataka"
+ },
+ {
+  "name": "Kanoor Fort",
+  "altNames": [
+   "Kanoor",
+   "Keladi Kote"
+  ],
+  "taluk": "Sagara",
+  "kind": "fort",
+  "status": "written",
+  "placeId": "kanoor-fort",
+  "destination": "jog-sagar",
+  "reason": "",
+  "sourceUrl": "https://shimoga.nic.in/culture-heritage/"
+ },
+ {
+  "name": "Ninasam, Heggodu",
+  "altNames": [
+   "NINASAM",
+   "Neenasam",
+   "Heggodu",
+   "Heggadu"
+  ],
+  "taluk": "Sagara",
+  "kind": "other",
+  "status": "written",
+  "placeId": "neenasam-heggodu",
+  "destination": "jog-sagar",
+  "reason": "",
+  "sourceUrl": "https://shimoga.nic.in/culture-heritage/"
+ },
+ {
+  "name": "Agumbe and Sunset Point",
+  "altNames": [
+   "Agumbe Sunset Point",
+   "Sunset Point Agumbe",
+   "Cherrapunji of the South"
+  ],
+  "taluk": "Thirthahalli",
+  "kind": "hill",
+  "status": "written",
+  "placeId": "agumbe",
+  "destination": "agumbe-thirthahalli",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Agumbe"
+ },
+ {
+  "name": "Agumbe Rainforest Research Station",
+  "altNames": [
+   "ARRS"
+  ],
+  "taluk": "Thirthahalli",
+  "kind": "wildlife",
+  "status": "written",
+  "placeId": "agumbe-rainforest-research-station",
+  "destination": "agumbe-thirthahalli",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Agumbe"
+ },
+ {
+  "name": "Barkana Falls",
+  "altNames": [
+   "Barkana Waterfalls",
+   "Barkana"
+  ],
+  "taluk": "Thirthahalli",
+  "kind": "falls",
+  "status": "written",
+  "placeId": "barkana-falls",
+  "destination": "agumbe-thirthahalli",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Barkana_Falls"
+ },
+ {
+  "name": "Onake Abbi (Vanake Abbey) Falls",
+  "altNames": [
+   "Vanake Abbi",
+   "Onake Abbi"
+  ],
+  "taluk": "Thirthahalli",
+  "kind": "falls",
+  "status": "written",
+  "placeId": "vanake-abbey-falls",
+  "destination": "agumbe-thirthahalli",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shimoga_district"
+ },
+ {
+  "name": "Narasimha Parvatha",
+  "altNames": [
+   "Narasimha Parvata"
+  ],
+  "taluk": "Thirthahalli",
+  "kind": "trek",
+  "status": "written",
+  "placeId": "narasimha-parvatha",
+  "destination": "agumbe-thirthahalli",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Narasimha_Parvatha"
+ },
+ {
+  "name": "Kundadri Hill",
+  "altNames": [
+   "Kundadri Betta"
+  ],
+  "taluk": "Thirthahalli",
+  "kind": "hill",
+  "status": "written",
+  "placeId": "kundadri-hill",
+  "destination": "agumbe-thirthahalli",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kundadri"
+ },
+ {
+  "name": "Kavaledurga Fort",
+  "altNames": [
+   "Kavaledurga",
+   "Bhuvanagiri"
+  ],
+  "taluk": "Thirthahalli",
+  "kind": "fort",
+  "status": "written",
+  "placeId": "kavaledurga-fort",
+  "destination": "agumbe-thirthahalli",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/en/attractions/kavaledurga-fort"
+ },
+ {
+  "name": "Ambuthirtha",
+  "altNames": [
+   "Ambuteertha",
+   "Ambutheertha"
+  ],
+  "taluk": "Thirthahalli",
+  "kind": "other",
+  "status": "written",
+  "placeId": "ambuthirtha",
+  "destination": "agumbe-thirthahalli",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shimoga_district"
+ },
+ {
+  "name": "Achakanya Falls",
+  "altNames": [
+   "Achakanya Abbey"
+  ],
+  "taluk": "Thirthahalli",
+  "kind": "falls",
+  "status": "written",
+  "placeId": "achakanya-falls",
+  "destination": "agumbe-thirthahalli",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shimoga_district"
+ },
+ {
+  "name": "Mandagadde Bird Sanctuary",
+  "altNames": [
+   "Mandagadde"
+  ],
+  "taluk": "Thirthahalli",
+  "kind": "wildlife",
+  "status": "written",
+  "placeId": "mandagadde-bird-sanctuary",
+  "destination": "shivamogga",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mandagadde_Bird_Sanctuary"
+ },
+ {
+  "name": "Kodachadri",
+  "altNames": [
+   "Kodachadri Peak",
+   "Kodachadri Hills"
+  ],
+  "taluk": "Hosanagara",
+  "kind": "hill",
+  "status": "written",
+  "placeId": "kodachadri",
+  "destination": "hosanagara-kodachadri",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodachadri"
+ },
+ {
+  "name": "Hidlumane Falls",
+  "altNames": [
+   "Hidlamane Falls"
+  ],
+  "taluk": "Hosanagara",
+  "kind": "falls",
+  "status": "written",
+  "placeId": "hidlumane-falls",
+  "destination": "hosanagara-kodachadri",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shimoga_district"
+ },
+ {
+  "name": "Kunchikal Falls",
+  "altNames": [
+   "Kunchikal Abbey",
+   "Mani Dam"
+  ],
+  "taluk": "Hosanagara",
+  "kind": "falls",
+  "status": "written",
+  "placeId": "kunchikal-falls",
+  "destination": "hosanagara-kodachadri",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kunchikal_Falls"
+ },
+ {
+  "name": "Nagara (Bidanur) Fort and Devaganga Tank",
+  "altNames": [
+   "Bidanur",
+   "Nagara Neelakanteshwara Temple",
+   "Nagara Venkataramana Temple",
+   "Hyder Ali Tank Nagara"
+  ],
+  "taluk": "Hosanagara",
+  "kind": "fort",
+  "status": "written",
+  "placeId": "nagara-fort",
+  "destination": "hosanagara-kodachadri",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nagara,_Karnataka"
+ },
+ {
+  "name": "Humcha Panchakuta Basadi",
+  "altNames": [
+   "Humcha",
+   "Hombuja"
+  ],
+  "taluk": "Hosanagara",
+  "kind": "heritage",
+  "status": "written",
+  "placeId": "humcha-panchakuta-basadi",
+  "destination": "hosanagara-kodachadri",
+  "reason": "",
+  "sourceUrl": "https://shimoga.nic.in/culture-heritage/"
+ },
+ {
+  "name": "Humcha Padmavati Temple and Jain Matha",
+  "altNames": [
+   "Hombuja Jain Math"
+  ],
+  "taluk": "Hosanagara",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "humcha-padmavati-temple",
+  "destination": "hosanagara-kodachadri",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Humcha"
+ },
+ {
+  "name": "Ramachandrapura Math",
+  "altNames": [
+   "Ramachandrapura Matha"
+  ],
+  "taluk": "Hosanagara",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "ramachandrapura-math",
+  "destination": "hosanagara-kodachadri",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hosanagara"
+ },
+ {
+  "name": "Arasalu Malgudi Days Railway Museum",
+  "altNames": [
+   "Arasalu Railway Station",
+   "Malgudi Museum"
+  ],
+  "taluk": "Hosanagara",
+  "kind": "museum",
+  "status": "written",
+  "placeId": "arasalu-rail-museum",
+  "destination": "hosanagara-kodachadri",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/en/attractions/arasalu-railway-station-iconic-malgudi-days-museum"
+ },
+ {
+  "name": "Talagunda Pranaveshwara Temple and Kadamba Pillar",
+  "altNames": [
+   "Talgunda",
+   "Talagunda Pillar Inscription",
+   "Kadamba Inscription"
+  ],
+  "taluk": "Shikaripura",
+  "kind": "heritage",
+  "status": "written",
+  "placeId": "talagunda-pranaveshwara-temple",
+  "destination": "shikaripura-sorab",
+  "reason": "",
+  "sourceUrl": "https://shimoga.nic.in/culture-heritage/"
+ },
+ {
+  "name": "Balligavi Kedareshwara and Tripurantakeshwara Temples",
+  "altNames": [
+   "Balligave",
+   "Belligavi",
+   "Balligavi Tripurantakeshwara Temple",
+   "Udugani"
+  ],
+  "taluk": "Shikaripura",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "balligavi-kedareshwara-temple",
+  "destination": "shikaripura-sorab",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Balligavi"
+ },
+ {
+  "name": "Bandalike",
+  "altNames": [
+   "Bandalika",
+   "Bandalike Shantala Temple"
+  ],
+  "taluk": "Shikaripura",
+  "kind": "heritage",
+  "status": "written",
+  "placeId": "bandalike",
+  "destination": "shikaripura-sorab",
+  "reason": "",
+  "sourceUrl": "https://shimoga.nic.in/culture-heritage/"
+ },
+ {
+  "name": "Chandragutti Renukamba Temple and Fort",
+  "altNames": [
+   "Chandragutti Fort",
+   "Chandragutti Renukamba Temple",
+   "Renukamba Temple Sorab"
+  ],
+  "taluk": "Sorab",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "chandragutti",
+  "destination": "shikaripura-sorab",
+  "reason": "",
+  "sourceUrl": "https://shimoga.nic.in/culture-heritage/"
+ },
+ {
+  "name": "Kubatur Kedareshwara Temple",
+  "altNames": [
+   "Kubetoor",
+   "Kubetur"
+  ],
+  "taluk": "Sorab",
+  "kind": "temple",
+  "status": "written",
+  "placeId": "kubatur-kedareshwara-temple",
+  "destination": "shikaripura-sorab",
+  "reason": "",
+  "sourceUrl": "https://shimoga.nic.in/culture-heritage/"
+ },
+ {
+  "name": "Gudavi Bird Sanctuary",
+  "altNames": [
+   "Gudavi"
+  ],
+  "taluk": "Sorab",
+  "kind": "wildlife",
+  "status": "written",
+  "placeId": "gudavi-bird-sanctuary",
+  "destination": "shikaripura-sorab",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gudavi_Bird_Sanctuary"
+ },
+ {
+  "name": "Anjanapura Reservoir",
+  "altNames": [
+   "Anjanapura Dam"
+  ],
+  "taluk": "Shikaripura",
+  "kind": "dam",
+  "status": "written",
+  "placeId": "anjanapura-reservoir",
+  "destination": "shikaripura-sorab",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shikaripura"
+ },
+ {
+  "name": "Keladi Museum",
+  "altNames": [],
+  "taluk": "Sagara",
+  "kind": "museum",
+  "status": "merged-into:keladi-rameshwara-temple",
+  "reason": "Same village; museum listed by district site",
+  "sourceUrl": "https://shimoga.nic.in/culture-heritage/"
+ },
+ {
+  "name": "Sigandur Cable Bridge",
+  "altNames": [],
+  "taluk": "Sagara",
+  "kind": "other",
+  "status": "merged-into:sigandur-chowdeshwari-temple",
+  "reason": "Not confirmed by any fetched page; crossing details left to local check",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sigandur"
+ },
+ {
+  "name": "Hyder Ali Tank Nagara / Neelakanteshwara / Venkataramana temples",
+  "altNames": [],
+  "taluk": "Hosanagara",
+  "kind": "heritage",
+  "status": "merged-into:nagara-fort",
+  "reason": "Listed together in Nagara article",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nagara,_Karnataka"
+ },
+ {
+  "name": "Mani Dam",
+  "altNames": [],
+  "taluk": "Hosanagara",
+  "kind": "dam",
+  "status": "merged-into:kunchikal-falls",
+  "reason": "Only mentioned as the cause of reduced flow at Kunchikal",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kunchikal_Falls"
+ },
+ {
+  "name": "Chakra Dam",
+  "altNames": [],
+  "taluk": "Hosanagara",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "Low confidence; one travel blog lists it as closed; Honnemaradu entry covers the backwater",
+  "sourceUrl": "https://www.enidhi.net/2024/05/shivamogga-district-attractions.html"
+ },
+ {
+  "name": "Savehaklu Dam",
+  "altNames": [],
+  "taluk": "Hosanagara",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "Low confidence; no page confirming it as a visitor site",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Sunset Point Agumbe",
+  "altNames": [],
+  "taluk": "Thirthahalli",
+  "kind": "viewpoint",
+  "status": "merged-into:agumbe",
+  "reason": "Described in the Agumbe article",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Agumbe"
+ },
+ {
+  "name": "Doddamane Agumbe (Malgudi Days house)",
+  "altNames": [],
+  "taluk": "Thirthahalli",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "Only one travel blog; no encyclopaedic or official confirmation",
+  "sourceUrl": "https://www.enidhi.net/2024/05/shivamogga-district-attractions.html"
+ },
+ {
+  "name": "Sirimane Falls",
+  "altNames": [],
+  "taluk": "Thirthahalli",
+  "kind": "falls",
+  "status": "left-out",
+  "reason": "Wikipedia places it at Kigga near Sringeri in Chikkamagaluru district, not Shivamogga",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sirimane_Falls"
+ },
+ {
+  "name": "Shettihalli Rosary Church (Floating Church)",
+  "altNames": [],
+  "taluk": "Shivamogga",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "In Hassan district and already live as shettihalli-rosary-church (Sakleshpur)",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Bhadra Wildlife Sanctuary",
+  "altNames": [],
+  "taluk": "Bhadravathi",
+  "kind": "wildlife",
+  "status": "left-out",
+  "reason": "Already live as bhadra-wildlife-sanctuary (Chikkamagaluru)",
+  "sourceUrl": "https://shimoga.nic.in/culture-heritage/"
+ },
+ {
+  "name": "Thirthahalli Rameshwara Temple",
+  "altNames": [],
+  "taluk": "Thirthahalli",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "No page found naming it with identity or history",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Kollur Mookambika Temple / Mookambika Wildlife Sanctuary",
+  "altNames": [],
+  "taluk": "Hosanagara border",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Covered in the Udupi pack (kollur-mookambika-temple, mookambika-wildlife-sanctuary)",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Banavasi Madhukeshwara Temple",
+  "altNames": [],
+  "taluk": "Sorab border",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "In Uttara Kannada; covered in that pack",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Jog Falls (Uttara Kannada side)",
+  "altNames": [],
+  "taluk": "Sagara",
+  "kind": "falls",
+  "status": "merged-into:jog-falls",
+  "reason": "Same falls; the Uttara Kannada side (British Bungalow viewpoint) is described in the Jog Falls notes",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jog_Falls"
+ },
+ {
+  "name": "Ganapathi lake temple and mosque, Sagara",
+  "altNames": [],
+  "taluk": "Sagara",
+  "kind": "temple",
+  "status": "merged-into:sagara-marikamba-temple",
+  "reason": "Mentioned in same Sagara article",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sagara,_Karnataka"
+ },
+ {
+  "name": "Nyamati windmills",
+  "altNames": [],
+  "taluk": "",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "Not confirmed in Shivamogga (Honnali/Davanagere side); one blog only",
+  "sourceUrl": "https://www.enidhi.net/2024/05/shivamogga-district-attractions.html"
+ },
+ {
+  "name": "Ambligola Dam / Hirebhaskara Dam / Gondi check dam",
+  "altNames": [],
+  "taluk": "Sagara/Bhadravathi",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "Only named in lists with no visit detail",
+  "sourceUrl": "https://www.enidhi.net/2024/05/shivamogga-district-attractions.html"
+ },
+ {
+  "name": "Muppane ferry point / Talasi Abbi / Jogi Gundi falls / Nipli Husur falls",
+  "altNames": [],
+  "taluk": "",
+  "kind": "falls",
+  "status": "left-out",
+  "reason": "One travel blog only, no second source",
+  "sourceUrl": "https://www.enidhi.net/2024/05/shivamogga-district-attractions.html"
+ },
+ {
+  "name": "Guliguli Shankara Temple",
+  "altNames": [],
+  "taluk": "",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "One travel blog only",
+  "sourceUrl": "https://www.enidhi.net/2024/05/shivamogga-district-attractions.html"
+ },
+ {
+  "name": "Sorab Ranganathaswamy Temple",
+  "altNames": [],
+  "taluk": "Sorab",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Only named in a search snippet from a local site that could not be fetched; unverified",
+  "sourceUrl": "https://shivamogga.org/?p=5233"
+ },
+ {
+  "name": "Kavishaila (Kuvempu's home) and Kuppalli",
+  "altNames": [],
+  "taluk": "Thirthahalli",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "Named by tourism pages as nearby but not researched in detail; confirm locally",
+  "sourceUrl": "https://karnatakatourism.org/en/attractions/kavaledurga-fort"
+ },
+ {
+  "name": "Varadapura / Shettisara / Handigodu",
+  "altNames": [],
+  "taluk": "Sagara",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "Minor shrines or items in the Sagara article without visitor detail",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sagara,_Karnataka"
+ }
+]

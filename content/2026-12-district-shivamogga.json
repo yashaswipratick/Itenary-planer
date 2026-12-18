@@ -1,0 +1,1958 @@
+{
+ "destinations": [
+  {
+   "id": "shivamogga",
+   "fields": {
+    "name": "Shivamogga and the Tunga Valley",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Shivamogga",
+    "tagline": "District capital on the Tunga, with a Nayaka palace, an elephant camp and river-island birds",
+    "summary": "Shivamogga, nicknamed the Gateway to Malnad, sits on the Tunga river at the edge of the Western Ghats. In the city are the palace of the Keladi ruler Shivappa Nayaka and the Seetharamanjaneya temple beside it. Within about 30 km are the Sakrebailu elephant camp, the Tyavarekoppa lion and tiger safari, the Gajanur dam, the Tunga-Bhadra confluence at Koodli and the Sanskrit-speaking village of Mattur. Bhadravati, 20 km east, has a Hoysala temple, and the Shettihalli sanctuary lies to the west.",
+    "bestTime": "October to February is dry and comfortable; June to September is green and wet (the city averages about 730 mm a year, mostly June to early October). April and May are the hottest months, often above 35 C. Check opening hours locally: the elephant camp is a morning visit.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Shimoga"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shivappa_Nayaka_Palace_in_Shivamogga.JPG",
+    "caption": "The Shivappa Nayaka Palace, now a museum, in Shivamogga"
+   }
+  },
+  {
+   "id": "jog-sagar",
+   "fields": {
+    "name": "Jog Falls and Sagar",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Shivamogga",
+    "tagline": "India's most famous segmented waterfall, with the old Keladi Nayaka capitals nearby",
+    "summary": "The Sharavathi river drops about 253 m at Jog Falls, splitting into the four cascades known as Raja, Rani, Roarer and Rocket. Around it are the Linganamakki reservoir, the Sharavathi sanctuary, the island-like temple village of Sigandur and the backwater at Honnemaradu. Sagar town is the base for the Keladi Nayaka heritage at Keladi and Ikkeri, the Hoysala temples of Nadakalasi and the forest falls of Dabbe. The falls are shared with Uttara Kannada, where the British Bungalow viewpoint stands.",
+    "bestTime": "July to September for full flow (the falls can be thin in the dry season and the main viewpoint area has had closures for works, so check locally). October to January is clear and pleasant for the reservoir, temples and Keladi; March to May is hot.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Jog_Falls"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jog_Falls_-_September_2024_20.jpg",
+    "caption": "Jog Falls in the monsoon"
+   }
+  },
+  {
+   "id": "agumbe-thirthahalli",
+   "fields": {
+    "name": "Agumbe and Thirthahalli",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Shivamogga",
+    "tagline": "The rainforest village called the Cherrapunji of the South, with falls, hill forts and a river island of birds",
+    "summary": "Agumbe, at about 660 m in Thirthahalli taluk, is a tiny rainforest village with an average of about 7,600 mm of rain a year, a king cobra research station, a sunset viewpoint and the Barkana and Onake Abbi falls. Around Thirthahalli town are Kavaledurga fort, Kundadri hill with its Jain temple, the falls at Achakanya, the Ambuthirtha source of the Sharavathi and the Mandagadde bird island on the Tunga. Narasimha Parvatha, a Western Ghats peak reached from the Agumbe side, is included here too.",
+    "bestTime": "June to September is the rain-forest season (very heavy rain, leeches, falls in full flow); October to February is clear for treks, views and sunsets. Mandagadde is best from July to September when birds nest. Agumbe often sits in fog and rain: check road and weather before driving the ghat road.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Agumbe"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:At_the_top_(51993730062).jpg",
+    "caption": "The view from Narasimha Parvatha near Agumbe"
+   }
+  },
+  {
+   "id": "hosanagara-kodachadri",
+   "fields": {
+    "name": "Hosanagara and Kodachadri",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Shivamogga",
+    "tagline": "Kodachadri peak, the falls beneath it and the last Keladi capital at Nagara",
+    "summary": "Hosanagara taluk lies in the Western Ghats west of Shivamogga. Kodachadri, at 1,343 m the highest peak in the district, rises behind Kollur and is a famous trek and jeep route. Hidlumane and Kunchikal falls drop from the same forested hills. Nagara, once Bidanur, was the last capital of the Keladi Nayakas and has a fort on a small hill. Humcha is an old Jain pilgrimage centre of the Santara kings, and Arasalu's old railway station is a museum for the Malgudi Days television series.",
+    "bestTime": "October to February for the Kodachadri trek and views; the monsoon (June to September) brings full falls but leeches, slippery paths and heavy rain, and the forest department regulates trekking. Kunchikal and Hidlumane have the most water in July to September.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kodachadri"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KODACHADRI.jpg",
+    "caption": "The Kodachadri ridge"
+   }
+  },
+  {
+   "id": "shikaripura-sorab",
+   "fields": {
+    "name": "Shikaripura, Sorab and Balligavi",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Shivamogga",
+    "tagline": "Kadamba inscriptions, Chalukyan temples and a rocky goddess hill in the northern taluks",
+    "summary": "The northern taluks of Shivamogga district were once Kadamba and Chalukya country. Talagunda has a 5th-century Kadamba pillar inscription beside the Pranaveshwara temple; nearby Balligavi was a major temple and learning centre with the Kedareshwara and Tripurantakeshwara temples. Further on are the Kadamba-style shrines of Bandalike, the Chalukyan Kedareshwara temple at Kubatur, the Renukamba temple and fort at Chandragutti, the Gudavi bird sanctuary and the Anjanapura reservoir.",
+    "bestTime": "October to February is the comfortable season for temple-hopping in the drier north; the plains are hot from March to May. Gudavi is best in the monsoon and post-monsoon months when the seasonal lake holds water and birds nest.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Balligavi"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frontal_view_of_Kedareshvara_temple_(late_11th_century)_at_Balligavi.JPG",
+    "caption": "The Kedareshvara temple at Balligavi"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "shivappa-nayaka-palace-shivamogga",
+   "destinationId": "shivamogga",
+   "fields": {
+    "name": "Shivappa Nayaka Palace",
+    "area": "Shivamogga city",
+    "circuit": "Shivamogga and Tunga",
+    "tags": [
+     "heritage",
+     "palace",
+     "museum",
+     "history"
+    ],
+    "crowd": "Quiet; a short stop for most visitors",
+    "duration": "About 1 hour",
+    "overview": "The palace of the Keladi ruler Shivappa Nayaka stands on the bank of the Tunga in the middle of Shivamogga. The district site describes it as a museum of Keladi-period carvings and idols.",
+    "whyFamous": "Shivappa Nayaka (1618 to 1660) is remembered as the greatest administrator of the Keladi Nayakas, who ruled this Malnad region before Hyder Ali took it in 1763. The palace is the best place in the district capital to see his dynasty's carving, and the Kote Seetharamanjaneya temple is right beside it.",
+    "bestTime": "October to February is cooler for walking around the city. Museums can close one day a week; check locally.",
+    "notes": "Sources disagree on the century of construction (17th per the district Wikipedia article, 16th per the district site). Opening hours and ticket details were not confirmed: check locally. The Kote Seetharamanjaneya temple is next door.",
+    "mapQuery": "Shivappa Nayaka Palace, Shivamogga",
+    "nearby": [
+     "kote-seetharamanjaneya-temple",
+     "sacred-heart-church-shivamogga"
+    ],
+    "history": "Shivappa Nayaka ascended the throne in 1645 and ruled until 1660. Under him the Keladi kingdom reached its peak, covering coastal, hill and some interior districts of present Karnataka, and he introduced a revenue settlement called Sist. The district Wikipedia article says the palace was built in the 17th century; the district government site calls it 16th-century, so treat the exact period as uncertain.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Shivappa_Nayaka"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shivappa_Nayaka_Palace_in_Shivamogga.JPG",
+     "caption": "Front hall of the Shivappa Nayaka Palace museum"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shivappa_Nayaka_Palace_and_garden.JPG",
+     "caption": "The palace buildings and garden"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sculpture_of_Nandi_the_bull_at_the_Shivappa_Nayaka_Palace_grounds.JPG",
+     "caption": "Nandi sculpture in the palace grounds"
+    }
+   ]
+  },
+  {
+   "id": "kote-seetharamanjaneya-temple",
+   "destinationId": "shivamogga",
+   "fields": {
+    "name": "Kote Seetharamanjaneya Temple",
+    "area": "Shivamogga city",
+    "circuit": "Shivamogga and Tunga",
+    "tags": [
+     "temple",
+     "heritage",
+     "city"
+    ],
+    "crowd": "Busiest on festival days; quiet otherwise",
+    "duration": "30 minutes",
+    "overview": "A temple of the Seetharamanjaneya name (Rama, Sita and Anjaneya), standing beside the Shivappa Nayaka palace in Shivamogga.",
+    "whyFamous": "The district Wikipedia article names it as the temple beside Shivappa Nayaka's palace; together they make the heritage core of the city.",
+    "bestTime": "Any time of year; mornings are quieter.",
+    "notes": "A thin entry: the district article gives only its position next to the palace. Dress modestly and remove footwear. Verify timings locally.",
+    "mapQuery": "Kote Seetharamanjaneya Temple, Shivamogga",
+    "nearby": [
+     "shivappa-nayaka-palace-shivamogga"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_view_of_Kote_Seetharamanjaneya_Temple,_Shimoga.jpg",
+     "caption": "Front view of the Kote Seetharamanjaneya Temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_view_of_Kote_Seetharamanjaneya_Temple,_Shimoga.jpg",
+     "caption": "The temple and its forecourt"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "sacred-heart-church-shivamogga",
+   "destinationId": "shivamogga",
+   "fields": {
+    "name": "Sacred Heart Church",
+    "area": "Shivamogga city",
+    "circuit": "Shivamogga and Tunga",
+    "tags": [
+     "church",
+     "architecture",
+     "city"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A large Catholic church in Shivamogga city, built in Roman and Gothic styles according to the district Wikipedia article, which dates it to the 1990s.",
+    "whyFamous": "It is one of the city's landmark buildings and the district article calls it the second largest church in Asia, a claim worth treating as local pride rather than a verified ranking. The district site lists a city-centre church under the name Saint Thomas Church with a similar claim, so confirm which church you are visiting.",
+    "bestTime": "Any time of year; services are the main reason it is busy.",
+    "notes": "The district article gives the 1990s date and styles; the size claims differ between sources and are not verified. Be respectful during services.",
+    "mapQuery": "Sacred Heart Church, Shivamogga",
+    "nearby": [
+     "shivappa-nayaka-palace-shivamogga"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sacred_Heart_Church_Shimoga_2204.JPG",
+     "caption": "Sacred Heart Church, Shivamogga"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "sakrebailu-elephant-camp",
+   "destinationId": "shivamogga",
+   "fields": {
+    "name": "Sakrebailu Elephant Camp",
+    "area": "Gajanur road, 14 km from Shivamogga",
+    "circuit": "Shivamogga and Tunga",
+    "tags": [
+     "wildlife",
+     "elephants",
+     "family",
+     "river"
+    ],
+    "crowd": "Moderate; busiest at weekends and holidays",
+    "duration": "2 hours",
+    "overview": "A forest-department camp for captive elephants on the bank of the Tunga, about 1 km from Gajanur. Visitors come in the morning to watch the elephants being fed and bathed in the river.",
+    "whyFamous": "It is one of the few places in the district where you can see working elephants up close. Karnataka Tourism lists it among the district's highlights, and Jungle Lodges runs a stay beside the camp.",
+    "bestTime": "October to March for comfortable weather. The elephants are at the camp only in the morning, so arrive early.",
+    "notes": "Travel sites give the visiting window as roughly 8:30 to 11 or 11:30 in the morning, with the bathing session as the main draw; fees and elephant rides differ by source, so check locally before going. Camp activity can change with the elephants' schedule.",
+    "mapQuery": "Sakrebailu Elephant Camp, Shivamogga",
+    "nearby": [
+     "gajanur-dam",
+     "mandagadde-bird-sanctuary",
+     "tyavarekoppa-lion-tiger-safari"
+    ],
+    "history": "The Gajanur Wikipedia article describes it as an elephant training camp on the banks of the Tunga, about 1 km from Gajanur and 15 km from Mandagadde.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gajanur,_Shimoga"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Captive_elephants_Sakrebyle_Elephant_camp_DSCN9290.JPG",
+     "caption": "Captive elephants at the Sakrebyle elephant camp"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_Sanctuary.jpg",
+     "caption": "An elephant with its mahout in the water"
+    }
+   ]
+  },
+  {
+   "id": "tyavarekoppa-lion-tiger-safari",
+   "destinationId": "shivamogga",
+   "fields": {
+    "name": "Tyavarekoppa Lion and Tiger Safari",
+    "area": "Tyavarekoppa, 10 km from Shivamogga",
+    "circuit": "Shivamogga and Tunga",
+    "tags": [
+     "wildlife",
+     "safari",
+     "family",
+     "zoo"
+    ],
+    "crowd": "Moderate; busier on weekends and holidays",
+    "duration": "2 to 3 hours",
+    "overview": "A 250-hectare safari park about 10 km from Shivamogga city where Asiatic lions, Bengal tigers and leopards are kept in separate enclosures and seen from a guided vehicle.",
+    "whyFamous": "It opened in 1988 and is Karnataka's second safari park after the one at Bannerghatta near Bengaluru. Besides the big cats it keeps a range of other animals and displays several bird species in cages.",
+    "bestTime": "October to March for comfortable weather; mornings are best.",
+    "notes": "This is a captive-animal park rather than a wild safari. Safari timings, closing day and fees were not found in a dated source: check locally.",
+    "mapQuery": "Tyavarekoppa Lion and Tiger Safari, Shivamogga",
+    "nearby": [
+     "sakrebailu-elephant-camp",
+     "mandagadde-bird-sanctuary"
+    ],
+    "history": "The Wikipedia article states it was started in 1988, covers 250 hectares and lies about 10 km from Shivamogga city.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Tyavarekoppa_Lion_and_Tiger_Safari"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:BengalTiger_Tyavarekoppa_07.jpg",
+     "caption": "Bengal tigers at Tyavarekoppa"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asiaticlion_Tyavarekoppa_12.jpg",
+     "caption": "A lion at the Tyavarekoppa safari"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:SpottedDeer_Tyavarekoppa_06.jpg",
+     "caption": "Spotted deer at Tyavarekoppa"
+    }
+   ]
+  },
+  {
+   "id": "gajanur-dam",
+   "destinationId": "shivamogga",
+   "fields": {
+    "name": "Gajanur Dam (Tunga Dam)",
+    "area": "Gajanur, 12 km from Shivamogga",
+    "circuit": "Shivamogga and Tunga",
+    "tags": [
+     "dam",
+     "river",
+     "views",
+     "picnic"
+    ],
+    "crowd": "Quiet except at weekends",
+    "duration": "1 hour",
+    "overview": "The dam across the Tunga at Gajanur supplies drinking water to Shivamogga and irrigation to the district. It is 532 m long with a full reservoir level of 583.04 m.",
+    "whyFamous": "It is the city's water source and an easy stop to combine with the nearby Sakrebailu elephant camp. In peak monsoon some of its water is pumped across to the Bhadra dam.",
+    "bestTime": "Monsoon and just after (July to November) for full water.",
+    "notes": "Entry rules and viewing areas are not confirmed in the sources: check locally. Swimming in reservoirs is unsafe.",
+    "mapQuery": "Gajanur Dam, Shivamogga",
+    "nearby": [
+     "sakrebailu-elephant-camp",
+     "mandagadde-bird-sanctuary"
+    ],
+    "history": "The dam was planned for 12 TMC ft of storage but built with a gross capacity of 3.24 TMC ft, according to the Gajanur Wikipedia article.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gajanur,_Shimoga"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gajanur_dam.jpg",
+     "caption": "The Gajanur reservoir at dusk"
+    }
+   ]
+  },
+  {
+   "id": "koodli-sangama",
+   "destinationId": "shivamogga",
+   "fields": {
+    "name": "Koodli (Tunga-Bhadra Confluence)",
+    "area": "Koodli, 16 km from Shivamogga",
+    "circuit": "Shivamogga and Tunga",
+    "tags": [
+     "river",
+     "pilgrimage",
+     "temple",
+     "confluence"
+    ],
+    "crowd": "Quiet; busier on festival days",
+    "duration": "1 hour",
+    "overview": "The village where the Tunga and Bhadra rivers meet to form the Tungabhadra, 16 km from Shivamogga. A Smartha monastery and several old temples stand at the confluence.",
+    "whyFamous": "Koodli means confluence in Kannada. The Tungabhadra that begins here flows east past Hampi, and the confluence is a small pilgrimage site with a monastery founded in the 16th century.",
+    "bestTime": "October to February; the rivers are fullest after the monsoon.",
+    "notes": "The district site calls it Koodali and mentions several temples; individual temples were not separately verified. Do not bathe at the confluence in high flow.",
+    "mapQuery": "Koodli Sangama, Shivamogga",
+    "nearby": [
+     "gajanur-dam"
+    ],
+    "history": "The district Wikipedia article says the Tunga and Bhadra meet at Koodli and that the Smartha monastery there was founded in 1576 by Narasimha Bharathi of Sringeri.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Shimoga_district"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beautiful_landscape_at_Kudli_sangama.jpg",
+     "caption": "The Tunga and Bhadra rivers near Kudli"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rameshwara_Temple_Kudli.jpg",
+     "caption": "Rameshwara temple at Kudli"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tunga_Bhadra_Sangam_,_Kudli_1_(2).jpg",
+     "caption": "The river bank and steps at the confluence"
+    }
+   ]
+  },
+  {
+   "id": "mattur-sanskrit-village",
+   "destinationId": "shivamogga",
+   "fields": {
+    "name": "Mattur (Sanskrit Village)",
+    "area": "Mattur, near Shivamogga",
+    "circuit": "Shivamogga and Tunga",
+    "tags": [
+     "village",
+     "culture",
+     "language",
+     "offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 to 2 hours",
+    "overview": "A village on the Tunga near Shivamogga known as the place in Karnataka where Sanskrit is spoken in everyday life. Its twin village Hosahalli lies across the river.",
+    "whyFamous": "Karnataka Tourism describes Mattur as the state's only Sanskrit-speaking village, and Wikipedia says Sanskrit is the main spoken language for a majority of its roughly 5,000 residents. Visitors come to see the Sanskrit school tradition and the village itself.",
+    "bestTime": "October to February; avoid the peak heat of April and May.",
+    "notes": "Sources give the distance from Shivamogga as anywhere from about 4 to 10 km. This is a living village, not a ticketed attraction: be considerate, ask before photographing people, and check locally if any programme or visit arrangement is needed.",
+    "mapQuery": "Mattur, Shivamogga",
+    "nearby": [
+     "koodli-sangama",
+     "gajanur-dam"
+    ],
+    "history": "The Wikipedia article says Sanskrit is a required school subject, that in 1982 the Udupi Pejawara Matha pontiff Vishvesha Theertha visited and called it the Sanskrit village, and that it has produced over 30 Sanskrit professors. The villages are also known for Gamaka, a form of singing and storytelling.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mattur"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "shettihalli-wildlife-sanctuary",
+   "destinationId": "shivamogga",
+   "fields": {
+    "name": "Shettihalli Wildlife Sanctuary",
+    "area": "West of Shivamogga, near Thirthahalli",
+    "circuit": "Shivamogga and Tunga",
+    "tags": [
+     "wildlife",
+     "forest",
+     "sanctuary",
+     "offbeat"
+    ],
+    "crowd": "Very quiet",
+    "duration": "Half to a full day",
+    "overview": "A 395.6 sq km wildlife sanctuary in Shivamogga district, about 30 km from Thirthahalli, declared on 23 November 1974. It is divided into core, buffer and tourism zones.",
+    "whyFamous": "The Wikipedia article lists tigers, king cobra, sloth bear, leopard, elephant, langur and python among its wildlife, along with white-backed vultures. It is an uncrowded forest area near Jog Falls and the Tunga valley.",
+    "bestTime": "November to March for dry-weather forest visits.",
+    "notes": "Not to be confused with the Shettihalli village with the Rosary church in Hassan district. Visitor access, safaris and permits were not confirmed: check with the forest department before going, and do not enter the core zone.",
+    "mapQuery": "Shettihalli Wildlife Sanctuary, Shivamogga",
+    "nearby": [
+     "mandagadde-bird-sanctuary"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "bhadra-dam",
+   "destinationId": "shivamogga",
+   "fields": {
+    "name": "Bhadra Dam (Lakkavalli)",
+    "area": "Lakkavalli, near Bhadravati",
+    "circuit": "Shivamogga and Tunga",
+    "tags": [
+     "dam",
+     "reservoir",
+     "views",
+     "picnic"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A 59 m high earth-and-masonry dam on the Bhadra river at Lakkavalli, on the border of Bhadravati and Tarikere taluks. It is also called the Lakkavalli Dam.",
+    "whyFamous": "The reservoir irrigates a large area and generates hydropower. The district Wikipedia article credits M. Visvesvaraya as chief engineer, though the dam article gives its commissioning year as 1965. It is the gateway to the Bhadra forest side.",
+    "bestTime": "Monsoon and post-monsoon (July to November) for full water.",
+    "notes": "The Wikipedia article places the dam in Chikkamagaluru district on the border with Bhadravati, so it sits on the boundary; the district article lists it in Shivamogga. The Bhadra Wildlife Sanctuary itself is covered in the Chikkamagaluru destination. Check access locally.",
+    "mapQuery": "Bhadra Dam, Lakkavalli",
+    "nearby": [
+     "bhadravati-lakshmi-narasimha-temple"
+    ],
+    "history": "The dam article says it was commissioned in 1965, is 59.13 m high and 1,708 m long, and that Shivamogga lies 28 km north.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bhadra_Dam"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhadra_reservoir_at_dawn_(51103943190).jpg",
+     "caption": "Bhadra reservoir at dawn"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhadra_reservoir_and_river_tern_islands_at_sunset.JPG",
+     "caption": "Bhadra reservoir at sunset"
+    }
+   ]
+  },
+  {
+   "id": "bhadravati-lakshmi-narasimha-temple",
+   "destinationId": "shivamogga",
+   "fields": {
+    "name": "Lakshmi Narasimha Temple, Bhadravati",
+    "area": "Bhadravati, 20 km from Shivamogga",
+    "circuit": "Shivamogga and Tunga",
+    "tags": [
+     "temple",
+     "Hoysala",
+     "architecture",
+     "heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A 13th-century Hoysala temple on the east bank of the Bhadra at Bhadravati, with three sanctums and a star-shaped outer wall covered in reliefs.",
+    "whyFamous": "It was built by the Hoysala ruler Vira Someshwara. The three shrines hold Venugopala, Lakshminarasimha and Vishnu-Purushottama, and the carving includes Ganesha, Bhairava, Harihara and a Surya image signed by the sculptor Maba. The architecture scholar Adam Hardy is cited as calling two of its star-shaped structures exceptional.",
+    "bestTime": "October to February; the temple is outdoors with little shade.",
+    "notes": "The original towers were ruined and have been restored with a conical structure. The district site also mentions a Rameshwara temple on the Tunga bank in Bhadravati, not separately verified here.",
+    "mapQuery": "Lakshmi Narasimha Temple, Bhadravati",
+    "nearby": [
+     "bhadra-dam"
+    ],
+    "history": "The Wikipedia article says the temple is 13th century, built by the Hoysala king Vira Someshwara, in soapstone with a Vesara tower, and protected by the Karnataka state archaeology department.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Lakshmi_Narasimha_Temple,_Bhadravati"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakshmi_Narasimha_temple_at_Bhadravati.JPG",
+     "caption": "Lakshmi Narasimha temple at Bhadravati"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deity_images_and_aedicules_in_relief_below_eves_in_the_Lakshmi_Narasimha_temple_at_Bhadravati.JPG",
+     "caption": "Relief carving on the temple wall"
+    }
+   ]
+  },
+  {
+   "id": "jog-falls",
+   "destinationId": "jog-sagar",
+   "fields": {
+    "name": "Jog Falls",
+    "area": "Jog, 30 km from Sagara",
+    "circuit": "Jog and Sagar",
+    "tags": [
+     "waterfall",
+     "monsoon",
+     "views",
+     "iconic"
+    ],
+    "crowd": "Very busy at weekends and in the monsoon",
+    "duration": "2 to 3 hours",
+    "overview": "On the Sharavathi river the water plunges about 253 m in four named cascades: Raja, Rani, Roarer and Rocket. The front viewpoint is on the Jog-Kargal side in Shivamogga district, and steps (about 1,400 according to Wikipedia) lead down to the bottom of the gorge.",
+    "whyFamous": "It is among the tallest waterfalls in India, ranked third by total height in the Wikipedia article on the falls (other lists and the district article give a different rank, so treat rankings loosely). Flow depends on rain and on releases from the Linganamakki reservoir upstream, so the sight changes completely between the monsoon and the dry months.",
+    "bestTime": "July to September for full flow (the Sagara Wikipedia article names July and August as best). From November the flow thins; check recent photos or local reports before travelling for the water.",
+    "notes": "The falls are shared with Uttara Kannada: the second main viewpoint, the British Bungalow viewpoint, is on the Siddapur taluk side. The main entrance was closed from 1 January 2025 to 30 April 2025 for civil works and reopened on 1 May 2025 with an entry fee reported at Rs 20 per person; a news report in August 2026 said flow had been poor earlier in the season and was recovering after heavy rain. Check locally for closures, fees, steps and viewpoint status. Do not go beyond the barriers.",
+    "mapQuery": "Jog Falls, Karnataka",
+    "nearby": [
+     "linganamakki-dam",
+     "honnemaradu",
+     "sharavathi-valley-wildlife-sanctuary",
+     "dabbe-falls"
+    ],
+    "history": "The Sharavathi rises at Ambutirtha in Thirthahalli taluk, runs north-west and drops into a chasm about 290 m deep at Jog, then reaches the sea at Honnavar. The Mahatma Gandhi hydroelectric station below the falls has operated since 1948 and was fed after 1960 from the Linganamakki reservoir, according to the Wikipedia article.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Jog_Falls"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jog_Falls_-_September_2024_20.jpg",
+     "caption": "Jog Falls in the monsoon"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jog_Falls_-_September_2024_15.jpg",
+     "caption": "The cascades in full flow"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jog_Falls_-_September_2024_12.jpg",
+     "caption": "Jog Falls from the viewpoint"
+    }
+   ]
+  },
+  {
+   "id": "linganamakki-dam",
+   "destinationId": "jog-sagar",
+   "fields": {
+    "name": "Linganamakki Dam",
+    "area": "Linganamakki, 6 to 9 km from Jog",
+    "circuit": "Jog and Sagar",
+    "tags": [
+     "dam",
+     "reservoir",
+     "hydropower",
+     "views"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A 2.74 km long dam across the Sharavathi, completed in 1964 according to Wikipedia, that holds back the large reservoir upstream of Jog Falls.",
+    "whyFamous": "It is the main feeder reservoir for the Mahatma Gandhi hydroelectric project below Jog. The reservoir's storage of about 151.5 tmc ft is the largest in Karnataka by the district article's figure, and its backwaters surround Sigandur and Honnemaradu.",
+    "bestTime": "Monsoon and just after for a full reservoir; the area is quieter than Jog.",
+    "notes": "Access to the dam crest and the powerhouse area may be restricted for security reasons: check locally.",
+    "mapQuery": "Linganamakki Dam, Karnataka",
+    "nearby": [
+     "jog-falls",
+     "honnemaradu",
+     "sigandur-chowdeshwari-temple"
+    ],
+    "history": "The Wikipedia article says the dam was built by the Karnataka government in 1964, is 2.74 km long and is about 9 km from Jog Falls; the Sagara article says 6 km, so the road distance varies by source.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Linganamakki_Dam"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Linganamakki_dam.jpg",
+     "caption": "Linganamakki dam"
+    }
+   ]
+  },
+  {
+   "id": "sharavathi-valley-wildlife-sanctuary",
+   "destinationId": "jog-sagar",
+   "fields": {
+    "name": "Sharavathi Valley Wildlife Sanctuary",
+    "area": "Around Jog Falls and Linganamakki",
+    "circuit": "Jog and Sagar",
+    "tags": [
+     "wildlife",
+     "forest",
+     "lion-tailed macaque",
+     "sanctuary"
+    ],
+    "crowd": "Very quiet",
+    "duration": "Half to a full day",
+    "overview": "A protected area in the Western Ghats around the Linganamakki reservoir, spread across Shivamogga and Uttara Kannada districts. It was established in 1972 over 431.23 sq km and expanded in 2019 to 930.16 sq km.",
+    "whyFamous": "After the 2019 expansion it is officially the Sharavathi Lion Tailed Macaque Wildlife Sanctuary, protecting freshwater Myristica swamps and the endangered lion-tailed macaque. Its wildlife list includes gaur, sambar, tiger, leopard, dhole, king cobra and many birds.",
+    "bestTime": "November to March for dry-weather forest drives; the monsoon is very wet.",
+    "notes": "The sanctuary extends into Uttara Kannada; the Jog Falls area and the reservoir lie inside it. Wildlife viewing is not offered like a safari park: entry and any guided activities need forest-department permission, so check locally.",
+    "mapQuery": "Sharavathi Wildlife Sanctuary, Karnataka",
+    "nearby": [
+     "jog-falls",
+     "linganamakki-dam",
+     "dabbe-falls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sharavathi_Valley.jpg",
+     "caption": "Sharavathi Valley seen from above"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Sharavathi_Wildlife_Sanctuary.jpg",
+     "caption": "Grassland and forest in the sanctuary"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "sigandur-chowdeshwari-temple",
+   "destinationId": "jog-sagar",
+   "fields": {
+    "name": "Sigandur Chowdeshwari Temple",
+    "area": "Sigandur, about 40 km from Sagara",
+    "circuit": "Jog and Sagar",
+    "tags": [
+     "temple",
+     "pilgrimage",
+     "backwaters",
+     "ferry"
+    ],
+    "crowd": "Very busy on festival days and in Ashada; quiet otherwise",
+    "duration": "2 to 3 hours",
+    "overview": "A goddess temple on a peninsula that is surrounded on three sides by the Linganamakki backwaters. Reaching it has traditionally meant a barge or flatboat ride across the water.",
+    "whyFamous": "Devotees from Sagara and the neighbouring taluks come to Chowdeshwari, believed to protect people and their belongings from theft. The Wikipedia article dates the temple to the 18th century and says special worship in the month of Ashada draws very large crowds.",
+    "bestTime": "October to February for easy travel; the Ashada month (June to July) is very crowded.",
+    "notes": "The Sagara article describes Holebagilu, about 30 km from Sagar, as the point where a flatboat crosses to Sigandooru. Ferry timings, fees and any new bridge or road access should be checked locally before you plan the day around the crossing. Expect queues in Ashada.",
+    "mapQuery": "Sigandur Chowdeshwari Temple, Sagara",
+    "nearby": [
+     "linganamakki-dam",
+     "honnemaradu",
+     "jog-falls"
+    ],
+    "history": "The Wikipedia article says the shrine was built in the 18th century and that the village was cut off from Sagara once the Sharavathi reservoir was built, so barges carry vehicles and people.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sigandur"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sikandur14.JPG",
+     "caption": "Crowd at the Sigandur ferry"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ride_on_sharavathi_River.JPG",
+     "caption": "The ferry crossing at Sigandur"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sigandur_Chowdeshwari.jpg",
+     "caption": "Entrance of the Chowdeshwari temple"
+    }
+   ]
+  },
+  {
+   "id": "honnemaradu",
+   "destinationId": "jog-sagar",
+   "fields": {
+    "name": "Honnemaradu",
+    "area": "Sharavathi backwaters, 35 km from Sagara",
+    "circuit": "Jog and Sagar",
+    "tags": [
+     "lake",
+     "backwaters",
+     "adventure",
+     "watersports"
+    ],
+    "crowd": "Quiet",
+    "duration": "Half a day",
+    "overview": "A spot on the banks of the Sharavathi backwaters, about 35 km from Sagara on the way to Jog and 10 km from Talaguppa. The reservoir water extends to the Chakra dam.",
+    "whyFamous": "The Sagara Wikipedia article places an adventure training school here that uses the outdoors for learning, and the long arm of the reservoir makes it a calm, little-visited contrast to Jog Falls.",
+    "bestTime": "October to February for clear weather and calm water.",
+    "notes": "Activities, entry and any stay options were not confirmed in a dated source: check locally and book through the operator concerned. The reservoir is deep; follow safety rules on the water.",
+    "mapQuery": "Honnemaradu, Sagara",
+    "nearby": [
+     "linganamakki-dam",
+     "sigandur-chowdeshwari-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honnemaradu_2.JPG",
+     "caption": "Island in the Linganamakki backwaters at Honnemaradu"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honnemaradu_1.JPG",
+     "caption": "Sunset over Honnemaradu"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honnemoredu.jpg",
+     "caption": "A coracle on the Honnemaradu shore"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "keladi-rameshwara-temple",
+   "destinationId": "jog-sagar",
+   "fields": {
+    "name": "Keladi Rameshwara Temple and Museum",
+    "area": "Keladi, 6 to 8 km from Sagara",
+    "circuit": "Jog and Sagar",
+    "tags": [
+     "temple",
+     "heritage",
+     "Nayaka",
+     "museum"
+    ],
+    "crowd": "Quiet; steady with pilgrims",
+    "duration": "1.5 hours",
+    "overview": "Keladi, the first capital of the Keladi Nayakas, has the double temple of Rameshwara and Virabhadra, a large and plain structure in the Hoysala-Dravida style, with a Parvati shrine as well. A museum nearby holds old manuscripts from the dynasty's time.",
+    "whyFamous": "The Nayakas of Keladi (1500 to 1763) ruled much of the Malnad and the coast after the fall of Vijayanagara. Keladi is where their story starts, in a legend of a cow, an ant-hill linga and two servants who offered themselves for a buried treasure.",
+    "bestTime": "October to February; mornings are best for the temple.",
+    "notes": "The district site lists Keladi Museum with Rameshvara, Veerabhadreshvara and Parvati temples; museum days and hours were not confirmed: check locally.",
+    "mapQuery": "Keladi Rameshwara Temple, Sagara",
+    "nearby": [
+     "ikkeri-aghoreshwara-temple",
+     "nadakalasi-temples",
+     "sagara-marikamba-temple"
+    ],
+    "history": "The Keladi article records that the town was founded with the temple of Rameshwara, and the dynasty later moved its capital to Ikkeri and then to Nagara. The Nayakas of Keladi article gives their rule as 1500 to 1763, ending with their defeat by Hyder Ali.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Keladi"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keladi_Rameswara_Temple_1.jpg",
+     "caption": "Keladi Rameshwara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keladi_temple_(2).jpg",
+     "caption": "The temple complex at Keladi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keladi_temple.jpg",
+     "caption": "Keladi temple"
+    }
+   ]
+  },
+  {
+   "id": "ikkeri-aghoreshwara-temple",
+   "destinationId": "jog-sagar",
+   "fields": {
+    "name": "Ikkeri Aghoreshwara Temple",
+    "area": "Ikkeri, 6 km south of Sagara",
+    "circuit": "Jog and Sagar",
+    "tags": [
+     "temple",
+     "heritage",
+     "Nayaka",
+     "architecture"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "All that remains of the great Keladi capital of Ikkeri is the granite Aghoreshwara temple, now looked after by the Archaeological Survey of India. It has three shrines, a pedestal carved with 32 seated female figures and a small translucent white Nandi.",
+    "whyFamous": "From about 1560 to 1640 Ikkeri was the capital of the Keladi Nayakas, and its coins, the Ikkeri pagodas and fanams, circulated well after the mint moved. Floor effigies in front of the shrine show three Keladi chiefs bowing, one of them chained.",
+    "bestTime": "October to February; morning light is best for the carvings.",
+    "notes": "The district site notes it as the only major surviving structure of the old capital. Some pages online describe the temple's later damage in emotive language; check an ASI or museum source for the history. Opening hours were not confirmed.",
+    "mapQuery": "Ikkeri Aghoreshwara Temple, Sagara",
+    "nearby": [
+     "keladi-rameshwara-temple",
+     "sagara-marikamba-temple"
+    ],
+    "history": "The Wikipedia article gives about 1560 to 1640 as the years Ikkeri was the capital, before it moved to Bidanur (Nagara), and describes the temple's mixed Vijayanagara, Later Chalukya and Hoysala elements.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ikkeri"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aghoreshwara_Temple_04092016.jpg",
+     "caption": "Aghoreshwara temple at Ikkeri"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Close_up_of_elephant_baluster_and_outer_wall_relief_in_the_Aghoreshwara_temple_at_Ikkeri.jpg",
+     "caption": "Carved wall and elephant balustrade"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ikkeri_Aghoreshwara_Temple_2.jpg",
+     "caption": "Entrance steps with elephants"
+    }
+   ]
+  },
+  {
+   "id": "varadamoola",
+   "destinationId": "jog-sagar",
+   "fields": {
+    "name": "Varadamoola",
+    "area": "Varadamoola, 6 km from Sagara",
+    "circuit": "Jog and Sagar",
+    "tags": [
+     "river source",
+     "pilgrimage",
+     "village",
+     "offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 to 45 minutes",
+    "overview": "The source of the Varada river, about 6 km from Sagara. The Varada flows through Banavasi before it joins the Tungabhadra.",
+    "whyFamous": "A small riverside shrine area that rewards people interested in the headwaters of the Malnad rivers. It is a short add-on from Sagara or Keladi.",
+    "bestTime": "Monsoon and just after, when the river and surroundings are green.",
+    "notes": "A thin entry: the Sagara and district articles give only the location and the river's course. Check locally for temple timings.",
+    "mapQuery": "Varadamoola, Sagara",
+    "nearby": [
+     "keladi-rameshwara-temple",
+     "sagara-marikamba-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "dabbe-falls",
+   "destinationId": "jog-sagar",
+   "fields": {
+    "name": "Dabbe Falls",
+    "area": "Near Hosagadde, Sagar taluk",
+    "circuit": "Jog and Sagar",
+    "tags": [
+     "waterfall",
+     "trek",
+     "forest",
+     "offbeat"
+    ],
+    "crowd": "Very quiet; reached on foot",
+    "duration": "Full day",
+    "overview": "A waterfall deep in the forest near Hosagadde in Sagar taluk. From Hosagadde, on the Sagar to Bhatkal road about 20 km from Kargal, a walk of 6 to 8 km into the forest leads to it.",
+    "whyFamous": "It is one of the district's hidden waterfalls, visited mainly in and after the monsoon by trekkers who like quiet forest walks.",
+    "bestTime": "July to October when there is water; the forest is very wet and leeches are common in the monsoon.",
+    "notes": "Forest access rules, guides and permits for this route were not confirmed: check with the forest department or a local guide before going, and do not trek alone. Paths can be slippery.",
+    "mapQuery": "Dabbe Falls, Hosagadde, Sagar",
+    "nearby": [
+     "kanoor-fort",
+     "jog-falls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dabbe_Falls-Karnataka.jpg",
+     "caption": "Dabbe Falls"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "nadakalasi-temples",
+   "destinationId": "jog-sagar",
+   "fields": {
+    "name": "Nadakalasi Hoysala Temples",
+    "area": "Kalasi, 8 km from Sagara",
+    "circuit": "Jog and Sagar",
+    "tags": [
+     "temple",
+     "Hoysala",
+     "heritage",
+     "offbeat"
+    ],
+    "crowd": "Very quiet",
+    "duration": "45 minutes",
+    "overview": "Two small temples side by side in the village of Nadakalasi (Kalasi): the Mallikarjuna temple and the Rameshwara temple, built in the Hoysala period.",
+    "whyFamous": "According to the Sagara article they were built in 1218 by Baleyanna Vergade, a local ruler under the Hoysala king Veera Ballala II. The Mallikarjuna temple has lathe-turned pillars, and the Rameshwara temple has a Sala-slaying-the-lion sculpture by its tower.",
+    "bestTime": "October to February.",
+    "notes": "Go 6 km along the Sorab road from Sagara and turn off. A quiet village site: check locally whether the temples are open or kept locked.",
+    "mapQuery": "Nadakalasi Mallikarjuna Temple, Sagara",
+    "nearby": [
+     "keladi-rameshwara-temple",
+     "ikkeri-aghoreshwara-temple"
+    ],
+    "history": "The Sagara Wikipedia article attributes the two temples to Baleyanna Vergade (Heggade) in 1218 AD, during Veera Ballala II's reign, in a mix of Hoysala and Dravida styles.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sagara,_Karnataka"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mallikarjuna_temple,_Nadakalsi,_Karnataka.jpg",
+     "caption": "The Mallikarjuna temple at Nadakalasi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mallikarjuna_and_Ramesvara_twin_Hoysala_temples,_Nadakalsi,_Karnataka_01.jpg",
+     "caption": "The twin Hoysala temples"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mallikarjuna_and_Ramesvara_twin_Hoysala_temples,_Nadakalsi,_Karnataka_04.jpg",
+     "caption": "The shrine of the Rameshvara temple"
+    }
+   ]
+  },
+  {
+   "id": "sagara-marikamba-temple",
+   "destinationId": "jog-sagar",
+   "fields": {
+    "name": "Sagara Marikamba Temple",
+    "area": "Sagara town",
+    "circuit": "Jog and Sagar",
+    "tags": [
+     "temple",
+     "town",
+     "Nayaka",
+     "festival"
+    ],
+    "crowd": "Busy at festival times",
+    "duration": "30 minutes",
+    "overview": "The Marikamba temple stands in the middle of Sagara town and holds an image of the goddess Marikamba.",
+    "whyFamous": "The Sagara article says it was built in the 16th century under Venkatappa Nayaka, and that Marikamba was the Keladi Nayakas' family deity. The town also has a temple and a mosque side by side beside the Ganapathi lake.",
+    "bestTime": "Any time of year; the big festival crowds come in the festival season (check dates locally).",
+    "notes": "Check locally for festival dates. A useful stop when basing yourself in Sagara.",
+    "mapQuery": "Marikamba Temple, Sagara",
+    "nearby": [
+     "ikkeri-aghoreshwara-temple",
+     "keladi-rameshwara-temple",
+     "varadamoola"
+    ],
+    "history": "The Sagara Wikipedia article says the temple was built during Venkatappa Nayaka's reign in the 16th century.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sagara,_Karnataka"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marikamba_Temple_at_Sagara,_Karnataka.jpg",
+     "caption": "Marikamba temple tower at Sagara"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marikamba_Sagara.jpg",
+     "caption": "The goddess during the Sagara jatre"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sagara_Jatre_Time.jpg",
+     "caption": "Crowds at the Sagara fair"
+    }
+   ]
+  },
+  {
+   "id": "kanoor-fort",
+   "destinationId": "jog-sagar",
+   "fields": {
+    "name": "Kanoor Fort",
+    "area": "Western Sagar taluk, near Hosagadde",
+    "circuit": "Jog and Sagar",
+    "tags": [
+     "fort",
+     "trek",
+     "forest",
+     "offbeat"
+    ],
+    "crowd": "Almost never visited",
+    "duration": "Full day",
+    "overview": "A ruined hill fort in dense Western Ghats forest in Sagar taluk, known as a fort of the Keladi rulers. The district site places it about 50 km from Jog Falls on the way to Bhatkal.",
+    "whyFamous": "It is a remote fort that only the most committed trekkers and history enthusiasts reach. Accounts disagree on who built it: the district site names Rani Abbakka Devi, other pages credit Queen Chennabhaira Devi or simply the Keladi Nayakas.",
+    "bestTime": "October to February; avoid the monsoon when the forest is slippery and leech-ridden.",
+    "notes": "One travel account puts the walk at 8 km or more from Hosagadde with no bus beyond; the site is not directly reachable by road. Access rules and permits were not confirmed and the fort's builder is uncertain: this is a low-confidence entry. Go only with a local guide and check with the forest department.",
+    "mapQuery": "Kanoor Fort, Sagar",
+    "nearby": [
+     "dabbe-falls",
+     "jog-falls"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "neenasam-heggodu",
+   "destinationId": "jog-sagar",
+   "fields": {
+    "name": "Ninasam, Heggodu",
+    "area": "Heggodu, 8 km from Sagar",
+    "circuit": "Jog and Sagar",
+    "tags": [
+     "culture",
+     "theatre",
+     "village",
+     "offbeat"
+    ],
+    "crowd": "Quiet except during festivals",
+    "duration": "1 to 2 hours",
+    "overview": "Heggodu is a village known for Ninasam, a theatre and cultural institute founded by the Kannada writer and theatre man K. V. Subbanna. Its auditorium is named after the writer Shivarama Karanth.",
+    "whyFamous": "Karnataka Tourism describes NINASAM as an institute highly reputed for dance and drama training, and the district site adds that it has the Dr. Shivarama Karantha Rangamandira. It is a rare cultural stop in the Malnad.",
+    "bestTime": "Performances follow their own calendar; check locally before planning around a show.",
+    "notes": "Performance schedules and visiting rules are not confirmed: contact the institute or check locally. It is a working cultural centre, not a tourist attraction.",
+    "mapQuery": "Ninasam, Heggodu, Sagar",
+    "nearby": [
+     "keladi-rameshwara-temple",
+     "sagara-marikamba-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ninasam_Heggodu.jpg",
+     "caption": "Ninasam at Heggodu"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heggodu_Village.jpg",
+     "caption": "Heggodu village"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "agumbe",
+   "destinationId": "agumbe-thirthahalli",
+   "fields": {
+    "name": "Agumbe and Sunset Point",
+    "area": "Agumbe, Thirthahalli taluk",
+    "circuit": "Agumbe and Thirthahalli",
+    "tags": [
+     "rainforest",
+     "hill village",
+     "sunset",
+     "monsoon",
+     "Malgudi Days"
+    ],
+    "crowd": "Busy at sunset on weekends; quiet otherwise",
+    "duration": "Half a day to overnight",
+    "overview": "A tiny hill village at about 660 m in thick Western Ghats rainforest, about 98 km north-east of Mangaluru. Its sunset viewpoint on the Udupi-Agumbe road is about a ten-minute walk from the village, with a view over the Arabian Sea on clear evenings.",
+    "whyFamous": "Agumbe is nicknamed the Cherrapunji of South India. The Wikipedia article gives an average annual rainfall of about 7,620 mm, with July the wettest month at an average of 2,647 mm, and says dense fog settles over the ghats. The Malgudi Days television series was shot in and around Agumbe, and the village is a base for rainforest walks.",
+    "bestTime": "October to February for clear views and sunsets; June to September for the full rainforest and falls, with heavy rain, fog and leeches.",
+    "notes": "Accommodation is limited, so book ahead. Mist often hides the sunset in the monsoon. The ghat road has hairpins and fog: check conditions before driving. Some travel sites promote a 'Malgudi Days house' in Agumbe; a source for that was not found, so it is not listed separately.",
+    "mapQuery": "Agumbe Sunset Point, Karnataka",
+    "nearby": [
+     "agumbe-rainforest-research-station",
+     "barkana-falls",
+     "vanake-abbey-falls",
+     "narasimha-parvatha"
+    ],
+    "history": "The Wikipedia article describes Agumbe as a rainforest village of about 500 people, with an Agumbe Medicinal Plants Conservation Area set up in 1999 and an Agumbe Rainforest Research Station founded in 2005.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Agumbe"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Somewhere_in_Agumbe_(53541197810).jpg",
+     "caption": "The countryside around Agumbe"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_sunset_point,_Agumbe_(16017939927).jpg",
+     "caption": "View from the sunset point at Agumbe"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agumbe_Ghat_(53530471403).jpg",
+     "caption": "The ghat road at Agumbe"
+    }
+   ]
+  },
+  {
+   "id": "agumbe-rainforest-research-station",
+   "destinationId": "agumbe-thirthahalli",
+   "fields": {
+    "name": "Agumbe Rainforest Research Station",
+    "area": "Agumbe",
+    "circuit": "Agumbe and Thirthahalli",
+    "tags": [
+     "research",
+     "king cobra",
+     "wildlife",
+     "rainforest"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 to 2 hours (if visiting)",
+    "overview": "A rainforest research centre founded in 2005 by the herpetologist Romulus Whitaker on about 8 acres at Agumbe, with the king cobra as its flagship species.",
+    "whyFamous": "Its purpose is to build a local biodiversity database, support researchers, work with the Forest Department and teach local people about the rainforest. Whitaker had known Agumbe since the 1970s when he began studying king cobras here.",
+    "bestTime": "October to February for walks; the monsoon is the amphibian and snake season but very wet.",
+    "notes": "It is a working research station: whether it accepts day visitors, talks or stays changes, so check with the station and book ahead. Do not handle or approach snakes.",
+    "mapQuery": "Agumbe Rainforest Research Station",
+    "nearby": [
+     "agumbe",
+     "vanake-abbey-falls",
+     "barkana-falls"
+    ],
+    "history": "The Agumbe Wikipedia article says the station was founded in 2005 by Romulus Whitaker on 8 acres, funded in part by his mother and by a Whitley Award.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Agumbe"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "barkana-falls",
+   "destinationId": "agumbe-thirthahalli",
+   "fields": {
+    "name": "Barkana Falls",
+    "area": "Near Agumbe, Thirthahalli taluk",
+    "circuit": "Agumbe and Thirthahalli",
+    "tags": [
+     "waterfall",
+     "viewpoint",
+     "monsoon",
+     "forest"
+    ],
+    "crowd": "Moderate; viewpoint busy at weekends in the monsoon",
+    "duration": "1 to 2 hours",
+    "overview": "A waterfall on the Seetha river about 10 km from Agumbe, viewed from a viewpoint across a forested gorge. Wikipedia gives it a height of about 500 feet.",
+    "whyFamous": "It is counted among the tallest falls in the country (the Wikipedia article says among the ten highest in India) and runs full only in the rainy season. Karnataka Tourism calls it a hidden gem of the Western Ghats.",
+    "bestTime": "July to September for full flow; the falls shrink to a trickle in the dry season.",
+    "notes": "Height and rank figures vary between lists. The approach and viewpoint are managed by local and forest authorities, and the road and steps can be slippery or closed in heavy rain: check locally. Mist often hides the view.",
+    "mapQuery": "Barkana Falls, Agumbe",
+    "nearby": [
+     "agumbe",
+     "vanake-abbey-falls",
+     "narasimha-parvatha"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_Barkana_Falls,_Agumbe_(51995277605).jpg",
+     "caption": "View from the Barkana Falls viewpoint"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Viewing_Barkana_Falls_(16168205456).jpg",
+     "caption": "Looking out over the Barkana valley"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "vanake-abbey-falls",
+   "destinationId": "agumbe-thirthahalli",
+   "fields": {
+    "name": "Onake Abbi (Vanake Abbey) Falls",
+    "area": "About 4 km from Agumbe",
+    "circuit": "Agumbe and Thirthahalli",
+    "tags": [
+     "waterfall",
+     "forest",
+     "trek",
+     "monsoon"
+    ],
+    "crowd": "Quiet",
+    "duration": "2 to 3 hours",
+    "overview": "A waterfall in the heart of the Malnad forests about 4 km from Agumbe, listed as Vanake Abbey in the district Wikipedia article and known locally as Onake Abbi.",
+    "whyFamous": "It is a forest waterfall for people who want quieter falls than Barkana, best in the monsoon when the stream is full.",
+    "bestTime": "July to September.",
+    "notes": "A thin entry from the district article, which gives only the distance. Paths and access rules were not confirmed: check locally for guides and forest rules, and take care on wet rock.",
+    "mapQuery": "Onake Abbi Falls, Agumbe",
+    "nearby": [
+     "agumbe",
+     "barkana-falls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onake_Abbi_Falls.JPG",
+     "caption": "Onake Abbi Falls"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "narasimha-parvatha",
+   "destinationId": "agumbe-thirthahalli",
+   "fields": {
+    "name": "Narasimha Parvatha",
+    "area": "Agumbe Ghats, near Kigga and Agumbe",
+    "circuit": "Agumbe and Thirthahalli",
+    "tags": [
+     "peak",
+     "trek",
+     "forest",
+     "views"
+    ],
+    "crowd": "Quiet; trekkers",
+    "duration": "Full day",
+    "overview": "The Wikipedia article on the peak calls it the tallest peak in the Agumbe Ghats; the same page places the nearby village of Kigga, with Sringeri about 9 km away, in Chikkamagaluru district.",
+    "whyFamous": "It is a rainforest summit popular with trekkers from the Agumbe side. The Agumbe Wikipedia article says that in summer a truck can be used to reach Narasimha Parvata.",
+    "bestTime": "October to February; the monsoon is leech-filled and misty.",
+    "notes": "This peak sits near the border of Shivamogga and Chikkamagaluru districts and the sources do not agree on which side the path starts; it is listed here as part of the Agumbe area as requested. Trekking permits, guides and vehicle access need to be confirmed with the forest department: check locally.",
+    "mapQuery": "Narasimha Parvatha, Agumbe",
+    "nearby": [
+     "agumbe",
+     "barkana-falls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:At_the_top_(51993730062).jpg",
+     "caption": "View from the top of Narasimha Parvatha"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thick_jungles,_Agumbe_(51994791808).jpg",
+     "caption": "Ridges seen from the summit"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kundadri-hill",
+   "destinationId": "agumbe-thirthahalli",
+   "fields": {
+    "name": "Kundadri Hill",
+    "area": "Near Thirthahalli",
+    "circuit": "Agumbe and Thirthahalli",
+    "tags": [
+     "hill",
+     "Jain temple",
+     "views",
+     "drive"
+    ],
+    "crowd": "Moderate at weekends",
+    "duration": "1.5 hours",
+    "overview": "A forested hill of 826 m in the Western Ghats with a 17th-century Jain temple dedicated to Parshwanatha, the 23rd Tirthankara, near the top. An all-weather road runs to the summit.",
+    "whyFamous": "The place is associated with the Digambar Jain acharya Kundakunda, who is said to have stayed here more than two thousand years ago. The rocks hold two small ponds beside the temple, and the hilltop gives wide views over the forest.",
+    "bestTime": "October to February for clear views; the top is misty and wet in the monsoon.",
+    "notes": "About 20 km from Thirthahalli and about 80 km from Shivamogga by the Agumbe road, then a turn at Guddekeri. Check the road and temple timings locally.",
+    "mapQuery": "Kundadri Hill, Thirthahalli",
+    "nearby": [
+     "kavaledurga-fort",
+     "agumbe",
+     "achakanya-falls"
+    ],
+    "history": "The Wikipedia article says the temple is 17th-century and that Kundakunda Acharya stayed here earlier; it notes that statues were damaged in treasure hunts.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kundadri"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kundadri_Jain_Temple.jpg",
+     "caption": "Jain temple on Kundadri hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kundadari_hills.jpg",
+     "caption": "Rock outcrop on Kundadri"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_at_Kundadri_Hill.jpg",
+     "caption": "A sea of cloud from Kundadri"
+    }
+   ]
+  },
+  {
+   "id": "kavaledurga-fort",
+   "destinationId": "agumbe-thirthahalli",
+   "fields": {
+    "name": "Kavaledurga Fort",
+    "area": "Near Thirthahalli",
+    "circuit": "Agumbe and Thirthahalli",
+    "tags": [
+     "fort",
+     "history",
+     "trek",
+     "views"
+    ],
+    "crowd": "Quiet",
+    "duration": "3 hours",
+    "overview": "A hill fort in dense forest 16 to 18 km from Thirthahalli, with three rings of rock walls, temples, tanks and the remains of a palace. It is also called Bhuvanagiri.",
+    "whyFamous": "Kavaledurga was the fourth and last capital of the Keladi kingdom, and a refuge for Queen Chennamma in 1677 and the Maratha prince Rajaram in 1689. Karnataka Tourism lists shrines to Virupaksha, Vijaya Vittala, Veerabhadra, Mallara and Bhuvaneshwari inside the fort, plus a Srikanteshwara temple, and a freshwater pond on top.",
+    "bestTime": "October to February; the paths and steps are slippery in the monsoon.",
+    "notes": "Karnataka Tourism says the summit needs a walk of at least 5 km and that entry closes at 5 pm; the fort takes two to three hours to explore, and there is only a tea stall near the parking area, so carry water. Check the current entry rules locally.",
+    "mapQuery": "Kavaledurga Fort, Thirthahalli",
+    "nearby": [
+     "kundadri-hill",
+     "achakanya-falls",
+     "ambuthirtha"
+    ],
+    "history": "The Wikipedia article gives the Keladi Nayakas' administration from 1499, independence after 1565, annexation by Hyder Ali in 1763, Chennamma's stay in 1677 and Rajaram's refuge in 1689. Karnataka Tourism calls it a stronghold of the 16th-century Keladi Nayakas.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kavaledurga"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_fort.JPG",
+     "caption": "The ruined fort walls"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_walls_inside.JPG",
+     "caption": "Stone gateway passage inside the fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kavaledurga_Fort_-_Shimoga_(100).jpg",
+     "caption": "A temple mantapa inside Kavaledurga"
+    }
+   ]
+  },
+  {
+   "id": "ambuthirtha",
+   "destinationId": "agumbe-thirthahalli",
+   "fields": {
+    "name": "Ambuthirtha",
+    "area": "Ambuthirtha, 10 km from Thirthahalli",
+    "circuit": "Agumbe and Thirthahalli",
+    "tags": [
+     "river source",
+     "pilgrimage",
+     "temple",
+     "offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 to 45 minutes",
+    "overview": "The place where the Sharavathi river rises, about 10 km from Thirthahalli on the Thirthahalli to Hosanagara road.",
+    "whyFamous": "The Sharavathi starts here and runs north-west to plunge over Jog Falls, so Ambuthirtha is the source of India's best-known segmented waterfall.",
+    "bestTime": "Monsoon and just after, when the stream is strongest.",
+    "notes": "A short stop with a small shrine and spring; the sources give only the location. Check locally for temple timings.",
+    "mapQuery": "Ambuthirtha, Thirthahalli",
+    "nearby": [
+     "achakanya-falls",
+     "kavaledurga-fort"
+    ],
+    "history": "The Jog Falls article says the Sharavathi rises at Ambutirtha near Nonabur in Thirthahalli taluk.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Jog_Falls"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ambuthirtha-01.jpg",
+     "caption": "The temple roof and pond at Ambuthirtha"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ambuthirtha-03.jpg",
+     "caption": "The pond at Ambuthirtha"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ambuthirtha-04.jpg",
+     "caption": "Steps down to the pond"
+    }
+   ]
+  },
+  {
+   "id": "achakanya-falls",
+   "destinationId": "agumbe-thirthahalli",
+   "fields": {
+    "name": "Achakanya Falls",
+    "area": "Near Aralsuruli, Thirthahalli taluk",
+    "circuit": "Agumbe and Thirthahalli",
+    "tags": [
+     "waterfall",
+     "monsoon",
+     "forest",
+     "offbeat"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 to 2 hours",
+    "overview": "A waterfall near the village of Aralsuruli, about 10 km from Thirthahalli on the way to Hosanagara. The district Wikipedia article says it is formed by the Sharavathi.",
+    "whyFamous": "A forest waterfall that is full in the monsoon and close to the Ambuthirtha source and Thirthahalli.",
+    "bestTime": "July to September.",
+    "notes": "A thin entry; the sources give only the location. The district article also calls it Achakanya Abbey. Check locally for the walking route and flow before going.",
+    "mapQuery": "Achakanya Falls, Thirthahalli",
+    "nearby": [
+     "ambuthirtha",
+     "kavaledurga-fort"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Achakanya_waterfall.jpg",
+     "caption": "Achakanya waterfall"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "mandagadde-bird-sanctuary",
+   "destinationId": "shivamogga",
+   "fields": {
+    "name": "Mandagadde Bird Sanctuary",
+    "area": "Mandagadde, 30 km from Shivamogga",
+    "circuit": "Shivamogga and Tunga",
+    "tags": [
+     "birds",
+     "river island",
+     "sanctuary",
+     "monsoon"
+    ],
+    "crowd": "Quiet; busy in peak nesting weekends",
+    "duration": "1.5 hours",
+    "overview": "A tiny 1.14-acre island in the Tunga river near Mandagadde village, 30 km from Shivamogga on the Thirthahalli road. Migratory and local birds nest on its trees.",
+    "whyFamous": "Birds such as median egret, darter and little cormorant breed here between July and September, with the peak in August, when more than 5,000 birds are estimated. A watchtower gives views, and boating lets you see the nests more closely.",
+    "bestTime": "July to September for nesting (peak August); the birds stay until about December.",
+    "notes": "It lies in Thirthahalli taluk, on the Shivamogga to Thirthahalli road, so it is also a stop on the way to Agumbe. Boating depends on river level and forest-department rules: check locally. Keep quiet and keep distance from the nests.",
+    "mapQuery": "Mandagadde Bird Sanctuary",
+    "nearby": [
+     "gajanur-dam",
+     "sakrebailu-elephant-camp",
+     "tyavarekoppa-lion-tiger-safari"
+    ],
+    "history": "The Wikipedia article describes it as an island surrounded by the perennial Tunga where migrant birds breed, partially submerged in the monsoon.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mandagadde_Bird_Sanctuary"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mandagadde_Bird_Sanctuary.jpg",
+     "caption": "A great egret in flight at Mandagadde"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mandagaddhe_Bird_Sanctuary.jpg",
+     "caption": "Nesting trees on the island"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mandagadde.jpg",
+     "caption": "The sanctuary signboard"
+    }
+   ]
+  },
+  {
+   "id": "kodachadri",
+   "destinationId": "hosanagara-kodachadri",
+   "fields": {
+    "name": "Kodachadri",
+    "area": "Nagodi and Nittur, Hosanagara taluk",
+    "circuit": "Hosanagara and Kodachadri",
+    "tags": [
+     "peak",
+     "trek",
+     "jeep",
+     "pilgrimage",
+     "sunrise"
+    ],
+    "crowd": "Busy at weekends in trekking season",
+    "duration": "Full day (trek) or half day (jeep)",
+    "overview": "A forested Western Ghats peak of 1,343 m, the highest in Shivamogga district, about 78 km from Shivamogga. Treks start from Nagodi or Nittur at the base, and a rough jeep road also runs up from Kollur and Kattinahole.",
+    "whyFamous": "The peak forms the backdrop to the Mookambika temple at Kollur. Near the top are the Sarvajna Peetha, a small stone shrine where Adi Shankara is said to have meditated, and a Moola Mookambika temple with an iron pillar of about 40 feet that has resisted corrosion despite heavy rain. Bowring, a 19th-century Mysore commissioner, praised the view along the great Ghat range and over the Malnad.",
+    "bestTime": "October to February for clear weather and views; avoid the monsoon (June to September), when paths are slippery, rain is extreme and permission is restricted.",
+    "notes": "Overnight tent camping and campfires have not been allowed since January 2015 according to the Wikipedia article. Travel sites in 2025 say trek permits and a mandatory guide are issued online through the Karnataka forest department's Aranya Vihaara portal, with a daily cap; fees, routes (Hidlumane or Nagodi/Nittur) and rules change, so verify on the official portal and locally. Jeeps from Kollur or Nittur are shared and priced locally.  The Mookambika temple at Kollur lies on the Udupi side.",
+    "mapQuery": "Kodachadri Peak, Hosanagara",
+    "nearby": [
+     "hidlumane-falls",
+     "kunchikal-falls",
+     "nagara-fort"
+    ],
+    "history": "The Wikipedia article says the name comes from kutaja (a hill jasmine) and adri (mountain), that the Commissioner Lewin Bowring described the ascent in the 19th century, and that Adi Shankara is said to have meditated here.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kodachadri"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:KODACHADRI.jpg",
+     "caption": "Kodachadri ridge with its lone tree"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodachadri_.jpg",
+     "caption": "The Kodachadri peak and ridge"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:കുടജാദ്രി.jpg",
+     "caption": "The summit in cloud"
+    }
+   ]
+  },
+  {
+   "id": "hidlumane-falls",
+   "destinationId": "hosanagara-kodachadri",
+   "fields": {
+    "name": "Hidlumane Falls",
+    "area": "Near Nittur, Hosanagara taluk",
+    "circuit": "Hosanagara and Kodachadri",
+    "tags": [
+     "waterfall",
+     "trek",
+     "forest",
+     "monsoon"
+    ],
+    "crowd": "Quiet; reached on foot",
+    "duration": "Half to a full day",
+    "overview": "A waterfall about 5 km from Kodachadri that can be reached only by a trek along a bridle path through forest, according to the Kodachadri and district Wikipedia articles.",
+    "whyFamous": "It is a rewarding add-on or alternative to the Kodachadri summit trek, especially in the monsoon when the falls are strongest. Travel sites note a Jain temple near the route, a claim not verified here.",
+    "bestTime": "July to October for water; leeches and slippery paths in the monsoon.",
+    "notes": "One of the Kodachadri trek routes starts at Hidlumane. Forest permissions, guides and fees were not confirmed in an official source: use the forest department's portal or a local guide and check locally. Do not go alone.",
+    "mapQuery": "Hidlumane Falls, Nittur, Hosanagara",
+    "nearby": [
+     "kodachadri",
+     "kunchikal-falls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hidlumane_falls.jpg",
+     "caption": "Hidlumane Falls"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hidlumane_waterfall!_(49005972691).jpg",
+     "caption": "The falls in the forest"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodachadri_trek_waterfalls.jpg",
+     "caption": "The upper falls"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kunchikal-falls",
+   "destinationId": "hosanagara-kodachadri",
+   "fields": {
+    "name": "Kunchikal Falls",
+    "area": "Nidagodu, near Masthikatte",
+    "circuit": "Hosanagara and Kodachadri",
+    "tags": [
+     "waterfall",
+     "restricted",
+     "monsoon",
+     "Varahi"
+    ],
+    "crowd": "Very quiet; permit needed",
+    "duration": "Half a day",
+    "overview": "A multi-tier waterfall on the Varahi river near Nidagodu village, close to Yadur-Masthikatte. The World Waterfall Database figure quoted by Wikipedia is 183 m (600 ft); the district article gives 455 m, so the height depends on the list.",
+    "whyFamous": "It is often called one of India's tallest waterfalls. Since the Mani Dam was built near Sulagodu and an underground power station near Hosangadi in Udupi district, the flow has been greatly reduced and the falls are visible mainly in the rainy season (July to September).",
+    "bestTime": "July to September only.",
+    "notes": "The Wikipedia article says the falls lie in a restricted area and a gate pass is required, so it cannot be visited freely: check with the forest department about permits and access. Do not approach the edge.",
+    "mapQuery": "Kunchikal Falls, Masthikatte",
+    "nearby": [
+     "kodachadri",
+     "hidlumane-falls"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "nagara-fort",
+   "destinationId": "hosanagara-kodachadri",
+   "fields": {
+    "name": "Nagara (Bidanur) Fort and Devaganga Tank",
+    "area": "Nagara, 17 km from Hosanagara",
+    "circuit": "Hosanagara and Kodachadri",
+    "tags": [
+     "fort",
+     "history",
+     "Nayaka",
+     "lake",
+     "temple"
+    ],
+    "crowd": "Quiet",
+    "duration": "2 hours",
+    "overview": "The old Keladi capital of Bidanur (now Nagara) has a fort on a small hill beside a lake, with remains of the Darbar Hall and palace, two tanks called Akka Thangi Kola and a cannon. The Devaganga tank is a cluster of seven bathing tanks.",
+    "whyFamous": "Nagara was the last capital of the Keladi Nayakas, taken by Hyder Ali in 1763 and renamed Hydernagar. The Neelakanteshwara and Gudde Venkataramana Swamy temples and a Hyder Ali tank are also listed as sights here.",
+    "bestTime": "October to February.",
+    "notes": "Distances: 17 km from Hosanagara and about 84 km from Shivamogga. The fort is in a forest-edge site: carry water, watch for snakes, and check locally whether all structures are open.",
+    "mapQuery": "Nagara Fort, Hosanagara",
+    "nearby": [
+     "kodachadri",
+     "ramachandrapura-math",
+     "humcha-panchakuta-basadi"
+    ],
+    "history": "The Wikipedia article gives the 16th-century Bidanur as the last Keladi capital, Hyder Ali's capture in 1763, the surrender to a British force under General Matthews in 1783 and the Nagar revolt of 1830 against Mysore.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Nagara,_Karnataka"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nagara_Fort.jpg",
+     "caption": "Nagara fort walls and steps"
+    }
+   ]
+  },
+  {
+   "id": "humcha-panchakuta-basadi",
+   "destinationId": "hosanagara-kodachadri",
+   "fields": {
+    "name": "Humcha Panchakuta Basadi",
+    "area": "Humcha (Hombuja), Hosanagara taluk",
+    "circuit": "Hosanagara and Kodachadri",
+    "tags": [
+     "Jain",
+     "basadi",
+     "heritage",
+     "temple"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A Jain temple complex at Humcha with a Panchakuta Basadi dating to the 10th and 11th centuries, the district site says. Humcha was once the capital of the Jain Santara kings.",
+    "whyFamous": "The Wikipedia article calls Humcha an important Jain pilgrimage centre from the 8th to the 16th century and mentions the Gudda Basadi in which Vikrama Santha installed a Bahubali image in 897. A lake said never to dry up and an ever-green tree are among its legends.",
+    "bestTime": "October to February.",
+    "notes": "The village is also written Hombuja; the Jain matha is the same complex as the Padmavati temple. Check locally for visiting hours and dress rules.",
+    "mapQuery": "Panchakuta Basadi, Humcha",
+    "nearby": [
+     "humcha-padmavati-temple",
+     "nagara-fort"
+    ],
+    "history": "The Humcha article records the Santara dynasty, said to be founded by Jinadattaraya, and a Bhattaraka seat in the 8th century.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Humcha"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_view_of_Basadi_in_Humcha.jpg",
+     "caption": "A basadi at Humcha"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Backside_view_of_Basadi_in_Humcha.jpg",
+     "caption": "Side view of a Jain basadi at Humcha"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gopuram_in_front_of_Basadi_in_Humcha.jpg",
+     "caption": "Stone pillar in front of the basadi"
+    }
+   ]
+  },
+  {
+   "id": "humcha-padmavati-temple",
+   "destinationId": "hosanagara-kodachadri",
+   "fields": {
+    "name": "Humcha Padmavati Temple and Jain Matha",
+    "area": "Humcha (Hombuja), Hosanagara taluk",
+    "circuit": "Hosanagara and Kodachadri",
+    "tags": [
+     "Jain",
+     "pilgrimage",
+     "temple",
+     "matha"
+    ],
+    "crowd": "Busy on festival days; quiet otherwise",
+    "duration": "1 hour",
+    "overview": "The Padmavati temple and the Humbaj Matha, an important Jain monastery, at Humcha, about 22 km from Hosanagara and 54 km from Shivamogga.",
+    "whyFamous": "Humbaj Atishaya Jain Teerth Kshetra is famed for its ancient temple of the goddess Padmavati, which many Jain devotees from across India visit. The Wikipedia article says Jinadatta Raya of the Santara line brought the Padmavati image here.",
+    "bestTime": "October to February; large crowds at festival times.",
+    "notes": "Temple timings and any entry rules should be checked locally; remove footwear and follow dress rules.",
+    "mapQuery": "Humcha Padmavati Temple, Hosanagara",
+    "nearby": [
+     "humcha-panchakuta-basadi"
+    ],
+    "history": "The Humcha article says the Bhattaraka seat was founded in the 8th century in Jinadatta Raya's time, and that the Santaras later moved to Karkala.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Humcha"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:HUMCHA_TEMPLE.JPG",
+     "caption": "The Humcha temple complex with its pillar"
+    }
+   ]
+  },
+  {
+   "id": "ramachandrapura-math",
+   "destinationId": "hosanagara-kodachadri",
+   "fields": {
+    "name": "Ramachandrapura Math",
+    "area": "About 6 km from Hosanagara",
+    "circuit": "Hosanagara and Kodachadri",
+    "tags": [
+     "monastery",
+     "pilgrimage",
+     "temple",
+     "Malnad"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A Hindu monastery about 6 km from Hosanagara town. The Karanagiri Ganesha temple stands about 5 km away, near the math.",
+    "whyFamous": "The math's pontiff, Raghaveshwara Bharathi, led local opposition to mining near Kodachadri in the Ambaragudda hills, according to the Kodachadri article.",
+    "bestTime": "Any time of year.",
+    "notes": "A thin entry: the district and Hosanagara articles give only the distance. Check locally for visiting hours and dress rules.",
+    "mapQuery": "Ramachandrapura Math, Hosanagara",
+    "nearby": [
+     "nagara-fort",
+     "humcha-panchakuta-basadi"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "arasalu-rail-museum",
+   "destinationId": "hosanagara-kodachadri",
+   "fields": {
+    "name": "Arasalu Malgudi Days Railway Museum",
+    "area": "Arasalu, about 34 km from Shivamogga",
+    "circuit": "Hosanagara and Kodachadri",
+    "tags": [
+     "railway",
+     "museum",
+     "Malgudi Days",
+     "heritage"
+    ],
+    "crowd": "Moderate at weekends",
+    "duration": "1 hour",
+    "overview": "A restored British-era railway station at Arasalu, used as a filming location for the 1980s television series Malgudi Days based on R. K. Narayan's stories, now a small museum.",
+    "whyFamous": "Karnataka Tourism says the museum was built in 2019 to 2020, with story scenes painted on the walls, photographs and artefacts, and a cafe shaped like a train coach at the entrance. Station scenes were shot at Arasalu and rural scenes around Agumbe.",
+    "bestTime": "Any time of year.",
+    "notes": "Karnataka Tourism lists it as open daily except Tuesday, 10 am to 6 pm, ticket about Rs 5. A May 2026 news item reported poor sanitation, water and lighting at the station, so check conditions and timings locally. The Shimoga to Talaguppa passenger train is the rail option.",
+    "mapQuery": "Arasalu Railway Station Malgudi Museum",
+    "nearby": [
+     "nagara-fort",
+     "kodachadri"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "talagunda-pranaveshwara-temple",
+   "destinationId": "shikaripura-sorab",
+   "fields": {
+    "name": "Talagunda Pranaveshwara Temple and Kadamba Pillar",
+    "area": "Talagunda, Shikaripura taluk",
+    "circuit": "Shikaripura, Sorab and Balligavi",
+    "tags": [
+     "inscription",
+     "Kadamba",
+     "temple",
+     "history"
+    ],
+    "crowd": "Very quiet",
+    "duration": "1 hour",
+    "overview": "A village with the Pranaveshwara temple and, beside it, a stone pillar carrying a Sanskrit inscription of the mid-5th century. It is about 5 km from Balligavi.",
+    "whyFamous": "The pillar inscription was written in the reign of the Kadamba king Santivarman by his court poet Kubja, who describes how Mayurasharma, a Brahmin from Talagunda, took up the sword and founded the Kadamba line. Talagunda is also described as the earliest known agrahara (learning centre) in Karnataka.",
+    "bestTime": "October to February.",
+    "notes": "The inscription is protected: do not touch or rub it. Combine with Balligavi in one day. Check locally if the temple is open.",
+    "mapQuery": "Talagunda Pranaveshwara Temple, Shikaripura",
+    "nearby": [
+     "balligavi-kedareshwara-temple",
+     "bandalike"
+    ],
+    "history": "The Wikipedia article says the pillar inscription dates to the mid-5th century CE under Santivarman, composed by Kubja, and that Mayurasharma was the dynasty's ancestor and founder.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Talagunda"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Talagunda_fragment2_Inscription06.jpg",
+     "caption": "The Talagunda pillar and temple precinct"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Talagunda_Fragment_Inscription4.jpg",
+     "caption": "Old inscription at Talagunda"
+    }
+   ]
+  },
+  {
+   "id": "balligavi-kedareshwara-temple",
+   "destinationId": "shikaripura-sorab",
+   "fields": {
+    "name": "Balligavi Kedareshwara and Tripurantakeshwara Temples",
+    "area": "Balligavi, 21 km from Shikaripura",
+    "circuit": "Shikaripura, Sorab and Balligavi",
+    "tags": [
+     "temple",
+     "Chalukya",
+     "Hoysala",
+     "architecture",
+     "history"
+    ],
+    "crowd": "Very quiet",
+    "duration": "1.5 hours",
+    "overview": "A quiet town that was once a major temple and learning centre. Its Kedareshwara temple is a triple-shrine (trikuta) temple in a transitional Western Chalukya and Hoysala style, with a stepped entrance on three sides and carved pillars; the Tripurantakeshwara temple is nearby.",
+    "whyFamous": "Balligavi was a Jain and Shaiva hub with more than twenty basadis recorded before the 12th century and, in the Chalukya period, six mathas and five schools. It is the birthplace of the Hoysala queen Shantala Devi and the Virashaiva saint Allama Prabhu, and is linked to Akka Mahadevi from nearby Udugani.",
+    "bestTime": "October to February; the temples are open-air stone sites.",
+    "notes": "The Prabhudeva temple also stands here. Udugani (Udutadi), Akka Mahadevi's birthplace, is a nearby village. The district site puts Balligavi 21 km from Shikaripura; Wikipedia gives 72 km from Shivamogga. Check temple opening times locally.",
+    "mapQuery": "Kedareshwara Temple, Balligavi",
+    "nearby": [
+     "talagunda-pranaveshwara-temple",
+     "bandalike",
+     "chandragutti"
+    ],
+    "history": "The Wikipedia article says its golden age was under the Western Chalukyas in the 10th to 12th centuries, with 54 temples and 60,000 residents, that an inscription of 685 CE is the earliest to mention the name, and that the Kedareshwara temple dates to the 11th century.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Balligavi"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frontal_view_of_Kedareshvara_temple_(late_11th_century)_at_Balligavi.JPG",
+     "caption": "Front view of the Kedareshvara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ornate_ceiling_in_Kedareshvara_temple_at_Balligavi.JPG",
+     "caption": "Ornate ceiling inside the temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoysala_crest_on_sukanasi_in_Kedareshvara_temple_at_Balligavi.JPG",
+     "caption": "Hoysala crest on the vestibule"
+    }
+   ]
+  },
+  {
+   "id": "bandalike",
+   "destinationId": "shikaripura-sorab",
+   "fields": {
+    "name": "Bandalike",
+    "area": "About 35 km from Shikaripura",
+    "circuit": "Shikaripura, Sorab and Balligavi",
+    "tags": [
+     "Jain",
+     "Kadamba",
+     "Rashtrakuta",
+     "temple",
+     "offbeat"
+    ],
+    "crowd": "Almost never visited",
+    "duration": "1 hour",
+    "overview": "A village with a group of old temples and basadis, including the Shantinatha basadi, the Sahasralinga temple and the Someshwara three-murti (trimurti) temples, built in Rashtrakuta and Kadamba times.",
+    "whyFamous": "The Wikipedia article on Kadamba architecture lists Bandalike among the sites with temples built in the Kadamba style, and the district site says the shrines hold sculptures and inscriptions of the Rashtrakuta and Kadamba periods.",
+    "bestTime": "October to February.",
+    "notes": "This is a remote archaeological village: the condition of the shrines and any caretaker should be checked locally before travelling.",
+    "mapQuery": "Bandalike, Shikaripura",
+    "nearby": [
+     "balligavi-kedareshwara-temple",
+     "talagunda-pranaveshwara-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "chandragutti",
+   "destinationId": "shikaripura-sorab",
+   "fields": {
+    "name": "Chandragutti Renukamba Temple and Fort",
+    "area": "Chandragutti, 16 km from Sorab",
+    "circuit": "Shikaripura, Sorab and Balligavi",
+    "tags": [
+     "temple",
+     "hill",
+     "fort",
+     "pilgrimage"
+    ],
+    "crowd": "Busiest on festival days",
+    "duration": "2 hours",
+    "overview": "The Renukamba (Renuka Yellamma) pilgrimage centre on a rocky hill about 848 m above sea level, with a fort on the hill that the district article says was built by the Kadambas of Banavasi.",
+    "whyFamous": "The temple draws devotees from across the region, and the rocky hilltop with its old fort is part of the visit.",
+    "bestTime": "October to February; avoid the midday heat.",
+    "notes": "Steps and rocky paths; wear good footwear. Check locally for temple timings and festival days when crowds are heavy.",
+    "mapQuery": "Chandragutti Renukamba Temple, Sorab",
+    "nearby": [
+     "kubatur-kedareshwara-temple",
+     "gudavi-bird-sanctuary",
+     "balligavi-kedareshwara-temple"
+    ],
+    "history": "The district Wikipedia article says Chandragutti fort was built by the Banavasi Kadambas and that the Renukamba temple stands in the village.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Shimoga_district"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kubatur-kedareshwara-temple",
+   "destinationId": "shikaripura-sorab",
+   "fields": {
+    "name": "Kubatur Kedareshwara Temple",
+    "area": "Kubatur (Kubetur), 25 km from Sorab",
+    "circuit": "Shikaripura, Sorab and Balligavi",
+    "tags": [
+     "temple",
+     "Chalukya",
+     "heritage",
+     "offbeat"
+    ],
+    "crowd": "Almost never visited",
+    "duration": "45 minutes",
+    "overview": "A village with several old temples, among them the Chalukyan-style Kedareshwara temple, plus Veerabhadra and Durgi temples, about 25 km from Sorab.",
+    "whyFamous": "The district Wikipedia article and the district site both single out the Kedareshwara temple as a showpiece of Chalukyan architecture, and the village is a quiet stop for temple enthusiasts.",
+    "bestTime": "October to February.",
+    "notes": "Another thin entry: the district sources give no more detail. Some of the temples are described as dilapidated; check locally. The photos here show the Kaitabheshvara temple in the same village (Wikimedia Commons caption dates it to about 1100); confirm which temple is the Kedareshwara one.",
+    "mapQuery": "Kedareshwara Temple, Kubatur, Sorab",
+    "nearby": [
+     "chandragutti",
+     "gudavi-bird-sanctuary"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rear_view_of_Kaitabhesvara_temple_(1100_AD)_at_Kubatur.JPG",
+     "caption": "Rear view of the Kaitabheshvara temple at Kubatur"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vesara_style_tower_over_shrine_in_Kaitabhesvara_temple_at_Kubatur.JPG",
+     "caption": "Tower over the shrine at Kubatur"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Open_mantapa_(hall)_in_Kaitabhesvara_temple_at_Kubatur.JPG",
+     "caption": "Open mantapa at Kubatur"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "gudavi-bird-sanctuary",
+   "destinationId": "shikaripura-sorab",
+   "fields": {
+    "name": "Gudavi Bird Sanctuary",
+    "area": "Near Sorab",
+    "circuit": "Shikaripura, Sorab and Balligavi",
+    "tags": [
+     "birds",
+     "lake",
+     "sanctuary",
+     "monsoon"
+    ],
+    "crowd": "Quiet",
+    "duration": "2 hours",
+    "overview": "A 0.74 sq km sanctuary around a small seasonal lake in Sorab taluk. A platform allows bird watchers a close view.",
+    "whyFamous": "A 2009 survey recorded 217 species of birds from 48 families, including herons, night herons, little cormorants, darters, white ibis and spoonbills. It is 16 km from Sorab and 15 km from Banavasi.",
+    "bestTime": "Rainy season and the months after, when the lake holds water and birds nest; check locally.",
+    "notes": "The lake is seasonal and may be low outside the rainy months. Entry rules and any boating were not confirmed: check locally. Sirsi (38 km) and Banavasi (15 km) are in Uttara Kannada.",
+    "mapQuery": "Gudavi Bird Sanctuary, Sorab",
+    "nearby": [
+     "chandragutti",
+     "kubatur-kedareshwara-temple"
+    ],
+    "history": "The Wikipedia article gives the area, the 2009 survey figures and the seasonal nature of the lake.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gudavi_Bird_Sanctuary"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black-headed_Ibis_at_Gudavi.jpg",
+     "caption": "Black-headed ibis at Gudavi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waterbirds_at_nest_in_gudavi_bird_sanctuary_JEG9252.jpg",
+     "caption": "Waterbirds nesting at Gudavi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spoonbill-at-gudavi.jpg",
+     "caption": "Spoonbill at Gudavi"
+    }
+   ]
+  },
+  {
+   "id": "anjanapura-reservoir",
+   "destinationId": "shikaripura-sorab",
+   "fields": {
+    "name": "Anjanapura Reservoir",
+    "area": "Near Shikaripura",
+    "circuit": "Shikaripura, Sorab and Balligavi",
+    "tags": [
+     "dam",
+     "reservoir",
+     "picnic",
+     "views"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A reservoir and park near Shikaripura. The Shikaripura Wikipedia article names Anjanapura among the nearby dams, and a district travel guide lists the Anjanapura dam and park among the lesser-known sights.",
+    "whyFamous": "A low-key water-and-park stop near Shikaripura, usable as a break between temple visits.",
+    "bestTime": "Monsoon and post-monsoon for the fullest water.",
+    "notes": "This is a low-confidence entry sourced to listings only; the park, access and timings were not verified: check locally.",
+    "mapQuery": "Anjanapura Dam, Shikaripura",
+    "nearby": [
+     "balligavi-kedareshwara-temple",
+     "talagunda-pranaveshwara-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  }
+ ]
+}
