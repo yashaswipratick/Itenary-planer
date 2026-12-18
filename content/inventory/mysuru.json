@@ -1,0 +1,659 @@
+[
+ {
+  "name": "Mysore Palace",
+  "altNames": [
+   "Amba Vilas Palace"
+  ],
+  "taluk": "Mysuru",
+  "kind": "heritage",
+  "status": "merged-into:mysore-palace",
+  "reason": "already live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mysore_district"
+ },
+ {
+  "name": "Chamundi Hill",
+  "altNames": [
+   "Chamundi Betta"
+  ],
+  "taluk": "Mysuru",
+  "kind": "hill",
+  "status": "merged-into:chamundi-hills",
+  "reason": "already live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mysore_district"
+ },
+ {
+  "name": "Nandi Statue Chamundi Hill",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "heritage",
+  "status": "merged-into:chamundi-hills",
+  "reason": "already live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mysore_district"
+ },
+ {
+  "name": "Chamundeshwari Temple",
+  "altNames": [
+   "Sri Chamundeshwari Temple"
+  ],
+  "taluk": "Mysuru",
+  "kind": "temple",
+  "status": "merged-into:chamundeshwari-temple",
+  "reason": "already live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mysore_district"
+ },
+ {
+  "name": "Lalitha Mahal Palace",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "heritage",
+  "status": "merged-into:lalitha-mahal",
+  "reason": "already live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mysore_district"
+ },
+ {
+  "name": "Jaganmohan Palace",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "museum",
+  "status": "merged-into:jaganmohan-palace",
+  "reason": "already live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mysore_district"
+ },
+ {
+  "name": "Mysore Zoo",
+  "altNames": [
+   "Chamarajendra Zoological Gardens"
+  ],
+  "taluk": "Mysuru",
+  "kind": "park",
+  "status": "merged-into:mysore-zoo",
+  "reason": "already live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mysore_district"
+ },
+ {
+  "name": "Karanji Lake",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "lake",
+  "status": "merged-into:karanji-lake",
+  "reason": "already live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mysore_district"
+ },
+ {
+  "name": "Kukkarahalli Lake",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "lake",
+  "status": "merged-into:kukkarahalli-lake",
+  "reason": "already live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mysore_district"
+ },
+ {
+  "name": "St Philomena's Cathedral",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "heritage",
+  "status": "merged-into:st-philomenas-cathedral",
+  "reason": "already live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mysore_district"
+ },
+ {
+  "name": "Jayalakshmi Vilas Mansion",
+  "altNames": [
+   "Folklore Museum"
+  ],
+  "taluk": "Mysuru",
+  "kind": "museum",
+  "status": "merged-into:jayalakshmi-vilas",
+  "reason": "already live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mysore_district"
+ },
+ {
+  "name": "Somanathapura Chennakeshava Temple",
+  "altNames": [
+   "Somnathpur"
+  ],
+  "taluk": "T. Narasipura",
+  "kind": "temple",
+  "status": "merged-into:somanathapura-temple",
+  "reason": "already live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mysore_district"
+ },
+ {
+  "name": "Talakadu",
+  "altNames": [
+   "Talakad"
+  ],
+  "taluk": "T. Narasipura",
+  "kind": "temple",
+  "status": "merged-into:talakadu",
+  "reason": "already live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mysore_district"
+ },
+ {
+  "name": "Srikanteshwara Temple Nanjangud",
+  "altNames": [
+   "Nanjundeshwara"
+  ],
+  "taluk": "Nanjangud",
+  "kind": "temple",
+  "status": "merged-into:nanjangud-temple",
+  "reason": "already live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mysore_district"
+ },
+ {
+  "name": "Devaraja Market",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "market",
+  "status": "merged-into:devaraja-market",
+  "reason": "already live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mysore_district"
+ },
+ {
+  "name": "Mysore Sand Sculpture Museum",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "museum",
+  "status": "merged-into:sand-sculpture-museum",
+  "reason": "already live place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mysore_district"
+ },
+ {
+  "name": "Triveni Sangama T Narasipura",
+  "altNames": [
+   "Kaveri-Kabini-Spatika confluence"
+  ],
+  "taluk": "T. Narasipura",
+  "kind": "other",
+  "status": "merged-into:gunja-narasimha-temple-t-narasipura",
+  "reason": "same site as Gunja Narasimha temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tirumakudalu_Narasipura"
+ },
+ {
+  "name": "Kapadi",
+  "altNames": [],
+  "taluk": "Nanjangud",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "named only in the district article's tourism-development list; no page describes it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mysore_district"
+ },
+ {
+  "name": "Nanjangud Parashurama Temple",
+  "altNames": [],
+  "taluk": "Nanjangud",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "no source naming it was found",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nanjangud"
+ },
+ {
+  "name": "Kokkrebellur Bird Sanctuary",
+  "altNames": [
+   "Kokkare Bellur"
+  ],
+  "taluk": "Maddur",
+  "kind": "wildlife",
+  "status": "left-out",
+  "reason": "Maddur taluk is in Mandya district, not Mysuru",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Mysuru GRS Fantasy Park",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "no source naming it was found (commercial amusement park)",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Shuka Vana / Avadhoota Datta Peetham",
+  "altNames": [
+   "Shukavana"
+  ],
+  "taluk": "Mysuru",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "no encyclopedic or official page confirmed in this pass; recommend a later check",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Sutturu Mutt",
+  "altNames": [
+   "Suttur Math"
+  ],
+  "taluk": "Nanjangud",
+  "kind": "temple",
+  "status": "written",
+  "reason": "sutturu-math",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Varuna,_Mysore"
+ },
+ {
+  "name": "Bylakuppe Golden Temple",
+  "altNames": [
+   "Namdroling Monastery"
+  ],
+  "taluk": "Periyapatna",
+  "kind": "temple",
+  "status": "written",
+  "reason": "namdroling-monastery-bylakuppe",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Namdroling_Monastery"
+ },
+ {
+  "name": "Sera Je Monastery Bylakuppe",
+  "altNames": [
+   "Sera Jey"
+  ],
+  "taluk": "Periyapatna",
+  "kind": "temple",
+  "status": "written",
+  "reason": "sera-jey-monastery-bylakuppe",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sera_Monastery"
+ },
+ {
+  "name": "Nagarahole Tiger Reserve",
+  "altNames": [
+   "Rajiv Gandhi National Park"
+  ],
+  "taluk": "Hunsur / H. D. Kote",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "nagarahole-tiger-reserve",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nagarhole_National_Park"
+ },
+ {
+  "name": "Kabini Backwaters",
+  "altNames": [
+   "Kabini Reservoir",
+   "Kabini Dam",
+   "Kabini Wildlife Area"
+  ],
+  "taluk": "H. D. Kote",
+  "kind": "lake",
+  "status": "written",
+  "reason": "kabini-reservoir-backwaters (Kabini wildlife area merged here)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kabini_Dam"
+ },
+ {
+  "name": "Mudukuthore Betta",
+  "altNames": [],
+  "taluk": "T. Narasipura",
+  "kind": "hill",
+  "status": "written",
+  "reason": "mudukuthore-t-bettahalli",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mudukuthore"
+ },
+ {
+  "name": "Hedathale",
+  "altNames": [
+   "Hedathale Venugopala"
+  ],
+  "taluk": "Nanjangud",
+  "kind": "temple",
+  "status": "written",
+  "reason": "hedathale-lakshmikantha-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hedathale"
+ },
+ {
+  "name": "Bettadapura Hill",
+  "altNames": [],
+  "taluk": "Periyapatna",
+  "kind": "hill",
+  "status": "written",
+  "reason": "bettadapura-hill-sidilu-mallikarjuna",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bettadapura"
+ },
+ {
+  "name": "Chunchanakatte Falls",
+  "altNames": [],
+  "taluk": "Saligrama (K. R. Nagara)",
+  "kind": "falls",
+  "status": "written",
+  "reason": "chunchanakatte-falls",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chunchanakatte_Falls"
+ },
+ {
+  "name": "Gommatagiri",
+  "altNames": [],
+  "taluk": "Hunsur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "gommatagiri-jain-hill",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gommatagiri"
+ },
+ {
+  "name": "Keerthinarayana Temple",
+  "altNames": [],
+  "taluk": "T. Narasipura",
+  "kind": "temple",
+  "status": "written",
+  "reason": "keerthinarayana-temple-talakadu",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Talakad"
+ },
+ {
+  "name": "Vaidyanatheshwara Temple Talakadu",
+  "altNames": [],
+  "taluk": "T. Narasipura",
+  "kind": "temple",
+  "status": "written",
+  "reason": "vaidyanatheshwara-temple-talakadu",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Talakad"
+ },
+ {
+  "name": "Pataleshwara, Anandeshwara, Gaurishankara temples",
+  "altNames": [],
+  "taluk": "T. Narasipura",
+  "kind": "temple",
+  "status": "written",
+  "reason": "pataleshwara-temple-talakadu",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Talakad"
+ },
+ {
+  "name": "Doddahundi nishidhi",
+  "altNames": [],
+  "taluk": "T. Narasipura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "doddahundi-nishidhi-stone",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Doddahundi_nishidhi_inscription"
+ },
+ {
+  "name": "Lakshmikanta Temple Kalale",
+  "altNames": [],
+  "taluk": "Nanjangud",
+  "kind": "temple",
+  "status": "written",
+  "reason": "kalale-lakshmikanta-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lakshmikanta_Temple,_Kalale"
+ },
+ {
+  "name": "Ngagyur Nyingma Nunnery",
+  "altNames": [],
+  "taluk": "Periyapatna",
+  "kind": "temple",
+  "status": "written",
+  "reason": "ngagyur-nyingma-nunnery-bylakuppe",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ngagyur_Nyingma_Nunnery"
+ },
+ {
+  "name": "Tashi Lhunpo Bylakuppe",
+  "altNames": [],
+  "taluk": "Periyapatna",
+  "kind": "temple",
+  "status": "written",
+  "reason": "tashi-lhunpo-monastery-bylakuppe",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tashi_Lhunpo_Monastery"
+ },
+ {
+  "name": "Periyapatna temples",
+  "altNames": [],
+  "taluk": "Periyapatna",
+  "kind": "temple",
+  "status": "written",
+  "reason": "periyapatna-aprameya-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Periyapatna"
+ },
+ {
+  "name": "Arabithittu Wildlife Sanctuary",
+  "altNames": [],
+  "taluk": "Hunsur",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "arabithittu-wildlife-sanctuary",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Arabithittu_Wildlife_Sanctuary"
+ },
+ {
+  "name": "Sargur Jain temples",
+  "altNames": [],
+  "taluk": "Sargur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "sargur-jain-temples",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sargur"
+ },
+ {
+  "name": "Arakeshwara Temple",
+  "altNames": [],
+  "taluk": "K. R. Nagara",
+  "kind": "temple",
+  "status": "written",
+  "reason": "arakeshwara-temple-hale-yedatore",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Arakeshwara_Temple,_Haleyedatore"
+ },
+ {
+  "name": "Saligrama temples",
+  "altNames": [],
+  "taluk": "Saligrama",
+  "kind": "temple",
+  "status": "written",
+  "reason": "saligrama-yoga-narasimha-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Saligrama,_Mysore"
+ },
+ {
+  "name": "Gunja Narasimha Temple",
+  "altNames": [],
+  "taluk": "T. Narasipura",
+  "kind": "temple",
+  "status": "written",
+  "reason": "gunja-narasimha-temple-t-narasipura",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gunja_Narasimha_Swamy_Temple,_Tirumakudal_Narasipura"
+ },
+ {
+  "name": "Dufferin Clock Tower",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "dufferin-clock-tower-mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dufferin_Clock_Tower"
+ },
+ {
+  "name": "Temples inside Mysore Palace",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "temple",
+  "status": "written",
+  "reason": "mysore-palace-temples",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Group_of_temples_at_the_Amba_Vilas_Palace,_Mysore"
+ },
+ {
+  "name": "Rajendra Vilas",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "rajendra-vilas-palace-mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Rajendra_Vilas"
+ },
+ {
+  "name": "Cheluvamba Mansion",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "cheluvamba-mansion-mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Cheluvamba_Mansion"
+ },
+ {
+  "name": "Chittaranjan Palace",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "chittaranjan-palace-mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chittaranjan_Palace"
+ },
+ {
+  "name": "Railway Museum",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "museum",
+  "status": "written",
+  "reason": "railway-museum-mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Railway_Museum,_Mysore"
+ },
+ {
+  "name": "Regional Museum of Natural History",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "museum",
+  "status": "written",
+  "reason": "regional-museum-natural-history-mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Regional_Museum_of_Natural_History_Mysore"
+ },
+ {
+  "name": "Oriental Research Institute",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "museum",
+  "status": "written",
+  "reason": "oriental-research-institute-mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Oriental_Research_Institute_Mysore"
+ },
+ {
+  "name": "St Bartholomew's Church",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "st-bartholomews-church-mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/St._Bartholomew%27s_Church,_Mysore"
+ },
+ {
+  "name": "CAVA",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "chamarajendra-academy-visual-arts-mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chamarajendra_Academy_of_Visual_Arts"
+ },
+ {
+  "name": "Lingambudhi Lake",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "lake",
+  "status": "written",
+  "reason": "lingambudhi-lake-mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lingambudhi_Lake"
+ },
+ {
+  "name": "Hebbal Lake",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "lake",
+  "status": "written",
+  "reason": "hebbal-lake-mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hebbal_Lake,_Mysore"
+ },
+ {
+  "name": "Kalashree Seashell Museum",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "museum",
+  "status": "written",
+  "reason": "kalashree-seashell-museum-mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kalashree_Seashell_Museum"
+ },
+ {
+  "name": "Happy Man Park",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "park",
+  "status": "written",
+  "reason": "happy-man-park-mysuru",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Happy_Man_Park"
+ },
+ {
+  "name": "Mysore Race Course",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "racing venue; no visit value beyond sport",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mysore_Race_Course"
+ },
+ {
+  "name": "Mysore Dasara",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "festival",
+  "status": "left-out",
+  "reason": "event not a place; mentioned in notes",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mysore_Dasara"
+ },
+ {
+  "name": "Payana Museum",
+  "altNames": [],
+  "taluk": "Mandya (expressway)",
+  "kind": "museum",
+  "status": "left-out",
+  "reason": "in Mandya district per Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Payana_Museum"
+ },
+ {
+  "name": "Sosale",
+  "altNames": [],
+  "taluk": "T. Narasipura",
+  "kind": "village",
+  "status": "left-out",
+  "reason": "one-line village article, nothing to see sourced",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sosale"
+ },
+ {
+  "name": "Mirle",
+  "altNames": [],
+  "taluk": "Saligrama",
+  "kind": "village",
+  "status": "left-out",
+  "reason": "merged into Saligrama notes",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mirle"
+ },
+ {
+  "name": "Kadakola",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "town",
+  "status": "left-out",
+  "reason": "suburb with no sights",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kadakola"
+ },
+ {
+  "name": "Wax museum Melody World / Infant Jesus Shrine",
+  "altNames": [],
+  "taluk": "Mysuru",
+  "kind": "museum",
+  "status": "left-out",
+  "reason": "named only in a one-line list entry; no second source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/List_of_tourist_attractions_in_Mysore"
+ },
+ {
+  "name": "Jalbagh Belagola",
+  "altNames": [],
+  "taluk": "Srirangapatna",
+  "kind": "garden",
+  "status": "left-out",
+  "reason": "Mandya district",
+  "sourceUrl": "https://en.wikipedia.org/wiki/List_of_tourist_attractions_in_Mysore"
+ },
+ {
+  "name": "Taraka and Nugu reservoirs",
+  "altNames": [],
+  "taluk": "H. D. Kote",
+  "kind": "reservoir",
+  "status": "left-out",
+  "reason": "only named as reservoirs in taluk article; no visit info",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Heggadadevankote"
+ },
+ {
+  "name": "Irupu / Lakshmanatirtha Falls",
+  "altNames": [],
+  "taluk": "Kodagu",
+  "kind": "falls",
+  "status": "left-out",
+  "reason": "in Kodagu district",
+  "sourceUrl": ""
+ }
+]

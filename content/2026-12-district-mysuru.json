@@ -1,0 +1,1436 @@
+{
+ "destinations": [
+  {
+   "id": "t-narasipura-talakadu",
+   "fields": {
+    "name": "Talakadu and T. Narasipura",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Mysuru",
+    "tagline": "Sand-buried Ganga capital, Hoysala and Vijayanagara temples and the Kaveri-Kabini confluence",
+    "summary": "South-east of Mysuru, the T. Narasipura taluk is Kaveri river country. Talakadu, the Western Ganga capital, has Hoysala and Chola-era temples that stand beside drifting sand, with the Keerthinarayana and Vaidyanatheshwara temples among the best known. Tirumakudalu Narasipura sits at the meeting of the Kaveri and Kabini with the Vijayanagara-period Gunja Narasimha temple, while Mudukuthore and Doddahundi add a quiet hill shrine and a 9th-century Ganga memorial stone. Somanathapura's Chennakeshava temple and the main Talakadu entry are listed under the Mysuru destination.",
+    "bestTime": "October to February is cool and dry. March to May is hot and sandy at Talakadu; the Kaveri is fullest from July to October. Special festival days at Talakadu bring large crowds, so check dates locally before planning around one.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Talakad"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirtinarayana_Temple.JPG",
+    "caption": "The Kirtinarayana temple at Talakadu"
+   }
+  },
+  {
+   "id": "nanjangud-kalale",
+   "fields": {
+    "name": "Nanjangud, Hedathale and Kalale",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Mysuru",
+    "tagline": "The Dakshina Kashi taluk with Hoysala and Mysore-era temples south of the city",
+    "summary": "Nanjangud taluk, 20 to 40 km south of Mysuru, is best known for the Srikanteshwara temple in Nanjangud town (listed under the Mysuru destination). Within reach are two older temples: the Hoysala Lakshmikantha temple at Hedathale, with its triple-shrine plan and a 16-faced hall, and the Lakshmikanta temple at Kalale, patronised by the Mysore kings. Sutturu, on the Kapila river, is the seat of a major Veerashaiva mutt.",
+    "bestTime": "October to February. Nanjangud has big festivals around the Srikanteshwara temple; check dates for the busiest days.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hedathale"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakshmikaantha_Swami_Temple.jpg",
+    "caption": "The Lakshmikantha temple at Hedathale"
+   }
+  },
+  {
+   "id": "bylakuppe-periyapatna-hunsur",
+   "fields": {
+    "name": "Bylakuppe, Periyapatna and Hunsur",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Mysuru",
+    "tagline": "Mini Tibet with golden monasteries, plus Jain and Shiva hill shrines and a small sanctuary",
+    "summary": "West of Mysuru on the road to Kodagu, Bylakuppe is the second-largest Tibetan settlement outside Tibet, with Namdroling's Golden Temple, a nunnery, Sera Jey and Tashi Lhunpo monasteries. The Periyapatna and Hunsur taluks add the Sidlu Mallikarjuna hill at Bettadapura, the highest peak in the district, the 700-year-old Gomateshwara hill at Gommatagiri, and the small Arabithittu Wildlife Sanctuary. Kabini and Nagarahole in Hunsur and H. D. Kote taluks are listed under Kabini and H. D. Kote.",
+    "bestTime": "September to March for pleasant weather; Losar (Tibetan New Year) in February or March brings dances and ceremonies, and Gommatagiri holds a Maha Masthakabhisheka around September.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bylakuppe"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namdroling_Monastery_Golden_Temple_2022_(10).jpg",
+    "caption": "The Golden Temple at Namdroling, Bylakuppe"
+   }
+  },
+  {
+   "id": "kabini-hd-kote",
+   "fields": {
+    "name": "Kabini, Nagarahole and H. D. Kote",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Mysuru",
+    "tagline": "Tiger reserve, elephant meadows on the Kabini backwaters and the Jain town of Sargur",
+    "summary": "South-west of Mysuru, the Kabini reservoir separates Nagarahole from Bandipur and is one of Karnataka's best-known wildlife areas. The Kabini dam sits near Sargur in H. D. Kote taluk, and Sargur has Jain temples. Bandipur itself lies in Chamarajanagar district and has its own destination.",
+    "bestTime": "March to May, when the reservoir recedes and animals gather, is peak for sightings; October to February is cooler. Safari rules, closures and booking channels have changed repeatedly since a pause in late 2025, so confirm before booking.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Nagarhole_National_Park"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_Elephant_Elephas_maximus_Single_Tusk_Nagarahole_Tiger_Reserve_DSCN6868_02.jpg",
+    "caption": "A tusker in Nagarahole Tiger Reserve"
+   }
+  },
+  {
+   "id": "kr-nagara-saligrama",
+   "fields": {
+    "name": "K. R. Nagara and Saligrama",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Mysuru",
+    "tagline": "Kaveri riverside temples and a waterfall north-west of Mysuru",
+    "summary": "North of Mysuru, K. R. Nagara and the new Saligrama taluk lie along the Kaveri. Chunchanakatte has a small waterfall and a Kodandarama temple, Hale Yedatore has the riverside Arakeshwara temple, and Saligrama is a Sri Vaishnava pilgrim town linked with Ramanujacharya. Krishnarajasagara and Srirangapatna are in Mandya district and are not covered here.",
+    "bestTime": "July to October, when the Kaveri is in spate and the falls are full; check that the river and approach road are safe before visiting in heavy rain.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chunchanakatte_Falls"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chunchanakatte_Falls.jpg",
+    "caption": "The Kaveri in flood at Chunchanakatte Falls"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "dufferin-clock-tower-mysuru",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Dufferin Clock Tower (Chikka Gadiyara)",
+    "area": "Opposite Devaraja Market, Mysuru",
+    "circuit": "Palace & Old City",
+    "tags": [
+     "Heritage",
+     "City landmark",
+     "Colonial"
+    ],
+    "crowd": "Busy street; open plaza",
+    "duration": "15 minutes",
+    "overview": "A small ornate clock tower from 1886 at the end of Devaraja Market near K. R. Circle, known locally as Chikka Gadiyara (the little clock).",
+    "whyFamous": "Named after Viceroy Lord Dufferin's 1886 visit to Mysuru, it is a heritage marker beside the market, and its surroundings were paved with seating and fountains in 2012.",
+    "bestTime": "Morning, combined with a walk through Devaraja Market.",
+    "notes": "Open public space, no ticket. A good stop with Devaraja Market and Mysore Palace. Check locally for timings, tickets and photography rules; these change.",
+    "mapQuery": "Dufferin Clock Tower, Mysuru",
+    "nearby": [
+     "mysore-palace-temples",
+     "railway-museum-mysuru",
+     "chamarajendra-academy-visual-arts-mysuru"
+    ],
+    "history": "Wikipedia says the tower was built in 1886 in honour of Lord Dufferin, Viceroy of India in 1884-1888, who visited Mysuru that year at the invitation of Maharaja Chamaraja Wadeyar X. It stands on eight pillars with railings and a decorated fountain, and is small compared with the larger clock (Doddagadiyara) near the Town Hall.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Dufferin_Clock_Tower"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mysuru_-_Chikka_Gadiyara.jpg",
+     "caption": "The Dufferin Clock Tower (Chikka Gadiyara) in front of Devaraja Market"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chikka_Gadiyara_clocktower,_Mysore.jpg",
+     "caption": "The clock tower and the market buildings behind"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chikkagadiyaara,_Mysuru0199.jpg",
+     "caption": "The tower seen across the renovated plaza"
+    }
+   ]
+  },
+  {
+   "id": "mysore-palace-temples",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Temples inside Mysore Palace",
+    "area": "Mysore Palace fort grounds, Mysuru",
+    "circuit": "Palace & Old City",
+    "tags": [
+     "Temple",
+     "Heritage",
+     "Wodeyar",
+     "ASI"
+    ],
+    "crowd": "Moderate; busy at Dasara",
+    "duration": "45-60 minutes",
+    "overview": "A group of Wodeyar-era temples within the palace fort, including the Lakshmiramana Swamy, Shweta Varahaswamy, Prasanna Krishnaswamy, Trinayaneshvara and Kille Venkataramana Swamy temples.",
+    "whyFamous": "The Lakshmiramana temple, consecrated in 1499, is the oldest; Krishnaraja Wodeyar III was crowned there on 30 June 1799. The Shweta Varahaswamy temple is known for its ornate doorjamb and mantapa murals.",
+    "bestTime": "Morning; Dasara (September-October) is busiest.",
+    "notes": "Which temples are open and the entry gate used change; the Shweta Varahaswamy and Kille Venkataramana temples are generally reached from palace gates, but check locally. See the Mysore Palace entry for palace tickets.",
+    "mapQuery": "Mysore Palace temples, Mysuru",
+    "nearby": [
+     "dufferin-clock-tower-mysuru",
+     "chamarajendra-academy-visual-arts-mysuru",
+     "cheluvamba-mansion-mysuru"
+    ],
+    "history": "Per Wikipedia, the Lakshmiramana Swamy temple was consecrated in 1499 under Chamaraja Wodeyar II (reigned 1478-1513), and Krishnaraja Wodeyar III (reigned 1799-1868) was crowned there on 30 June 1799. The Shweta Varahaswamy temple is Hoysala in style and, per the ASI, dates from the reign of Chikkadevaraja Wodeyar (1673-1704). The Kille Venkataramana Swamy temple is linked to Queen Lakshmammanni's dream of the god during Hyder Ali's time, and the Bhuvaneshwari (1951) and Gayatri (1953) temples were built by Jayachamarajendra Wodeyar. The group is protected by the ASI.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Group_of_temples_at_the_Amba_Vilas_Palace,_Mysore"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "rajendra-vilas-palace-mysuru",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Rajendra Vilas Palace",
+    "area": "Chamundi Hill, Mysuru",
+    "circuit": "Chamundi Hill",
+    "tags": [
+     "Palace",
+     "Heritage",
+     "Hilltop",
+     "Ruin"
+    ],
+    "crowd": "Closed to most visitors",
+    "duration": "Exterior view only",
+    "overview": "An Indo-Saracenic palace-hotel on top of Chamundi Hill completed in 1938-39, now closed and partly ruined; Wikipedia says it can only be visited with prior permission.",
+    "whyFamous": "It has Rajasthani-style chhatris, a ribbed central tower and a dome modelled on Mysore Palace, and a semicircular verandah facing the city.",
+    "bestTime": "Daytime from the road on the hill.",
+    "notes": "Wikipedia states the palace is closed and in neglect; go only for the exterior unless you hold permission. Verify the current status before travel.",
+    "mapQuery": "Rajendra Vilas Palace, Chamundi Hill, Mysuru",
+    "nearby": [],
+    "history": "Wikipedia notes an older building here from 1822 served as a summer palace of the Wodeyars and that Krishnaraja Wodeyar IV commissioned the larger palace in the 1920s; it was completed in 1938-39 but scaled down for lack of money. It became a palace hotel, closed in the 1980s, and renovation begun in the early 2000s was not completed.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Rajendra_Vilas"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rajendra_Vilas.jpg",
+     "caption": "Rajendra Vilas on its hilltop, seen from a distance"
+    }
+   ]
+  },
+  {
+   "id": "cheluvamba-mansion-mysuru",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Cheluvamba Mansion (CFTRI)",
+    "area": "K. R. S. Road, Mysuru",
+    "circuit": "Palace & Old City",
+    "tags": [
+     "Heritage",
+     "Indo-Saracenic",
+     "Palace"
+    ],
+    "crowd": "Quiet",
+    "duration": "Exterior view",
+    "overview": "A cream-and-white Indo-Saracenic mansion with chhatris and turrets, built for Princess Cheluvajammanni and now the home of the Central Food Technological Research Institute.",
+    "whyFamous": "It is a rare royal residence that became a scientific institute in 1950 while keeping its heritage character.",
+    "bestTime": "Daytime, as a pause on the way to the Railway Museum opposite.",
+    "notes": "It is an active research campus, so public access to the interior is not assured; plan for an exterior view and check locally. The Railway Museum is opposite on Krishnaraja Sagar Road.",
+    "mapQuery": "Cheluvamba Mansion CFTRI, Mysuru",
+    "nearby": [
+     "railway-museum-mysuru",
+     "mysore-palace-temples"
+    ],
+    "history": "Wikipedia says Krishnaraja Wadiyar IV (reigned 1894-1940) had the mansion built, around the 1910s or early 1920s, for his sister Princess Cheluvajammanni. After independence it came under government control and in 1950 the CSIR acquired it for the new CFTRI.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Cheluvamba_Mansion"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:CFTRI_Mysore,_2008.jpg",
+     "caption": "Cheluvamba Mansion (CFTRI) reflected in its pond"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_Food_Technological_Research_Institute_front_view.jpg",
+     "caption": "The mansion front and fountain garden"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_Food_Technological_Research_Institute_Gate_01_Mysore.jpg",
+     "caption": "The institute gate"
+    }
+   ]
+  },
+  {
+   "id": "chittaranjan-palace-mysuru",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Chittaranjan Palace",
+    "area": "Mysuru",
+    "circuit": "Palace & Old City",
+    "tags": [
+     "Heritage",
+     "Palace",
+     "Hotel"
+    ],
+    "crowd": "Quiet",
+    "duration": "Exterior view",
+    "overview": "A lesser-known palace built in 1916 by the Maharaja of Mysore for his sister, later a film studio and now a small eco-friendly hotel.",
+    "whyFamous": "It served as headquarters of Premier Studios, where the TV serial The Sword of Tipu Sultan was filmed, before becoming the Green Hotel in the 1970s.",
+    "bestTime": "Daytime.",
+    "notes": "It is a working hotel; interior access is for guests or by arrangement. Check locally.",
+    "mapQuery": "Chittaranjan Palace, Green Hotel, Mysuru",
+    "nearby": [],
+    "history": "Wikipedia says the palace was built for the Maharaja's sister in 1916, sold to a Mysorean family that used it as the base of Premier Studios, and converted to the Green Hotel in the 1970s.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chittaranjan_Palace"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chittaranjan_Palace_2.jpg",
+     "caption": "Chittaranjan Palace and its lawn"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chittaranjan_Palace.jpg",
+     "caption": "The palace front with garden seating"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chittaranjan-Palace.jpg",
+     "caption": "The palace lit at night"
+    }
+   ]
+  },
+  {
+   "id": "railway-museum-mysuru",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Railway Museum, Mysuru",
+    "area": "Krishnaraja Sagar Road, Mysuru",
+    "circuit": "Palace & Old City",
+    "tags": [
+     "Museum",
+     "Railways",
+     "Family"
+    ],
+    "crowd": "Moderate; family crowd",
+    "duration": "45 minutes",
+    "overview": "An outdoor museum of vintage locomotives, two royal coaches and a photo gallery, opposite the Central Food Technological Research Institute.",
+    "whyFamous": "Established in 1979, it is among India's older railway museums and holds the Maharani Saloon carriage from 1899 and several narrow- and metre-gauge steam engines.",
+    "bestTime": "Morning or late afternoon; it is mostly outdoors and shadeless.",
+    "notes": "A small battery-operated toy train for children runs in the grounds. Hours and tickets vary, and the museum is often closed on Mondays; check locally.",
+    "mapQuery": "Railway Museum, Krishnaraja Sagar Road, Mysuru",
+    "nearby": [
+     "cheluvamba-mansion-mysuru",
+     "dufferin-clock-tower-mysuru"
+    ],
+    "history": "Wikipedia says Indian Railways set up the museum in 1979, the second after the National Railway Museum in Delhi. Exhibits include the ES 506 4-6-2 at the entrance, a W. G. Bagnall locomotive of 1900, an Austin rail-motor car and two royal coaches of the Maharaja of Mysore.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Railway_Museum,_Mysore"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iconic_Station.jpg",
+     "caption": "The toy-train station inside the museum grounds"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:India_-_Railway_Museum_Mysore_34.jpg",
+     "caption": "An inspection car on display"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:India_-_Railway_Museum_Mysore_13.jpg",
+     "caption": "An inspection car in its shed"
+    }
+   ]
+  },
+  {
+   "id": "regional-museum-natural-history-mysuru",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Regional Museum of Natural History",
+    "area": "Karanji Lake, Mysuru",
+    "circuit": "University & Lakes",
+    "tags": [
+     "Museum",
+     "Nature",
+     "Family"
+    ],
+    "crowd": "Moderate",
+    "duration": "1-1.5 hrs",
+    "overview": "A natural history museum beside Karanji Lake with galleries on the Western Ghats, rain forests, wetlands, a walk-through evolution tunnel and a discovery centre.",
+    "whyFamous": "Opened on 20 May 1995 by the Ministry of Environment and Forests, it includes a botanical garden said to be the first museum garden for the visually impaired in India.",
+    "bestTime": "Any time; visit with Karanji Lake.",
+    "notes": "Closed days and ticket prices vary; check locally. Karanji Lake & Nature Park is listed under the Mysuru destination.",
+    "mapQuery": "Regional Museum of Natural History, Mysuru",
+    "nearby": [
+     "lingambudhi-lake-mysuru",
+     "happy-man-park-mysuru"
+    ],
+    "history": "Wikipedia notes the museum was inaugurated on 20 May 1995 by the Government of India's environment ministry on 5.25 acres by Karanji Lake, with views of Chamundi Hills.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Regional_Museum_of_Natural_History_Mysore"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Main_Building_RMNH_Mysore_Aug24_A7CR_02127.jpg",
+     "caption": "Main building of the Regional Museum of Natural History"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Main_Building_RMNH_Mysore_Aug24_A7CR_02111.jpg",
+     "caption": "The museum entrance block"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Regional_Museum_of_Natural_History_Mysore.jpg",
+     "caption": "Grounds beside the museum"
+    }
+   ]
+  },
+  {
+   "id": "oriental-research-institute-mysuru",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Oriental Research Institute",
+    "area": "Krishnaraja Boulevard, Mysuru",
+    "circuit": "University & Lakes",
+    "tags": [
+     "Library",
+     "Heritage",
+     "Manuscripts"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 minutes",
+    "overview": "A research library and museum of palm-leaf manuscripts, housed in the Jubilee Hall built in 1887 near Crawford Hall.",
+    "whyFamous": "It was here that R. Shamasastry edited Kautilya's Arthashastra, published in 1909 from a palm-leaf manuscript held in the library.",
+    "bestTime": "Weekday daytime; the institute is a working research library.",
+    "notes": "Wikipedia and a Mysuru attractions list describe a museum collection of manuscripts; visiting access for non-scholars varies, so check locally.",
+    "mapQuery": "Oriental Research Institute, Mysuru",
+    "nearby": [
+     "regional-museum-natural-history-mysuru",
+     "lingambudhi-lake-mysuru"
+    ],
+    "history": "Wikipedia says the Government Oriental Library began in 1891 under Maharaja Chamarajendra Wadiyar X, was housed in the Jubilee Hall of 1887, became part of the University of Mysore in 1916 and was renamed the Oriental Research Institute in 1943.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Oriental_Research_Institute_Mysore"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oriental_Research_Institute,_Mysore_03.jpg",
+     "caption": "The Oriental Research Institute building (Jubilee Hall)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oriental_Research_Institute,_Mysore_04.jpg",
+     "caption": "The institute seen across its lawn"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:O_Research_Institute,_Mysore.jpg",
+     "caption": "The red-domed institute building"
+    }
+   ]
+  },
+  {
+   "id": "st-bartholomews-church-mysuru",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "St. Bartholomew's Church",
+    "area": "Lashkar Mohalla, Nilgiri Road, Mysuru",
+    "circuit": "Palace & Old City",
+    "tags": [
+     "Church",
+     "Heritage",
+     "Colonial"
+    ],
+    "crowd": "Quiet",
+    "duration": "20 minutes",
+    "overview": "An Anglican church built for East India Company troops, consecrated on 29 November 1830 and completed in 1832.",
+    "whyFamous": "One of the oldest churches in Mysuru, on land gifted by Krishnaraja Wadiyar III, with services in English.",
+    "bestTime": "Daytime; visit around services.",
+    "notes": "Active place of worship; interiors may be shut outside service times. Check locally.",
+    "mapQuery": "St Bartholomew's Church, Lashkar Mohalla, Mysuru",
+    "nearby": [
+     "dufferin-clock-tower-mysuru"
+    ],
+    "history": "Wikipedia says the grounds were consecrated by Bishop Turner of Calcutta on 29 November 1830 and the building was completed in 1832 for about INR 3,500, paid by European officers and civilians. It became Anglican in 1847 and was handed to the Madras Government in 1852.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/St._Bartholomew%27s_Church,_Mysore"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_Bartholomew_Church_Mysore_Karnataka_Jan23_A7C_04866.jpg",
+     "caption": "Front of St. Bartholomew's Church"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Bartholomew's_Church_in_Mysore_03.jpg",
+     "caption": "The church portico"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St.Barthelomeow_Church_Mysore.jpg",
+     "caption": "The church in evening light"
+    }
+   ]
+  },
+  {
+   "id": "chamarajendra-academy-visual-arts-mysuru",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Chamarajendra Academy of Visual Arts (CAVA)",
+    "area": "Sayyaji Rao Road, Mysuru",
+    "circuit": "Palace & Old City",
+    "tags": [
+     "Heritage",
+     "Architecture",
+     "Art school"
+    ],
+    "crowd": "Quiet",
+    "duration": "15 minutes",
+    "overview": "A 1913 college building with a long rectangular facade of pedimented dormers and gables, started as the Chamarajendra Technical Institute.",
+    "whyFamous": "The foundation stone was laid by George V; today it is an art college affiliated to the University of Mysore.",
+    "bestTime": "Daytime, as a street-side architectural stop.",
+    "notes": "A working college; an exterior look is the practical visit. Check locally for access.",
+    "mapQuery": "Chamarajendra Academy of Visual Arts, Sayyaji Rao Road, Mysuru",
+    "nearby": [
+     "dufferin-clock-tower-mysuru",
+     "mysore-palace-temples"
+    ],
+    "history": "Wikipedia says Krishnaraja Wodeyar IV started the institute in 1906; the building cost Rs 2.5 lakhs and was completed in 1913. In 1981 it was renamed CAVA.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chamarajendra_Academy_of_Visual_Arts"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_CAVA_Mysore_May23_A7C_04954.jpg",
+     "caption": "Entrance arch of the Chamarajendra college of visual arts"
+    }
+   ]
+  },
+  {
+   "id": "lingambudhi-lake-mysuru",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Lingambudhi Lake and Botanical Garden",
+    "area": "Mysuru",
+    "circuit": "University & Lakes",
+    "tags": [
+     "Lake",
+     "Garden",
+     "Walks"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hr",
+    "overview": "A city lake with a botanical garden opened in 2020 that has arboretum, rose, palm, bamboo, butterfly and lotus-pond sections.",
+    "whyFamous": "Wikipedia lists sections including Arboretum, Rose, Plumeria, Topiary, Fruits, Butterfly Park, Palms, Bamboo and Endangered Species blocks.",
+    "bestTime": "Early morning or late afternoon.",
+    "notes": "Wikipedia gives little on size and access; check opening hours and any entry fee locally.",
+    "mapQuery": "Lingambudhi Lake, Mysuru",
+    "nearby": [
+     "regional-museum-natural-history-mysuru",
+     "oriental-research-institute-mysuru"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "hebbal-lake-mysuru",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Hebbal Lake",
+    "area": "Hebbal, Mysuru",
+    "circuit": "University & Lakes",
+    "tags": [
+     "Lake",
+     "Birds"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A city lake with birdwatching points around its edge and a viewing point on a small accessible island; migratory birds visit.",
+    "whyFamous": "A rejuvenation project started in February 2021 with Infosys Foundation aerators installed that March.",
+    "bestTime": "Morning in the cooler months for birds.",
+    "notes": "Water quality has been an issue, with a recovery project under way per Wikipedia; conditions change, so check locally.",
+    "mapQuery": "Hebbal Lake, Mysuru",
+    "nearby": []
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hebbal_Lake,_Mysore,_Karnataka.jpg",
+     "caption": "Hebbal Lake"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hebbal_Lake,_Mysore.jpg",
+     "caption": "The lake with the city behind"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kalashree-seashell-museum-mysuru",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Kalashree Seashell Museum",
+    "area": "Mysuru",
+    "circuit": "Palace & Old City",
+    "tags": [
+     "Museum",
+     "Art",
+     "Family"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 minutes",
+    "overview": "A small museum of sculptures made from seashells and conch, with 130 works by Radha Mallappa on display at its 2017 opening.",
+    "whyFamous": "It features an 11-foot seashell Ganesha described as the world's tallest, a 10-foot Taj Mahal replica and a 13-foot model of St. Philomena's Church.",
+    "bestTime": "Any time.",
+    "notes": "Wikipedia gives no street address; use the map link and confirm hours and tickets locally.",
+    "mapQuery": "Kalashree Seashell Museum, Mysuru",
+    "nearby": []
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "happy-man-park-mysuru",
+   "destinationId": "mysuru",
+   "fields": {
+    "name": "Happy Man Park",
+    "area": "Saraswathipuram, Mysuru",
+    "circuit": "University & Lakes",
+    "tags": [
+     "Park",
+     "Family"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A small, manicured park with footpaths, streams, a children's play section and a mini zoo of birds and rabbits.",
+    "whyFamous": "Its name comes from the statue of a pot-bellied smiling man at the southern corner that resembles the Laughing Buddha.",
+    "bestTime": "Morning or evening.",
+    "notes": "Wikipedia says walking on the grass is not allowed and that the park closes for lunch-hour maintenance; check locally.",
+    "mapQuery": "Happy Man Park, Saraswathipuram, Mysuru",
+    "nearby": [
+     "regional-museum-natural-history-mysuru"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "keerthinarayana-temple-talakadu",
+   "destinationId": "t-narasipura-talakadu",
+   "fields": {
+    "name": "Keerthinarayana Temple, Talakadu",
+    "area": "Talakadu",
+    "circuit": "Talakadu",
+    "tags": [
+     "Temple",
+     "Hoysala",
+     "Vishnu",
+     "Heritage"
+    ],
+    "crowd": "Moderate; heavier on festival days",
+    "duration": "45 minutes",
+    "overview": "A Hoysala Vishnu temple at Talakadu, one of the few temples excavated from the sand that buried the old town.",
+    "whyFamous": "The district article says Vishnuvardhana built it to mark his seizure of Talakadu from the Cholas in 1117.",
+    "bestTime": "October to February.",
+    "notes": "Talakadu is on the Kaveri about 45 km from Mysuru; the sand can be hot underfoot and footwear is removed in temples. The Talakadu entry under Mysuru covers the wider site. Check locally for timings, tickets and photography rules; these change.",
+    "mapQuery": "Keerthinarayana Temple, Talakadu, Karnataka",
+    "nearby": [
+     "vaidyanatheshwara-temple-talakadu",
+     "pataleshwara-temple-talakadu"
+    ],
+    "history": "Wikipedia's Mysore district article says that in 1117 the Hoysala king Vishnuvardhana took Gangavadi and its capital Talakad from the Cholas and built the Keerthinarayana temple to commemorate it. The Talakad article adds that over thirty temples lie beneath the sand but this one has been successfully excavated. A 1514 Kannada inscription records a village grant to the temple's services.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Talakad"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirtinarayana_Temple.JPG",
+     "caption": "The Kirtinarayana temple at Talakadu"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirtinarayana_Temple_long.JPG",
+     "caption": "Excavated temple platform and sand dunes"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keerthinarayana_Temple,_Talakadu_-_panoramio.jpg",
+     "caption": "Keerthinarayana temple porch and steps"
+    }
+   ]
+  },
+  {
+   "id": "vaidyanatheshwara-temple-talakadu",
+   "destinationId": "t-narasipura-talakadu",
+   "fields": {
+    "name": "Vaidyanatheshwara Temple, Talakadu",
+    "area": "Talakadu",
+    "circuit": "Talakadu",
+    "tags": [
+     "Temple",
+     "Shiva",
+     "Heritage",
+     "Pilgrimage"
+    ],
+    "crowd": "Moderate; heavier on festival days",
+    "duration": "45 minutes",
+    "overview": "The most imposing temple left standing above the sand at Talakadu, dedicated to Shiva as Vaidyeshwara, healer.",
+    "whyFamous": "Wikipedia calls it the most imposing temple left uncovered by the sand; Talakadu's Vaidyeshwara temple is also tied to the story of the 1610 conquest of Srirangapatna.",
+    "bestTime": "October to February.",
+    "notes": "festival days, when several Shiva temples open for a special darshan, draws crowds; the dates are announced locally and are not fixed annually. Check locally for timings, tickets and photography rules; these change.",
+    "mapQuery": "Vaidyeshwara Temple, Talakadu, Karnataka",
+    "nearby": [
+     "keerthinarayana-temple-talakadu",
+     "pataleshwara-temple-talakadu"
+    ],
+    "history": "Per Wikipedia, Tirumala Raja, the Vijayanagara representative at Srirangapatna, came to Talakadu to make offerings at the Vaidyeshwara temple while ill in 1610, which led to the Mysore Raja Wodeyar taking Srirangapatna and to the legend of Rani Alamelamma's curse that Talakadu would turn to sand.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Talakad"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vaidyanatheshwara_Temple_(7727168374).jpg",
+     "caption": "The Vaidyeshwara temple at Talakadu"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Outer_wall_articulation_with_aediculae_at_Vaidyeshwara_temple_in_Talakad.jpg",
+     "caption": "Carved outer wall of the Vaidyeshwara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:One_of_the_temples_at_Talakad,_Karnataka.jpg",
+     "caption": "Porch and shrine of the temple"
+    }
+   ]
+  },
+  {
+   "id": "pataleshwara-temple-talakadu",
+   "destinationId": "t-narasipura-talakadu",
+   "fields": {
+    "name": "Pataleshwara, Anandeshwara and Gaurishankara Temples, Talakadu",
+    "area": "Talakadu",
+    "circuit": "Talakadu",
+    "tags": [
+     "Temple",
+     "Shiva",
+     "Heritage",
+     "Inscriptions"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "Smaller Talakadu temples named in Wikipedia: Pataleshwara with Ganga and Tamil inscriptions, and two temples unearthed in the early 19th century, Anandeshwara and Gaurishankara.",
+    "whyFamous": "Four fragmentary inscriptions have been found on the outer walls of the Pataleshwara temple, one Ganga-period Kannada and the rest Tamil.",
+    "bestTime": "October to February.",
+    "notes": "Thin entry from one encyclopedia source; confirm which temples are open and how to find them on arrival.",
+    "mapQuery": "Pataleshwara Temple, Talakadu, Karnataka",
+    "nearby": [
+     "keerthinarayana-temple-talakadu",
+     "vaidyanatheshwara-temple-talakadu"
+    ],
+    "history": "Wikipedia says the Anandeshwara temple is said to have been built by Chidanandaswami, a contemporary of Haidar, and that a Kannada inscription at the Gaurishankara temple dates it to the reign of Chikka Devaraja Wodeyar (1672-1704).",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Talakad"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "gunja-narasimha-temple-t-narasipura",
+   "destinationId": "t-narasipura-talakadu",
+   "fields": {
+    "name": "Gunja Narasimha Temple and Triveni Sangama",
+    "area": "Tirumakudalu Narasipura",
+    "circuit": "T. Narasipura",
+    "tags": [
+     "Temple",
+     "Vijayanagara",
+     "Confluence",
+     "Pilgrimage"
+    ],
+    "crowd": "Moderate; very large at the Kumbha Mela",
+    "duration": "1 hr",
+    "overview": "A large Vijayanagara-period Narasimha temple at the meeting of the Kaveri and Kabini, with a tall gopura, named for the gunja (Abrus precatorius) tree in front of its gate.",
+    "whyFamous": "The temple holds Nagari-script records from Krishnadevaraya's time, and the confluence is the site of the T. Narasipura Kumbha Mela.",
+    "bestTime": "October to February; the Kumbha Mela is held once in three years.",
+    "notes": "The Agastyeshwara temple stands nearby. Do not enter the river in spate; check the water level and local advice. Next Kumbha Mela dates are announced locally.",
+    "mapQuery": "Gunja Narasimha Swamy Temple, T. Narasipura",
+    "nearby": [
+     "mudukuthore-t-bettahalli",
+     "keerthinarayana-temple-talakadu"
+    ],
+    "history": "Wikipedia says the temple is Vijayanagara, with inscriptions from the Krishnadevaraya period, and that B. Lewis Rice records it under the patronage of the Dalavoy of Mysore. The Kumbha Mela here has been held since 1989, once in three years, at the confluence of the Kaveri, Kabini and the mythical lake Spatika Sarovara.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gunja_Narasimha_Swamy_Temple,_Tirumakudal_Narasipura"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gopura_over_entrance_in_Gunjanarasimhaswamy_temple_at_Tirumakudal_Narasipura.JPG",
+     "caption": "Gopura over the entrance of the Gunja Narasimha temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pillared_entrance_to_mantapa_of_Gunjanarasimhaswamy_temple_at_Tirumakudal_Narasipura.JPG",
+     "caption": "Pillared mantapa entrance"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shri_Gunja_Lakshmi_Narasimha_Swamy_Temple,_Tirumakudal_Narasipura_-_during_PHMSTBGP-2020_(33).jpg",
+     "caption": "The temple wall and tower from the road"
+    }
+   ]
+  },
+  {
+   "id": "mudukuthore-t-bettahalli",
+   "destinationId": "t-narasipura-talakadu",
+   "fields": {
+    "name": "Mudukuthore (T. Bettahalli) Mallikarjuna Temple",
+    "area": "T. Bettahalli, near Talakadu",
+    "circuit": "T. Narasipura",
+    "tags": [
+     "Temple",
+     "Hill",
+     "Kaveri",
+     "Pilgrimage"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hr",
+    "overview": "A quiet pilgrim village on a bend of the Kaveri, below Somagiri hill, with the Mallikarjuna temple and the old Maramma temple.",
+    "whyFamous": "Legend ties the Mallikarjuna linga to Arjuna, and the name Mudukuthore refers to the river's turn.",
+    "bestTime": "October to February.",
+    "notes": "About 48 km from Mysuru, 25 km from Somanathapura, 18 km from T. Narasipura and close to Talakadu. Thin entry; check locally on arrival.",
+    "mapQuery": "Mudukuthore T Bettahalli, Karnataka",
+    "nearby": [
+     "gunja-narasimha-temple-t-narasipura",
+     "keerthinarayana-temple-talakadu"
+    ],
+    "history": "Wikipedia gives the legend that Arjuna stayed on the hill and worshipped Shiva with mallika flowers; the 600-year-old Bettahalli Maramma temple's central idol was destroyed by thieves in 2004 and the temple was rebuilt. These are local traditions rather than dated history.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mudukuthore"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "doddahundi-nishidhi-stone",
+   "destinationId": "t-narasipura-talakadu",
+   "fields": {
+    "name": "Doddahundi Nishidhi Hero Stone",
+    "area": "Doddahundi, near T. Narasipura",
+    "circuit": "T. Narasipura",
+    "tags": [
+     "Inscription",
+     "Jain",
+     "Ganga",
+     "Heritage"
+    ],
+    "crowd": "Very quiet",
+    "duration": "20 minutes",
+    "overview": "A Western Ganga hero stone from Doddahundi, 18 km from T. Narasipura, with an old Kannada inscription and a frieze of the Jain sallekhana death of King Ereganga Nitimarga I.",
+    "whyFamous": "Historians have dated the inscription to 840 or 869 CE, making it an important early Kannada record.",
+    "bestTime": "Daytime.",
+    "notes": "A single stone in a village; there is little infrastructure. The article does not give a precise location, so confirm the spot locally.",
+    "mapQuery": "Doddahundi, T. Narasipura taluk, Karnataka",
+    "nearby": [
+     "gunja-narasimha-temple-t-narasipura"
+    ],
+    "history": "Per Wikipedia, the stone was raised by the king's son Satyavakya; J. F. Fleet read the record as 840 CE with a differing view that Nitimarga is Ranavikrama, son of Sripurusha.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Doddahundi_nishidhi_inscription"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "hedathale-lakshmikantha-temple",
+   "destinationId": "nanjangud-kalale",
+   "fields": {
+    "name": "Lakshmikantha Temple, Hedathale",
+    "area": "Hedathale, Nanjangud taluk",
+    "circuit": "Nanjangud taluk",
+    "tags": [
+     "Temple",
+     "Hoysala",
+     "Vishnu",
+     "Heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A Hoysala triple-shrine temple of 1187 with a 16-faced hall, a shrine to Andal, and shrines to Lakshmi Narasimha and Venugopala.",
+    "whyFamous": "The Hadinaru Mukha Chavadi, a 16-faced hall, was built by a local chieftain with a story that all his daughters could be seen but not their husbands.",
+    "bestTime": "October to February.",
+    "notes": "About 40 km from Mysuru and 15 km from Nanjangud. Check locally for timings.",
+    "mapQuery": "Lakshmikantha Swamy Temple, Hedathale, Karnataka",
+    "nearby": [
+     "kalale-lakshmikanta-temple"
+    ],
+    "history": "Wikipedia says the temple was built in 1187 CE by Hoysala king Veera Ballala II and has three cellas (Thrikutachala), with the 16-faced hall added by chieftain Bhimanna Dhanda Nayaka; the story about the hall is a local legend.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hedathale"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakshmikaantha_Swami_Temple.jpg",
+     "caption": "The Lakshmikantha temple at Hedathale"
+    }
+   ]
+  },
+  {
+   "id": "kalale-lakshmikanta-temple",
+   "destinationId": "nanjangud-kalale",
+   "fields": {
+    "name": "Lakshmikanta Temple, Kalale",
+    "area": "Kalale, Nanjangud taluk",
+    "circuit": "Nanjangud taluk",
+    "tags": [
+     "Temple",
+     "Vishnu",
+     "Mysore kings",
+     "ASI"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 minutes",
+    "overview": "A Dravidian Vaishnava temple with a five-storey gopura, patronised by Mysore kings and the Kalale dalavoys.",
+    "whyFamous": "Wikipedia notes a metal figure of Rama given by Dalavoy Devarajiah and silver gifts from Tipu Sultan in 1791.",
+    "bestTime": "October to February.",
+    "notes": "Thin entry from encyclopedia pages; check locally.",
+    "mapQuery": "Lakshmikanta Temple, Kalale, Karnataka",
+    "nearby": [
+     "hedathale-lakshmikantha-temple"
+    ],
+    "history": "Per Wikipedia, king Dodda Krishnaraja I expanded the temple before 1732; another article says the structure was built in stages around 1300, 1350 and 1500 CE. Both are secondary summaries, so treat dates as approximate.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Lakshmikanta_Temple,_Kalale"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakshmikantha_temple_at_Kalale.JPG",
+     "caption": "Lakshmikantha temple at Kalale"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Lakshmikantha_temple_and_related_structures_at_Kalale.JPG",
+     "caption": "Gopura and surrounding structures at Kalale"
+    }
+   ]
+  },
+  {
+   "id": "sutturu-math",
+   "destinationId": "nanjangud-kalale",
+   "fields": {
+    "name": "Sutturu Math",
+    "area": "Sutturu, Nanjangud taluk",
+    "circuit": "Nanjangud taluk",
+    "tags": [
+     "Math",
+     "Veerashaiva",
+     "Pilgrimage",
+     "Kapila river"
+    ],
+    "crowd": "Moderate; busy at the annual jatra",
+    "duration": "45 minutes",
+    "overview": "The Suttur Math, a Veerashaiva (Lingayat) institution on the Kapila river about 20 km from Mysuru, said to run more than 300 schools in India and abroad.",
+    "whyFamous": "It is a major spiritual centre for the Lingayat community.",
+    "bestTime": "October to February; check dates of the annual jatra.",
+    "notes": "Wikipedia says only that the village is about 20 km from Mysuru on the Kapila and that the math is the community's spiritual centre; confirm access and timings locally.",
+    "mapQuery": "Suttur Math, Sutturu, Mysuru",
+    "nearby": []
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sutturu_matta.jpg",
+     "caption": "Shrines at the Sutturu Math"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sutturu_matta_0004.jpg",
+     "caption": "Temple and flagstaff at Sutturu"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sutturu_Math-Mysore-Karnataka-IMG_20190922_115930.jpg",
+     "caption": "Wide view of the Sutturu Math gateway"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "namdroling-monastery-bylakuppe",
+   "destinationId": "bylakuppe-periyapatna-hunsur",
+   "fields": {
+    "name": "Namdroling Monastery (Golden Temple)",
+    "area": "Bylakuppe, Periyapatna taluk",
+    "circuit": "Bylakuppe",
+    "tags": [
+     "Monastery",
+     "Buddhist",
+     "Tibetan",
+     "Photography"
+    ],
+    "crowd": "Busy at weekends and festivals",
+    "duration": "1.5-2 hrs",
+    "overview": "The largest teaching centre of the Nyingma lineage of Tibetan Buddhism, whose Padmasambhava Buddhist Vihara, known as the Golden Temple, houses 60-foot statues of the Buddha, Amitayus and Padmasambhava.",
+    "whyFamous": "A hub of Tibetan monastic life with thousands of monks, a shedra, a hospital and a school; the Golden Temple opened on 24 September 1999 and Zangdog Palri temple on 13 December 2004.",
+    "bestTime": "September to March; February or March for Losar (Tibetan New Year) with lama dances and large thangkas.",
+    "notes": "Free entry and unofficial daily hours of about 8 am to 6 pm are reported by travel guides, but they conflict; dress modestly, remove shoes in temples, and ask before photographing monks. Check locally.",
+    "mapQuery": "Namdroling Monastery, Bylakuppe, Karnataka",
+    "nearby": [
+     "ngagyur-nyingma-nunnery-bylakuppe",
+     "sera-jey-monastery-bylakuppe",
+     "tashi-lhunpo-monastery-bylakuppe"
+    ],
+    "history": "Per Wikipedia, Penor Rinpoche founded Namdroling in 1963 on land given by the Indian government after the Tibetan exile of 1959, starting as a small bamboo temple. The shedra was completed on 17 February 1978.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Namdroling_Monastery"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namdroling_Monastery_Golden_Temple_2022_(10).jpg",
+     "caption": "The Golden Temple at Namdroling"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Temple,_Kodagu_pic_3.jpg",
+     "caption": "Interior with the three gilded statues"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namdroling_Monastery_Golden_Temple_2022_(2).jpg",
+     "caption": "Entrance gate of the monastery"
+    }
+   ]
+  },
+  {
+   "id": "ngagyur-nyingma-nunnery-bylakuppe",
+   "destinationId": "bylakuppe-periyapatna-hunsur",
+   "fields": {
+    "name": "Ngagyur Nyingma Nunnery",
+    "area": "Bylakuppe, Periyapatna taluk",
+    "circuit": "Bylakuppe",
+    "tags": [
+     "Nunnery",
+     "Buddhist",
+     "Tibetan"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "The nunnery of Namdroling, about a kilometre away, consecrated on 27 November 1993 so that women could study and practise the Dharma on equal terms.",
+    "whyFamous": "It has trained over 1,397 nuns, with more than 681 resident at the time of the Wikipedia record, and has a nuns' institute and retreat centre.",
+    "bestTime": "September to March.",
+    "notes": "Active religious community; ask about visiting before going. Numbers in the source are older figures.",
+    "mapQuery": "Ngagyur Nyingma Nunnery, Bylakuppe, Karnataka",
+    "nearby": [
+     "namdroling-monastery-bylakuppe",
+     "tashi-lhunpo-monastery-bylakuppe"
+    ],
+    "history": "Per Wikipedia, Drubwang Padma Norbu Rinpoche established it in 1993 about 1 km from Namdroling.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ngagyur_Nyingma_Nunnery"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bylakuppe_-_Namdroling_Monastery_49.JPG",
+     "caption": "Entrance gate of the Nyingma nunnery"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ngagyur_Nyingma_Nunnery.jpg",
+     "caption": "Buildings of the Ngagyur Nyingma Nunnery"
+    }
+   ]
+  },
+  {
+   "id": "sera-jey-monastery-bylakuppe",
+   "destinationId": "bylakuppe-periyapatna-hunsur",
+   "fields": {
+    "name": "Sera Jey Monastery",
+    "area": "Bylakuppe, Periyapatna taluk",
+    "circuit": "Bylakuppe",
+    "tags": [
+     "Monastery",
+     "Buddhist",
+     "Tibetan",
+     "Gelug"
+    ],
+    "crowd": "Moderate",
+    "duration": "1-1.5 hrs",
+    "overview": "A Gelug (Yellow Hat) monastic university modelled on the Sera monastery in Lhasa, with a great assembly hall, murals and a debating tradition.",
+    "whyFamous": "Karnataka Tourism describes Sera as one of the largest Tibetan Buddhist communities outside Tibet with almost 5,000 members, split into Sera Jey and Sera Mey.",
+    "bestTime": "September to March.",
+    "notes": "Free entry and about 9 am to 5 pm are reported by an unofficial guide; check locally, as hours differ around prayers and festivals. Karnataka Tourism does not state hours.",
+    "mapQuery": "Sera Jey Monastery, Bylakuppe, Karnataka",
+    "nearby": [
+     "namdroling-monastery-bylakuppe",
+     "tashi-lhunpo-monastery-bylakuppe"
+    ],
+    "history": "Wikipedia says that after the Dalai Lama took asylum in India many Sera monks moved to Bylakuppe and, with help from the Government of India, set up a parallel Sera with Sera Me and Sera Je colleges and a great assembly hall; it gives 3,000 or more monks.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sera_Monastery"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "tashi-lhunpo-monastery-bylakuppe",
+   "destinationId": "bylakuppe-periyapatna-hunsur",
+   "fields": {
+    "name": "Tashi Lhunpo Monastery, Bylakuppe",
+    "area": "Bylakuppe, Periyapatna taluk",
+    "circuit": "Bylakuppe",
+    "tags": [
+     "Monastery",
+     "Buddhist",
+     "Tibetan",
+     "Gelug"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hr",
+    "overview": "The exile branch of Tashi Lhunpo, the monastery of the Panchen Lamas in Shigatse, re-established at Bylakuppe in 1972.",
+    "whyFamous": "Karnataka Tourism says it follows the same traditions as in Tibet and is gradually becoming a major education centre, about 3 km from Namdroling.",
+    "bestTime": "September to March.",
+    "notes": "About 3 km from Namdroling, reachable on foot or by auto. Check locally for timings.",
+    "mapQuery": "Tashi Lhunpo Monastery, Bylakuppe, Karnataka",
+    "nearby": [
+     "namdroling-monastery-bylakuppe",
+     "sera-jey-monastery-bylakuppe"
+    ],
+    "history": "Per Wikipedia's article on the original monastery, it was founded in 1447 by the 1st Dalai Lama; one branch monastery was built in Bylakuppe in 1972 by the exiled Tibetan community.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Tashi_Lhunpo_Monastery"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Isabelnic_photography,_In_Front_of_the_Gate_of_Tashi_Lhunpo_Monastery.jpg",
+     "caption": "Entrance gate of Tashi Lhunpo at Bylakuppe"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ktoya,_Tashi_Lhunpo_Old_Gompa_(Bylakuppe)_91.jpg",
+     "caption": "The old gompa"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:TashiLhunpoMonastery6.jpg",
+     "caption": "Main monastery building"
+    }
+   ]
+  },
+  {
+   "id": "bettadapura-hill-sidilu-mallikarjuna",
+   "destinationId": "bylakuppe-periyapatna-hunsur",
+   "fields": {
+    "name": "Bettadapura Hill and Sidilu Mallikarjuna Temple",
+    "area": "Bettadapura, Periyapatna taluk",
+    "circuit": "Periyapatna and Hunsur",
+    "tags": [
+     "Hill",
+     "Temple",
+     "Shiva",
+     "Viewpoint",
+     "Trek"
+    ],
+    "crowd": "Quiet except on festival days",
+    "duration": "2-3 hrs",
+    "overview": "An isolated granite hill, the highest peak in Mysuru district at about 1,320 m, with a hilltop Shiva temple known as Sidilu (lightning) Mallikarjuna.",
+    "whyFamous": "A legend says a lightning bolt circles the Mallikarjuna statue and left a dent on its scalp. The hill base also holds ASI-protected monuments.",
+    "bestTime": "October to February; avoid the hill in heavy rain or storms.",
+    "notes": "Bettadapura is on SH 21 about 15 km north of Periyapatna and about 82 km from Mysuru. A simple small temple also stands at the foot. Check the climb and conditions locally.",
+    "mapQuery": "Bettadapura Hill, Periyapatna taluk, Karnataka",
+    "nearby": [
+     "periyapatna-aprameya-temple"
+    ],
+    "history": "Wikipedia gives the lightning and cow legends as tradition, not as dated history.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bettadapura"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sidilu_Mallikarjuna_Swamy_temple_complex,_Bettadapura,_Karnataka_01.jpg",
+     "caption": "A gopura on the hillside at Bettadapura"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sidilu_Mallikarjuna_Swamy_temple_complex,_Bettadapura,_Karnataka_02.jpg",
+     "caption": "The temple complex on the hill"
+    }
+   ]
+  },
+  {
+   "id": "periyapatna-aprameya-temple",
+   "destinationId": "bylakuppe-periyapatna-hunsur",
+   "fields": {
+    "name": "Periyapatna Temples (Aprameya and Navaneetha Krishna)",
+    "area": "Periyapatna",
+    "circuit": "Periyapatna and Hunsur",
+    "tags": [
+     "Temple",
+     "Vishnu",
+     "Heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 minutes",
+    "overview": "A thin entry for Periyapatna town: the Wikipedia article names a temple said to be 11th century dedicated to Aprameya, with a rare crawling Navaneetha Krishna idol installed by Vyasaraja.",
+    "whyFamous": "Purandaradasa's kriti Jagadodharana is said in the article to have been composed in appreciation of the crawling-Krishna idol.",
+    "bestTime": "October to February.",
+    "notes": "Wikipedia attributes the temple to a Chola general named Aprameya in the 11th century; treat this as a traditional claim and confirm the temple's name and location locally. Periyapatna is on the Mysuru-Madikeri road about 70 km from Mysuru.",
+    "mapQuery": "Periyapatna temple, Karnataka",
+    "nearby": [
+     "bettadapura-hill-sidilu-mallikarjuna"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "gommatagiri-jain-hill",
+   "destinationId": "bylakuppe-periyapatna-hunsur",
+   "fields": {
+    "name": "Gommatagiri",
+    "area": "Gommatagiri, Hunsur taluk",
+    "circuit": "Periyapatna and Hunsur",
+    "tags": [
+     "Jain",
+     "Hill",
+     "Pilgrimage",
+     "Statue"
+    ],
+    "crowd": "Quiet except at the Maha Masthakabhisheka",
+    "duration": "1-1.5 hrs",
+    "overview": "A Jain pilgrimage hill topped by a roughly 700-year-old, 20-foot Gomateshwara (Bahubali) granite statue, with views over the plains.",
+    "whyFamous": "A smaller sibling of the Shravanabelagola statue, with serene features; Karnataka Tourism says it is quiet, with a Maha Masthakabhisheka in September.",
+    "bestTime": "November to February; September for the festival.",
+    "notes": "About 20 to 22 km from Mysuru, in Bilikere hobli. A short climb; wear comfortable footwear. Check abhisheka dates locally.",
+    "mapQuery": "Gommatagiri, Hunsur taluk, Karnataka",
+    "nearby": [
+     "arabithittu-wildlife-sanctuary"
+    ],
+    "history": "Wikipedia attributes the statue to the early Vijayanagara period and says it stands on a 50 m hillock called Shravana Gudda; it warns of quarrying damage at the base.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gommatagiri"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Bahubali_at_Gommatagiri,_Mysore.JPG",
+     "caption": "The Bahubali statue at Gommatagiri"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_stairs_of_the_Bahubali_temple_at_Gommatagiri,_Mysore.JPG",
+     "caption": "The rock-cut stairs up to the shrine"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tirtankar_-_Gommatagiri.jpg",
+     "caption": "Small shrines on the hill at Gommatagiri"
+    }
+   ]
+  },
+  {
+   "id": "arabithittu-wildlife-sanctuary",
+   "destinationId": "bylakuppe-periyapatna-hunsur",
+   "fields": {
+    "name": "Arabithittu Wildlife Sanctuary",
+    "area": "Hunsur taluk",
+    "circuit": "Periyapatna and Hunsur",
+    "tags": [
+     "Wildlife",
+     "Sanctuary",
+     "Forest"
+    ],
+    "crowd": "Quiet",
+    "duration": "2 hrs",
+    "overview": "A 13.5 sq km sanctuary of eucalyptus and sandalwood plantations and scrub, declared on 30 April 1985, also called the Hunsur Territorial Range.",
+    "whyFamous": "Wikipedia lists wild boar, leopard, fox, spotted deer and mongoose among its animals.",
+    "bestTime": "October to February.",
+    "notes": "Karnataka Tourism puts it about 15 km from Gommatagiri. Entry rules and safaris are not given by the source; confirm with the forest department.",
+    "mapQuery": "Arabithittu Wildlife Sanctuary, Hunsur, Karnataka",
+    "nearby": [
+     "gommatagiri-jain-hill"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "nagarahole-tiger-reserve",
+   "destinationId": "kabini-hd-kote",
+   "fields": {
+    "name": "Nagarahole Tiger Reserve",
+    "area": "Hunsur and H. D. Kote taluks",
+    "circuit": "Kabini and Nagarahole",
+    "tags": [
+     "Wildlife",
+     "Tiger reserve",
+     "Safari",
+     "Birds"
+    ],
+    "crowd": "Moderate; bookings fill fast",
+    "duration": "Half to full day",
+    "overview": "A tiger reserve of about 848 sq km in the Western Ghats foothills in Mysuru and Kodagu districts, with tigers, elephants, gaur, leopards and over 250 bird species.",
+    "whyFamous": "Declared the 37th tiger reserve of India in 2003 and part of the Nilgiri Biosphere Reserve; the Kabini reservoir separates it from Bandipur.",
+    "bestTime": "March to May for sightings, October to February for comfort.",
+    "notes": "Safaris were halted after a tiger attack in November 2025 and reportedly resumed in February 2026 with reduced vehicles and duration; reports on later status conflict, so confirm on the Karnataka Forest Department portal or with your lodge before booking. Carry the same original ID used when booking.",
+    "mapQuery": "Nagarahole Tiger Reserve, Karnataka",
+    "nearby": [
+     "kabini-reservoir-backwaters"
+    ],
+    "history": "Wikipedia says the area was a Wodeyar hunting reserve, became a wildlife sanctuary in 1955 and a national park in 1983, and a tiger reserve in 2003, expanded to 847.98 sq km in 2012.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Nagarhole_National_Park"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_Elephant_Elephas_maximus_Single_Tusk_Nagarahole_Tiger_Reserve_DSCN6868_02.jpg",
+     "caption": "A tusker in Nagarahole Tiger Reserve"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Good_Damanakatte_APC,_Nagarahole_TR,_AJTJ._DSC01549.jpg",
+     "caption": "A forest camp building in the reserve"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Peafowl_(Pavo_cristatus)_in_Nagarahole_Tiger_Reserve_DSCN6891.jpg",
+     "caption": "An Indian peafowl in Nagarahole"
+    }
+   ]
+  },
+  {
+   "id": "kabini-reservoir-backwaters",
+   "destinationId": "kabini-hd-kote",
+   "fields": {
+    "name": "Kabini Reservoir and Backwaters",
+    "area": "Near Sargur, H. D. Kote taluk",
+    "circuit": "Kabini and Nagarahole",
+    "tags": [
+     "Reservoir",
+     "Wildlife",
+     "Backwaters",
+     "Birds"
+    ],
+    "crowd": "Moderate; busy at weekends",
+    "duration": "Half day",
+    "overview": "A large reservoir on the Kabini river near Sargur whose receding summer waters leave grassy meadows where elephants and other animals gather.",
+    "whyFamous": "Wikipedia's Kabini page describes the backwaters as rich in wildlife, and the dam sits between Bichanahalli and Bidarahalli about 6 km from Sargur.",
+    "bestTime": "March to May for sightings; October to February for comfort.",
+    "notes": "The Kabini dam is about 61 km from Mysuru per Wikipedia. The authorised boat safari reportedly runs through Jungle Lodges and mostly for its own guests, but confirm locally.",
+    "mapQuery": "Kabini Reservoir, Karnataka",
+    "nearby": [
+     "nagarahole-tiger-reserve",
+     "sargur-jain-temples"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dawn_Kabini_Reservoir_Karnataka_Dec21_D72_21491.jpg",
+     "caption": "Dawn over the Kabini reservoir"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_Kabini_Karnataka_Dec21_D72_21467.jpg",
+     "caption": "Sunrise at Kabini"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "sargur-jain-temples",
+   "destinationId": "kabini-hd-kote",
+   "fields": {
+    "name": "Sargur Jain Temples (Ananthanatha and Chowmukha)",
+    "area": "Sargur",
+    "circuit": "Sargur and H. D. Kote",
+    "tags": [
+     "Jain",
+     "Temple",
+     "Heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 minutes",
+    "overview": "Sargur has a resident Jain community and recently renovated Ananthanatha Swami temple and a Chowmukha, with the Panchakalyana Pratishta Mahotsav held in July 2005.",
+    "whyFamous": "Wikipedia notes many old Hindu temples in Sargur are dilapidated, while the Jain shrines are visited by people of all faiths.",
+    "bestTime": "October to February.",
+    "notes": "Sargur is also the type locality of the ancient Sargur schist rocks, per Wikipedia. Entry details are not given; check locally.",
+    "mapQuery": "Ananthanatha Swami Jain Temple, Sargur, Karnataka",
+    "nearby": [
+     "kabini-reservoir-backwaters"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "chunchanakatte-falls",
+   "destinationId": "kr-nagara-saligrama",
+   "fields": {
+    "name": "Chunchanakatte Falls",
+    "area": "Chunchanakatte, Saligrama taluk",
+    "circuit": "Kaveri north",
+    "tags": [
+     "Waterfall",
+     "Kaveri",
+     "Temple"
+    ],
+    "crowd": "Quiet; busy in monsoon weekends",
+    "duration": "1-1.5 hrs",
+    "overview": "A roughly 20 m waterfall on the Kaveri that drops in two small cascades before rejoining, beside a Kodandarama temple.",
+    "whyFamous": "Local legend ties it to Rama and a tribal couple Chuncha and Chunchi; the roar of the falls cannot be heard in the temple sanctum.",
+    "bestTime": "July to October when the river is full.",
+    "notes": "About 56 km from Mysuru, 14 km from K. R. Nagara and 7 km from Saligrama. Amenities are limited; there are small eateries in K. R. Nagara. Check access in heavy rain.",
+    "mapQuery": "Chunchanakatte Falls, Karnataka",
+    "nearby": [
+     "saligrama-yoga-narasimha-temple",
+     "arakeshwara-temple-hale-yedatore"
+    ],
+    "history": "Wikipedia retells the Ramayana-linked story; it is a legend, not dated history. The article also says the falls have been used for Kannada films.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chunchanakatte_Falls"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chunchanakatte_Falls.jpg",
+     "caption": "The Kaveri in flood at Chunchanakatte Falls"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:CHUNCHUNKATTE_WATERFALL.jpg",
+     "caption": "The falls in lower flow"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chunchanakatte_Kodanda_Rama_Temple.jpg",
+     "caption": "The Kodandarama temple at Chunchanakatte"
+    }
+   ]
+  },
+  {
+   "id": "arakeshwara-temple-hale-yedatore",
+   "destinationId": "kr-nagara-saligrama",
+   "fields": {
+    "name": "Arakeshwara Temple, Hale Yedatore",
+    "area": "Hale Yedatore, K. R. Nagara taluk",
+    "circuit": "Kaveri north",
+    "tags": [
+     "Temple",
+     "Shiva",
+     "Kaveri",
+     "Ghats"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A Dravidian-style riverside Shiva temple with steps down to bathing ghats, where the Kaveri bends left, giving the village its name.",
+    "whyFamous": "The present complex dates from at least the early 19th century, though a much older original is credited to the Chola era of Kulottunga I; it is a state-protected monument.",
+    "bestTime": "October to February.",
+    "notes": "About 4 km north of K. R. Nagara. The Yadatore Shri Mutt faces the temple across the river. Check locally.",
+    "mapQuery": "Arakeshwara Temple, Yedatore, Karnataka",
+    "nearby": [
+     "chunchanakatte-falls",
+     "saligrama-yoga-narasimha-temple"
+    ],
+    "history": "Wikipedia cites B. Lewis Rice saying Krishnaraja Wodeyar III endowed the temple, and the original dates from Kulottunga Chola I.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Arakeshwara_Temple,_Haleyedatore"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arkeshwara_Temple,_Haleyedatore_-_during_PHMSTBGP-2020_(1).jpg",
+     "caption": "Gopura of the Arakeshwara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arakeshwara_temple_and_outer_prakara_at_Hale_Yadatore_in_Mysore_district.JPG",
+     "caption": "Temple wall and tower"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arkeshwara_Temple,_Haleyedatore_-_during_PHMSTBGP-2020_(20).jpg",
+     "caption": "Pillared hall at the temple"
+    }
+   ]
+  },
+  {
+   "id": "saligrama-yoga-narasimha-temple",
+   "destinationId": "kr-nagara-saligrama",
+   "fields": {
+    "name": "Saligrama Temples (Yoga Narasimha)",
+    "area": "Saligrama",
+    "circuit": "Kaveri north",
+    "tags": [
+     "Temple",
+     "Sri Vaishnava",
+     "Ramanuja",
+     "Jain"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hr",
+    "overview": "A taluk town on the Kaveri sacred to Sri Vaishnavas as a place where Ramanujacharya stayed, with the Yoga Narasimha Swamy and Jyothirmaheshwara temples, the Ramanuja Sripada Teertham and several Jain basadis.",
+    "whyFamous": "Legend says Ramanuja's disciple Mudaliandan placed his feet in a pond whose water changed the minds of those who opposed him.",
+    "bestTime": "October to February.",
+    "notes": "The Wikipedia page notes that Ramanuja first stayed at Mirle (Vahnipushkarini) in the same taluk before Saligrama; confirm temple timings locally. Saligrama became a taluk on 31 December 2020.",
+    "mapQuery": "Yoga Narasimha Swamy Temple, Saligrama, Karnataka",
+    "nearby": [
+     "chunchanakatte-falls",
+     "arakeshwara-temple-hale-yedatore"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  }
+ ]
+}
