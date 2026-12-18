@@ -1,0 +1,443 @@
+[
+ {
+  "name": "Abbey Falls",
+  "altNames": [],
+  "taluk": "Madikeri",
+  "kind": "falls",
+  "status": "merged-into:abbey-falls",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Iruppu Falls",
+  "altNames": [],
+  "taluk": "Virajpet",
+  "kind": "falls",
+  "status": "merged-into:iruppu-falls",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Mallalli Falls",
+  "altNames": [],
+  "taluk": "Somwarpet",
+  "kind": "falls",
+  "status": "merged-into:mallalli-falls",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Chelavara Falls",
+  "altNames": [],
+  "taluk": "Madikeri",
+  "kind": "falls",
+  "status": "merged-into:chelavara-falls",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Kote Abbey Falls",
+  "altNames": [],
+  "taluk": "Somwarpet",
+  "kind": "falls",
+  "status": "merged-into:kote-abbe-falls",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Talakaveri",
+  "altNames": [],
+  "taluk": "Bhagamandala",
+  "kind": "other",
+  "status": "merged-into:talakaveri",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Bhagamandala Triveni Sangama",
+  "altNames": [],
+  "taluk": "Madikeri",
+  "kind": "other",
+  "status": "merged-into:bhagamandala",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Bhagandeshwara Temple",
+  "altNames": [],
+  "taluk": "Madikeri",
+  "kind": "temple",
+  "status": "merged-into:bhagamandala",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Omkareshwara Temple Madikeri",
+  "altNames": [],
+  "taluk": "Madikeri",
+  "kind": "temple",
+  "status": "merged-into:omkareshwara-temple",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Madikeri Fort",
+  "altNames": [],
+  "taluk": "Madikeri",
+  "kind": "fort",
+  "status": "merged-into:madikeri-fort",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Raja's Seat",
+  "altNames": [],
+  "taluk": "Madikeri",
+  "kind": "viewpoint",
+  "status": "merged-into:rajas-seat",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Gaddige Raja Tombs",
+  "altNames": [],
+  "taluk": "Madikeri",
+  "kind": "heritage",
+  "status": "merged-into:rajas-tomb",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Mandalpatti",
+  "altNames": [],
+  "taluk": "Madikeri",
+  "kind": "viewpoint",
+  "status": "merged-into:mandalpatti-viewpoint",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Tadiandamol",
+  "altNames": [],
+  "taluk": "Virajpet",
+  "kind": "trek",
+  "status": "merged-into:thadiyandamol-peak",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Brahmagiri Wildlife Sanctuary",
+  "altNames": [],
+  "taluk": "Virajpet",
+  "kind": "wildlife",
+  "status": "merged-into:brahmagiri-wildlife-sanctuary",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Nagarahole National Park",
+  "altNames": [],
+  "taluk": "Virajpet",
+  "kind": "wildlife",
+  "status": "merged-into:nagarahole-national-park",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Dubare Elephant Camp",
+  "altNames": [],
+  "taluk": "Kushalnagar",
+  "kind": "wildlife",
+  "status": "merged-into:dubare-elephant-camp",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Harangi Reservoir",
+  "altNames": [],
+  "taluk": "Kushalnagar",
+  "kind": "dam",
+  "status": "merged-into:harangi-dam",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Kaveri Nisargadhama",
+  "altNames": [],
+  "taluk": "Kushalnagar",
+  "kind": "park",
+  "status": "merged-into:kaveri-nisargadhama",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Golden Temple Bylakuppe",
+  "altNames": [],
+  "taluk": "Kushalnagar",
+  "kind": "temple",
+  "status": "merged-into:golden-temple",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Chiklihole Reservoir",
+  "altNames": [],
+  "taluk": "Madikeri",
+  "kind": "dam",
+  "status": "merged-into:chiklihole-reservoir",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Nalknad Palace",
+  "altNames": [],
+  "taluk": "Virajpet",
+  "kind": "heritage",
+  "status": "merged-into:nalknad-palace",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Kakkabbe / Kabbe Pass viewpoint",
+  "altNames": [],
+  "taluk": "Virajpet",
+  "kind": "viewpoint",
+  "status": "merged-into:kabbe-betta-view",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Honnamana Kere",
+  "altNames": [],
+  "taluk": "Somwarpet",
+  "kind": "lake",
+  "status": "merged-into:honnamana-kere",
+  "reason": "Already live in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Kumara Parvatha",
+  "altNames": [],
+  "taluk": "Somwarpet",
+  "kind": "trek",
+  "status": "left-out",
+  "reason": "Already in the Dakshina Kannada pack as kumara-parvatha-trek; Pushpagiri sanctuary (Kodagu side) added here",
+  "sourceUrl": "https://karnatakatourism.org/en/attractions/kumara-parvatha"
+ },
+ {
+  "name": "St Mark's Church / Madikeri Fort Museum",
+  "altNames": [],
+  "taluk": "Madikeri",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "New place in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/St._Mark%27s_Church,_Mercara"
+ },
+ {
+  "name": "General Thimayya Memorial Museum",
+  "altNames": [],
+  "taluk": "Madikeri",
+  "kind": "museum",
+  "status": "written",
+  "reason": "New place in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Madikeri"
+ },
+ {
+  "name": "Padi Igguthappa Temple",
+  "altNames": [],
+  "taluk": "Virajpet",
+  "kind": "temple",
+  "status": "written",
+  "reason": "New place in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Igguthappa"
+ },
+ {
+  "name": "St Anne's Church Virajpet",
+  "altNames": [],
+  "taluk": "Virajpet",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "New place in coorg",
+  "sourceUrl": "https://www.coorgtourisminfo.com/destinations/st-annes-church/"
+ },
+ {
+  "name": "Virajpet Clock Tower",
+  "altNames": [],
+  "taluk": "Virajpet",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "New place in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Virajpet_Clock_Tower"
+ },
+ {
+  "name": "Chomakund",
+  "altNames": [],
+  "taluk": "Somwarpet",
+  "kind": "trek",
+  "status": "written",
+  "reason": "New place in coorg",
+  "sourceUrl": "https://en.wikivoyage.org/wiki/Coorg"
+ },
+ {
+  "name": "Brahmagiri Peak / Munikal Cave trek",
+  "altNames": [],
+  "taluk": "Virajpet",
+  "kind": "trek",
+  "status": "written",
+  "reason": "New place in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Brahmagiri_(Karnataka)"
+ },
+ {
+  "name": "Kote Betta",
+  "altNames": [],
+  "taluk": "Somwarpet",
+  "kind": "trek",
+  "status": "written",
+  "reason": "New place in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Somwarpet_taluk"
+ },
+ {
+  "name": "Male Malleshwara Betta",
+  "altNames": [],
+  "taluk": "Somwarpet",
+  "kind": "temple",
+  "status": "written",
+  "reason": "New place in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Somwarpet_taluk"
+ },
+ {
+  "name": "Makkalagudi Betta",
+  "altNames": [],
+  "taluk": "Somwarpet",
+  "kind": "viewpoint",
+  "status": "written",
+  "reason": "New place in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Somwarpet_taluk"
+ },
+ {
+  "name": "Pushpagiri Wildlife Sanctuary",
+  "altNames": [],
+  "taluk": "Somwarpet",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "New place in coorg",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pushpagiri_Wildlife_Sanctuary"
+ },
+ {
+  "name": "Kootu Poley Dam",
+  "altNames": [],
+  "taluk": "Madikeri",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "Only one weak candidate listing; no naming page found",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kodagu_district"
+ },
+ {
+  "name": "Mallamma Betta",
+  "altNames": [],
+  "taluk": "Somwarpet",
+  "kind": "trek",
+  "status": "left-out",
+  "reason": "Only a weak listing; Mallama Betta is the festival hill of Padi Igguthappa (see that entry)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Igguthappa"
+ },
+ {
+  "name": "Soma Male",
+  "altNames": [],
+  "taluk": "Somwarpet",
+  "kind": "trek",
+  "status": "left-out",
+  "reason": "No page names it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Somwarpet_taluk"
+ },
+ {
+  "name": "Kaveri Sangama Kushalnagar",
+  "altNames": [],
+  "taluk": "Kushalnagar",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "No confirming page found",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kushalnagar"
+ },
+ {
+  "name": "Beelur Golf Club",
+  "altNames": [],
+  "taluk": "Somwarpet",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "Golf club; named in Wikipedia but little visit value, unconfirmed access",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Somwarpet_taluk"
+ },
+ {
+  "name": "Gantukallu, Bettarashi, Doodakalu Betta, Silent Falls, Kanive Hanging Bridge",
+  "altNames": [],
+  "taluk": "Somwarpet",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "Named only in a Wikipedia list; no page with details or access found",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Somwarpet_taluk"
+ },
+ {
+  "name": "Shri Mrutyunjaya Swamy Temple, Baadagarakeri",
+  "altNames": [],
+  "taluk": "Ponnampet",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Single Wikipedia line with an unverifiable 'only temple' claim",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gonikoppal"
+ },
+ {
+  "name": "Sharadabi Falls / Kunda Betta",
+  "altNames": [],
+  "taluk": "Ponnampet",
+  "kind": "falls",
+  "status": "left-out",
+  "reason": "Named only in one Wikipedia list",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gonikoppal"
+ },
+ {
+  "name": "Aiyangeri Chinnathappa Temple",
+  "altNames": [],
+  "taluk": "Virajpet",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "One-line mention; no visit information",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bhagamandala"
+ },
+ {
+  "name": "Sera Jey / Tashi Lhunpo monasteries",
+  "altNames": [],
+  "taluk": "Kushalnagar",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "In Bylakuppe, which Wikipedia places in Periyapatna taluk, Mysuru district",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bylakuppe"
+ },
+ {
+  "name": "Gavi Betta / Mori Betta",
+  "altNames": [],
+  "taluk": "Somwarpet",
+  "kind": "trek",
+  "status": "left-out",
+  "reason": "Climbing cliffs by Honnamana Kere; mentioned only on Wikivoyage",
+  "sourceUrl": "https://en.wikivoyage.org/wiki/Coorg"
+ },
+ {
+  "name": "Ayyappa temple Siddapura",
+  "altNames": [],
+  "taluk": "Virajpet",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Photo caption only, no details",
+  "sourceUrl": "https://en.wikivoyage.org/wiki/Coorg"
+ },
+ {
+  "name": "Malethirike hill Ayyappa temple",
+  "altNames": [],
+  "taluk": "Virajpet",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Only a search snippet; no confirming page read",
+  "sourceUrl": "https://en.wikivoyage.org/wiki/Virajpet"
+ }
+]
