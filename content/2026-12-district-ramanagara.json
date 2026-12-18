@@ -1,0 +1,1060 @@
+{
+ "destinations": [
+  {
+   "id": "magadi-savandurga",
+   "fields": {
+    "name": "Magadi, Savandurga and Manchanabele",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Ramanagara",
+    "tagline": "Kempegowda country: a granite monolith, the old Magadi fort and temples, and a quiet reservoir west of Bengaluru",
+    "summary": "Magadi, about 45 km west of Bengaluru, is the birthplace of Kempegowda, the founder of Bengaluru, and was once the seat of a small principality. The town keeps the ruins of its fort and two old temples, the Ranganathaswamy temple at Tirumale and the Someshwara temple. Savandurga, a twin-peaked granite hill with a ruined fort and temples at its foot, rises a short drive away, and the Manchanabele reservoir on the Arkavathy river lies downstream. It suits a long day trip or a weekend away from the city.",
+    "bestTime": "November to February is cool and dry and best for the Savandurga climb. Summer afternoons on the bare rock are very hot; during the monsoon the rock is slippery. Check the forest department's trek booking rules before going.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Magadi"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Savandurga_Hill_02.jpg",
+    "caption": "Savandurga hill rising above the plateau"
+   }
+  },
+  {
+   "id": "ramanagara",
+   "fields": {
+    "name": "Ramanagara and the Sholay Hills",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Ramanagara",
+    "tagline": "Granite hills, a vulture sanctuary, a folk-arts museum and the silk-cocoon market of Ramanagara",
+    "summary": "Ramanagara, about 50 km from Bengaluru on the Mysuru highway, is the district headquarters and is ringed by bare granite hills. The hills around it were used as locations for the 1975 film Sholay and for A Passage to India, and today draw trekkers and rock climbers. Ramadevara Betta is also a vulture sanctuary, Revanasiddeshwara Betta carries three hill temples, and the Janapada Loka museum on the highway shows the folk arts of Karnataka. The town is also known for one of the largest silk-cocoon markets in Asia.",
+    "bestTime": "October to February is cool and the best time for hill climbs and for the vulture sanctuary (November to March per Karnataka Tourism). Avoid the hot midday hours on the exposed rock.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ramanagara"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramadevarabetta.jpg",
+    "caption": "Ramadevara Betta and its hilltop temple near Ramanagara"
+   }
+  },
+  {
+   "id": "bidadi",
+   "fields": {
+    "name": "Bidadi",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Ramanagara",
+    "tagline": "A highway town on the Bengaluru-Mysuru road known for thatte idli, a theme park and a Meher Baba centre",
+    "summary": "Bidadi is a town about 32 km from Bengaluru on the Bengaluru-Mysuru road. It is known across the region for thatte idli, a larger and flatter idli. Wikipedia lists Wonderla amusement park and the Meher Baba Universal Spiritual Centre among the attractions in and around the town. It is a short stop on the way to Ramanagara and Channapatna.",
+    "bestTime": "Open all year; October to February is the most comfortable for outdoor days. Check theme-park days and timings before going.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bidadi"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wonderla,_Bangalore_IMG_5115_(7638370024).jpg",
+    "caption": "Wonderla amusement park near Bidadi"
+   }
+  },
+  {
+   "id": "channapatna",
+   "fields": {
+    "name": "Channapatna and Kanva",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Ramanagara",
+    "tagline": "The toy town of Karnataka, with the Kanva reservoir and the crawling-Krishna temple at Doddamallur",
+    "summary": "Channapatna, between Bengaluru and Mysuru, is called the toy town of Karnataka. Its lacquered wooden toys carry a Geographical Indication tag and are made in small workshops in town. Close by, the village of Doddamallur on the Kanva river has the Aprameya Swamy temple and its shrine of crawling baby Krishna, and the Kanva reservoir, a short drive away, offers hill views and bird watching.",
+    "bestTime": "October to February is pleasant. The reservoir is greenest after the monsoon. Temples keep fixed darshan hours, so check locally.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Channapatna_toys"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Channapatna_toys_artists.jpg",
+    "caption": "Channapatna wooden toys"
+   }
+  },
+  {
+   "id": "kanakapura-mekedatu",
+   "fields": {
+    "name": "Kanakapura, Sangama and Mekedatu",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Ramanagara",
+    "tagline": "The Kaveri gorge at Mekedatu, the Arkavathy confluence at Sangama, Chunchi Falls and the hill forts of Kanakapura",
+    "summary": "Kanakapura, about 55 km south of Bengaluru on the Arkavathy river, is the gateway to the Kaveri country. South of town the Arkavathy joins the Kaveri at Sangama, and a few kilometres downstream the river squeezes through the narrow Mekedatu gorge inside the Cauvery Wildlife Sanctuary. Chunchi Falls on the Arkavathy and the granite hills of Kabbaladurga and Bilikal Rangaswamy Betta make this the main trekking and nature stretch of the district.",
+    "bestTime": "September to February, after the monsoon. In heavy rain the Kaveri flow at Sangama and Mekedatu is dangerous and access can be shut. Entry to the sanctuary can be restricted by the forest department at short notice, so check locally.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kanakapura"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:River_Cauvery_in_Mekadatu,_Karnataka.jpg",
+    "caption": "The Kaveri at Mekedatu"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "savandurga",
+   "destinationId": "magadi-savandurga",
+   "fields": {
+    "name": "Savandurga",
+    "area": "Magadi",
+    "circuit": "Magadi and Savandurga",
+    "tags": [
+     "hill",
+     "trek",
+     "fort",
+     "rock climbing"
+    ],
+    "crowd": "Busy on winter weekends",
+    "duration": "Half a day",
+    "overview": "Savandurga is a granite monolith hill about 60 km west of Bengaluru, off the Magadi road. It is made up of two hills, Karigudda (the black hill) and Biligudda (the white hill). Wikipedia gives the height as 1,226 m above sea level. Pilgrims visit the Savandi Veerabhadreshwara and Narasimha Swamy temples at the foot, and the hill is a favourite with trekkers, rock climbers and cave explorers.",
+    "whyFamous": "Described as one of the largest monolith hills in Asia, with a steep bare-rock climb, the remains of a hill fort and temples at its foot. Savandurga and Ramadevara Betta were locations for David Lean's A Passage to India.",
+    "bestTime": "November to February. The bare rock is hot in summer and slippery in the monsoon.",
+    "history": "The earliest record of the name is dated 1340, from the Hoysala king Ballala III at Madabalu, where the hill is called Savandi. Another view derives the name from Samantadurga, after a governor under Achyutaraya at Magadi, although no inscription confirms it. The hill was the second capital of the Magadi rulers, including Kempegowda. From 1638 to 1728 Mysore held it, with the Dalavayi Devaraja ruling from the palace at Nelapattana. In 1791 Lord Cornwallis captured it from Tipu Sultan's forces in the Third Anglo-Mysore War. Robert Home's 1794 Select Views in Mysore calls it Savinadurga, the fort of death, and notes that there were then no steps to the top and the hill was barricaded by bamboo and trees. Megalithic burial urns have been found in the area.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Savandurga",
+    "notes": "Trekking is regulated by the Karnataka Forest Department; operator pages say permits are booked online (Aranya Vihara portal) and that forest staff check permits at the trail start. Some operators set a minimum age of 10. Rules, slots and fees change, so check locally before you go. The ruined fort walls lie roughly halfway up the Bili (white) hill. Savandurga is about 31 km from Ramanagara and about 11 km from Magadi. Manchanabele reservoir is close by.",
+    "mapQuery": "Savandurga Hill, Magadi, Karnataka",
+    "nearby": [
+     "manchanabele-dam",
+     "magadi-kempegowda-fort",
+     "magadi-ranganathaswamy-temple",
+     "someshwara-temple-magadi"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Savandurga_Hill_02.jpg",
+     "caption": "Savandurga from the plains"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:On_the_way_to_Savandurga_(3692301065).jpg",
+     "caption": "View from the hill over the Arkavathy valley"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mandap,_Savandurga_(3693104964).jpg",
+     "caption": "A stone mandapa on the Savandurga trail"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_temple's_Of_\"_Savanadurga_\"_the_largest_monolith_hills_in_Asia.jpg",
+     "caption": "Old temple shrines among the trees on Savandurga"
+    }
+   ]
+  },
+  {
+   "id": "manchanabele-dam",
+   "destinationId": "magadi-savandurga",
+   "fields": {
+    "name": "Manchanabele Dam",
+    "area": "Manchanabele, Magadi",
+    "circuit": "Magadi and Savandurga",
+    "tags": [
+     "dam",
+     "reservoir",
+     "kayaking",
+     "picnic"
+    ],
+    "crowd": "Quiet on weekdays",
+    "duration": "2 to 3 hours",
+    "overview": "Manchanabele is a village in Magadi taluk, and the dam lies nearby across the Arkavathy river. The reservoir supplies water to Magadi town. Its hill-ringed shore is used for walks, bird watching and picnics, and kayaking is run on the water.",
+    "whyFamous": "A scenic, little-visited reservoir close to Bengaluru, usually combined with Savandurga and the Dabbaguli side of the lake.",
+    "bestTime": "October to February, when the weather is cool and the water is high.",
+    "notes": "Do not swim. Wikipedia notes that the reservoir bed has sudden fault-lines, large boulders and deep slush, and reports more than 200 deaths between 2006 and 2011. The backwaters can be reached through Dabbaguli village or from the Magadi road. Timings and access to the shore vary, so check locally.",
+    "mapQuery": "Manchanabele Dam, Magadi, Karnataka",
+    "nearby": [
+     "savandurga",
+     "magadi-kempegowda-fort"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manchanabele_Dam_and_Savanadurga.jpg",
+     "caption": "Manchanabele reservoir with Savandurga beyond"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manchanabele_dam_reservoir.jpg",
+     "caption": "Sunset over the Manchanabele reservoir"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "magadi-ranganathaswamy-temple",
+   "destinationId": "magadi-savandurga",
+   "fields": {
+    "name": "Magadi Ranganathaswamy Temple (Tirumale)",
+    "area": "Magadi",
+    "circuit": "Magadi and Savandurga",
+    "tags": [
+     "temple",
+     "Vishnu",
+     "Vijayanagara",
+     "protected monument"
+    ],
+    "crowd": "Calm",
+    "duration": "1 hour",
+    "overview": "The Ranganatha Swamy temple in Magadi is a Vishnu temple whose presiding deity stands, as at Tirupati, and faces west. Its official name is Paschima Venkatachalapthi temple and the surrounding area is called Tirumale. It is better known as the Ranganatha temple because of a small Ranganatha image on a wall that is believed to grow larger each year. The complex has shrines to Rama, Sita, Anjaneya, Lakshmi and Venugopala Krishna, and the pillars carry relief sculpture, with two large painted elephants flanking the entrance.",
+    "whyFamous": "One of the two protected temples of Magadi, linked to the Kempegowda family's home town and to a legend that the sage Mandavya installed the deity.",
+    "bestTime": "Early morning, October to February. Local festivals bring crowds.",
+    "history": "The Chola dynasty is said to have founded Magadi around 1139. According to the temple priest, the sanctum was consecrated in the early 12th century under a Chola ruler and later renovated. An inscription on the Garuda pillar in front of the temple credits the tall gopurams to the Vijayanagara king Krishnadevaraya and dates them to 1524. Tipu Sultan and Maharaja Jayachamaraja Wodeyar of Mysore also made contributions. Legend says the sage Mandavya installed the main deity, so the place is called Mandavya Kshetra.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Group_of_temples_at_Magadi,_Karnataka",
+    "notes": "The temple is a state-protected monument. Dates come from a temple inscription and the priest's account, and sources differ, so treat the early dates as tradition. Darshan hours are not confirmed here, so check locally.",
+    "mapQuery": "Ranganathaswamy Temple, Magadi, Karnataka",
+    "nearby": [
+     "someshwara-temple-magadi",
+     "magadi-kempegowda-fort"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pagodas_at_Maugry,_with_a_distant_view_of_Sewandroog_(cropped).jpg",
+     "caption": "Pagodas at Magadi with a distant view of Savandurga, an early aquatint"
+    }
+   ]
+  },
+  {
+   "id": "someshwara-temple-magadi",
+   "destinationId": "magadi-savandurga",
+   "fields": {
+    "name": "Someshwara Temple, Magadi",
+    "area": "Magadi",
+    "circuit": "Magadi and Savandurga",
+    "tags": [
+     "temple",
+     "Shiva",
+     "Vijayanagara",
+     "protected monument"
+    ],
+    "crowd": "Calm",
+    "duration": "45 minutes",
+    "overview": "The Someshwara temple in Magadi has a spacious inner courtyard with tall towers and mantapas. Pillars carry relief carvings of dancing girls, soldiers, birds and animals such as lions. A small Parvati shrine stands inside, and a Nandi mantapa stands a short distance away. Parts of the complex are in poor condition.",
+    "whyFamous": "A Vijayanagara-style Shiva temple tied to the Kempegowda rulers of Magadi.",
+    "bestTime": "October to February.",
+    "history": "The epigraphist B. Lewis Rice attributed the temple to Kempe Gowda II, who came to power in 1569. Another view credits his descendant Kempavira Gowda III and dates it to 1712. Citizen Matters (2008) says the Rameshwara and Someshwara temples were built under Kempegowda II in the Vijayanagara style.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Group_of_temples_at_Magadi,_Karnataka",
+    "notes": "A protected monument. Two dates (1569 or 1712) are on record, so the builder is disputed. Timings are not confirmed here, so check locally.",
+    "mapQuery": "Someshwara Temple, Magadi, Karnataka",
+    "nearby": [
+     "magadi-ranganathaswamy-temple",
+     "magadi-kempegowda-fort"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Someshwara_temple_at_Magadi.jpg",
+     "caption": "The Someshwara temple at Magadi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yali_pillars_in_Someshwara_temple_at_Magadi.jpg",
+     "caption": "Carved yali pillars in the Someshwara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nandi_(bull)_mantapa_at_Magadi.jpg",
+     "caption": "The Nandi mantapa at Magadi"
+    }
+   ]
+  },
+  {
+   "id": "magadi-kempegowda-fort",
+   "destinationId": "magadi-savandurga",
+   "fields": {
+    "name": "Magadi Kempegowda Fort",
+    "area": "Magadi",
+    "circuit": "Magadi and Savandurga",
+    "tags": [
+     "fort",
+     "ruins",
+     "Kempegowda",
+     "history"
+    ],
+    "crowd": "Rarely crowded",
+    "duration": "45 minutes",
+    "overview": "The fort at Magadi is now a ruin, with only parts of the wall and a gate left. One account says a small section of wall remains and that a gap in it opens onto the town's bus stand, and that reconstruction of the walls was under way in 2008. Inside is the Rameshwara temple with the Satyanarayana Swamy temple beside it, and outside the enclosure a Nandi (Basava) shrine sits on a boulder reached by about 50 steps.",
+    "whyFamous": "The stronghold of the Kempegowdas of Magadi, the family of Bengaluru's founder.",
+    "bestTime": "Morning, October to February.",
+    "history": "Trawell dates the fort to 1537, built as a mud fort by Kempegowda, converted to stone by Haider Ali in 1761 and completed by Tipu Sultan in 1791. Citizen Matters says that after Bijapur took Bangalore in 1638, Kempegowda II made Magadi his capital and built a fort for his offices; the Gowda line ruled the region for nearly ninety years until 1728, when the Mysore army breached the fort and captured Kempa Veerappa Gowda, who died a prisoner at Srirangapatna. Wikipedia's Magadi article gives Kempe Gowda I credit for taking the town. The sources differ on which Kempegowda built the fort.",
+    "historySourceUrl": "https://citizenmatters.in/?p=256",
+    "notes": "Dates differ between sources (1537 for the mud fort in one listing, the 1630s for Kempegowda II in another). One listing gives 9 am to 5 pm; check locally.",
+    "mapQuery": "Magadi Fort, Magadi, Karnataka",
+    "nearby": [
+     "magadi-ranganathaswamy-temple",
+     "someshwara-temple-magadi",
+     "savandurga"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "ramadevara-betta",
+   "destinationId": "ramanagara",
+   "fields": {
+    "name": "Ramadevara Betta (Sholay Hills)",
+    "area": "Ramanagara",
+    "circuit": "Ramanagara hills",
+    "tags": [
+     "hill",
+     "temple",
+     "trek",
+     "film location"
+    ],
+    "crowd": "Busy on weekends",
+    "duration": "2 to 3 hours",
+    "overview": "Ramadevara Betta, also called Ramagiri hill, is a granite hill on the edge of Ramanagara town. A temple of Rama (Pattabhi Rama) stands at the top, reached by a flight of about 400 to 450 steps depending on the source. The surrounding hills are nicknamed the Sholay Hills, and the hill is also the Ramadevarabetta Vulture Sanctuary.",
+    "whyFamous": "Filming location for the 1975 film Sholay and, with Savandurga, for A Passage to India, for which cave-like grottoes were carved into the rock. It is also a rock-climbing site.",
+    "bestTime": "October to March, early morning.",
+    "notes": "The hill lies inside the vulture sanctuary, and Wikipedia notes that crowds at the temple, climbers and bikers disturb raptor breeding, so keep to the marked path and keep noise down. Karnataka now regulates many treks through an online permit system; Indiahikes lists this hill, but fees, slots and rules were not confirmed. Check locally.",
+    "mapQuery": "Ramadevara Betta, Ramanagara, Karnataka",
+    "nearby": [
+     "ramadevarabetta-vulture-sanctuary",
+     "ramanagara-rock-climbing-crags",
+     "janapada-loka"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramadevarabetta.jpg",
+     "caption": "Ramadevara Betta with the temple on the rock and its pond"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bangalore_Ramadevara_Betta_India_Ramgiri_Hills_(48186335666).jpg",
+     "caption": "The granite Ramagiri hills near Ramanagara"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramadevara_Betta_Hill_(1),_Karnataka.png",
+     "caption": "Ramadevara Betta hill with temple buildings at its base"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "ramadevarabetta-vulture-sanctuary",
+   "destinationId": "ramanagara",
+   "fields": {
+    "name": "Ramadevarabetta Vulture Sanctuary",
+    "area": "Ramanagara",
+    "circuit": "Ramanagara hills",
+    "tags": [
+     "wildlife",
+     "vultures",
+     "birdwatching",
+     "sanctuary"
+    ],
+    "crowd": "Quiet outside temple days",
+    "duration": "2 hours",
+    "overview": "A small sanctuary of about 3.46 sq km of rocky hill and scrub forest around Ramadevara Betta. Three vulture species have been recorded: long-billed, Egyptian and white-backed. As of 2020 the count was five long-billed and 25 Egyptian vultures. Karnataka Tourism also mentions leopards, sloth bears and many reptiles, and lists sunrise to sunset as the visiting hours.",
+    "whyFamous": "Declared in 2012, it is billed as India's first vulture sanctuary and protects one of the few remaining nesting sites of the long-billed vulture in South India.",
+    "bestTime": "November to March (Karnataka Tourism).",
+    "history": "The sanctuary was established in 2012 and is run by the Karnataka Forest Department. The long-billed vulture population has fallen steeply; Wikipedia cites declines of 97 percent for the long-billed and 99 percent for the Egyptian vulture in studies, with veterinary diclofenac as the main cause until it was banned. An eco-sensitive zone of 7.08 sq km around the sanctuary was notified around 2017-18 (sources differ on the year), and the Forest Department has started a vulture breeding centre at the site.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ramadevarabetta_Vulture_Sanctuary",
+    "notes": "Sources differ on the area (about 346 ha, or 3.46 sq km) and on the declaration year for the eco-sensitive zone. Bring binoculars and keep distance from nesting cliffs.",
+    "mapQuery": "Ramadevarabetta Vulture Sanctuary, Ramanagara",
+    "nearby": [
+     "ramadevara-betta",
+     "handigundi-hills",
+     "ramanagara-rock-climbing-crags"
+    ],
+    "officialUrl": "https://karnatakatourism.org/en/experiences/sri-ramadevarabetta-vulture-sanctuary"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramadevarabetta.jpg",
+     "caption": "Ramadevarabetta, home of the vulture sanctuary"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Courtship_of_Long-billed_Vultures.jpg",
+     "caption": "Courtship of long-billed vultures (species photo)"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Long-billed_Vulture.jpg",
+     "caption": "A long-billed vulture in flight (species photo)"
+    }
+   ]
+  },
+  {
+   "id": "revanasiddeshwara-betta",
+   "destinationId": "ramanagara",
+   "fields": {
+    "name": "Revanasiddeshwara Betta (SRS Betta)",
+    "area": "Avverahalli, Ramanagara",
+    "circuit": "Ramanagara hills",
+    "tags": [
+     "hill",
+     "temple",
+     "trek",
+     "Shiva"
+    ],
+    "crowd": "Busy on festival days",
+    "duration": "2 to 3 hours",
+    "overview": "A Shaiva hill temple site at Avverahalli, about 15 km from Ramanagara and 60 km from Bengaluru, at about 3,066 ft (935 m). There are three temples: Revanasiddeshwara at the top, Bheemeshwari (named after the Pandava Bhima) midway, and Renukamba at the base. The rocky slopes give a moderate trek with valley views and the hill is also a rock-climbing site.",
+    "whyFamous": "A pilgrim hill linked to the saint Revana Siddeshwara, held to be a reincarnation of Jagadguru Renukacharya.",
+    "bestTime": "October to February.",
+    "history": "Tradition says the saint lived on this hill during his mission to spread devotion and later merged with the linga; the place where he performed rituals at Avverahalli is known as Revanasiddeshwara Betta. This is religious tradition rather than documented history, and the Wikipedia article rests largely on one source.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Revanasiddeshwara_Betta",
+    "notes": "Timings and fees not confirmed; check locally. Thenginakal Betta lies close by.",
+    "mapQuery": "Revanasiddeshwara Betta, Avverahalli, Ramanagara",
+    "nearby": [
+     "thenginakal-betta",
+     "ramadevara-betta"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "thenginakal-betta",
+   "destinationId": "ramanagara",
+   "fields": {
+    "name": "Thenginakal Betta (Thenginkaibetta)",
+    "area": "Ramanagara",
+    "circuit": "Ramanagara hills",
+    "tags": [
+     "hill",
+     "rock climbing"
+    ],
+    "crowd": "Quiet",
+    "duration": "2 hours",
+    "overview": "Thenginkaibetta is a rock-climbing hill near Revanasiddeshwara Betta, listed by Wikipedia among the climbing sites of the Ramanagara hills.",
+    "whyFamous": "A climbers' hill in the Ramanagara granite belt.",
+    "bestTime": "October to February.",
+    "notes": "Thin entry: Wikipedia's district article names it only as a climbing site near SRS Betta. Climbing here is technical; go with a guide and check local access rules.",
+    "mapQuery": "Thenginakal Betta, Ramanagara, Karnataka",
+    "nearby": [
+     "revanasiddeshwara-betta"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "handigundi-hills",
+   "destinationId": "ramanagara",
+   "fields": {
+    "name": "Handigundi Hills",
+    "area": "Ramanagara",
+    "circuit": "Ramanagara hills",
+    "tags": [
+     "hill",
+     "wildlife",
+     "vultures",
+     "sloth bear"
+    ],
+    "crowd": "Quiet",
+    "duration": "Not visited as a destination",
+    "overview": "Handigundi is a hill in the Ramanagara belt noted by Wikipedia for its wildlife. The scrub forest holds threatened birds such as the yellow-throated bulbul and long-billed vulture, and numerous sloth bears.",
+    "whyFamous": "One of the few locations in South India where long-billed vultures nest, according to a 2006 paper cited by Wikipedia.",
+    "bestTime": "November to March for birds.",
+    "notes": "Thin entry, one encyclopaedic source. Wikipedia notes the hills are threatened by quarrying and that a cited source calls for the forest to be declared a sloth-bear sanctuary. No visitor facilities or access rules are confirmed; do not enter forest areas without permission.",
+    "mapQuery": "Handigundi, Ramanagara, Karnataka",
+    "nearby": [
+     "ramadevarabetta-vulture-sanctuary"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "ramanagara-rock-climbing-crags",
+   "destinationId": "ramanagara",
+   "fields": {
+    "name": "Ramanagara Rock-Climbing Crags",
+    "area": "Ramanagara hills",
+    "circuit": "Ramanagara hills",
+    "tags": [
+     "rock climbing",
+     "granite",
+     "adventure"
+    ],
+    "crowd": "Busy on weekends in winter",
+    "duration": "Half a day",
+    "overview": "The granite outcrops around Ramanagara are among the best-known rock-climbing areas near Bengaluru. Wikipedia lists the main crags as Savandurga, Ramadevarabetta, SRS Betta, Thenginkaibetta and Kabbaladurga, with named walls such as Anna-Thamma (an Elder Brother-Younger Brother pair of rocks), the Wanakkal wall and the Rainbow wall. Routes are short, typically one to two pitches, graded 5.8 to 5.11 (American scale).",
+    "whyFamous": "Karnataka Tourism calls Ramanagara the Mecca of rock climbers, and the granite is among the oldest in the world.",
+    "bestTime": "October to February.",
+    "notes": "For experienced climbers or guided groups only. Climbing near the vulture nesting cliffs is disruptive; check current restrictions with the forest department and local climbing groups.",
+    "mapQuery": "Ramanagara rock climbing, Karnataka",
+    "nearby": [
+     "ramadevara-betta",
+     "revanasiddeshwara-betta",
+     "thenginakal-betta"
+    ],
+    "officialUrl": "https://karnatakatourism.org/en/destinations/ramanagara"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunbeam_(48550404792).jpg",
+     "caption": "Granite hills rising above Ramanagara"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramanagara_.jpg",
+     "caption": "The hills and farmland around Ramanagara"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "janapada-loka",
+   "destinationId": "ramanagara",
+   "fields": {
+    "name": "Janapada Loka (Folk Arts Museum)",
+    "area": "Ramanagara",
+    "circuit": "Ramanagara hills",
+    "tags": [
+     "museum",
+     "folk art",
+     "culture"
+    ],
+    "crowd": "Moderate",
+    "duration": "1.5 to 2 hours",
+    "overview": "Janapada Loka is a folk-arts museum on a 15-acre campus on the Bengaluru-Mysuru highway, about 53 km south of Bengaluru. It holds about 5,000 folk artefacts, including musical instruments, farm tools and shadow puppets said to be 500 years old. Sections include Lokamatha Mandira, Loka Mahal (large Yakshagana and Garudi dolls, Kodava figures, leather puppets and Chhau masks), the Doddamane replica village house, the Shilamala with stone memorials, and an open yard with pottery, a bullock cart and an amphitheatre.",
+    "whyFamous": "The state's main showcase of village folk arts, founded by folklorist H. L. Nage Gowda.",
+    "bestTime": "Year-round; folk festivals are held in February-March (Lokotsava) and other months.",
+    "history": "The museum was established on 12 March 1994 by H. L. Nage Gowda under the Karnataka Janapada Parishat, which dates from 21 March 1979. Creating it reportedly cost 10 million rupees.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Janapada_Loka",
+    "notes": "One listing gives 9:30 am to 5:30 pm, closed on Tuesdays; check locally. A two-day Lokotsava festival is held in February-March.",
+    "mapQuery": "Janapada Loka, Ramanagara, Karnataka",
+    "nearby": [
+     "ramadevara-betta",
+     "ramanagara-silk-cocoon-market"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wooden_cradle_found_at_Janapada_Loka.jpg",
+     "caption": "A wooden cradle displayed at Janapada Loka"
+    }
+   ]
+  },
+  {
+   "id": "ramanagara-silk-cocoon-market",
+   "destinationId": "ramanagara",
+   "fields": {
+    "name": "Ramanagara Silk Cocoon Market",
+    "area": "Ramanagara town",
+    "circuit": "Ramanagara hills",
+    "tags": [
+     "market",
+     "silk",
+     "local life"
+    ],
+    "crowd": "Busy in the morning",
+    "duration": "45 minutes",
+    "overview": "The cocoon market in Ramanagara town is where farmers sell silk cocoons to reelers. Wikipedia calls Ramanagara the largest market for silk cocoons in Asia, with about 50 tonnes of cocoons arriving each day, and the town is nicknamed Silk City.",
+    "whyFamous": "The trade behind the district's silk, which feeds the famous Mysore silk.",
+    "bestTime": "Early morning on market days.",
+    "notes": "A working trade market, not a tourist site; ask before photographing. Visiting hours are not confirmed, so check locally.",
+    "mapQuery": "Silk Cocoon Market, Ramanagara, Karnataka",
+    "nearby": [
+     "janapada-loka"
+    ],
+    "officialUrl": "https://karnatakatourism.org/en/destinations/ramanagara"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inde_du_Sud-0003.jpg",
+     "caption": "A market hall with cocoon trays at Ramanagara"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramnagaram_1834.jpg",
+     "caption": "Town of Closepet (Ramanagara) in an 1834 print"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "wonderla-bengaluru",
+   "destinationId": "bidadi",
+   "fields": {
+    "name": "Wonderla Bengaluru",
+    "area": "Bidadi",
+    "circuit": "Bidadi",
+    "tags": [
+     "amusement park",
+     "family",
+     "rides"
+    ],
+    "crowd": "Very busy on weekends and holidays",
+    "duration": "Full day",
+    "overview": "Wonderla's Bengaluru park is an amusement park near Bidadi, about 28 km from Bengaluru. Wikipedia says it opened in 2005, covers 82 acres and has 55 land and water rides.",
+    "whyFamous": "The region's best-known theme park, popular for family days out.",
+    "bestTime": "Weekdays outside holidays are quieter.",
+    "notes": "Ride counts and prices change; check the operator's current information before going.",
+    "mapQuery": "Wonderla Bengaluru, Bidadi, Karnataka",
+    "nearby": [
+     "bidadi-thatte-idli"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wonderla,_Bangalore_IMG_5115_(7638370024).jpg",
+     "caption": "Aerial view of the Wonderla park"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wonderla,_Bangalore_IMG_5117_(7638457002).jpg",
+     "caption": "A water-park pool at Wonderla"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "meher-baba-universal-spiritual-centre",
+   "destinationId": "bidadi",
+   "fields": {
+    "name": "Meher Baba Universal Spiritual Centre",
+    "area": "Byramangala, Bidadi",
+    "circuit": "Bidadi",
+    "tags": [
+     "spiritual",
+     "centre"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "Wikipedia lists the Meher Baba Universal Spiritual Centre among the attractions of Bidadi, and the Wikipedia article on Meher Baba has a photo captioned Universal Spiritual Center in Byramangala, Karnataka. It is a centre of followers of Meher Baba.",
+    "whyFamous": "A quiet spiritual centre near Bidadi.",
+    "bestTime": "Year-round.",
+    "notes": "Thin entry. Visiting arrangements are not confirmed from public sources; contact the centre before going.",
+    "mapQuery": "Meher Baba Universal Spiritual Centre, Byramangala, Bidadi",
+    "nearby": [
+     "wonderla-bengaluru"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Byramangala.jpg",
+     "caption": "The domed building at the centre in Byramangala"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "bidadi-thatte-idli",
+   "destinationId": "bidadi",
+   "fields": {
+    "name": "Bidadi Thatte Idli",
+    "area": "Bidadi",
+    "circuit": "Bidadi",
+    "tags": [
+     "food",
+     "local"
+    ],
+    "crowd": "Busy at breakfast",
+    "duration": "30 minutes",
+    "overview": "Thatte idli is a larger, flatter variant of the idli, and Bidadi is the place it is most associated with, according to Wikipedia and Karnataka Tourism.",
+    "whyFamous": "The regional breakfast dish of the highway town.",
+    "bestTime": "Morning.",
+    "notes": "A food stop rather than a sight; hours vary by shop.",
+    "mapQuery": "Thatte idli, Bidadi, Karnataka",
+    "nearby": [
+     "wonderla-bengaluru"
+    ],
+    "officialUrl": "https://karnatakatourism.org/en/destinations/ramanagara"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tatte-idli.jpg",
+     "caption": "A plate of thatte idli"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thatte_Idli_(2).jpg",
+     "caption": "Thatte idli served on a banana leaf"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "channapatna-toys",
+   "destinationId": "channapatna",
+   "fields": {
+    "name": "Channapatna Toy Town",
+    "area": "Channapatna",
+    "circuit": "Channapatna",
+    "tags": [
+     "crafts",
+     "toys",
+     "shopping"
+    ],
+    "crowd": "Moderate",
+    "duration": "1 to 2 hours",
+    "overview": "Channapatna is nicknamed the Land of Toys. Its wooden lacquered toys are made in home workshops and small factories and sold in shops along the highway. The craft is protected as a Geographical Indication of Karnataka.",
+    "whyFamous": "Handmade lacquered wooden toys, made traditionally from ivory-wood (Wrightia tinctoria) and coloured with vegetable dyes.",
+    "bestTime": "Year-round; shops open in daytime.",
+    "history": "The toy industry is said to date to the time of Tipu Sultan, who patronised the craft; toys were also given as gifts at Dasara. Bavas Miyan later introduced Japanese doll-making techniques. Wikipedia counts 254 home manufacturing units and 50 small factories as of October 2011. The industry went through a long decline before revival through state support and newer enterprises.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Channapatna_toys",
+    "notes": "Prices vary between shops; look for GI-labelled pieces. Workshop visits depend on the makers, so ask locally.",
+    "mapQuery": "Channapatna toys, Channapatna, Karnataka",
+    "nearby": [
+     "kanva-reservoir",
+     "doddamallur-aprameya-swamy-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Channapatna_toys_artists.jpg",
+     "caption": "A Channapatna toy workshop"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wooden_toys.JPG",
+     "caption": "A display of Channapatna toys"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Channapatna_toys26.jpg",
+     "caption": "Painting a toy by hand"
+    }
+   ]
+  },
+  {
+   "id": "kanva-reservoir",
+   "destinationId": "channapatna",
+   "fields": {
+    "name": "Kanva Reservoir",
+    "area": "Channapatna",
+    "circuit": "Channapatna",
+    "tags": [
+     "reservoir",
+     "birdwatching",
+     "picnic"
+    ],
+    "crowd": "Quiet on weekdays",
+    "duration": "2 hours",
+    "overview": "Kanva Reservoir is an artificial lake on the Kanva river, formed by a dam built in 1946 and ringed by wooded hills. Wikipedia describes it as a good bird-watching spot and notes a fisheries training and research centre near the dam. Trawell places it about 12 km from Ramanagara.",
+    "whyFamous": "A quiet hill-ringed reservoir within easy reach of Bengaluru, used for picnics, camping and bird watching.",
+    "bestTime": "After the monsoon, October to February.",
+    "history": "The reservoir was built in 1946 as an irrigation and water project on the Kanva river, according to Wikipedia and Trawell.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kanva_Reservoir",
+    "notes": "One listing gives visiting hours of 7:30 am to 5 pm; check locally. Wikipedia's text is partly inconsistent about the river, so only the Kanva river and the 1946 date are used here.",
+    "mapQuery": "Kanva Reservoir, Channapatna, Karnataka",
+    "nearby": [
+     "kanva-purushotthama-tirtha-gavi",
+     "channapatna-toys"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanva_dam.jpg",
+     "caption": "The shore of Kanva reservoir"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanva_Dam.jpg",
+     "caption": "The siphon spillways of the Kanva dam"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanva_dam_stone.jpg",
+     "caption": "Plate on the Kanva reservoir siphons dated 1946"
+    }
+   ]
+  },
+  {
+   "id": "kanva-purushotthama-tirtha-gavi",
+   "destinationId": "channapatna",
+   "fields": {
+    "name": "Purushotthama Tirtha Gavi (cave temple)",
+    "area": "Kanva, Channapatna",
+    "circuit": "Channapatna",
+    "tags": [
+     "cave temple",
+     "pilgrimage"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A cave temple about 3 km from the Kanva Reservoir. Wikipedia says it is a pilgrimage centre for Madhwa Brahmins and that a statue of Hanuman has been placed inside the cave.",
+    "whyFamous": "A small pilgrimage cave beside the Kanva reservoir.",
+    "bestTime": "Daytime.",
+    "notes": "Thin entry from one encyclopaedic source. Access and timings are not confirmed; check locally.",
+    "mapQuery": "Purushotthama Tirtha Gavi, Kanva, Channapatna",
+    "nearby": [
+     "kanva-reservoir"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "doddamallur-aprameya-swamy-temple",
+   "destinationId": "channapatna",
+   "fields": {
+    "name": "Aprameya Swamy Temple, Doddamallur (Navaneetha Krishna)",
+    "area": "Doddamallur, Channapatna",
+    "circuit": "Channapatna",
+    "tags": [
+     "temple",
+     "Vishnu",
+     "Krishna",
+     "pilgrimage"
+    ],
+    "crowd": "Busy on festival days",
+    "duration": "1 hour",
+    "overview": "The Sri Aprameya Swamy temple at Doddamallur, about 3 km from Channapatna, is dedicated to a standing four-armed Vishnu carved from saligrama stone. Beside it, in the same compound, is the Ambegalu (crawling) Navaneetha Krishna shrine, whose black-stone Krishna crawls with butter in hand. Wikipedia says the Krishna idol was installed by the saint Vyasaraja and that Purandaradasa composed the kriti Jagadodharana here.",
+    "whyFamous": "Known for the crawling baby Krishna, visited by couples praying for children, and for its tie to Purandaradasa.",
+    "bestTime": "Morning and evening darshan; the Brahmotsava is in April-May.",
+    "history": "Wikipedia says the temple was built in the 11th century by the Chola emperor Rajendra Simha and named after the Chola general Aprameya, but the same article also suggests the 12th century, so the date is uncertain. Karnataka.com says the outer enclosure was rebuilt in the Vijayanagara period. Tradition links the place to Rama, which is why it is called Dakshina Ayodhya.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mallur,_Karnataka",
+    "notes": "Karnataka.com lists 6 am to 1:30 pm and 5 pm to 8:30 pm; timings change at festivals, so check with the temple. The Brahmotsavam is held in April-May.",
+    "mapQuery": "Aprameya Swamy Temple, Doddamallur, Channapatna",
+    "nearby": [
+     "channapatna-toys",
+     "kanva-reservoir"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kabbaladurga",
+   "destinationId": "kanakapura-mekedatu",
+   "fields": {
+    "name": "Kabbaladurga",
+    "area": "Kabbalu, Kanakapura",
+    "circuit": "Kanakapura and the Kaveri",
+    "tags": [
+     "hill fort",
+     "trek",
+     "ruins",
+     "temple"
+    ],
+    "crowd": "Busy on winter weekends",
+    "duration": "3 to 4 hours",
+    "overview": "Kabbaldurga is a ruined hill fort about 75 km from Bengaluru, near the village of Kabbalu. Old crumbling buildings on top are said to include a prison, a garrison and an ammunition store, and two small temples stand there, to Bheemalingeshwara and Kabbalamma. It is a popular trek from Bengaluru, and Wikipedia calls it relatively easy.",
+    "whyFamous": "A hill fort with a grim past and a temple to Kabbalamma, popular for day and night treks.",
+    "bestTime": "October to February.",
+    "history": "Wikipedia records that Murari Rao Ghorpade, an 18th-century Maratha chieftain of Gooty, was defeated by Hyder Ali in 1776 and held at the fort until his death, along with his family. Under British rule convicts were reportedly thrown off a cliff here.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kabbaldurga",
+    "notes": "The final stretch is steep rock steps, so use proper footwear. Some operators run night treks; forest rules and permits change, so check locally.",
+    "mapQuery": "Kabbaladurga, Kanakapura, Karnataka",
+    "nearby": [
+     "bilikal-rangaswamy-betta",
+     "chunchi-falls"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "chunchi-falls",
+   "destinationId": "kanakapura-mekedatu",
+   "fields": {
+    "name": "Chunchi Falls",
+    "area": "Haroshivanahalli, Kanakapura",
+    "circuit": "Kanakapura and the Kaveri",
+    "tags": [
+     "waterfall",
+     "trek",
+     "Arkavathy"
+    ],
+    "crowd": "Crowded on weekends",
+    "duration": "2 to 3 hours",
+    "overview": "Chunchi Falls is a waterfall formed by the Arkavathy river near Haroshivanahalli. Trawell describes a drop of about 50 feet in several tiers into a small pool, reached after a short walk over slippery rocks.",
+    "whyFamous": "A cascade on the Arkavathy that is most vivid after the monsoon, on the road to Sangama and Mekedatu.",
+    "bestTime": "September to February, after the monsoon.",
+    "notes": "Trawell lists parking at Rs 30 and no entry fee; other listings give small gate fees, so fees are unconfirmed. Take care on slippery rock and in the deep gorge. Public transport from Kanakapura is limited. It is about 13.5 km from Sangama.",
+    "mapQuery": "Chunchi Falls, Kanakapura, Karnataka",
+    "nearby": [
+     "sangama-kanakapura",
+     "mekedatu",
+     "kabbaladurga"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chunchifalls.jpg",
+     "caption": "Chunchi Falls over the Arkavathy gorge"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Long_exposure_falls.jpg",
+     "caption": "The multi-tiered fall"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chunchi_Falls,_Karnataka,_India.jpg",
+     "caption": "Rocks and pool below the falls"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "sangama-kanakapura",
+   "destinationId": "kanakapura-mekedatu",
+   "fields": {
+    "name": "Sangama (Kaveri-Arkavathy Confluence)",
+    "area": "Sangama, Kanakapura",
+    "circuit": "Kanakapura and the Kaveri",
+    "tags": [
+     "confluence",
+     "river",
+     "coracle"
+    ],
+    "crowd": "Busy on weekends",
+    "duration": "1 to 2 hours",
+    "overview": "At Sangama the Arkavathy joins the Kaveri about 34 km south of Kanakapura. Visitors picnic here, ride coracles and cross the river by boat towards Mekedatu, 3.5 km away. A KSTDC canteen serves snacks and lunch (Trawell).",
+    "whyFamous": "The meeting of two rivers, the base for the Mekedatu gorge walk.",
+    "bestTime": "September to December.",
+    "notes": "Do not swim. Forest officials have closed Sangama and Mekedatu at short notice; a Star of Mysore report dated 28 April 2026 says a ban on tourist entry till 3 May followed an elephant attack, so check locally for any current closure. Listings say no transport runs after about 5:30 pm.",
+    "mapQuery": "Sangama, Kanakapura, Karnataka",
+    "nearby": [
+     "mekedatu",
+     "cauvery-wildlife-sanctuary-kanakapura",
+     "chunchi-falls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sangam-Mekedatu_bangalore_hill_near_river.jpg",
+     "caption": "The Kaveri bank at Sangama with visitors"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sangam-Mekedatu_bangalore_river.jpg",
+     "caption": "The Kaveri at Sangama with a wooded island"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "mekedatu",
+   "destinationId": "kanakapura-mekedatu",
+   "fields": {
+    "name": "Mekedatu",
+    "area": "Mekedatu, Kanakapura",
+    "circuit": "Kanakapura and the Kaveri",
+    "tags": [
+     "gorge",
+     "river",
+     "Kaveri",
+     "sanctuary"
+    ],
+    "crowd": "Busy on weekends",
+    "duration": "Half a day",
+    "overview": "At Mekedatu, about 3.5 km downstream of Sangama, the Kaveri flows through a deep, narrow gorge only about 5 to 10 m wide, cut into hard granite and pitted with strange hollows. The name means goat's leap in Kannada. A tale says a goat chased by a tiger leapt across and the tiger gave up.",
+    "whyFamous": "A dramatic gorge on the Kaveri inside the Cauvery Wildlife Sanctuary.",
+    "bestTime": "September to December. The monsoon flow is fierce.",
+    "notes": "Swimming is dangerous: the rocks are slippery and there have been many drownings. A proposed dam at Mekedatu is controversial because it would flood forest land, including about 7,800 acres within the sanctuary. Access to the area has been closed at short notice (28 April 2026 report); check locally. Listings give daytime hours of roughly 8 am to 5 pm and say there is no vehicle transport after about 5:30 pm.",
+    "mapQuery": "Mekedatu, Kanakapura, Karnataka",
+    "nearby": [
+     "sangama-kanakapura",
+     "cauvery-wildlife-sanctuary-kanakapura",
+     "chunchi-falls"
+    ],
+    "officialUrl": "https://karnatakatourism.org/tour-item/mekedatu"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:River_Cauvery_in_Mekadatu,_Karnataka.jpg",
+     "caption": "The Kaveri rushing through the Mekedatu gorge"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sangam-Mekedatu_bangalore.jpg",
+     "caption": "The gorge seen from the rim"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sangam-Mekedatu_bangalore_hill.jpg",
+     "caption": "Rock walls above the river at Mekedatu"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "cauvery-wildlife-sanctuary-kanakapura",
+   "destinationId": "kanakapura-mekedatu",
+   "fields": {
+    "name": "Cauvery Wildlife Sanctuary (Sangama and Mugguru ranges)",
+    "area": "Kanakapura",
+    "circuit": "Kanakapura and the Kaveri",
+    "tags": [
+     "wildlife",
+     "sanctuary",
+     "elephants",
+     "forest"
+    ],
+    "crowd": "Quiet",
+    "duration": "Half a day",
+    "overview": "The Cauvery Wildlife Sanctuary covers about 1,027.53 sq km across Mandya, Chamarajanagar and Bengaluru South districts. The Kanakapura taluk holds its Sangam and Mugguru ranges. It shelters tigers, elephants, leopards, sloth bears, dholes and the grizzled giant squirrel, and the river has mugger crocodiles and the hump-backed mahseer.",
+    "whyFamous": "The forest around Sangama and Mekedatu, a key elephant and tiger corridor.",
+    "bestTime": "October to February.",
+    "history": "Wikipedia says the sanctuary was first established on 14 January 1987 over 510.52 sq km and expanded in 2013.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Cauvery_Wildlife_Sanctuary",
+    "notes": "Wild elephants are present near Sangama and Mekedatu; entry can be restricted. Galibore Fishing Camp, on the way to Mekedatu, is mentioned on Wikipedia. Follow forest department rules and check locally.",
+    "mapQuery": "Cauvery Wildlife Sanctuary, Kanakapura, Karnataka",
+    "nearby": [
+     "sangama-kanakapura",
+     "mekedatu"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:River_Cauvery_at_Cauvery_Wildlife_sanctuary_AparnaK.jpg",
+     "caption": "The Kaveri inside the Cauvery Wildlife Sanctuary"
+    }
+   ]
+  },
+  {
+   "id": "bilikal-rangaswamy-betta",
+   "destinationId": "kanakapura-mekedatu",
+   "fields": {
+    "name": "Bilikal Rangaswamy Betta",
+    "area": "Konala Doddi, Kanakapura",
+    "circuit": "Kanakapura and the Kaveri",
+    "tags": [
+     "hill",
+     "temple",
+     "trek",
+     "Vishnu"
+    ],
+    "crowd": "Busy on festival days",
+    "duration": "3 to 4 hours",
+    "overview": "A white granite hill about 12 km from Kanakapura and 70 km from Bengaluru, at about 3,780 ft (1,150 m). A Ranganatha Swamy temple sits at the summit under a granite monolith. The climb takes about 2 to 3 hours and is rated moderate; the trail is rocky and slippery in the rains.",
+    "whyFamous": "A hill pilgrimage and trek, called a popular tourist spot in the district by Wikipedia.",
+    "bestTime": "September to February.",
+    "notes": "One listing (TravelTriangle) says the hill falls under the forest department and that permission is needed from the forest office; rules change, so check locally. Take your own water; there are no shops on the hill.",
+    "mapQuery": "Bilikal Rangaswamy Betta, Kanakapura, Karnataka",
+    "nearby": [
+     "kabbaladurga",
+     "chunchi-falls"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bilikal_Rangaswamy_Temple.png",
+     "caption": "Boulder and temple on Bilikal Rangaswamy Betta"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bilikal_Rangaswamy_Betta_6.jpg",
+     "caption": "The temple on the hill"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bilikal_Rangaswamy_Betta_4.jpg",
+     "caption": "View over the plains from the hill"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  }
+ ]
+}
