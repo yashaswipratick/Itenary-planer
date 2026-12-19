@@ -1,0 +1,856 @@
+{
+ "destinations": [
+  {
+   "id": "kalaburagi-city",
+   "fields": {
+    "name": "Kalaburagi (Gulbarga) Bahmani City",
+    "state": "Karnataka",
+    "country": "India",
+    "district": "Kalaburagi",
+    "tagline": "First capital of the Bahmani sultans: fort, great mosque, tombs and a Sufi dargah",
+    "summary": "Kalaburagi, formerly Gulbarga, was the capital of the Bahmani sultanate from 1347 until 1424. The city keeps the moated Gulbarga Fort with its Jama Masjid, the Haft Gumbaz royal tombs, the dargah of Khwaja Bande Nawaz, the Sharana Basaveshwara temple and the modern Buddha Vihar.",
+    "bestTime": "November to February is cool and dry. Summers are very hot (the fort article records highs up to 45 C) and the monsoon brings rain from June.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gulbarga_Fort"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gulbarga_Fort_-_the_main_entrance.jpg",
+    "caption": "Gulbarga Fort main entrance"
+   }
+  },
+  {
+   "id": "sannati-chittapur",
+   "fields": {
+    "name": "Sannati and Chittapur Bhima Valley",
+    "state": "Karnataka",
+    "country": "India",
+    "district": "Kalaburagi",
+    "tagline": "Ashokan edicts, a Satavahana-era stupa and a goddess shrine on the Bhima",
+    "summary": "Sannati and nearby Kanaganahalli, in Chittapur taluk on the Bhima river, are one of the major Buddhist archaeological areas of Karnataka. Excavations found Ashokan edicts, a large stupa and a relief of Ashoka. The Chandrala Parameshwari temple at Sannati is an active Devi shrine.",
+    "bestTime": "October to February; the area is hot and dry in summer and open-air sites have little shade.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sannati"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ashoka_with_his_Queens_at_Sannati-Kanaganahalli_Stupa.jpg",
+    "caption": "Ashoka relief from Kanaganahalli"
+   }
+  },
+  {
+   "id": "malkhed-sedam",
+   "fields": {
+    "name": "Malkhed, Sedam and Chincholi",
+    "state": "Karnataka",
+    "country": "India",
+    "district": "Kalaburagi",
+    "tagline": "Manyakheta, the Rashtrakuta capital, Sedam temples and the Chincholi hills",
+    "summary": "Malkhed (Manyakheta) on the Kagina river in Sedam taluk was the imperial capital of the Rashtrakutas in the 9th and 10th centuries. It keeps a fort under restoration, a Jain temple tradition and the Uttaradi Math with the brindavana of Jayatirtha. Sedam, the taluk town, has old temples and a fort. Chincholi taluk next door has the Chandrampalli reservoir, a dry-forest sanctuary and seasonal waterfalls (day trips from Sedam).",
+    "bestTime": "October to February; very hot from March to May. The Chincholi falls and reservoir are fuller after the monsoon.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Malkhed"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Panchalingeshwara_temples_group,_Kalyani_Chalukya,_Sedam_Karnataka_India_-_99.jpg",
+    "caption": "Panchalingeshwara temples group, Sedam"
+   }
+  },
+  {
+   "id": "ganagapur-aland",
+   "fields": {
+    "name": "Ganagapur and Aland",
+    "state": "Karnataka",
+    "country": "India",
+    "district": "Kalaburagi",
+    "tagline": "Dattatreya pilgrimage on the Bhima and a shared Sufi shrine at Aland",
+    "summary": "Two pilgrim stops in the western taluks. Ganagapur (Afzalpur taluk) is a Dattatreya kshetra at the meeting of the Bhima and Amarja rivers. Aland, north-west of Kalaburagi, is known for the dargah of Ladle Mashak and an old Indo-Islamic monument.",
+    "bestTime": "October to February; check local calendars for festival days when both towns are crowded.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Aland,_Karnataka"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhima_Amrja_Sangam_Ganagapur.JPG",
+    "caption": "Bhima-Amarja sangam at Ganagapur"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "gulbarga-fort-kalaburagi",
+   "destinationId": "kalaburagi-city",
+   "fields": {
+    "name": "Gulbarga Fort",
+    "area": "Central Kalaburagi",
+    "circuit": "Fort and Bahmani monuments",
+    "tags": [
+     "fort",
+     "Bahmani",
+     "moat",
+     "ASI-era ruins",
+     "cannons"
+    ],
+    "crowd": "Quiet; few visitors outside weekends",
+    "duration": "1.5-2 hours",
+    "overview": "The old moated fort of Kalaburagi, enlarged in 1347 by Alauddin Hasan Bahman Shah, founder of the Bahmani sultanate. It has double fortification, 15 towers carrying 26 guns and a central citadel known as the Bala Hisar. Much of it is ruined, but the Jama Masjid and other buildings stand inside.",
+    "whyFamous": "It was the first Bahmani capital fort. Wikipedia gives the area as about 57 acres, with a perimeter of about 3 km and a moat 30 feet wide.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "Open-air site with a lot of walking and little shade; go early. Entry fees and hours: check locally. Wikivoyage lists a separate fort gate and the Bala Hisar tower with three cannons on top.",
+    "mapQuery": "Gulbarga Fort, Kalaburagi, Karnataka",
+    "nearby": [
+     "jama-masjid-gulbarga-fort",
+     "haft-gumbaz-kalaburagi",
+     "chor-gumbaz-kalaburagi",
+     "khwaja-bande-nawaz-dargah-kalaburagi"
+    ],
+    "history": "Wikipedia says the fort was first built by the local ruler Raja Gulchand and greatly enlarged in 1347 by Alauddin Hasan Bahman Shah after he broke from the Delhi Sultanate. Gulbarga stayed the Bahmani capital until 1424, when it moved to Bidar. The fort was later rebuilt by Yusuf Adil Shah of Bijapur after 1565, and Aurangzeb took it in 1687; it then passed to the Nizam's Hyderabad State.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gulbarga_Fort"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gulbarga_Fort_-_the_main_entrance.jpg",
+     "caption": "Main entrance of Gulbarga Fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Gulbarga_Fort_from_Bala_Hisar.jpg",
+     "caption": "View of the fort from the Bala Hisar"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iron_canon_at_kalaburagi_fort.jpg",
+     "caption": "Iron cannon on the fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_arched_atructure_inside_Gulabarga_Fort.jpg",
+     "caption": "Arched structure inside the fort"
+    }
+   ]
+  },
+  {
+   "id": "jama-masjid-gulbarga-fort",
+   "destinationId": "kalaburagi-city",
+   "fields": {
+    "name": "Jama Masjid, Gulbarga Fort",
+    "area": "Inside Gulbarga Fort",
+    "circuit": "Fort and Bahmani monuments",
+    "tags": [
+     "mosque",
+     "Bahmani",
+     "1367",
+     "Persian style"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 minutes",
+    "overview": "A mosque inside the fort with no open courtyard: the whole prayer area is roofed, with one large central dome, four corner domes and many small domes. It is often compared to the Great Mosque of Cordoba.",
+    "whyFamous": "Wikipedia notes its design is unusual in India. It measures about 216 by 176 feet and has about 75 small domes and 250 arches.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "Active mosque: dress modestly and expect prayer times. Check locally for access.",
+    "mapQuery": "Jama Masjid, Gulbarga Fort, Kalaburagi",
+    "nearby": [
+     "gulbarga-fort-kalaburagi",
+     "chor-gumbaz-kalaburagi"
+    ],
+    "history": "Wikipedia dates it to 1367 under Bahmani sultan Muhammad Shah I and says a Persian architect named Rafi built it; it marks Gulbarga's rise as the Bahmani capital. Some travel sources attribute it differently, so treat attribution as traditional.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gulbarga_Fort"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jama_Masjid,_Gulbaraga_Fort_1.jpg",
+     "caption": "Jama Masjid inside Gulbarga Fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_Jama_Masjid,_Gulbaraga_Fort_3.jpg",
+     "caption": "Arcaded interior of the Jama Masjid"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kibla_of_Jama_Masjid,_Gulbaraga_Fort.jpg",
+     "caption": "Qibla wall of the Jama Masjid"
+    }
+   ]
+  },
+  {
+   "id": "haft-gumbaz-kalaburagi",
+   "destinationId": "kalaburagi-city",
+   "fields": {
+    "name": "Haft Gumbaz (Bahmani Tombs)",
+    "area": "East Kalaburagi",
+    "circuit": "Fort and Bahmani monuments",
+    "tags": [
+     "tombs",
+     "Bahmani",
+     "ASI",
+     "UNESCO tentative list"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A garden complex of seven tombs from the 14th and 15th centuries, four of them for Bahmani sultans. The tomb of Firuz Shah Bahmani is the largest and has a double-chambered plan.",
+    "whyFamous": "Double-chambered tombs, one chamber for the king and one for family, are described as unique to this complex. It is a nationally protected monument and part of the Deccan Sultanate monuments on UNESCO's tentative list.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "Wikipedia reports encroachment by local buildings around the site. Check locally for opening hours.",
+    "mapQuery": "Haft Gumbaz, Kalaburagi, Karnataka",
+    "nearby": [
+     "khwaja-bande-nawaz-dargah-kalaburagi",
+     "gulbarga-fort-kalaburagi"
+    ],
+    "history": "Wikipedia says the tombs date from the 14th and 15th centuries and that the later Bahmani sultans, after the 1425 shift of the capital, lie in Bidar. Tombs include those of Mujahid Shah, Daud Shah, Shams al-Din, Ghiyath al-Din and Firuz Shah.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Haft_Gumbaz"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haft_Gumbaz_complex.jpg",
+     "caption": "The Haft Gumbaz tomb complex"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tombs_of_Haft_Gunbad_Complex_1.jpg",
+     "caption": "Bahmani tombs in the garden"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haft_Gumbad.jpg",
+     "caption": "A tomb at Haft Gumbaz"
+    }
+   ]
+  },
+  {
+   "id": "khwaja-bande-nawaz-dargah-kalaburagi",
+   "destinationId": "kalaburagi-city",
+   "fields": {
+    "name": "Khwaja Bande Nawaz Dargah",
+    "area": "East Kalaburagi",
+    "circuit": "Faith and learning in the city",
+    "tags": [
+     "dargah",
+     "Sufi",
+     "Chishti",
+     "urs",
+     "library"
+    ],
+    "crowd": "Busy on Thursdays and Fridays and very crowded during the Urs",
+    "duration": "1 hour",
+    "overview": "The shrine of the Chishti Sufi saint Syed Muhammad Gisu Daraz, known as Bande Nawaz (1321-1422). The complex combines Bahmani arches with painted walls and ceilings of Persian and Turkish influence, and has a library of manuscripts and books.",
+    "whyFamous": "One of the best-known Sufi shrines in the Deccan, drawing visitors of all faiths. Its annual Urs is held in the Islamic month Dhu al-Qadah.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "Dress modestly and cover your head; footwear rules apply. The library holds about 10,000 books per the district site. Exact Urs dates change each year: check locally.",
+    "mapQuery": "Khwaja Bande Nawaz Dargah, Kalaburagi",
+    "nearby": [
+     "haft-gumbaz-kalaburagi",
+     "gulbarga-fort-kalaburagi"
+    ],
+    "history": "Wikipedia says he left Delhi in 1398 ahead of Timur's advance and settled in Gulbarga in 1399/1400 at the invitation of Bahmani sultan Firuz Shah. The dargah's history is drawn from the Wikipedia article on him.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Khwaja_Bande_Nawaz"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Main_Shrine,_Hazrath_Khwaja_Bande_Nawaz,_Gulbarga.jpg",
+     "caption": "Main shrine of Khwaja Bande Nawaz"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gulbarga-Dargah-entrance.JPG",
+     "caption": "Dargah entrance"
+    }
+   ]
+  },
+  {
+   "id": "sharana-basaveshwara-temple-kalaburagi",
+   "destinationId": "kalaburagi-city",
+   "fields": {
+    "name": "Sharana Basaveshwara Temple",
+    "area": "Kalaburagi city",
+    "circuit": "Faith and learning in the city",
+    "tags": [
+     "temple",
+     "Lingayat",
+     "samadhi",
+     "lake",
+     "jatra"
+    ],
+    "crowd": "Moderate; very crowded at the annual car festival",
+    "duration": "1 hour",
+    "overview": "A Lingayat shrine holding the samadhi of Sharanabasaveshwara in its sanctum, beside a lake. It is famous for the annual chariot festival and free meals for pilgrims.",
+    "whyFamous": "A major Lingayat pilgrim centre of the Kalyana-Karnataka region. During the festival a silver plate and a sandalwood linga cover linked to the saint are displayed.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "Sources disagree on the saint's century, so no date is given here. Wikivoyage places the chariot festival in March; check locally for the date.",
+    "mapQuery": "Sharana Basaveshwara Temple, Kalaburagi",
+    "nearby": [
+     "gulbarga-fort-kalaburagi",
+     "buddha-vihar-kalaburagi"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "buddha-vihar-kalaburagi",
+   "destinationId": "kalaburagi-city",
+   "fields": {
+    "name": "Buddha Vihar",
+    "area": "Sedam Road, near Gulbarga University",
+    "circuit": "Faith and learning in the city",
+    "tags": [
+     "Buddhist",
+     "vihara",
+     "Ambedkar",
+     "dome"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A modern Buddhist complex about 6 km from the city centre on Sedam Road. It has a large dome, a prayer hall, an open-air theatre and a statue of B. R. Ambedkar in landscaped grounds.",
+    "whyFamous": "The district site says it covers 18 acres with a 70 ft dome and a prayer hall with 170 pillars. Wikivoyage says it opened in 2007 and draws on Sanchi, Sarnath and Ajanta.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "Modern memorial, not an ancient site; for the ancient Buddhist site see Kanaganahalli in the Sannati destination. Check locally for hours.",
+    "mapQuery": "Buddha Vihar, Sedam Road, Kalaburagi",
+    "nearby": [
+     "sharana-basaveshwara-temple-kalaburagi"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarangib,_Buddha_vihar,_Gulbarga.jpg",
+     "caption": "Buddha Vihar dome and entrance"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarangib,_Interior_of_Buddha_vihar,_Gulbarga.jpg",
+     "caption": "Interior of the Buddha Vihar"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarangib,_Ashoka_pillar_at_Buddha_vihar,_Gulbarga.jpg",
+     "caption": "Ashoka pillar in the grounds"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "chor-gumbaz-kalaburagi",
+   "destinationId": "kalaburagi-city",
+   "fields": {
+    "name": "Chor Gumbaz (Shor Gumbad)",
+    "area": "North-west of the fort",
+    "circuit": "Fort and Bahmani monuments",
+    "tags": [
+     "dome",
+     "echo",
+     "Bahmani"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A single-domed monument on a rise at the north-western corner of the old citadel, probably a watch tower. It is visited for the echo inside, which guides say can be heard several times.",
+    "whyFamous": "Local guides say it was once called Shor (noise) Gumbad, and a thief legend gave the alternate name Chor Gumbaz.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "Name and legend come from tourism pages; no dated history is verified. Check locally for access.",
+    "mapQuery": "Shor Gumbad, Kalaburagi",
+    "nearby": [
+     "gulbarga-fort-kalaburagi",
+     "jama-masjid-gulbarga-fort"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kalaburagi-government-museum",
+   "destinationId": "kalaburagi-city",
+   "fields": {
+    "name": "Kalaburagi Government Museum",
+    "area": "Kalaburagi city",
+    "circuit": "Faith and learning in the city",
+    "tags": [
+     "museum",
+     "archaeology"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "The district museum, suggested by travel writers as a starting point for a city tour. Wikipedia says many finds excavated at Sannati were moved to the Gulbarga Museum.",
+    "whyFamous": "It is where a number of Sannati excavation finds are kept.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "Thin entry: no gallery detail or timings were confirmed. Check locally for hours.",
+    "mapQuery": "Government Museum, Kalaburagi",
+    "nearby": [
+     "gulbarga-fort-kalaburagi"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "chandrala-parameshwari-sannati",
+   "destinationId": "sannati-chittapur",
+   "fields": {
+    "name": "Chandrala Parameshwari Temple, Sannati",
+    "area": "Sannati, Chittapur taluk",
+    "circuit": "Bhima valley pilgrim and Buddhist sites",
+    "tags": [
+     "temple",
+     "Devi",
+     "Ashoka edicts",
+     "Bhima river"
+    ],
+    "crowd": "Moderate; busier on festival days",
+    "duration": "1 hour",
+    "overview": "A Devi temple on the Bhima river, where Lakshmi is worshipped as Chandralamba Parameshwari. It is also the spot where Ashokan edicts were found in 1986.",
+    "whyFamous": "When the roof of the Kali shrine in this complex collapsed in 1986, four Ashokan edicts in Prakrit and Brahmi were found in the floor and foundation. Later ASI excavations found panels of a ruined great stupa nearby.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "The temple site is about 70 km from Kalaburagi per Incredible India. Daily puja times and seva tickets are managed at the temple office; check locally.",
+    "mapQuery": "Chandrala Parameshwari Temple, Sannati, Karnataka",
+    "nearby": [
+     "kanaganahalli-stupa",
+     "hongunti-hingulambika"
+    ],
+    "history": "Wikipedia describes the 1986 collapse, the edicts, and the later excavations, including a limestone relief of Ashoka seated on a throne, called probably the only surviving image of the emperor. Many finds were moved to the Gulbarga Museum.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sannati"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:3rd_century_BCE_to_7th_century_CE_Sannathi_Sannati_Sonti_ancient_city_archaeological_site,_Karnataka_India_-_47.jpg",
+     "caption": "Excavated remains at the Sannati site"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:3rd_century_BCE_to_7th_century_CE_Sannathi_Sannati_Sonti_ancient_city_archaeological_site,_Karnataka_India_-_101.jpg",
+     "caption": "Inscribed slab from Sannati"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:3rd_century_BCE_to_7th_century_CE_Sannathi_Sannati_Sonti_ancient_city_archaeological_site,_Karnataka_India_-_79.jpg",
+     "caption": "Carved panel from Sannati"
+    }
+   ]
+  },
+  {
+   "id": "kanaganahalli-stupa",
+   "destinationId": "sannati-chittapur",
+   "fields": {
+    "name": "Kanaganahalli Buddhist Stupa",
+    "area": "Kanaganahalli, near Sannati",
+    "circuit": "Bhima valley pilgrim and Buddhist sites",
+    "tags": [
+     "Buddhist",
+     "stupa",
+     "Satavahana",
+     "ASI",
+     "Ashoka relief"
+    ],
+    "crowd": "Very quiet",
+    "duration": "1 hour",
+    "overview": "An ASI excavation site about 3 km from Sannati on the Bhima, with the remains of a large stupa, brick chaitya structures and carved limestone panels.",
+    "whyFamous": "Excavations here found a relief of Ashoka labelled in Brahmi as Raya Asoko, panels showing Jataka tales and Satavahana kings, and the oldest dated Satavahana inscription.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "Many sculptures are in museums, not on site. Government plans for an international Buddhist centre are mentioned. Check locally for site access and shade; bring water.",
+    "mapQuery": "Kanaganahalli Buddhist Stupa, Sannati, Karnataka",
+    "nearby": [
+     "chandrala-parameshwari-sannati"
+    ],
+    "history": "Wikipedia dates the remains from the 1st century BC to the 3rd century AD, with excavations in 1994-98 and 2000-02 and conservation restarting in 2022. It records one long inscription and 145 short ones.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kanaganahalli"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ashoka_with_his_Queens_at_Sannati-Kanaganahalli_Stupa.jpg",
+     "caption": "Relief of Ashoka with his queens from the Kanaganahalli stupa"
+    }
+   ]
+  },
+  {
+   "id": "hongunti-hingulambika",
+   "destinationId": "sannati-chittapur",
+   "fields": {
+    "name": "Hongunti Hingulambika Temple",
+    "area": "Hongunti, Shahabad taluk",
+    "circuit": "Bhima valley pilgrim and Buddhist sites",
+    "tags": [
+     "temple",
+     "Devi",
+     "Bhima river"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 minutes",
+    "overview": "A goddess temple at Hongunti village on the Bhima. In the legend recorded at Sannati, the Goddess came to the Bhima at Hongunti to save her devotee Chandravadani.",
+    "whyFamous": "It is linked in legend with the Sannati Chandralamba shrine, and both are family deities of many families.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "Thin entry: only the legend on the Sannati article and the village location (Shahabad taluk, about 35 km from Kalaburagi) are confirmed. Check locally before travelling.",
+    "mapQuery": "Hongunti, Shahabad, Kalaburagi district, Karnataka",
+    "nearby": [
+     "chandrala-parameshwari-sannati"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "malkhed-fort-manyakheta",
+   "destinationId": "malkhed-sedam",
+   "fields": {
+    "name": "Malkhed Fort (Manyakheta)",
+    "area": "Malkhed, Sedam taluk",
+    "circuit": "Malkhed and Sedam",
+    "tags": [
+     "fort",
+     "Rashtrakuta",
+     "capital",
+     "Kagina river"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A fort on the left bank of the Kagina river at Malkhed, the site of the Rashtrakuta capital Manyakheta. Restoration of the fort was reported as in progress.",
+    "whyFamous": "From 814 CE to 968 CE (per Wikipedia) Manyakheta was the imperial capital of the Rashtrakutas under Amoghavarsha I, author of the Kannada work Kavirajamarga.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "About 40 km from Kalaburagi on State Highway 10 and 12 km from Sedam. Dates in other sources differ by a few years. Check locally for access to the fort.",
+    "mapQuery": "Malkhed Fort, Sedam taluk, Kalaburagi district",
+    "nearby": [
+     "neminath-basadi-malkhed",
+     "uttaradi-math-malkhed",
+     "sedam-town"
+    ],
+    "history": "Wikipedia says the Rashtrakuta capital moved here from Mayurkhandi in Bidar district under Amoghavarsha I, that the Paramara king Harsha Siyaka sacked it in 972-73 and that Rajendra Chola destroyed the capital in 1007 CE. It adds that nobody knows exactly where the old capital stood.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Malkhed"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "neminath-basadi-malkhed",
+   "destinationId": "malkhed-sedam",
+   "fields": {
+    "name": "Neminath Jain Temple, Malkhed",
+    "area": "Malkhed",
+    "circuit": "Malkhed and Sedam",
+    "tags": [
+     "Jain",
+     "basadi",
+     "Bhattaraka math",
+     "Rashtrakuta"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 minutes",
+    "overview": "A Jain temple attached to the Jain Bhattaraka Math at Malkhed, with idols of tirthankaras, a set of 24 tirthankaras and a panchdhatu shrine of 96 images.",
+    "whyFamous": "Malkhed was a Jain intellectual centre: the Mahapurana by Jinasena and Gunabhadra and the mathematical Ganita Sara Sangraha of Mahaviracharya were composed here.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "Active temple: remove footwear and ask before photographing inside. Check locally for darshan times.",
+    "mapQuery": "Neminath Jain Temple, Malkhed, Karnataka",
+    "nearby": [
+     "malkhed-fort-manyakheta",
+     "uttaradi-math-malkhed"
+    ],
+    "history": "Wikipedia dates the temple to the 9th century CE with pillars and walls from the 9th to 11th centuries.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Malkhed"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "uttaradi-math-malkhed",
+   "destinationId": "malkhed-sedam",
+   "fields": {
+    "name": "Uttaradi Math and Jayatirtha Brindavana",
+    "area": "Malkhed",
+    "circuit": "Malkhed and Sedam",
+    "tags": [
+     "math",
+     "Madhva",
+     "brindavana",
+     "pilgrimage"
+    ],
+    "crowd": "Moderate; crowded on aradhana days",
+    "duration": "45 minutes",
+    "overview": "The Uttaradi Math at Malkhed holds the brindavana (tomb shrine) of Sri Jayatirtha, a Madhva philosopher and commentator.",
+    "whyFamous": "A pilgrim site for Madhva followers. The Sannati article also names Malkhed as the brindavana of Jayatirtha (Tikacharya).",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "Thin entry from the district site and Wikipedia mention. Aradhana dates change: check locally.",
+    "mapQuery": "Uttaradi Math, Malkhed, Karnataka",
+    "nearby": [
+     "malkhed-fort-manyakheta",
+     "neminath-basadi-malkhed"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "sedam-town",
+   "destinationId": "malkhed-sedam",
+   "fields": {
+    "name": "Sedam Old Temples and Fort",
+    "area": "Sedam town",
+    "circuit": "Malkhed and Sedam",
+    "tags": [
+     "temples",
+     "fort",
+     "Rashtrakuta",
+     "town"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "Sedam, the taluk headquarters, was known anciently as Hedimba. Wikipedia lists its old temples (Madhava Trilingeshwara, Kottala Basaveshwara, Manvikeshwara, Panchalingeshwara, Ganapa Navakoti Narayana), an old fort, a few mosques and dargahs, and some Jain cave ruins possibly of Rashtrakuta date.",
+    "whyFamous": "A base for Malkhed, 12 km away. Wikipedia also names the Chandaneshwara temple at Benakanahalli and a mosque at Ranjol nearby.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "Thin entry: the sites are named by one encyclopedia list with no visitor detail. Check locally and with the town office before planning.",
+    "mapQuery": "Sedam, Kalaburagi district, Karnataka",
+    "nearby": [
+     "malkhed-fort-manyakheta"
+    ],
+    "history": "Wikipedia says Sedam was ruled by the Rashtrakutas and Kalyani Chalukyas.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sedam"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Panchalingeshwara_temples_group,_Kalyani_Chalukya,_Sedam_Karnataka_India_-_99.jpg",
+     "caption": "Panchalingeshwara temples group, Sedam"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Panchalingeshwara_temples_group,_Kalyani_Chalukya,_Sedam_Karnataka_India_-_96.jpg",
+     "caption": "Pillared mandapa of a Panchalingeshwara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Panchalingeshwara_temples_group,_Kalyani_Chalukya,_Sedam_Karnataka_India_-_64.jpg",
+     "caption": "Ceiling detail, Panchalingeshwara temples"
+    }
+   ]
+  },
+  {
+   "id": "ganagapur-dattatreya-temple",
+   "destinationId": "ganagapur-aland",
+   "fields": {
+    "name": "Ganagapur Dattatreya Temple",
+    "area": "Ganagapur, Afzalpur taluk",
+    "circuit": "Bhima valley pilgrim and Buddhist sites",
+    "tags": [
+     "Dattatreya",
+     "pilgrimage",
+     "Bhima",
+     "Amarja",
+     "sangam"
+    ],
+    "crowd": "Busy, especially on Thursdays and festival days",
+    "duration": "2-3 hours",
+    "overview": "A pilgrimage village linked to Sri Narasimha Saraswati, regarded as an incarnation of Dattatreya. Sites include the Nirgun Math with the Nirguna Padukas, a sacred Audumbar tree, the sangam of the Bhima and Amarja rivers and an Ash Hill.",
+    "whyFamous": "One of the best-known Dattatreya centres in Karnataka, visited from Karnataka, Maharashtra and Telangana.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "About 52 km from Kalaburagi airport per Wikipedia; state buses run from Kalaburagi and the nearest rail halt is Ganagapur Road per the district site. Check locally for darshan times and festival closures.",
+    "mapQuery": "Ganagapur Dattatreya Temple, Afzalpur, Karnataka",
+    "nearby": [
+     "ladle-mashak-dargah-aland"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhima_Amrja_Sangam_Ganagapur.JPG",
+     "caption": "Bhima-Amarja sangam at Ganagapur"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_horse_carriage_in_Ganagapura,_Kalaburagi,_Karnataka_(2024).jpg",
+     "caption": "Horse carriage in Ganagapur"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "ladle-mashak-dargah-aland",
+   "destinationId": "ganagapur-aland",
+   "fields": {
+    "name": "Ladle Mashak Dargah, Aland",
+    "area": "Aland town",
+    "circuit": "Bhima valley pilgrim and Buddhist sites",
+    "tags": [
+     "dargah",
+     "Sufi",
+     "Urs",
+     "shared shrine"
+    ],
+    "crowd": "Moderate; very crowded during the Urs",
+    "duration": "1 hour",
+    "overview": "A Sufi dargah in Aland associated with Sheikh Alauddin Ansari, called Ladle Mashak. The Urs here is a major annual fair, and the compound also holds a Hindu shrine.",
+    "whyFamous": "Deccan Herald places the saint in the 14th century, and a 15th century traveller, Afanasy Nikitin, wrote about the fair at Aland. Sources differ on the saint's identity.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "Arrangements for worship and access here have changed in recent years, so check locally before visiting. Check locally for current access and timings. Aland also has a state-protected mosque, Ali Farhad Khan's Mosque (Wikipedia).",
+    "mapQuery": "Ladle Mashak Dargah, Aland, Kalaburagi",
+    "nearby": [
+     "ganagapur-dattatreya-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "chandrampalli-dam",
+   "destinationId": "malkhed-sedam",
+   "fields": {
+    "name": "Chandrampalli Dam",
+    "area": "Chandrampalli, Chincholi taluk",
+    "circuit": "Chincholi hills and water",
+    "tags": [
+     "dam",
+     "reservoir",
+     "camping",
+     "trek"
+    ],
+    "crowd": "Quiet except on weekends",
+    "duration": "2-3 hours",
+    "overview": "A dam across the Bhima in Chandrampalli village, Chincholi taluk. The reservoir has an island and a hill with a Hanuman temple, and is used for camping and walks.",
+    "whyFamous": "The district site says it was built in 1973, with six spillway gates and a length of 926.54 m.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "Remote: carry food and water and check access with the forest department, since the dam lies within the Chincholi Wildlife Sanctuary area per Wikipedia.",
+    "mapQuery": "Chandrampalli Dam, Chincholi, Karnataka",
+    "nearby": [
+     "chincholi-wildlife-sanctuary",
+     "gottam-gutta",
+     "etti-potta-falls"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "chincholi-wildlife-sanctuary",
+   "destinationId": "malkhed-sedam",
+   "fields": {
+    "name": "Chincholi Wildlife Sanctuary",
+    "area": "Chincholi taluk",
+    "circuit": "Chincholi hills and water",
+    "tags": [
+     "wildlife",
+     "dry forest",
+     "blackbuck",
+     "wolf"
+    ],
+    "crowd": "Very quiet",
+    "duration": "Half day",
+    "overview": "A dry-deciduous forest sanctuary on the Telangana border that includes the Chandrampalli reservoir. Wikipedia lists blackbuck, striped hyena, Indian wolf, golden jackal and Bengal fox, and gives its establishment year as 2011.",
+    "whyFamous": "Wikipedia describes it as the first drylands wildlife sanctuary in South India, hosting the dhole, wolf, golden jackal and Bengal fox.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "Wikipedia is inconsistent on its area, so no figure is given. Entry permission and guides: check with the forest department.",
+    "mapQuery": "Chincholi Wildlife Sanctuary, Karnataka",
+    "nearby": [
+     "chandrampalli-dam",
+     "etti-potta-falls",
+     "gottam-gutta"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "etti-potta-falls",
+   "destinationId": "malkhed-sedam",
+   "fields": {
+    "name": "Yetipote (Etti Potta) Falls",
+    "area": "Konchavaram area, Chincholi taluk",
+    "circuit": "Chincholi hills and water",
+    "tags": [
+     "waterfall",
+     "seasonal",
+     "trek"
+    ],
+    "crowd": "Very quiet",
+    "duration": "2-3 hours",
+    "overview": "Two seasonal waterfalls on a stream (Yetipote Nala) in the Konchavaram forest area. The second fall is about 2 km from the first and drops about 40 ft in three streams.",
+    "whyFamous": "The only waterfall named by the district site in Kalaburagi, flowing mainly in and after the monsoon.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "Carry enough food and water, as the district site advises. Spelling varies (Etti Potta, Yetipote, Etipotha). Check locally for access and flow.",
+    "mapQuery": "Yetipote Falls, Konchavaram, Chincholi, Karnataka",
+    "nearby": [
+     "chandrampalli-dam",
+     "gottam-gutta",
+     "chincholi-wildlife-sanctuary"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "gottam-gutta",
+   "destinationId": "malkhed-sedam",
+   "fields": {
+    "name": "Gottam Gutta",
+    "area": "Near Chandrampalli, Chincholi taluk",
+    "circuit": "Chincholi hills and water",
+    "tags": [
+     "eco-tourism",
+     "forest",
+     "waterfall",
+     "camping"
+    ],
+    "crowd": "Very quiet",
+    "duration": "2-3 hours",
+    "overview": "A forested spot about 7 km from Chandrampalli on the Karnataka-Telangana border, with a waterfall, small temples and camping places near the reservoir.",
+    "whyFamous": "It is a nature stop for visitors already at the Chandrampalli reservoir.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "Thin entry from the district site. Facilities and access vary: check locally.",
+    "mapQuery": "Gottam Gutta, Chincholi, Karnataka",
+    "nearby": [
+     "chandrampalli-dam",
+     "etti-potta-falls"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kalagi-neelakantha-kaleshwara-temple",
+   "destinationId": "malkhed-sedam",
+   "fields": {
+    "name": "Neelakantha Kaleshwara Temple, Kalagi",
+    "area": "Kalagi, Chittapur taluk",
+    "circuit": "Malkhed and Sedam",
+    "tags": [
+     "temple",
+     "Kalyani Chalukya",
+     "ragamala carvings"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A restored Kalyani Chalukya temple at Kalagi (Kalgi), about 35 km east of Kalaburagi. A modern spire and lime coat now cover parts of the old stonework, but ragamala carvings are a notable feature.",
+    "whyFamous": "Kalagi was once a much larger town with Hindu and Jain temples; this is its best-recorded surviving temple.",
+    "bestTime": "October to February is cooler; March to May can reach 40 C or more.",
+    "notes": "Kalagi is also named as an attraction on the Incredible India Kalaburagi page. Check locally for access and timings. Reachable as a day trip from Kalaburagi or Sedam.",
+    "mapQuery": "Neelakantha Kaleshwara Temple, Kalgi, Karnataka",
+    "nearby": [
+     "sedam-town",
+     "malkhed-fort-manyakheta"
+    ],
+    "history": "The Wikimedia Commons file description dates the temple to the 11th-12th century CE, says it was in ruins and restored after 1980, and describes the ragamala carvings. This is a single descriptive source, so treat details as approximate.",
+    "historySourceUrl": "https://commons.wikimedia.org/wiki/File:11th_12th_century_Neelakantha_Kaleshwara_temple,_Kalyani_Chalukya,_Kalgi_Karnataka_India_-_27.jpg"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_12th_century_Neelakantha_Kaleshwara_temple,_Kalyani_Chalukya,_Kalgi_Karnataka_India_-_27.jpg",
+     "caption": "Shrine doorway at the Neelakantha Kaleshwara temple, Kalagi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_12th_century_Neelakantha_Kaleshwara_temple,_Kalyani_Chalukya,_Kalgi_Karnataka_India_-_24.jpg",
+     "caption": "Carved frieze at the Kalagi temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_12th_century_Neelakantha_Kaleshwara_temple,_Kalyani_Chalukya,_Kalgi_Karnataka_India_-_18.jpg",
+     "caption": "Kalagi temple precinct"
+    }
+   ]
+  }
+ ]
+}
