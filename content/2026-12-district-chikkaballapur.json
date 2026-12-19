@@ -1,0 +1,642 @@
+{
+ "destinations": [
+  {
+   "id": "nandi-hills",
+   "fields": {
+    "name": "Nandi Hills and Chikkaballapur",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Chikkaballapur",
+    "tagline": "Sunrise hill fort, Nolamba temples and trekking hills an hour north of Bengaluru",
+    "summary": "The Nandi Hills area sits around Chikkaballapur town, roughly 60 km north of Bengaluru. It combines a hill fort and former summer retreat, a 9th-10th century Shiva temple complex at the foot of the hill, the birthplace of the engineer M. Visvesvaraya and the Skandagiri trekking hill, so it works as a day or overnight trip from the city.",
+    "bestTime": "Sources give September to February for Nandi Hills (about 10 to 25 degrees C); the monsoon is misty and green but roads can be slippery. Weekends are crowded, so go early.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Nandi_Hills,_Karnataka"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_at_Nandi_Hills.jpg",
+    "caption": "Sunrise at Nandi Hills"
+   }
+  },
+  {
+   "id": "kaiwara-gudibande",
+   "fields": {
+    "name": "Kaiwara, Gudibande and the north",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Chikkaballapur",
+    "tagline": "Pandava legends, a rain-harvesting hill fort and quiet shrines in northern Chikkaballapur",
+    "summary": "Beyond Nandi Hills the district opens into drier, rockier country. This destination gathers the Kaiwara pilgrim town in Chintamani taluk, the Gudibande fort and rock-temple hills, the Vidurashwatha freedom-movement memorial village near Gauribidanur and the Gummanayaka fort near Bagepalli. Distances are long and public transport is thin, so a car helps.",
+    "bestTime": "Cooler months, roughly October to February, are the comfortable time for hill climbs; the region is semi-arid and hot in summer.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gudibande"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FORT_near_KAIWARA_-_panoramio.jpg",
+    "caption": "Rocky hill near Kaiwara"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "nandi-hills",
+   "destinationId": "nandi-hills",
+   "fields": {
+    "name": "Nandi Hills (Nandidurga)",
+    "area": "Nandi Hills",
+    "circuit": "Nandi Hills summit",
+    "tags": [
+     "hill",
+     "fort",
+     "sunrise",
+     "viewpoint"
+    ],
+    "crowd": "Very crowded at weekend sunrise; quieter on weekdays",
+    "duration": "Half day",
+    "overview": "A hill fortress about 10 km from Chikkaballapur and roughly 60 km from Bengaluru, rising to about 1,478 m. The summit has fort walls and gates, gardens, viewpoints and a Shiva temple, and the hill is the source of several rivers including the Arkavathy and Papagni.",
+    "whyFamous": "Sunrise above the clouds close to Bengaluru, a fort that was long held to be impregnable, and its history as a summer retreat for Tipu Sultan and later British officials. The second SAARC summit was held here in 1986.",
+    "bestTime": "September to February; arrive before dawn for sunrise.",
+    "notes": "Karnataka Tourism lists hours of 6 am to 6 pm, entry of about Rs 10-20 per person, and parking that costs more at weekends. The article notes district passes and parking caps on weekends were introduced from March 2022, and the hill has been closed to the public on some dates (for example New Year's Eve); recent reports on weekend rules are inconsistent. Fees, timings, passes and closures change; check locally or with the Chikkaballapur district office before you go.",
+    "mapQuery": "Nandi Hills, Chikkaballapur, Karnataka",
+    "nearby": [
+     "tippus-drop",
+     "yoga-nandeeshwara-temple",
+     "nehru-nilaya-nandi-hills",
+     "bhoga-nandeeshwara-temple",
+     "skandagiri",
+     "muddenahalli-visvesvaraya-museum"
+    ],
+    "history": "Nandi Hills is described as an ancient fortress developed by the Ganga dynasty, and later used by Tipu Sultan as a summer retreat. Nandidurga was traditionally considered impregnable, and Cornwallis's army stormed it on 19 October 1791 during the first war against Tipu Sultan. It later served British officials as a hot-season retreat; a summer residence was built for Sir Mark Cubbon.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Nandi_Hills,_Karnataka"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_at_Nandi_Hills.jpg",
+     "caption": "Sunrise seen from Nandi Hills"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nandihills_views.jpg",
+     "caption": "View across the hills from Nandi Hills"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannon_Nandidurg.jpg",
+     "caption": "Old cannon at Nandidurg"
+    }
+   ]
+  },
+  {
+   "id": "tippus-drop",
+   "destinationId": "nandi-hills",
+   "fields": {
+    "name": "Tipu's Drop",
+    "area": "Nandi Hills",
+    "circuit": "Nandi Hills summit",
+    "tags": [
+     "viewpoint",
+     "cliff",
+     "history"
+    ],
+    "crowd": "Busy at weekends",
+    "duration": "30-45 minutes",
+    "overview": "A steep cliff on the south-west side of Nandi Hill, about 60 m high according to the district site, with views over the plains below.",
+    "whyFamous": "Local tradition says that during Tipu's rule prisoners sentenced to death were pushed from this point; today it is a scenic viewpoint.",
+    "bestTime": "Early morning or late afternoon.",
+    "notes": "Stay behind barriers and keep children close; the edge is dangerous. Parasailing is mentioned nearby by the district site; check locally whether it runs.",
+    "mapQuery": "Tipu's Drop, Nandi Hills",
+    "nearby": [
+     "nandi-hills",
+     "yoga-nandeeshwara-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_sky_and_earth_meet.jpg",
+     "caption": "View from the cliff edge at Nandi Hills"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nandi_Hills,_Bengaluru.jpg",
+     "caption": "Sunrise over a cloud layer at Nandi Hills"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "nehru-nilaya-nandi-hills",
+   "destinationId": "nandi-hills",
+   "fields": {
+    "name": "Nehru Nilaya (Nehru Guest House)",
+    "area": "Nandi Hills",
+    "circuit": "Nandi Hills summit",
+    "tags": [
+     "heritage",
+     "gardens"
+    ],
+    "crowd": "Quiet",
+    "duration": "20-30 minutes",
+    "overview": "A guest house on Nandi Hills built in memory of Jawaharlal Nehru, who visited the hill, maintained by the Horticulture department.",
+    "whyFamous": "It hosted the second SAARC summit in 1986.",
+    "bestTime": "Daylight hours.",
+    "notes": "Single source (district website). Whether the interior is open to visitors is not stated, so check locally; the garden setting is part of the Nandi Hills visit.",
+    "mapQuery": "Nehru Nilaya, Nandi Hills",
+    "nearby": [
+     "nandi-hills",
+     "tippus-drop"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nehru_Nilaya_@_Nandi_Hills.jpg",
+     "caption": "Nehru Nilaya and statue at Nandi Hills"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "yoga-nandeeshwara-temple",
+   "destinationId": "nandi-hills",
+   "fields": {
+    "name": "Yoga Nandeeshwara Temple",
+    "area": "Nandi Hills",
+    "circuit": "Nandi Hills summit",
+    "tags": [
+     "temple",
+     "Shiva",
+     "Chola"
+    ],
+    "crowd": "Moderate; busy on festival days",
+    "duration": "30-45 minutes",
+    "overview": "A Shiva temple on Nandi Hill in Dravidian and Chola styles. The district site says its gatekeeper (dwarapala) figures are said to have been donated by Krishnadevaraya, and that an outer-wall inscription records Sambhaji, son of Shivaji, capturing the hill from the Mughals.",
+    "whyFamous": "One of the most visited temples on the hill, linked to the name Nandi Hills, and an example of Chola-period architecture here.",
+    "bestTime": "Morning, after sunrise.",
+    "notes": "Dress modestly and remove footwear. The district site is the source for the donation and inscription claims; treat them as local tradition. Fees, timings, passes and closures change; check locally or with the Chikkaballapur district office before you go.",
+    "mapQuery": "Yoga Nandeeshwara Temple, Nandi Hills",
+    "nearby": [
+     "nandi-hills",
+     "tippus-drop"
+    ],
+    "history": "Wikipedia says the temple dates to the Chola period. The district website adds that a nearby Veerabhadra temple was built around 1397 by Devaraya.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Yoga_Nandeeshwara_Temple"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "bhoga-nandeeshwara-temple",
+   "destinationId": "nandi-hills",
+   "fields": {
+    "name": "Bhoga Nandeeshwara Temple",
+    "area": "Nandi village",
+    "circuit": "Nandi village and Muddenahalli",
+    "tags": [
+     "temple",
+     "Shiva",
+     "ASI",
+     "Nolamba"
+    ],
+    "crowd": "Moderate; quieter than the hilltop",
+    "duration": "45-60 minutes",
+    "overview": "A twin Shiva temple complex (Bhoganandiswara and Arunachaleswara) at Nandi village, at the foot of Nandi Hills, about 8 km from Chikkaballapur. It has a large carved hall, perforated stone screens, a central Uma-Maheshwara shrine and a stepped temple tank.",
+    "whyFamous": "It is described as the oldest surviving Nolambavadi-style temple in Karnataka, with carvings that include a kalyana mandapa said by the ASI to excel those of later Hoysala temples. It is a protected monument of national importance.",
+    "bestTime": "Morning; combine with a Nandi Hills sunrise.",
+    "notes": "A tourist article lists hours of 6 am to 7 pm; confirm locally. Newly weds visit the Uma-Maheshwara shrine for blessings. Fees, timings, passes and closures change; check locally or with the Chikkaballapur district office before you go.",
+    "mapQuery": "Bhoga Nandeeshwara Temple, Nandi, Chikkaballapur",
+    "nearby": [
+     "nandi-hills",
+     "muddenahalli-visvesvaraya-museum"
+    ],
+    "history": "Early 9th-century inscriptions near Nandi village refer to a Shiva temple but do not name this complex; on architecture the twin temples are dated between the 9th and 10th century. The complex was added to under the Cholas, Gangas, Hoysalas and Vijayanagara rulers.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bhoga_Nandeeshwara_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhoga_Nandeeswara_Temple,_Nandi_Hills_(32305992103).jpg",
+     "caption": "Stepped temple tank at Bhoga Nandeeshwara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhoga_Nandeeshwara_Temple_-_North_Side_View.jpg",
+     "caption": "North side of the Bhoga Nandeeshwara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arunachaleshswara_Shrine_-_Bhoga_Nandeeshwara_Temple.jpg",
+     "caption": "Arunachaleshwara shrine"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_mantapa_(hall)_in_Bhoganandishvara_group_of_temples_at_Chikkaballapur_district.JPG",
+     "caption": "Pillared mantapa in the temple group"
+    }
+   ]
+  },
+  {
+   "id": "muddenahalli-visvesvaraya-museum",
+   "destinationId": "nandi-hills",
+   "fields": {
+    "name": "Muddenahalli: Visvesvaraya birthplace and museum",
+    "area": "Muddenahalli",
+    "circuit": "Nandi village and Muddenahalli",
+    "tags": [
+     "museum",
+     "engineer",
+     "heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 minutes",
+    "overview": "A village about 7 km from Chikkaballapur where Sir M. Visvesvaraya was born on 15 September 1861. A memorial and museum stand on family-owned land with Nandi Hills as a backdrop; the district site also lists his tomb here.",
+    "whyFamous": "Birthplace of the engineer and statesman who served as Dewan of Mysore from 1912 to 1918 and received the Bharat Ratna in 1955. His birthday is celebrated as Engineer's Day in India.",
+    "bestTime": "Daytime; pair with Bhoga Nandeeshwara temple.",
+    "notes": "Opening hours and entry rules are not stated in the sources; check locally. Wikipedia mentions plans (not confirmed as built) for a rail link and a Nandi Hills gondola to Muddenahalli.",
+    "mapQuery": "Visvesvaraya Museum, Muddenahalli",
+    "nearby": [
+     "bhoga-nandeeshwara-temple",
+     "nandi-hills",
+     "skandagiri"
+    ],
+    "history": "Visvesvaraya was born at Muddenahalli into a Telugu-speaking family and later studied engineering at Pune. The museum was renovated for his 150th birth anniversary celebrations on 15 September 2010.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/M._Visvesvaraya"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "skandagiri",
+   "destinationId": "nandi-hills",
+   "fields": {
+    "name": "Skandagiri (Kalavara Durga)",
+    "area": "Kalavara village",
+    "circuit": "Chikkaballapur hills and lakes",
+    "tags": [
+     "trek",
+     "fort",
+     "sunrise"
+    ],
+    "crowd": "Very crowded on weekends; booking needed",
+    "duration": "4-6 hours",
+    "overview": "A hill fortress about 3 km from Chikkaballapur at roughly 1,450 m, reached from Kalavara village behind the Papagni Mutt. A temple and a pond stand at the top, among fort ruins, and the summit looks across to Nandi Hills and Muddenahalli.",
+    "whyFamous": "A popular dawn trek from Bengaluru, known for sea-of-cloud sunrises.",
+    "bestTime": "October to February; start before dawn.",
+    "notes": "Sources disagree on trek length and time (Wikipedia: about 3 km and 2-5 hours; Karnataka Tourism blog: about 8 km, 6-8 hours, moderate to challenging); plan for the longer figure. Wikipedia says treks need online fees and reservation, with 150 people per slot at 4 am and 8 am; reports say weekend slots sell out. Carry water and a torch for night treks; do not litter. Fees, timings, passes and closures change; check locally or with the Chikkaballapur district office before you go.",
+    "mapQuery": "Skandagiri, Kalavara, Chikkaballapur",
+    "nearby": [
+     "nandi-hills",
+     "muddenahalli-visvesvaraya-museum",
+     "avalabetta"
+    ],
+    "history": "Wikipedia says the ruined fort is believed to have been built by Tipu Sultan and was used as a military stronghold and lookout.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Skandagiri"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cloud_over_Skandagiri_hills.jpg",
+     "caption": "Cloud capping Skandagiri"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skandagiri_hills_top_in_Chikkaballapur_district_-1.jpg",
+     "caption": "Summit area of Skandagiri"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skandagiri_hills_top_in_Chikkaballapur_district_-2.jpg",
+     "caption": "Rocks and view near the top of Skandagiri"
+    }
+   ]
+  },
+  {
+   "id": "avalabetta",
+   "destinationId": "nandi-hills",
+   "fields": {
+    "name": "Avalabetta",
+    "area": "Near Gudibande road",
+    "circuit": "Chikkaballapur hills and lakes",
+    "tags": [
+     "trek",
+     "hill",
+     "temple"
+    ],
+    "crowd": "Moderate; busy at weekends",
+    "duration": "2-3 hours",
+    "overview": "A small hill with an easy-to-moderate trek of about 2 km (roughly 30 minutes up), described by travel pages as a quieter alternative to Nandi Hills. A hilltop temple, a pond and a rock projecting from the cliff edge are the highlights.",
+    "whyFamous": "An offbeat sunrise trek in the district.",
+    "bestTime": "October to February.",
+    "notes": "Travel pages disagree on the deity of the hilltop temple, on the fee (Rs 10 or free) and on whether a cliff-edge spot is still open; treat all as unconfirmed and follow local signs. The cliff edge is narrow and unprotected. Only travel pages describe this place, so facts are kept minimal. Fees, timings, passes and closures change; check locally or with the Chikkaballapur district office before you go.",
+    "mapQuery": "Avalabetta, Chikkaballapur",
+    "nearby": [
+     "skandagiri"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avalabetta_hilltop_gudibande_gudibanda9(1).jpg",
+     "caption": "Temple on the Avalabetta hilltop"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "srinivasa-sagara-lake",
+   "destinationId": "nandi-hills",
+   "fields": {
+    "name": "Srinivasa Sagara Lake",
+    "area": "Near Chikkaballapur",
+    "circuit": "Chikkaballapur hills and lakes",
+    "tags": [
+     "lake",
+     "birds"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-60 minutes",
+    "overview": "A lake near Chikkaballapur described by the district site as beautiful; a travel article suggests it for picnics, strolls and birdwatching.",
+    "whyFamous": "A calm lake stop on the Chikkaballapur side of the district.",
+    "bestTime": "Winter mornings.",
+    "notes": "Thin sources: no entry rules or facilities are documented. Water levels vary by season. Check locally.",
+    "mapQuery": "Srinivasa Sagara Lake, Chikkaballapur",
+    "nearby": [
+     "nandi-hills",
+     "skandagiri"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "rangasthala-ranganatha-temple",
+   "destinationId": "nandi-hills",
+   "fields": {
+    "name": "Rangasthala Ranganatha Temple",
+    "area": "Rangasthala",
+    "circuit": "Chikkaballapur hills and lakes",
+    "tags": [
+     "temple",
+     "Vishnu",
+     "Vijayanagara"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A Vijayanagara-style temple of Lord Ranganatha (Vishnu) in the village of Rangasthala, on the way from Chikkaballapur to Gauribidanur.",
+    "whyFamous": "A stop on the road to Gauribidanur; the district site notes the temple's Vijayanagara-style architecture.",
+    "bestTime": "Daytime.",
+    "notes": "Details are limited to the district tourism pages; hours not stated. Check locally.",
+    "mapQuery": "Ranganatha Swamy Temple, Rangasthala, Chikkaballapur",
+    "nearby": [
+     "srinivasa-sagara-lake"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kaiwara-amara-narayana-temple",
+   "destinationId": "kaiwara-gudibande",
+   "fields": {
+    "name": "Kaiwara: Amara Narayana Temple and Yogi Narayana Math",
+    "area": "Kaiwara",
+    "circuit": "Kaiwara and Chintamani",
+    "tags": [
+     "temple",
+     "pilgrimage",
+     "Mahabharata",
+     "saint"
+    ],
+    "crowd": "Moderate; busy on festival days",
+    "duration": "1-2 hours",
+    "overview": "Kaiwara (also Kaivara) is a small town in Chintamani taluk, about 65 km north-east of Bengaluru. Its Amara Narayana temple and the Yogi Narayana ashram (math) are the main shrines; the poet-saint Yogi Nareyana is associated with the town.",
+    "whyFamous": "Local tradition links Kaiwara with Ekachakrapura of the Mahabharata, where the Pandavas lived in hiding and Bhima killed the demon Bakasura. The saint composed poems in praise of Amara Narayana in Kannada and Telugu.",
+    "bestTime": "October to February; Maha Shivaratri for the cave legend (check locally).",
+    "notes": "The district site mentions a garden complex with musical fountains, five cottages named after the Pandavas, and a mini zoo with herbarium; their current condition is not confirmed. Fees, timings, passes and closures change; check locally or with the Chikkaballapur district office before you go.",
+    "mapQuery": "Amara Narayana Temple, Kaiwara",
+    "nearby": [
+     "kaiwara-bhimalingeshwara-hill",
+     "murugamalla-dargah"
+    ],
+    "history": "Saint Narayanappa (about 1730-1840), also called Yogi Nareyana or Kaiwara Narayana Thatha, is said to have meditated in a cave at Kaiwara; his works include Amaranarayana Shathaka and Kaalagnana. The 56th Kannada Sahitya Sammelana was held at Kaivara in 1984.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kaiwara"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kaiwara-bhimalingeshwara-hill",
+   "destinationId": "kaiwara-gudibande",
+   "fields": {
+    "name": "Kaiwara: Bhimeshwara Temple and Bhima hill",
+    "area": "Kaiwara",
+    "circuit": "Kaiwara and Chintamani",
+    "tags": [
+     "hill",
+     "temple",
+     "trek",
+     "legend"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A Shiva temple linked to Bhima, with a hill nearby that tourism sources connect to the Bakasura legend; the district site says a cave in a nearby hill is believed to hold the demon's corpse and to drip blood on Shivaratri.",
+    "whyFamous": "The Pandava and Bakasura legend of Kaiwara, plus a short hill climb.",
+    "bestTime": "October to February.",
+    "notes": "The district site only says a hill with a cave exists; one tourist page puts the climb at about 30 minutes and roughly 700 steps, which is unconfirmed. Treat step counts as approximate and check locally.",
+    "mapQuery": "Bhimalingeshwara Temple, Kaiwara",
+    "nearby": [
+     "kaiwara-amara-narayana-temple",
+     "murugamalla-dargah"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "murugamalla-dargah",
+   "destinationId": "kaiwara-gudibande",
+   "fields": {
+    "name": "Murugamalla Dargah",
+    "area": "Murugamalla, near Chintamani",
+    "circuit": "Kaiwara and Chintamani",
+    "tags": [
+     "dargah",
+     "pilgrimage",
+     "urs"
+    ],
+    "crowd": "Crowded during the annual urs",
+    "duration": "30-60 minutes",
+    "overview": "The dargah of Fakhi Shah Wali, about 8 km from Chintamani, described by the district site as one of the oldest dargahs in Karnataka.",
+    "whyFamous": "Thousands of pilgrims gather during the annual urs.",
+    "bestTime": "Outside the urs for a quiet visit; dates vary, check locally.",
+    "notes": "Dress modestly and cover your head if asked. Urs dates change each year.",
+    "mapQuery": "Murugamalla Dargah, Chintamani",
+    "nearby": [
+     "kaiwara-amara-narayana-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "gudibande-fort",
+   "destinationId": "kaiwara-gudibande",
+   "fields": {
+    "name": "Gudibande Fort and Byrasagara",
+    "area": "Gudibande",
+    "circuit": "Gudibande",
+    "tags": [
+     "fort",
+     "hill",
+     "water-harvesting"
+    ],
+    "crowd": "Quiet",
+    "duration": "1.5-2 hours",
+    "overview": "A hill fort at Gudibande built by the chieftain Byre Gowda, with seven levels, interconnecting escape routes and a Shiva temple at the top. Wikipedia notes the Byrasagara reservoir can be seen from it.",
+    "whyFamous": "Its rainwater system: about 19 rock ponds linked by channels (dhones) that could hold nearly 3 lakh litres.",
+    "bestTime": "October to February, morning.",
+    "notes": "Carry water and food; none is available on top. Sources differ on the date (middle of the 17th century or 400-odd years ago). Fees, timings, passes and closures change; check locally or with the Chikkaballapur district office before you go.",
+    "mapQuery": "Gudibande Fort, Chikkaballapur",
+    "nearby": [
+     "surasadmagiri",
+     "gudibande-narasimha-temple"
+    ],
+    "history": "Wikipedia says the fort dates to the 17th century and was built by the chieftain and yogi Byre Gowda, who is said to have belonged to the Tuluva line of the Vijayanagara empire; it is described as a smaller replica of Madhugiri fort. A tourist article lists hours of 6 am to 6 pm.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gudibande"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "surasadmagiri",
+   "destinationId": "kaiwara-gudibande",
+   "fields": {
+    "name": "Surasadmagiri Hill",
+    "area": "Gudibande",
+    "circuit": "Gudibande",
+    "tags": [
+     "hill",
+     "trek",
+     "temple"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A hill north-west of Gudibande town, described as the second highest hill in the district, with thirteen ponds and two temples (of Shiva and Parvati). The district site says Byregowda built a fort on it.",
+    "whyFamous": "A short, little-visited climb with ponds and shrines.",
+    "bestTime": "October to February.",
+    "notes": "Wikipedia says the hill can be climbed in under an hour and that no food is available on top. Check locally for access.",
+    "mapQuery": "Surasadmagiri, Gudibande",
+    "nearby": [
+     "gudibande-fort",
+     "gudibande-narasimha-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "gudibande-narasimha-temple",
+   "destinationId": "kaiwara-gudibande",
+   "fields": {
+    "name": "Gudibande Narasimhaswamy Temple",
+    "area": "Gudibande",
+    "circuit": "Gudibande",
+    "tags": [
+     "temple",
+     "cave temple",
+     "Vishnu"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A cave-like temple hewn out of a huge rock at Gudibande; Wikipedia says the town's name comes from gudi (temple) and banda (rock).",
+    "whyFamous": "The rock-temple that gave Gudibande its name.",
+    "bestTime": "Daytime.",
+    "notes": "Single Wikipedia line; no timings or details documented. Check locally.",
+    "mapQuery": "Narasimha Swamy Temple, Gudibande",
+    "nearby": [
+     "gudibande-fort",
+     "surasadmagiri"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "vidurashwatha",
+   "destinationId": "kaiwara-gudibande",
+   "fields": {
+    "name": "Vidurashwatha",
+    "area": "Near Gauribidanur",
+    "circuit": "Gauribidanur and Bagepalli",
+    "tags": [
+     "memorial",
+     "temple",
+     "freedom movement",
+     "Naga"
+    ],
+    "crowd": "Moderate; busy on weekends",
+    "duration": "45-60 minutes",
+    "overview": "A village about 6 km from Gauribidanur near the Andhra Pradesh border, with the Ashwatha Narayanaswamy temple, hundreds of stone Naga idols and the Veera Soudha memorial to freedom fighters.",
+    "whyFamous": "Known as the 'Jallianwala Bagh of the south': about 35 freedom fighters were killed while hoisting the Indian National Congress flag here. Legend says the sacred fig tree that gives the village its name was planted by Vidura of the Mahabharata; that tree fell in 2001.",
+    "bestTime": "Daytime.",
+    "notes": "Treat the Mahabharata link as legend. Fees, timings, passes and closures change; check locally or with the Chikkaballapur district office before you go.",
+    "mapQuery": "Vidurashwatha, Gauribidanur",
+    "nearby": [
+     "gummanayakana-fort"
+    ],
+    "history": "Wikipedia describes the village's role in the Indian independence movement and the Veera Soudha built in memory of it.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Vidurashwatha"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "gummanayakana-fort",
+   "destinationId": "kaiwara-gudibande",
+   "fields": {
+    "name": "Gummanayakana Fort",
+    "area": "Near Bagepalli",
+    "circuit": "Gauribidanur and Bagepalli",
+    "tags": [
+     "fort",
+     "hill"
+    ],
+    "crowd": "Very quiet",
+    "duration": "1-2 hours",
+    "overview": "A fort on a fortified circular rock about 150 ft above the surrounding hilly land, about 16 km east of Bagepalli.",
+    "whyFamous": "A little-visited hill fort founded by a feudatory chieftain called Gummanayaka.",
+    "bestTime": "October to February.",
+    "notes": "Only district tourism pages document this fort; no access details found. Check locally before a long drive.",
+    "mapQuery": "Gummanayakana Fort, Bagepalli",
+    "nearby": [
+     "vidurashwatha"
+    ],
+    "history": "The district site says the fort was founded around 1350 by the chieftain Gummanayaka and ruled by him and his successors for several years.",
+    "historySourceUrl": "https://chikkaballapur.nic.in/?p=2809"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  }
+ ]
+}
