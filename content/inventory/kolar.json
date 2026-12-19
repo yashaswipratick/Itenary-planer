@@ -1,0 +1,260 @@
+[
+ {
+  "name": "Kolaramma Temple",
+  "altNames": [],
+  "taluk": "Kolar",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id kolaramma-temple-kolar",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kolaramma"
+ },
+ {
+  "name": "Someshwara Temple, Kolar",
+  "altNames": [],
+  "taluk": "Kolar",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id someshwara-temple-kolar",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Someshwara_Temple,_Kolar"
+ },
+ {
+  "name": "Antaragange",
+  "altNames": [
+   "Kashi Vishweshwara temple"
+  ],
+  "taluk": "Kolar",
+  "kind": "hill",
+  "status": "written",
+  "reason": "id antaragange-kolar",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Antara_Gange"
+ },
+ {
+  "name": "Chikka Tirupati",
+  "altNames": [],
+  "taluk": "Malur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id chikka-tirupati",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chikka_Tirupati"
+ },
+ {
+  "name": "Kolar Gold Fields",
+  "altNames": [
+   "KGF",
+   "St Michael church",
+   "KGF Club"
+  ],
+  "taluk": "KGF",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "id kolar-gold-fields",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kolar_Gold_Fields"
+ },
+ {
+  "name": "Robertsonpet",
+  "altNames": [],
+  "taluk": "KGF",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "id robertsonpet-kgf",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Robertsonpet"
+ },
+ {
+  "name": "Bethamangala Lake",
+  "altNames": [],
+  "taluk": "KGF",
+  "kind": "lake",
+  "status": "written",
+  "reason": "id bethamangala-lake",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bethamangala"
+ },
+ {
+  "name": "Kotilingeshwara Temple",
+  "altNames": [
+   "Kammasandra"
+  ],
+  "taluk": "KGF/Bangarapet",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id kotilingeshwara-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kotilingeshwara"
+ },
+ {
+  "name": "Bangaru Tirupati",
+  "altNames": [
+   "Hulkuru",
+   "Guttahalli"
+  ],
+  "taluk": "KGF",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id bangaru-tirupati",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bangaru_Tirupathi"
+ },
+ {
+  "name": "Budikote Fort",
+  "altNames": [],
+  "taluk": "Bangarapet",
+  "kind": "fort",
+  "status": "written",
+  "reason": "id budikote-fort",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Budikote"
+ },
+ {
+  "name": "Avani Ramalingeshwara Temples",
+  "altNames": [
+   "Avani hill"
+  ],
+  "taluk": "Mulbagal",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id avani-ramalingeshwara",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Avani,_Kolar"
+ },
+ {
+  "name": "Kurudumale Ganesha Temple",
+  "altNames": [],
+  "taluk": "Mulbagal",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id kurudumale-ganesha",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kurudumale"
+ },
+ {
+  "name": "Kurudumale Someshwara Temple",
+  "altNames": [],
+  "taluk": "Mulbagal",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id kurudumale-someshwara",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kurudumale"
+ },
+ {
+  "name": "Narasimha Theertha / Sripadaraja Mutt",
+  "altNames": [],
+  "taluk": "Mulbagal",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id narasimha-theertha-mulbagal",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sripadaraja"
+ },
+ {
+  "name": "Virupaksha Temple Mulbagal",
+  "altNames": [
+   "Virupakshi"
+  ],
+  "taluk": "Mulbagal",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id virupaksha-temple-mulbagal",
+  "sourceUrl": "https://kolar.nic.in/?p=2809"
+ },
+ {
+  "name": "Mulbagal Anjaneya Temple",
+  "altNames": [],
+  "taluk": "Mulbagal",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id mulbagal-anjaneya-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mulabagilu"
+ },
+ {
+  "name": "Markandeya Hill / Vokkaleri",
+  "altNames": [],
+  "taluk": "Kolar",
+  "kind": "hill",
+  "status": "left-out",
+  "reason": "only a blog-style listing (karnatakatravel blog) names it; no encyclopaedic confirmation",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/05/what-to-see-in-kolar-district.html"
+ },
+ {
+  "name": "Hyder Ali father tomb",
+  "altNames": [],
+  "taluk": "Kolar",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "only a photo caption on the district article; no location confirmed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kolar_district"
+ },
+ {
+  "name": "Tekal (Tyakal) temples",
+  "altNames": [],
+  "taluk": "Malur",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "sources are blogs / Deccan Herald (page not fetchable); no encyclopaedic page fetched",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Hunkunda prehistoric site",
+  "altNames": [],
+  "taluk": "Kolar",
+  "kind": "archaeology",
+  "status": "left-out",
+  "reason": "single blog source",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Paparajanahalli fort / Shiva Gange (Teerahalli Betta)",
+  "altNames": [],
+  "taluk": "Kolar",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "single blog source with conflicting direction",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Mulbagal Fort",
+  "altNames": [],
+  "taluk": "Mulbagal",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "single blog source",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Kaki Bise Gowda Kote, Kurudumale fort ruins",
+  "altNames": [],
+  "taluk": "Mulbagal",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "single blog source",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Srinivaspur Shivarapatna",
+  "altNames": [],
+  "taluk": "Srinivaspur",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "no source found that names it; Srinivaspur has no confirmed tourist site",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Mulbagal Hanuman/Narasimhatheertha duplicates, KGF Heritage Mines",
+  "altNames": [],
+  "taluk": "Mulbagal/KGF",
+  "kind": "duplicate",
+  "status": "left-out",
+  "reason": "merged into written entries",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Shivanasamudra Falls",
+  "altNames": [],
+  "taluk": "Chamarajanagar",
+  "kind": "falls",
+  "status": "left-out",
+  "reason": "not in Kolar district",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Vidurashwatha, Kaiwara, Kailasagiri, Nandi Hills",
+  "altNames": [],
+  "taluk": "Chikkaballapur",
+  "kind": "mixed",
+  "status": "left-out",
+  "reason": "Chikkaballapur district, handled by another agent",
+  "sourceUrl": ""
+ }
+]
