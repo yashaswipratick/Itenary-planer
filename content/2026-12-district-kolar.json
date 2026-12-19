@@ -1,0 +1,668 @@
+{
+ "destinations": [
+  {
+   "id": "kolar",
+   "fields": {
+    "name": "Kolar Town and Antaragange",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Kolar",
+    "tagline": "Old Ganga-Chola and Vijayanagara temples and a granite hill with a sacred spring",
+    "summary": "Kolar town is the district headquarters, with the Kolaramma and Someshwara temples (both ASI-protected monuments), and Antaragange, a rocky hill and spring with the Kashi Vishweshwara temple. Chikka Tirupati, a Venkateshwara temple in Malur taluk nearer Bengaluru, is included as a day trip.",
+    "bestTime": "October to March is cooler. Antaragange is best on winter mornings.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kolar_district"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC0061-4.jpg",
+    "caption": "Someshwara Temple, Kolar"
+   }
+  },
+  {
+   "id": "kgf-bangarapet",
+   "fields": {
+    "name": "Kolar Gold Fields and Bangarapet",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Kolar",
+    "tagline": "Colonial mining heritage, a giant Shivalinga and a Hyder Ali fort",
+    "summary": "The south-east of Kolar district has the former gold-mining region of KGF with the colonial township of Robertsonpet, the Bethamangala lake, the Kotilingeshwara temple with its 108 ft linga, Bangaru Tirupati and the ruined fort at Budikote.",
+    "bestTime": "October to March. Maha Shivaratri (February or March) is extremely crowded at Kotilingeshwara.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kolar_Gold_Fields"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kotilingeshwara_Temple_2018.jpg",
+    "caption": "Kotilingeshwara Temple"
+   }
+  },
+  {
+   "id": "mulbagal-avani",
+   "fields": {
+    "name": "Mulbagal and Avani",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Kolar",
+    "tagline": "The eastern door of Karnataka: Nolamba temples, a Ramayana hill and Madhva shrines",
+    "summary": "Mulbagal, the easternmost town of Karnataka, has the Sripadaraja mutt, the Virupaksha temple and an Anjaneya temple. Nearby are Avani with its Nolamba-period temples and Ramayana legends, and Kurudumale with its Ganesha and Someshwara temples.",
+    "bestTime": "October to March; start early for the hill at Avani.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mulabagilu"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramalingeshwara_group_of_temples_(rear_view_of_shrines)_at_Avani.JPG",
+    "caption": "Ramalingeshwara temples, Avani"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "kolaramma-temple-kolar",
+   "destinationId": "kolar",
+   "fields": {
+    "name": "Kolaramma Temple",
+    "area": "Kolar town",
+    "circuit": "Kolar town and Antaragange",
+    "tags": [
+     "temple",
+     "ASI",
+     "Ganga-Chola",
+     "heritage"
+    ],
+    "crowd": "Moderate; busier on Tuesdays and Fridays",
+    "duration": "1 hour",
+    "overview": "Kolaramma is the presiding goddess of Kolar town, and her temple stands in the town centre. It is built of granite, carved with figures and designs, and shows Ganga and Chola work. Another shrine inside is dedicated to Chelamma, the scorpion goddess.",
+    "whyFamous": "The temple is the oldest and best-known shrine in Kolar, linked to the very name of the town. Visitors come for the carved granite, the Chola-era inscriptions and a quirky tradition: a small opening in the floor leads to a deep hole (the hundi), and devotees drop in a coin to hear it clink among centuries of offerings.",
+    "bestTime": "October to March is cooler and the most comfortable season for Kolar district.",
+    "history": "Wikipedia says the temple was built by the Talakadu Gangas in the South Indian style and later developed by the Cholas, and that the Maharajas of Mysore often visited. Inscriptions of Rajendra Chola I appear on the temple. The Kolar district article dates the origin to the second century and mentions renovations under the Cholas and the Vijayanagara kings; sources differ on dates, so treat the early dates as tradition.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kolaramma",
+    "notes": "Karnataka Tourism lists hours of about 7:00-13:00 and 17:00-20:00, longer on Tuesdays and Fridays, free entry. Opening hours and fees come from the Karnataka Tourism page and may have changed: check locally. Modest dress is expected at temples. Same-day pairing with Someshwara Temple, a short walk or ride away.",
+    "mapQuery": "Kolaramma Temple, Kolar, Karnataka",
+    "nearby": [
+     "someshwara-temple-kolar",
+     "antaragange-kolar"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_the_rear_of_the_Kolaramma_Temple_at_Kolar.jpg",
+     "caption": "View from the rear of the temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Close_up_view_of_open_entrance_mantapa_in_the_Kolaramma_Temple_at_Kolar.jpg",
+     "caption": "Entrance mantapa"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Mahadwara_and_altar_from_inside_the_Kolarmma_Temple_at_Kolar.jpg",
+     "caption": "Mahadwara and altar"
+    }
+   ]
+  },
+  {
+   "id": "someshwara-temple-kolar",
+   "destinationId": "kolar",
+   "fields": {
+    "name": "Someshwara Temple, Kolar",
+    "area": "Kolar town",
+    "circuit": "Kolar town and Antaragange",
+    "tags": [
+     "temple",
+     "ASI",
+     "Vijayanagara",
+     "heritage"
+    ],
+    "crowd": "Low to moderate",
+    "duration": "45 minutes",
+    "overview": "A large Dravidian-style Shiva temple in Kolar town, protected by the Archaeological Survey of India as a monument of national importance. It is noted for a tall brick-and-stucco gateway tower, pillared halls and a deep temple tank.",
+    "whyFamous": "Among the finest Vijayanagara-era temples of the district: ornate pillars with rider-on-yali figures, a granite kalyana mantapa with relief sculpture, and richly moulded outer walls with friezes of elephants, dwarfs and lions.",
+    "bestTime": "October to March is cooler and the most comfortable season for Kolar district.",
+    "history": "Wikipedia describes the temple as an ornate Dravidian structure of the Vijayanagara era, dated by the ASI to the 14th century; the art historian George Michell, cited there, places it around the 17th century, so the date is debated. It resembles the Someshvara temple in Bengaluru but is richer in detail.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Someshwara_Temple,_Kolar",
+    "notes": "Karnataka Tourism lists hours of about 7:00-11:00 and 17:00-21:00, free entry. Opening hours and fees come from the Karnataka Tourism page and may have changed: check locally. The district NIC page notes the main linga is about 1.5 feet tall and that the temple tank is notably deep.",
+    "mapQuery": "Someshwara Temple, Kolar, Karnataka",
+    "nearby": [
+     "kolaramma-temple-kolar",
+     "antaragange-kolar"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC0061-4.jpg",
+     "caption": "The shrine tower"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_closer_view_of_the_sikhara_over_shrine_in_Someshwara_Temple_at_Kolar.jpg",
+     "caption": "Close view of the shikhara"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ornate_mantapa_pillars_in_Someshwara_Temple_at_Kolar.jpg",
+     "caption": "Ornate mantapa pillars"
+    }
+   ]
+  },
+  {
+   "id": "antaragange-kolar",
+   "destinationId": "kolar",
+   "fields": {
+    "name": "Antaragange",
+    "area": "Shathashrunga hills, Kolar",
+    "circuit": "Kolar town and Antaragange",
+    "tags": [
+     "hill",
+     "trek",
+     "caves",
+     "spring",
+     "temple"
+    ],
+    "crowd": "Busy on weekends and Shivaratri",
+    "duration": "3-4 hours",
+    "overview": "Antaragange (Antara Gange) is a granite hill in the Shathashrunga range a few kilometres from Kolar town. At its foot is the Kashi Vishweshwara temple, where water from an underground source flows into a pond through the mouth of a stone Basava (bull). A steep path behind the temple climbs the hill, which has boulders and caves.",
+    "whyFamous": "Its name means 'Ganga from within' in Kannada and the shrine is called the Kashi of the South. It is one of the best-known short treks near Bengaluru, with rock formations and caves, and a perennial spring at the temple.",
+    "bestTime": "October to February, early morning, when it is cool. Avoid the hot summer afternoons and the heavy rain months, when rock paths are slippery.",
+    "history": "Wikipedia's article describes the hill, the temple pond fed from the Basava's mouth and the caves 3-4 km up the mountain; it gives no founding dates. Deccan Herald reports that the three notable protected monuments of Kolar town are the Kolaramma, Someshwara and Kashi Vishweshwara temples.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Antara_Gange",
+    "notes": "The Wikipedia article says entry to the caves is now restricted. Night trekking inside the forest has been officially barred without Forest Department permission, and Deccan Herald has reported trespass cases against groups (dates not shown in the results); in 2026 guidance, independent night trekking is discouraged and only authorised groups with permits trek at night. Karnataka Tourism lists daytime hours of 6:00-18:00, free. Check with the Kolar forest division and Aranya Vihaara for current trek rules; do not enter the forest at night without a permit.",
+    "mapQuery": "Antaragange, Kolar, Karnataka",
+    "nearby": [
+     "kolaramma-temple-kolar",
+     "someshwara-temple-kolar"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antharagange.JPG",
+     "caption": "The temple pond"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2_Stepwell_at_Antara_Gange_temple,_Kolar,_Karnataka.jpg",
+     "caption": "Stepwell at the temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anthargange_(23639166089).jpg",
+     "caption": "The hill"
+    }
+   ]
+  },
+  {
+   "id": "chikka-tirupati",
+   "destinationId": "kolar",
+   "fields": {
+    "name": "Chikka Tirupati",
+    "area": "Lakkur hobli, Malur taluk",
+    "circuit": "Malur and the Bengaluru side",
+    "tags": [
+     "temple",
+     "Venkateshwara",
+     "pilgrimage"
+    ],
+    "crowd": "Moderate; busy on Saturdays",
+    "duration": "1 hour",
+    "overview": "Chikka Tirupati ('Little Tirupati') is a Venkateshwara (Vishnu) temple in Lakkur hobli of Malur taluk, about 15 km from Malur. It is built in the Dravidian style, is considered similar to the Tirupati temple, and has a five-tiered gateway tower and a temple tank north of the temple.",
+    "whyFamous": "A popular day-trip temple for Bengaluru visitors who want a quieter alternative to Tirupati. The main festival is the Brahmotsava, held every year around the Saturdays of Shravana.",
+    "bestTime": "Shravana (roughly July-August) for the festival crowds; winter mornings for a quiet visit.",
+    "history": "Wikipedia says the exact history of the temple is not known and that inscriptions in the Mysore records suggest it is a few centuries old. It records two legends: Agni regaining his status by praying to Vishnu here (linked to the Kandava Dahana episode of the Mahabharata), and a village head's dream leading to the image being dug out of a pond.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chikka_Tirupati",
+    "notes": "Sources disagree on opening hours (one says 6:30-19:30 daily; others differ): check locally. It is nearer Bengaluru than Kolar town, so it suits a day trip from Bengaluru.",
+    "mapQuery": "Chikka Tirupati Temple, Malur, Karnataka",
+    "nearby": [
+     "kolaramma-temple-kolar"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chikka_Tirupathi3.jpg",
+     "caption": "Chikka Tirupati temple"
+    }
+   ]
+  },
+  {
+   "id": "kolar-gold-fields",
+   "destinationId": "kgf-bangarapet",
+   "fields": {
+    "name": "Kolar Gold Fields (KGF)",
+    "area": "Robertsonpet and Andersonpet",
+    "circuit": "Kolar Gold Fields",
+    "tags": [
+     "heritage",
+     "mining",
+     "colonial",
+     "industrial"
+    ],
+    "crowd": "Low",
+    "duration": "Half day",
+    "overview": "Kolar Gold Fields is a former gold-mining region in KGF taluk, headquartered at Robertsonpet, about 30 km from Kolar and 100 km from Bengaluru. Gold was mined here for over a century until the mines closed on 28 February 2001. Today the draw is the industrial heritage: old mine buildings, colonial bungalows and waste heaps.",
+    "whyFamous": "One of India's most famous mining landscapes. The mines supplied over 900 tonnes of gold, were among the first in India electrified with power from the Shivanasamudra plant, and produced the township of Robertsonpet. The pyroclastic and pillow lava here is a declared National Geological Monument.",
+    "bestTime": "October to March is cooler and the most comfortable season for Kolar district.",
+    "history": "John Taylor III acquired several mines in KGF in 1880 and his firm operated them until 1956. In 1902 the mines were electrified through a 140 km cable from the hydroelectric plant at Shivanasamudra Falls. The Government of Mysore took over in 1956, and the mines were closed on 28 February 2001 after a fall in gold prices. Wikipedia also notes that one of India's first power-generation units was built here in 1889 for the mines.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kolar_Gold_Fields",
+    "notes": "Karnataka Tourism lists a heritage trail hours of 6:00-21:00 and a Rs 20 fee, but I found no official 2025-26 notice on access rules; the most specific note I found (a 2023 listing) says there are no restrictions. Check with the district administration or BGML before going. Do not enter old mine workings or climb the waste heaps; they are unsafe. Combine with Robertsonpet, Bethamangala and Kotilingeshwara.",
+    "mapQuery": "Kolar Gold Fields, Karnataka",
+    "nearby": [
+     "robertsonpet-kgf",
+     "bethamangala-lake",
+     "kotilingeshwara-temple",
+     "bangaru-tirupati"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kolar_mine_waste2.jpg",
+     "caption": "Mine waste"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:KGF_mine.jpg",
+     "caption": "A mine headframe"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:KGF_building_2.jpg",
+     "caption": "A colonial-era building"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Michael's_and_All_Angels'_Church,_Oorgaum,_KGF.jpg",
+     "caption": "St. Michael's and All Angels' Church, Oorgaum"
+    }
+   ]
+  },
+  {
+   "id": "robertsonpet-kgf",
+   "destinationId": "kgf-bangarapet",
+   "fields": {
+    "name": "Robertsonpet (KGF Township)",
+    "area": "Robertsonpet, KGF",
+    "circuit": "Kolar Gold Fields",
+    "tags": [
+     "heritage",
+     "colonial",
+     "township",
+     "architecture"
+    ],
+    "crowd": "Low",
+    "duration": "1-2 hours",
+    "overview": "Robertsonpet is the headquarters township of Kolar Gold Fields, built in the early 1900s as one of India's first planned townships. Its Victorian-style town hall, King George Hall, has arches, canopies and a lawn, and the colonial-era clubs around KGF recall the mining years.",
+    "whyFamous": "The best place in KGF to see the colonial townscape. The town grew when the mining industry expanded under John Taylor and Sons, and it kept a mixed population of Kannada, Tamil, Telugu, Anglo-Indian and other communities.",
+    "bestTime": "October to March is cooler and the most comfortable season for Kolar district.",
+    "history": "Wikipedia says the township was first set up in 1901 as New Town to house mine workers and was renamed Robertsonpet on 15 August 1903 after Sir Donald Robertson, British Resident of Mysore; elsewhere the article gives 1902 as the founding year, so the exact year varies. The KGF Club in Oorgaum and the King George Hall Cosmopolitan Club were set up here for the mining staff.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Robertsonpet",
+    "notes": "Karnataka Tourism describes a walking heritage trail through Robertsonpet; hours and fee given there may have changed: check locally. Many colonial buildings are in poor repair; photograph from outside unless you have permission.",
+    "mapQuery": "Robertsonpet, Kolar Gold Fields, Karnataka",
+    "nearby": [
+     "kolar-gold-fields",
+     "bethamangala-lake"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "bethamangala-lake",
+   "destinationId": "kgf-bangarapet",
+   "fields": {
+    "name": "Bethamangala Lake",
+    "area": "Bethamangala, KGF taluk",
+    "circuit": "Kolar Gold Fields",
+    "tags": [
+     "lake",
+     "birds",
+     "waterworks",
+     "heritage"
+    ],
+    "crowd": "Low",
+    "duration": "1-2 hours",
+    "overview": "Bethamangala is a small town in KGF taluk centred on a large man-made lake formed by damming the Palar river. The lake supplies drinking water to Kolar Gold Fields, and its water works date to 1903-04.",
+    "whyFamous": "A quiet lake with a colonial-era water works that is still part of KGF's supply, and a winter bird-watching spot according to Karnataka Tourism. The town also has the Vijayendra temple, which Wikipedia dates back to the Ganga period.",
+    "bestTime": "Winter (November to February) for birds.",
+    "history": "Wikipedia says the Palar flows from the Nandi Hills and that inscriptions record the embankment breaching in 950 AD and again in 1155 AD. The Bethamangala water works was established in 1903-04. The Vijayendra temple dates to the Ganga period and was renovated by the Hoysalas and Vijayanagara rulers.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bethamangala",
+    "notes": "Karnataka Tourism puts the lake about 25 km from Kolar town. Access to the dam and water works area may be limited: check locally.",
+    "mapQuery": "Bethamangala Lake, Karnataka",
+    "nearby": [
+     "kolar-gold-fields",
+     "robertsonpet-kgf",
+     "kotilingeshwara-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bethamangala_water_works.jpg",
+     "caption": "Bethamangala water works"
+    }
+   ]
+  },
+  {
+   "id": "kotilingeshwara-temple",
+   "destinationId": "kgf-bangarapet",
+   "fields": {
+    "name": "Kotilingeshwara Temple",
+    "area": "Kammasandra, near KGF",
+    "circuit": "Kolar Gold Fields",
+    "tags": [
+     "temple",
+     "Shiva",
+     "pilgrimage",
+     "Shivalinga"
+    ],
+    "crowd": "Very busy on Maha Shivaratri",
+    "duration": "1-2 hours",
+    "overview": "Kotilingeshwara is a Shiva temple in Kammasandra village, known for a 108 ft (33 m) linga, among the largest in the world, and a 35 ft (11 m) Nandi. They are surrounded by lakhs of small lingas spread over about 15 acres, with eleven small temples to other deities within the premises.",
+    "whyFamous": "The temple takes its name from the aim of installing a crore (koti) lingas; donors can have a linga installed with their name. Wikipedia counts roughly 6.5 lakh lingas rather than a crore. Maha Shivaratri draws millions.",
+    "bestTime": "Visit in the morning outside festival days; Maha Shivaratri (February or March) is extremely crowded.",
+    "history": "Wikipedia says the temple was started in 1980 by Swami Sambha Shiva Murthy, and records a legend of a former atheist who became a devotee of Shiva and placed the first lingas here.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kotilingeshwara",
+    "notes": "Karnataka Tourism lists hours of 6:00-21:00 and a Rs 20 entry fee (undated; check locally). The taluk is listed variously as Bangarapet or KGF; it lies a few kilometres east of KGF.",
+    "mapQuery": "Kotilingeshwara Temple, Kammasandra, Karnataka",
+    "nearby": [
+     "kolar-gold-fields",
+     "bangaru-tirupati",
+     "bethamangala-lake"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shiv_Linga.jpg",
+     "caption": "The giant linga"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kotilingeshwara_Temple_2018.jpg",
+     "caption": "The temple grounds"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kotilinganandishwara.JPG",
+     "caption": "The Nandi"
+    }
+   ]
+  },
+  {
+   "id": "bangaru-tirupati",
+   "destinationId": "kgf-bangarapet",
+   "fields": {
+    "name": "Bangaru Tirupati",
+    "area": "Hulkuru (Guttahalli), KGF taluk",
+    "circuit": "Kolar Gold Fields",
+    "tags": [
+     "temple",
+     "Venkateshwara",
+     "pilgrimage"
+    ],
+    "crowd": "Busy during Shravana",
+    "duration": "45 minutes",
+    "overview": "Bangaru Tirupati is the Lakshmi Venkateshwara temple at Hulkuru (also called Guttahalli), a small village in KGF taluk about 15 km from KGF. It is modelled on the Venkateshwara temple of Tirupati and sits on a small rocky hillock.",
+    "whyFamous": "A smaller local counterpart to Tirupati that draws thousands of pilgrims in the holy month of Shravana and for its annual jatra.",
+    "bestTime": "Shravana (July-August) for festival atmosphere; otherwise any cool morning.",
+    "notes": "Wikipedia says the temple was modelled after the Tirupati temple but gives no founding date, so no history is recorded here. Do not confuse the village name Guttahalli with Guttahalli near Mulbagal, which has the Virupaksha temple.",
+    "mapQuery": "Bangaru Tirupati Temple, Hulkuru, Karnataka",
+    "nearby": [
+     "kotilingeshwara-temple",
+     "kolar-gold-fields"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalyani,_Sri_Lakshmi_Venkateshwara_Swamy_Temple,_Bangaru_Tirupathi.jpg",
+     "caption": "Bangaru Tirupati temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_sanctum,_Sri_Lakshmi_Venkateshwara_Swamy_Temple,_Bangaru_Tirupathi.jpg",
+     "caption": "Bangaru Tirupati temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steps_to_Padmavati_gudi,_Sri_Lakshmi_Venkateshwara_Swamy_Temple,_Bangaru_Tirupathi.jpg",
+     "caption": "Bangaru Tirupati temple"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "budikote-fort",
+   "destinationId": "kgf-bangarapet",
+   "fields": {
+    "name": "Budikote Fort and Village",
+    "area": "Budikote, Bangarapet taluk",
+    "circuit": "Bangarapet and Budikote",
+    "tags": [
+     "fort",
+     "history",
+     "Hyder Ali",
+     "ruins"
+    ],
+    "crowd": "Very low",
+    "duration": "1 hour",
+    "overview": "Budikote is a village in Bangarapet taluk, about 12 km from Bangarapet town, with an old fort and ruined temples. A stone inscription at the fort records it as the birthplace of Hyder Ali.",
+    "whyFamous": "A little-visited historic spot: a fort under ASI jurisdiction with ancient temples to Sugriva, Hanuman, Venkateswara and Venugopalaswami, now dilapidated, and a village whose name literally means 'fort of ashes'.",
+    "bestTime": "October to March is cooler and the most comfortable season for Kolar district.",
+    "history": "Wikipedia says an 8th-century inscription of the Bana kingdom was found in the village, that it was known in ancient times as Vibhutipura, and that inscriptions at nearby Ukkunda record it as part of Tekal province. It is named as the birthplace of Hyder Ali (1720-1782), father of Tipu Sultan. The poet E. M. Jones wrote about the fort after a 1927 visit.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Budikote",
+    "notes": "Wikipedia says the fort is reportedly ill-maintained. Expect rough ground and no facilities.",
+    "mapQuery": "Budikote Fort, Karnataka",
+    "nearby": [
+     "kotilingeshwara-temple",
+     "bangaru-tirupati"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "avani-ramalingeshwara",
+   "destinationId": "mulbagal-avani",
+   "fields": {
+    "name": "Avani Hill and Ramalingeshwara Temples",
+    "area": "Avani, Mulbagal taluk",
+    "circuit": "Mulbagal and Avani",
+    "tags": [
+     "temple",
+     "hill",
+     "Ramayana",
+     "Nolamba",
+     "rock climbing"
+    ],
+    "crowd": "Low; busier on Shivaratri",
+    "duration": "2-3 hours",
+    "overview": "Avani is a small village in Mulbagal taluk, about 13 km from Mulbagal, with a group of ancient temples from the Nolamba period: the Ramalingeshwara, Lakshmaneshwara, Bharateshwara and Shatrugneshwara temples, at the base of a hill with a temple to Sita.",
+    "whyFamous": "Called the Gaya of the South, Avani is tied to the Ramayana: local belief places Sage Valmiki's ashram here, where Sita lived and gave birth to Lava and Kusha. The hill has a Sita temple, a Valmiki cave, rock formations such as Urulu Bande, and is popular for rock climbing.",
+    "bestTime": "October to March is cooler and the most comfortable season for Kolar district.",
+    "history": "Wikipedia says the Ramalingeshwara group dates to the Nolamba dynasty, and the Kolar district article places them in the 10th century. The Kolar district NIC page mentions a pillar inscription of Deevabbarasi, a Nolamba queen. The Ramayana connections are local belief, not documented history.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Avani,_Kolar",
+    "notes": "Hill paths are steep and rocky; start early and carry water. Karnataka Tourism places it 15 km from Mulbagal; Wikipedia says 13 km, so distances vary slightly by source. Check locally for temple timings.",
+    "mapQuery": "Avani Ramalingeshwara Temple, Karnataka",
+    "nearby": [
+     "kurudumale-ganesha",
+     "narasimha-theertha-mulbagal"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramalingeshwara_group_of_temples_(rear_view_of_shrines)_at_Avani.JPG",
+     "caption": "Ramalingeshwara temples, Avani"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_to_a_shrine_in_Ramalingeshwara_group_of_temples_at_Avani.JPG",
+     "caption": "Ramalingeshwara temples, Avani"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramalingeshwara_group_of_temples,_view_no._3_at_Avani.JPG",
+     "caption": "Ramalingeshwara temples, Avani"
+    }
+   ]
+  },
+  {
+   "id": "kurudumale-ganesha",
+   "destinationId": "mulbagal-avani",
+   "fields": {
+    "name": "Kurudumale Ganesha Temple",
+    "area": "Kurudumale, Mulbagal taluk",
+    "circuit": "Mulbagal and Avani",
+    "tags": [
+     "temple",
+     "Ganesha",
+     "pilgrimage"
+    ],
+    "crowd": "Busy on Tuesdays and Sankashti days",
+    "duration": "45 minutes",
+    "overview": "Kurudumale is a village north of Mulbagal, home to a giant sculpture of Ganesha about 13.5 feet tall. The shrine is one of the best-known Ganesha temples in the state.",
+    "whyFamous": "The huge monolithic Ganesha draws thousands of visitors, many starting new ventures or vehicles with a prayer here.",
+    "bestTime": "Morning, any season; avoid festival crowds if you want quiet.",
+    "notes": "Wikipedia gives the height as 13.5 feet; the district NIC page says the origins are Chola-era, later renovated under Vijayanagara. These sources are not verified in depth, so history is not recorded here. Distance from Mulbagal is given as 10 km on Wikipedia and 12 km on the NIC page.",
+    "mapQuery": "Kurudumale Ganesha Temple, Mulbagal, Karnataka",
+    "nearby": [
+     "kurudumale-someshwara",
+     "avani-ramalingeshwara"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kurudumale-someshwara",
+   "destinationId": "mulbagal-avani",
+   "fields": {
+    "name": "Kurudumale Someshwara Temple",
+    "area": "Kurudumale, Mulbagal taluk",
+    "circuit": "Mulbagal and Avani",
+    "tags": [
+     "temple",
+     "Shiva",
+     "carving",
+     "Chola"
+    ],
+    "crowd": "Low",
+    "duration": "30 minutes",
+    "overview": "A Shiva temple at the edge of Kurudumale, built on a rock bed. It is noted for ornate carvings and for being built from rock without foundations.",
+    "whyFamous": "A quieter companion to the Ganesha temple, interesting for its carving: local tradition says one half was carved by the sculptor Jakanachari and the other half by his son Dankanachari.",
+    "bestTime": "Morning, any season.",
+    "history": "Wikipedia says the temple is considered older than the Ganesha temple and was built in the Chola period; the NIC listing attributes it to the Hoysala-Vijayanagara period, so the date is uncertain.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kurudumale",
+    "notes": "The Jakanachari tradition is local belief. Check locally for timings.",
+    "mapQuery": "Kurudumale Someshwara Temple, Mulbagal, Karnataka",
+    "nearby": [
+     "kurudumale-ganesha"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Someshvara_temple_at_Kurudumale_(profile).JPG",
+     "caption": "Someshwara Temple, Kurudumale"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Someshvara_Temple_at_Kurudumale_(rear_view).JPG",
+     "caption": "Someshwara Temple, Kurudumale"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Someshwara_temple_at_Kurudumale_in_the_Kolar_district.jpg",
+     "caption": "Someshwara Temple, Kurudumale"
+    }
+   ]
+  },
+  {
+   "id": "narasimha-theertha-mulbagal",
+   "destinationId": "mulbagal-avani",
+   "fields": {
+    "name": "Narasimha Theertha and Sripadaraja Mutt",
+    "area": "Mulbagal town",
+    "circuit": "Mulbagal and Avani",
+    "tags": [
+     "temple",
+     "mutt",
+     "Dvaita",
+     "Haridasa",
+     "pilgrimage"
+    ],
+    "crowd": "Moderate on festival days",
+    "duration": "1 hour",
+    "overview": "About 2 km from Mulbagal town, this is a Madhva monastery holding the Brindavana of the saint Sripadaraja, a Yoga Narasimha shrine whose idol on a boulder is believed self-manifested, and a cave where Vyasaraya is said to have studied Dvaita philosophy.",
+    "whyFamous": "Sripadaraja (1422-1480), also known as Lakshminarayana Tirtha, is regarded as a founder of the Haridasa movement and a composer who influenced Carnatic music. He headed the Madhva mutt at Mulbagal, advised Saluva Narasimha Deva Raya and mentored Vyasatirtha. The town also holds the victory pillar of Akshobhya Tirtha.",
+    "bestTime": "June-July for the Narasimha chariot festival (Jyeshta), per the NIC page; otherwise any season.",
+    "history": "Wikipedia gives Sripadaraja's dates as 1422-1480 and describes him as pontiff of the Madhvacharya mutt at Mulbagal. The Mulabagilu article adds that the mutt has the moola brindavana of Sripadaraja, a Yoga Narasimha temple and the victory pillar of Akshobhya Tirtha, and the district NIC page describes the cave and the chariot festival.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sripadaraja",
+    "notes": "Check locally for timings and mutt dress rules.",
+    "mapQuery": "Narasimha Theertha, Mulbagal, Karnataka",
+    "nearby": [
+     "virupaksha-temple-mulbagal",
+     "mulbagal-anjaneya-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "virupaksha-temple-mulbagal",
+   "destinationId": "mulbagal-avani",
+   "fields": {
+    "name": "Virupaksha Temple, Mulbagal",
+    "area": "Guttahalli, Mulbagal",
+    "circuit": "Mulbagal and Avani",
+    "tags": [
+     "temple",
+     "Shiva",
+     "Vijayanagara",
+     "heritage"
+    ],
+    "crowd": "Low",
+    "duration": "45 minutes",
+    "overview": "A Vijayanagara-style Shiva temple in a village about 2 km south-west of Mulbagal. It is said to have two Shivalingas and a tank (Manmatha Pushkarini), and the ruins of a fort surround the complex.",
+    "whyFamous": "A quiet, little-known temple said to resemble the Virupaksha temple at Hampi. Deccan Herald says it is one of the few shrines, with Gokarna, to house two Shivalingas.",
+    "bestTime": "October to March is cooler and the most comfortable season for Kolar district.",
+    "history": "The Kolar district site credits Lekkanna Dandesha, a Vijayanagara general, with building the temple; this is a single source. Dating differs: one source says 14th century, another 13th century.",
+    "historySourceUrl": "https://kolar.nic.in/?p=2809",
+    "notes": "Deccan Herald describes the temple as neglected. Distance from Mulbagal is given as 2-4 km by different sources.",
+    "mapQuery": "Virupaksha Temple, Mulbagal, Karnataka",
+    "nearby": [
+     "narasimha-theertha-mulbagal",
+     "mulbagal-anjaneya-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virupaksha_Temple_3@Mulbagal,Karnataka.jpg",
+     "caption": "Virupaksha Temple, Mulbagal"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virupaksha_Temple_2@Mulbagal,Karnataka.jpg",
+     "caption": "Virupaksha Temple, Mulbagal"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virupaksha_Temple_4@Mulbagal,Karnataka.jpg",
+     "caption": "Virupaksha Temple, Mulbagal"
+    }
+   ]
+  },
+  {
+   "id": "mulbagal-anjaneya-temple",
+   "destinationId": "mulbagal-avani",
+   "fields": {
+    "name": "Mulbagal Anjaneya Temple",
+    "area": "Mulbagal town",
+    "circuit": "Mulbagal and Avani",
+    "tags": [
+     "temple",
+     "Hanuman",
+     "Rama"
+    ],
+    "crowd": "Moderate",
+    "duration": "30 minutes",
+    "overview": "A temple complex near the bus stand in Mulbagal town with a large outer gateway tower, housing Rama, Sita and Lakshmana idols and an Anjaneya (Hanuman) shrine.",
+    "whyFamous": "The temple is the town's main landmark. Mulbagal's name is said to come from mudala bagilu, the 'eastern door' of Mysuru.",
+    "bestTime": "October to March is cooler and the most comfortable season for Kolar district.",
+    "history": "Wikipedia gives a local legend that the Hanuman temple was built by Arjuna after the Mahabharata war and that Sage Vasishta made the idols; this is legend, not documented history.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mulabagilu",
+    "notes": "The NIC page describes the complex near the bus stand; check locally for timings.",
+    "mapQuery": "Anjaneya Temple, Mulbagal, Karnataka",
+    "nearby": [
+     "narasimha-theertha-mulbagal",
+     "virupaksha-temple-mulbagal"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  }
+ ]
+}
