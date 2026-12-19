@@ -1,0 +1,528 @@
+[
+ {
+  "name": "Chitradurga Fort (Kallina Kote)",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chitradurga_Fort",
+  "id": "chitradurga-fort"
+ },
+ {
+  "name": "Onake Obavvana Kindi",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Onake_Obavva",
+  "id": "onake-obavvana-kindi"
+ },
+ {
+  "name": "Hidimbeshwara Temple",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chitradurga_Fort",
+  "id": "hidimbeshwara-temple-chitradurga"
+ },
+ {
+  "name": "Chandravalli and Ankali Matha caves",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chandravalli",
+  "id": "chandravalli"
+ },
+ {
+  "name": "Jogimatti Hill and Wildlife Sanctuary",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jogimatti",
+  "id": "jogimatti"
+ },
+ {
+  "name": "Adumalleshwara Temple and Zoo",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/tour-item/chitradurga/",
+  "id": "adumalleshwara-temple"
+ },
+ {
+  "name": "Sri Murugha Rajendra Matha and Murugha Vana",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/tour-item/chitradurga/",
+  "id": "murugha-matha-chitradurga"
+ },
+ {
+  "name": "Bayalu Ganapati Temple, Holalkere",
+  "altNames": [],
+  "taluk": "Holalkere",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Holalkere",
+  "id": "holalkere-ganesha-temple"
+ },
+ {
+  "name": "Ontikallu Matha and Leela Vishranti Dhama",
+  "altNames": [],
+  "taluk": "Holalkere",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Holalkere",
+  "id": "ontikallu-matha-holalkere"
+ },
+ {
+  "name": "Vani Vilasa Sagara (Mari Kanive Dam)",
+  "altNames": [],
+  "taluk": "Hosadurga/Hiriyur",
+  "kind": "dam",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Vani_Vilasa_Sagara",
+  "id": "vani-vilasa-sagara"
+ },
+ {
+  "name": "Teru Malleshwara Temple, Hiriyur",
+  "altNames": [],
+  "taluk": "Hiriyur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hiriyur",
+  "id": "teru-malleshwara-temple-hiriyur"
+ },
+ {
+  "name": "Maradihalli Pillow Lava (National Geological Monument)",
+  "altNames": [],
+  "taluk": "Hiriyur",
+  "kind": "geology",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hiriyur",
+  "id": "maradihalli-pillow-lava"
+ },
+ {
+  "name": "Gayatri Jalashaya (Kariyala)",
+  "altNames": [],
+  "taluk": "Hiriyur",
+  "kind": "lake",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatourism.org/tour-item/chitradurga/",
+  "id": "gayatri-jalashaya"
+ },
+ {
+  "name": "Halu Rameshwara Temple",
+  "altNames": [],
+  "taluk": "Hosadurga",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hosadurga",
+  "id": "halu-rameshwara-temple"
+ },
+ {
+  "name": "Dasaratha Rameshwara Temple (Doddavajra)",
+  "altNames": [],
+  "taluk": "Hosadurga",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/10/what-to-see-in-chitradurga-district.html",
+  "id": "dasaratha-rameshwara-temple"
+ },
+ {
+  "name": "Hosadurga Hill Fort (Bhairappana Betta)",
+  "altNames": [],
+  "taluk": "Hosadurga",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hosadurga",
+  "id": "hosadurga-hill-fort"
+ },
+ {
+  "name": "Brahmagiri Ashokan Edict and Megalithic Site",
+  "altNames": [],
+  "taluk": "Molakalmuru",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Molakalmuru",
+  "id": "brahmagiri-edict-chitradurga"
+ },
+ {
+  "name": "Ashoka Siddapura Edicts",
+  "altNames": [],
+  "taluk": "Molakalmuru",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Molakalmuru",
+  "id": "siddapura-edicts"
+ },
+ {
+  "name": "Jatinga-Rameshwara Temple and Edict",
+  "altNames": [],
+  "taluk": "Molakalmuru",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Molakalmuru",
+  "id": "jatinga-rameshwara"
+ },
+ {
+  "name": "Molakalmuru Silk Sarees",
+  "altNames": [],
+  "taluk": "Molakalmuru",
+  "kind": "craft",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Molakalmuru",
+  "id": "molakalmuru-sarees"
+ },
+ {
+  "name": "Nunkemale Siddeshwara Temple and Kugo Bande",
+  "altNames": [],
+  "taluk": "Molakalmuru",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Molakalmuru",
+  "id": "nunkemale-siddeshwara-temple"
+ },
+ {
+  "name": "Nayakanahatti Thipperudraswamy Temple",
+  "altNames": [],
+  "taluk": "Challakere",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Challakere",
+  "id": "nayakanahatti-thipperudraswamy"
+ },
+ {
+  "name": "Jogimatti Wildlife Sanctuary",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "wildlife",
+  "status": "merged-into:jogimatti",
+  "reason": "same area",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jogimatti_Wildlife_Sanctuary"
+ },
+ {
+  "name": "Himavatkedara waterfall",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "waterfall",
+  "status": "merged-into:adumalleshwara-temple",
+  "reason": "cave brook near Adumalleshwara/Jogimatti",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/10/what-to-see-in-chitradurga-district.html"
+ },
+ {
+  "name": "Ankali Matha / Ankali Mutt",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "temple",
+  "status": "merged-into:chandravalli",
+  "reason": "same cave temple",
+  "sourceUrl": "https://karnatakatourism.org/tour-item/chitradurga/"
+ },
+ {
+  "name": "Obavva Kindi (duplicate listing)",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "heritage",
+  "status": "merged-into:onake-obavvana-kindi",
+  "reason": "same place",
+  "sourceUrl": "https://karnatakatourism.org/tour-item/chitradurga/"
+ },
+ {
+  "name": "Adumalleshwara Wildlife Sanctuary",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "wildlife",
+  "status": "merged-into:jogimatti",
+  "reason": "no separate sanctuary page; the 'Adumalleshwar' zoo is part of Jogimatti per Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jogimatti"
+ },
+ {
+  "name": "Gopalaswamy Honda",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "other",
+  "status": "merged-into:chitradurga-fort",
+  "reason": "tank inside the fort; only a blog lists it",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/10/what-to-see-in-chitradurga-district.html"
+ },
+ {
+  "name": "Brahmagiri Ashokan Rock Edict (duplicate)",
+  "altNames": [],
+  "taluk": "Molakalmuru",
+  "kind": "heritage",
+  "status": "merged-into:brahmagiri-edict-chitradurga",
+  "reason": "duplicate candidate",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Molakalmuru"
+ },
+ {
+  "name": "Siddapura/Brahmagiri 'Brahmagiri Siddapura' duplicate",
+  "altNames": [],
+  "taluk": "Molakalmuru",
+  "kind": "heritage",
+  "status": "merged-into:siddapura-edicts",
+  "reason": "duplicate candidate",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Molakalmuru"
+ },
+ {
+  "name": "Heggere Jain Basadi",
+  "altNames": [],
+  "taluk": "Hiriyur",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "only a one-line mention in Wikipedia district page; no page describing it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chitradurga_district"
+ },
+ {
+  "name": "Ranganatha Swamy Temple Neerthadi",
+  "altNames": [],
+  "taluk": "Hiriyur",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "no page found naming it",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Kariyala (village)",
+  "altNames": [],
+  "taluk": "Hiriyur",
+  "kind": "heritage",
+  "status": "merged-into:gayatri-jalashaya",
+  "reason": "only as Gayatri Jalashaya location",
+  "sourceUrl": "https://karnatakatourism.org/tour-item/chitradurga/"
+ },
+ {
+  "name": "Hidimba Rocks",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "other",
+  "status": "merged-into:hidimbeshwara-temple-chitradurga",
+  "reason": "legend only",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chitradurga"
+ },
+ {
+  "name": "Thuruvanur Gopura",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "no source found",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Dasaratha Rameshwara (already written)",
+  "altNames": [],
+  "taluk": "Hosadurga",
+  "kind": "temple",
+  "status": "written",
+  "reason": "kept low confidence",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/10/what-to-see-in-chitradurga-district.html"
+ },
+ {
+  "name": "Kugo Bande",
+  "altNames": [],
+  "taluk": "Molakalmuru",
+  "kind": "other",
+  "status": "merged-into:nunkemale-siddeshwara-temple",
+  "reason": "Wikipedia places it in Molakalmuru; blog says inside Chitradurga fort",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Molakalmuru"
+ },
+ {
+  "name": "Challakere Fort",
+  "altNames": [],
+  "taluk": "Challakere",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "no page found",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Gudiganahalli Hills Challakere",
+  "altNames": [],
+  "taluk": "Challakere",
+  "kind": "viewpoint",
+  "status": "left-out",
+  "reason": "no tourist source found",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Doddahottrangappa Hill",
+  "altNames": [],
+  "taluk": "Holalkere",
+  "kind": "hill",
+  "status": "left-out",
+  "reason": "only blog mention of Doddahotte Lakshmi Ranganatha temple hilltop; no map/encyclopaedic confirmation",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/10/what-to-see-in-chitradurga-district.html"
+ },
+ {
+  "name": "Chitradurga Tank Tourist View",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "lake",
+  "status": "left-out",
+  "reason": "no source",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Kunchigal Lake",
+  "altNames": [],
+  "taluk": "Hiriyur",
+  "kind": "lake",
+  "status": "left-out",
+  "reason": "no source in Chitradurga",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Bharamasagara Lake",
+  "altNames": [],
+  "taluk": "Challakere",
+  "kind": "lake",
+  "status": "left-out",
+  "reason": "no source fetched",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Mallappanahalli Hill",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "hill",
+  "status": "left-out",
+  "reason": "no source",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Hosadurga Kollapura",
+  "altNames": [],
+  "taluk": "Hosadurga",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "no source",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Gonur Fort",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "no source",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Sirigere Taralabalu Brihanmath",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "math",
+  "status": "left-out",
+  "reason": "blog only (25 km west of Chitradurga); no second page",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/10/what-to-see-in-chitradurga-district.html"
+ },
+ {
+  "name": "Uchangi Yellamma temple",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "blog only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/10/what-to-see-in-chitradurga-district.html"
+ },
+ {
+  "name": "State Archaeological Museum Chitradurga",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "museum",
+  "status": "left-out",
+  "reason": "blog only; no opening/location confirmation",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/10/what-to-see-in-chitradurga-district.html"
+ },
+ {
+  "name": "Malladihalli Raghavendra Swamy Ashram",
+  "altNames": [],
+  "taluk": "Holalkere",
+  "kind": "ashram",
+  "status": "left-out",
+  "reason": "blog only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/10/what-to-see-in-chitradurga-district.html"
+ },
+ {
+  "name": "Doddahotte / Horakeredevapura Lakshmi Narasimha temple",
+  "altNames": [],
+  "taluk": "Chitradurga",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "blog only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/10/what-to-see-in-chitradurga-district.html"
+ },
+ {
+  "name": "Ramadurga (Hosagudda) fort near Nayakanahatti",
+  "altNames": [],
+  "taluk": "Challakere",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "blog only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/10/what-to-see-in-chitradurga-district.html"
+ },
+ {
+  "name": "Seventy-eye bridge near Hiriyur (Yeppattu Kannina Setuve)",
+  "altNames": [],
+  "taluk": "Hiriyur",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "Wikipedia names it but gives no location",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hiriyur"
+ },
+ {
+  "name": "Challakere town temples (Ajjana Gudi, Bhavani Shankara, Datta Mandira)",
+  "altNames": [],
+  "taluk": "Challakere",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "one-line Wikipedia list only",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Challakere"
+ },
+ {
+  "name": "Amakundi (Masumvali Dada mazar)",
+  "altNames": [],
+  "taluk": "Molakalmuru",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "one line, no visitor details",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Molakalmuru"
+ },
+ {
+  "name": "Challakere ISRO/DRDO science campus",
+  "altNames": [],
+  "taluk": "Challakere",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "not a visitor site",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Challakere"
+ }
+]

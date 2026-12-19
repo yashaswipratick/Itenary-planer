@@ -1,0 +1,805 @@
+{
+ "destinations": [
+  {
+   "id": "chitradurga",
+   "fields": {
+    "name": "Chitradurga and Holalkere",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Chitradurga",
+    "tagline": "The seven-ring stone fort, Obavva legend and dry-land hills of central Karnataka",
+    "summary": "Chitradurga is the district headquarters, built around a huge granite hill fort of seven concentric walls that the Nayakas held for over 200 years until Hyder Ali took it in 1779. Around it are Chandravalli's cave temple and archaeological site, the cool forested hills of Jogimatti and the Adumalleshwara spring and zoo. Holalkere taluk to the south adds a monolithic Ganesha and a Lingayat memorial park.",
+    "bestTime": "October to February is the comfortable season. Summer is hot and dry, and the fort is exposed, so go early; the hills turn green after the monsoon.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chitradurga_district"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_of_7_concentric_walled_layers_of_Chitradurga_fort.jpg",
+    "caption": "Chitradurga Fort"
+   }
+  },
+  {
+   "id": "hiriyur-hosadurga",
+   "fields": {
+    "name": "Hiriyur and Hosadurga",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Chitradurga",
+    "tagline": "The oldest dam in Karnataka, a Vijayanagara-era Shiva temple and Ramayana hill shrines",
+    "summary": "The Vedavathi river runs through Hiriyur and Hosadurga taluks, dammed at Vani Vilasa Sagara, the oldest continuously operating dam in Karnataka. Hiriyur has the Teru Malleshwara temple and a National Geological Monument of pillow lava at Maradihalli, while Hosadurga has a small hill fort and Ramayana-linked temples in the hills at Halu Rameshwara and Doddavajra.",
+    "bestTime": "September to February after the rains, when the reservoir and hills are at their best; summers are very hot.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Vani_Vilasa_Sagara"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vani_vilas_sagar_dam,_hiriyur_Karnataka.jpg",
+    "caption": "Vani Vilasa Sagara"
+   }
+  },
+  {
+   "id": "molakalmuru-challakere",
+   "fields": {
+    "name": "Molakalmuru and Challakere",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Chitradurga",
+    "tagline": "Ashoka's rock edicts, handloom silk and a big pilgrim temple on the Andhra border",
+    "summary": "The north of the district, near the Andhra Pradesh border, holds three Ashokan Minor Rock Edict sites (Brahmagiri, Siddapura and Jatinga-Rameshwara) within about 5 km of each other, along with megalithic burials. Molakalmuru is known for its GI-tagged handloom silk sarees, and Nayakanahatti in Challakere taluk draws large crowds to the Thipperudraswamy temple.",
+    "bestTime": "October to February; the area is dry and exposed, and sites are remote, so carry water.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Molakalmuru"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:3rd_century_BCE_Asoka_rock_edict,_Brahmi_script,_Brahmagiri_(Isila),_Chitradurga,_Karnataka_2.jpg",
+    "caption": "Brahmagiri edict site"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "chitradurga-fort",
+   "destinationId": "chitradurga",
+   "fields": {
+    "name": "Chitradurga Fort (Kallina Kote)",
+    "area": "Chitradurga town",
+    "circuit": "Fort and city",
+    "tags": [
+     "fort",
+     "Nayaka",
+     "hill fort",
+     "Obavva",
+     "heritage"
+    ],
+    "crowd": "Busy on weekends and holidays; quiet on weekday mornings",
+    "duration": "3-4 hours",
+    "overview": "A huge granite hill fort spread over several rocky hills above the Vedavathi valley, known locally as Kallina Kote (Stone Fort) and Elusuttina Kote (Seven-Circle Fort). Seven concentric walls, winding gateways, temples, grain stores, oil pits and rainwater tanks survive inside.",
+    "whyFamous": "Wikipedia describes seven walls, 19 gateways, 38 posterior entrances, 35 hidden entrances and about 8 km of walls over roughly 1,500 acres, built largely without mortar in places. The Nayakas of Chitradurga held it for over 200 years until Hyder Ali took it in 1779, and it is the setting of the Onake Obavva story. Eighteen temples stand in the upper fort and one large temple in the lower fort, the oldest being the Hidimbeshwara temple.",
+    "bestTime": "October to February is the most comfortable time; the region is semi-arid and summer afternoons are hot. Start early; there is little shade and the climb involves steps and rock.",
+    "history": "Between the 11th and 13th centuries the fort was built in stages by regional rulers including the Chalukyas and Hoysalas, and the Nayakas of Chitradurga, feudatories of Vijayanagara, expanded it between the 15th and 18th centuries. Madakari Nayaka V (1758-1779), the last Nayaka ruler, defended it against Hyder Ali, who attacked in 1760, 1770 and finally took it in 1779. After Tipu Sultan's defeat in 1799 the British garrisoned the fort between 1799 and 1809, and it later returned to the Mysore government.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chitradurga_Fort",
+    "notes": "Sources disagree on dates and area (Karnataka Tourism mentions both 1,500 and 2,500 acres and different construction periods). Opening hours, fees and closures change; check locally before you go. Carry water and wear grippy shoes.",
+    "mapQuery": "Chitradurga Fort Karnataka",
+    "nearby": [
+     "onake-obavvana-kindi",
+     "hidimbeshwara-temple-chitradurga",
+     "chandravalli",
+     "murugha-matha-chitradurga",
+     "adumalleshwara-temple",
+     "jogimatti"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_of_7_concentric_walled_layers_of_Chitradurga_fort.jpg",
+     "caption": "Seven-ring walls of the fort among the rocks"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chitradurga_Fort_4273.jpg",
+     "caption": "A gateway in the fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bandikhane.jpg",
+     "caption": "Cannon at the Bandikhane"
+    }
+   ]
+  },
+  {
+   "id": "onake-obavvana-kindi",
+   "destinationId": "chitradurga",
+   "fields": {
+    "name": "Onake Obavvana Kindi",
+    "area": "Inside Chitradurga Fort",
+    "circuit": "Fort and city",
+    "tags": [
+     "legend",
+     "fort",
+     "Obavva",
+     "heritage"
+    ],
+    "crowd": "Busy with school and family groups; short stop",
+    "duration": "20-30 min",
+    "overview": "A narrow gap in the rock wall of Chitradurga Fort where, by the story, Onake Obavva held off Hyder Ali's soldiers with a pestle (onake). The opening is called Onake Obavvana Kindi, and the nearby water tank (Tanniru Doni) is the one she is said to have been going to.",
+    "whyFamous": "It is the best-known story of Chitradurga. Karnataka celebrates 11 November as Onake Obavva Jayanti since 2021, and she is counted among the state's foremost women warriors alongside Abbakka Rani, Keladi Chennamma and Kittur Chennamma.",
+    "bestTime": "October to February is the most comfortable time; the region is semi-arid and summer afternoons are hot.",
+    "history": "According to the story, Hyder Ali's troops found a hole in the rocks and began entering the fort one by one. Obavva, wife of the guard Kahale Mudda Hanuma who had gone home for lunch, saw them while fetching water and killed them with a pestle, and was later found dead. The fort still fell to Hyder Ali in 1779.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Onake_Obavva",
+    "notes": "Part of the fort visit; no separate ticket is known. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Onake Obavvana Kindi Chitradurga Fort",
+    "nearby": [
+     "chitradurga-fort",
+     "hidimbeshwara-temple-chitradurga"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Obavvana_kindi.JPG",
+     "caption": "The narrow opening in the rock"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onake_Obavva_kindi.JPG",
+     "caption": "Onake Obavvana Kindi in the fort rock"
+    }
+   ]
+  },
+  {
+   "id": "hidimbeshwara-temple-chitradurga",
+   "destinationId": "chitradurga",
+   "fields": {
+    "name": "Hidimbeshwara Temple",
+    "area": "Chitradurga Fort",
+    "circuit": "Fort and city",
+    "tags": [
+     "temple",
+     "Shiva",
+     "fort",
+     "Mahabharata"
+    ],
+    "crowd": "Light",
+    "duration": "20-30 min",
+    "overview": "A Shiva temple among the boulders of Chitradurga Fort, named for the demon Hidimba of the Mahabharata. Wikipedia calls it the oldest and most interesting of the fort's temples.",
+    "whyFamous": "Local folklore says the hills were home to the demon Hidimba, whom Bhima killed during the Pandavas' exile and whose sister Hidimbi he married; the boulders are said to be weapons from their duel.",
+    "bestTime": "October to February is the most comfortable time; the region is semi-arid and summer afternoons are hot.",
+    "notes": "The Karnataka Tourism page also calls it a Shiva temple inside the fort. No dated history was found, so none is given. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Hidimbeshwara Temple Chitradurga",
+    "nearby": [
+     "chitradurga-fort",
+     "onake-obavvana-kindi"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chitradurga_-_Hidimbeshwara_Temple.JPG",
+     "caption": "Hidimbeshwara temple in the fort"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "chandravalli",
+   "destinationId": "chitradurga",
+   "fields": {
+    "name": "Chandravalli and Ankali Matha caves",
+    "area": "Chandravalli, 3-4 km from Chitradurga",
+    "circuit": "Around Chitradurga",
+    "tags": [
+     "archaeology",
+     "cave temple",
+     "Kadamba",
+     "lake"
+    ],
+    "crowd": "Usually quiet",
+    "duration": "1-2 hours",
+    "overview": "An archaeological site in a valley between the Chitradurga, Kirabanakallu and Jolagudda hills, with a small lake and a semi-lunar cave temple set between two huge rocks, called the Ankali Matha.",
+    "whyFamous": "Excavations found pottery, coins of several Indian dynasties, Roman denarii of Augustus and a Han-dynasty Chinese coin of the 2nd century BC. A rock inscription of Mayurasharma, founder of the Kadambas, is recorded here, and Wikipedia calls Chandravalli the first Kadamba capital.",
+    "bestTime": "October to February is the most comfortable time; the region is semi-arid and summer afternoons are hot. The lake area is pleasant for birds in the morning.",
+    "history": "Excavations were carried out in 1909 by B. L. Rice, R. Narasimhachar and R. Shamasastry, later by M. H. Krishna in 1928-30, and by Mortimer Wheeler for the ASI in 1947. They found two periods, megalithic and Satavahana, and habitation from the Iron Age onwards. The site measured 730 m by 730 m.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chandravalli",
+    "notes": "Karnataka Tourism lists the caves a few km from the city; the blog says 4 km south of the fort. The Ankali Mutt is named separately by Karnataka Tourism and is treated here as the same cave temple. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Chandravalli caves Chitradurga",
+    "nearby": [
+     "chitradurga-fort",
+     "adumalleshwara-temple",
+     "jogimatti"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chandravalli_Lake.jpg",
+     "caption": "The lake at Chandravalli"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:4th_century_CE_Chandravalli_inscription_of_Mayurasarman,_Brahmi,_Prakrit_and_Sanskrit,_tank_near_Bhairavesvara_temple_2.jpg",
+     "caption": "Kadamba-era inscription of Mayurasarman at Chandravalli"
+    }
+   ]
+  },
+  {
+   "id": "jogimatti",
+   "destinationId": "chitradurga",
+   "fields": {
+    "name": "Jogimatti Hill and Wildlife Sanctuary",
+    "area": "South of Chitradurga",
+    "circuit": "Around Chitradurga",
+    "tags": [
+     "hill",
+     "wildlife",
+     "viewpoint",
+     "trek"
+    ],
+    "crowd": "Quiet outside rainy-season weekends",
+    "duration": "Half day",
+    "overview": "A forested hill range about 10 km south of Chitradurga, the highest point in the district at 1,159 m and one of the coolest spots in the state. It has an old British hilltop bungalow, a hill temple with 155 steps, an adventure centre and a small zoo, and the area is notified as the Jogimatti Wildlife Sanctuary.",
+    "whyFamous": "Wikipedia describes dry deciduous forest and scrub with jackals, wolves, sloth bears, leopards, porcupines and jungle cats among windmills, and nicknames it the 'Ooty of Dryland'. A waterfall called Himavatkedara has formed a natural cave housing a Shiva lingam.",
+    "bestTime": "The rainy season and the cooler months after it are best; the hills turn green after the monsoon. Summer is hot and dry.",
+    "history": "Wikipedia gives the reserve as 10,048.97 hectares in Chitradurga, Holalkere and Hiriyur taluks, and says it was declared a sanctuary in 2018; a separate Wikipedia article gives a notification date of 23 December 2015 and 100.48 sq km, so dates differ between pages.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Jogimatti",
+    "notes": "Dates and areas differ between sources. Forest rules, entry, trekking permission and any lodging are decided by the Forest Department; check locally.",
+    "mapQuery": "Jogimatti Chitradurga",
+    "nearby": [
+     "adumalleshwara-temple",
+     "chandravalli",
+     "chitradurga-fort"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_@_Jogimatti_Forest_Peak_(39371609131).jpg",
+     "caption": "Sunset at Jogimatti peak"
+    }
+   ]
+  },
+  {
+   "id": "adumalleshwara-temple",
+   "destinationId": "chitradurga",
+   "fields": {
+    "name": "Adumalleshwara Temple and Zoo",
+    "area": "Near Chitradurga, towards Jogimatti",
+    "circuit": "Around Chitradurga",
+    "tags": [
+     "temple",
+     "Shiva",
+     "zoo",
+     "waterfall"
+    ],
+    "crowd": "Light, busier on weekends",
+    "duration": "1-2 hours",
+    "overview": "An ancient Shiva shrine in a rocky setting about 5 km from Chitradurga, with a stepped tank, a perpetual spring called Nandi Teertha and a small zoo and deer park. A brook (Himavatkedara) comes out of a Nandi idol in a cave nearby.",
+    "whyFamous": "It is a short, easy stop with water, rocks and a cave shrine on the way to Jogimatti.",
+    "bestTime": "October to February is the most comfortable time; the region is semi-arid and summer afternoons are hot. The brook flows best after rain.",
+    "notes": "Karnataka Tourism says about 5 km from the town and gives a perennial spring; the blog says 5.5 km southwest of the fort and about 1 km from the cave brook. Wikipedia's Jogimatti article mentions a small zoo called Adumalleshwar. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Adumalleshwara Temple Chitradurga",
+    "nearby": [
+     "jogimatti",
+     "chandravalli",
+     "chitradurga-fort"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adumalleshwara_1.JPG",
+     "caption": "Adumalleshwara"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "murugha-matha-chitradurga",
+   "destinationId": "chitradurga",
+   "fields": {
+    "name": "Sri Murugha Rajendra Matha and Murugha Vana",
+    "area": "Outskirts of Chitradurga",
+    "circuit": "Around Chitradurga",
+    "tags": [
+     "math",
+     "Lingayat",
+     "garden",
+     "museum"
+    ],
+    "crowd": "Moderate",
+    "duration": "45-60 min",
+    "overview": "The seat of a major Lingayat monastery on the edge of Chitradurga, with the Murugha Vana sculpture garden, a heritage museum and an evening musical fountain according to Karnataka Tourism.",
+    "whyFamous": "The Murugha Matha is the best-known Lingayat institution of Chitradurga and runs many schools and hostels in the district.",
+    "bestTime": "October to February is the most comfortable time; the region is semi-arid and summer afternoons are hot.",
+    "notes": "Check locally before visiting. The blog calls it a 17th-century monastery; this is not independently confirmed here.",
+    "mapQuery": "Sri Murugha Rajendra Matha Chitradurga",
+    "nearby": [
+     "chitradurga-fort",
+     "chandravalli"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "holalkere-ganesha-temple",
+   "destinationId": "chitradurga",
+   "fields": {
+    "name": "Bayalu Ganapati Temple, Holalkere",
+    "area": "Holalkere town",
+    "circuit": "Holalkere",
+    "tags": [
+     "temple",
+     "Ganesha",
+     "monolith"
+    ],
+    "crowd": "Moderate",
+    "duration": "20-30 min",
+    "overview": "A temple in Holalkere town housing a monolithic Ganesha image, set in the open (bayalu) and known locally as Bayalu Ganapati.",
+    "whyFamous": "Wikipedia says the Ganesha temple in Holalkere was established in 1475 CE by Guthyappa Nayaka and holds a monolithic statue about 6 m tall; local belief says sincere worship fulfils wishes.",
+    "bestTime": "Any time of year; temple festivals are crowded.",
+    "history": "Wikipedia states the temple was established in 1475 CE by Guthyappa Nayaka.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Holalkere",
+    "notes": "Height varies by source: Wikipedia about 6 m (20 ft), the blog about 20 ft, Karnataka Tourism 9 ft. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Holalkere Ganesha temple Chitradurga",
+    "nearby": [
+     "ontikallu-matha-holalkere"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "ontikallu-matha-holalkere",
+   "destinationId": "chitradurga",
+   "fields": {
+    "name": "Ontikallu Matha and Leela Vishranti Dhama",
+    "area": "Near Holalkere",
+    "circuit": "Holalkere",
+    "tags": [
+     "math",
+     "memorial",
+     "park",
+     "Lingayat"
+    ],
+    "crowd": "Quiet except during the January memorial days",
+    "duration": "45-60 min",
+    "overview": "The burial site of the Lingayat seer Mallikarjuna Murugharajendra Swami beside the Ontikallu Matha near Holalkere, laid out as a large park with a fruit garden.",
+    "whyFamous": "Wikipedia says the seer died on 8 August 1994, the burial is in Sharana style, and a Sharana Smaranotsava is held every January in his memory; it is described as developing into a tourist spot.",
+    "bestTime": "Around January for the memorial event, otherwise any cooler month.",
+    "history": "Wikipedia says the park covers 15 acres with a 40-acre fruit garden beside it.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Holalkere",
+    "notes": "Wikipedia names this as the Leela Visranti Dhama; the blog names Sri Ontikambada Murugha Matha. Spellings vary. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Ontikallu Matha Holalkere",
+    "nearby": [
+     "holalkere-ganesha-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "vani-vilasa-sagara",
+   "destinationId": "hiriyur-hosadurga",
+   "fields": {
+    "name": "Vani Vilasa Sagara (Mari Kanive Dam)",
+    "area": "Mari Kanive, Hosadurga taluk",
+    "circuit": "Hiriyur and the Vedavathi",
+    "tags": [
+     "dam",
+     "reservoir",
+     "history",
+     "Indo-Saracenic"
+    ],
+    "crowd": "Quiet except on overflow days",
+    "duration": "1-2 hours",
+    "overview": "The oldest continuously operating dam in Karnataka, built across the Vedavathi river and completed in August 1907. The reservoir sits in a gap of a hill range about 24 km northeast of Hosadurga and 20 km west of Hiriyur, and has two Indo-Saracenic pavilion halls.",
+    "whyFamous": "It waters over 100 sq km in Hiriyur taluk and supplies drinking water to Hiriyur, Hosadurga, Chitradurga and Challakere taluks. It reached overflow level only four times, including 1933, 2022 and 2025.",
+    "bestTime": "After good monsoon or late-season rains when the reservoir is full; the surrounding country is dry otherwise.",
+    "history": "Francis Buchanan noted the site's potential in 1803. Planning started around 1897 under Dewan K. Seshadri Iyer, and the dam took nine years, finishing in 1907. It is named for Queen Kempananjammanni Devi Vani Vilasa Sannidhana; Wikipedia says the popular story of her selling jewellery for it is unsupported by primary sources.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Vani_Vilasa_Sagara",
+    "notes": "Wikipedia says the tourism department announced new attractions from November 2025 and an adventure camp for water sports exists near the reservoir. Check current access, water level and any entry rules locally.",
+    "mapQuery": "Vani Vilasa Sagara Mari Kanive Dam",
+    "nearby": [
+     "gayatri-jalashaya",
+     "teru-malleshwara-temple-hiriyur",
+     "halu-rameshwara-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vani_vilas_sagar_dam,_hiriyur_Karnataka.jpg",
+     "caption": "Vani Vilasa Sagara dam"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vani_vilas_sagar_dam,_hiriyur,_Karnataka.jpg",
+     "caption": "The dam wall near Hiriyur"
+    }
+   ]
+  },
+  {
+   "id": "teru-malleshwara-temple-hiriyur",
+   "destinationId": "hiriyur-hosadurga",
+   "fields": {
+    "name": "Teru Malleshwara Temple, Hiriyur",
+    "area": "Hiriyur town",
+    "circuit": "Hiriyur and the Vedavathi",
+    "tags": [
+     "temple",
+     "Shiva",
+     "Vijayanagara",
+     "chariot"
+    ],
+    "crowd": "Busy during the annual fair",
+    "duration": "30-45 min",
+    "overview": "A Dravidian-style Shiva temple in Hiriyur on the Vedavathi river, with a tall gopura and murals on the entrance hall ceiling showing scenes from the Shiva Purana and the Ramayana.",
+    "whyFamous": "Devotees call it a Dakshina Kashi. The legend says Shiva appeared as the cylindrical grinding stone worshipped by the devotee Hema Reddy Mallamma, who could no longer walk to Varanasi.",
+    "bestTime": "Around the Teru Malleshwara Jatra, a week-long fair after the full moon of Magha (January-February, per Wikipedia).",
+    "history": "Wikipedia's Hiriyur article calls it a 500+ year old Shiva temple; the temple article places it around 1466 in the Vijayanagara era and lists it as a state-protected monument.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hiriyur",
+    "notes": "The fair date comes from an article marked 'citation needed'. Karnataka Tourism and the blog also list the temple. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Teru Malleshwara Temple Hiriyur",
+    "nearby": [
+     "vani-vilasa-sagara",
+     "gayatri-jalashaya",
+     "maradihalli-pillow-lava"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rear_view_of_the_Teru_Malleshvara_temple_at_Hiriyur.JPG",
+     "caption": "Rear view of the Teru Malleshvara temple"
+    }
+   ]
+  },
+  {
+   "id": "maradihalli-pillow-lava",
+   "destinationId": "hiriyur-hosadurga",
+   "fields": {
+    "name": "Maradihalli Pillow Lava (National Geological Monument)",
+    "area": "Maradihalli, near Hiriyur",
+    "circuit": "Hiriyur and the Vedavathi",
+    "tags": [
+     "geology",
+     "monument",
+     "pillow lava"
+    ],
+    "crowd": "Almost never visited",
+    "duration": "30-45 min",
+    "overview": "Rock outcrops of pillow lava near Maradihalli village, between Chitradurga and Hiriyur, declared a National Geological Monument by the Geological Survey of India.",
+    "whyFamous": "Pillow lavas form when lava erupts underwater, and the outcrop is protected to promote geotourism. Karnataka Tourism estimates the rocks at about 2.5 billion years old, and the blog says they were first recognised by Dr C. S. Pichamuthu.",
+    "bestTime": "Daylight, cooler months.",
+    "notes": "Wikipedia spells the village Mardihalli (Hiriyur article) and Maradihalli (Chitradurga article); the exact spot is not described, so ask locally or use the map pin. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Maradihalli pillow lava Hiriyur",
+    "nearby": [
+     "teru-malleshwara-temple-hiriyur",
+     "vani-vilasa-sagara"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "gayatri-jalashaya",
+   "destinationId": "hiriyur-hosadurga",
+   "fields": {
+    "name": "Gayatri Jalashaya (Kariyala)",
+    "area": "Kariyala, Hiriyur taluk",
+    "circuit": "Hiriyur and the Vedavathi",
+    "tags": [
+     "reservoir",
+     "hills",
+     "lake"
+    ],
+    "crowd": "Quiet",
+    "duration": "45-60 min",
+    "overview": "A small reservoir on the Suvarnamukhi, a tributary of the Vedavathi, among rocky hills in Hiriyur taluk near Kariyala village.",
+    "whyFamous": "A low-key spot for a picnic or sunset in a dry region.",
+    "bestTime": "After the monsoon, when the reservoir is full.",
+    "notes": "Only Karnataka Tourism and one travel blog name this place; the blog says about 26 km southwest of Hiriyur. Water levels and access change; check locally.",
+    "mapQuery": "Gayatri Jalashaya Kariyala Hiriyur",
+    "nearby": [
+     "vani-vilasa-sagara",
+     "teru-malleshwara-temple-hiriyur"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "halu-rameshwara-temple",
+   "destinationId": "hiriyur-hosadurga",
+   "fields": {
+    "name": "Halu Rameshwara Temple",
+    "area": "Narasipura, near Hosadurga",
+    "circuit": "Hosadurga",
+    "tags": [
+     "temple",
+     "Shiva",
+     "Ramayana",
+     "forest"
+    ],
+    "crowd": "Busy on Shivaratri and festival days",
+    "duration": "45-60 min",
+    "overview": "A Shiva temple in the hills northeast of Hosadurga, where tradition says Rama installed the lingam. Karnataka travel pages describe a well or pond whose water is called milky.",
+    "whyFamous": "Local belief links the temple to the Ramayana and to a wishing well; Wikipedia notes that the highest point of Hosadurga taluk, 1,118 m, is near Halurameshwara village.",
+    "bestTime": "Shivaratri and the cooler months; the road and area are hilly and forested.",
+    "notes": "Accounts of the Ganga shrine and the name 'Halu' (milk) vary among travel pages and are legend, not history. The blog says about 12 km northeast of Hosadurga. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Halu Rameshwara Temple Hosadurga",
+    "nearby": [
+     "dasaratha-rameshwara-temple",
+     "hosadurga-hill-fort"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "dasaratha-rameshwara-temple",
+   "destinationId": "hiriyur-hosadurga",
+   "fields": {
+    "name": "Dasaratha Rameshwara Temple (Doddavajra)",
+    "area": "Near Doddavajra, Hosadurga taluk",
+    "circuit": "Hosadurga",
+    "tags": [
+     "temple",
+     "Ramayana",
+     "cave",
+     "spring"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 min",
+    "overview": "A Ramayana-linked Shiva shrine in a cleft of a hill with a natural water source, said to have been built by King Dasaratha.",
+    "whyFamous": "Local legend links it to Dasaratha atoning for the death of Shravana.",
+    "bestTime": "Cooler months.",
+    "notes": "Known only from a blog and travel-guide search results, so treated as low confidence. The blog places it at Doddavajra; check access and the exact spot locally.",
+    "mapQuery": "Dasaratha Rameshwara Temple Hosadurga",
+    "nearby": [
+     "halu-rameshwara-temple",
+     "hosadurga-hill-fort"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "hosadurga-hill-fort",
+   "destinationId": "hiriyur-hosadurga",
+   "fields": {
+    "name": "Hosadurga Hill Fort (Bhairappana Betta)",
+    "area": "Hosadurga town",
+    "circuit": "Hosadurga",
+    "tags": [
+     "fort",
+     "hill",
+     "Nayaka"
+    ],
+    "crowd": "Almost no visitors",
+    "duration": "1 hour",
+    "overview": "A ruined hill fort on the hill above Hosadurga town, locally called Bhairappana Betta.",
+    "whyFamous": "Hosadurga ('New Fort') takes its name from the fort.",
+    "bestTime": "October to February is the most comfortable time; the region is semi-arid and summer afternoons are hot.",
+    "history": "The hill fort on Bhairappana Betta was built by Chikkanna Nayaka in 1676 for the Chitradurga Nayakas; the settlement was later taken by Hyder Ali, and Hosadurga became a proper taluk in July 1902.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hosadurga",
+    "notes": "Sparse sources; condition and access unknown. Ask locally.",
+    "mapQuery": "Hosadurga hill fort Bhairappana Betta",
+    "nearby": [
+     "halu-rameshwara-temple",
+     "dasaratha-rameshwara-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "brahmagiri-edict-chitradurga",
+   "destinationId": "molakalmuru-challakere",
+   "fields": {
+    "name": "Brahmagiri Ashokan Edict and Megalithic Site",
+    "area": "Brahmagiri, Molakalmuru taluk",
+    "circuit": "Ashoka sites",
+    "tags": [
+     "edict",
+     "Ashoka",
+     "archaeology",
+     "megalithic",
+     "ASI"
+    ],
+    "crowd": "Almost no visitors",
+    "duration": "1-1.5 hours",
+    "overview": "A protected Ashokan Minor Rock Edict site at the foot of Brahmagiri hill, beside an ASI-fenced megalithic burial ground with dolmens.",
+    "whyFamous": "Brahmagiri holds Minor Rock Edicts 1 and 2 of Ashoka in Brahmi script and Prakrit; Wikipedia calls Brahmagiri the ancient site of Ishila, a provincial capital. A visitor blog describes it as one of the best-preserved Ashokan edicts in Karnataka.",
+    "bestTime": "Cooler months and mornings; fields may be wet after rain.",
+    "history": "Wikipedia's district and Molakalmuru articles say Brahmagiri was an Ashokan provincial capital (Ishila) where his earliest edicts in Prakrit with Kannada words were found.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Molakalmuru",
+    "notes": "A 2014 blog says an ASI caretaker may guide; do not rely on this. The megalithic age is quoted differently by sources, so no date is given. Sites are in a remote area; carry water and check access.",
+    "mapQuery": "Brahmagiri Ashoka edict Molakalmuru",
+    "nearby": [
+     "siddapura-edicts",
+     "jatinga-rameshwara"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:3rd_century_BCE_Asoka_rock_edict,_Brahmi_script,_Brahmagiri_(Isila),_Chitradurga,_Karnataka_2.jpg",
+     "caption": "Ashokan rock edict in Brahmi script at Brahmagiri"
+    }
+   ]
+  },
+  {
+   "id": "siddapura-edicts",
+   "destinationId": "molakalmuru-challakere",
+   "fields": {
+    "name": "Ashoka Siddapura Edicts",
+    "area": "Siddapura, Molakalmuru taluk",
+    "circuit": "Ashoka sites",
+    "tags": [
+     "edict",
+     "Ashoka",
+     "ASI",
+     "Ramayana"
+    ],
+    "crowd": "Almost no visitors",
+    "duration": "45-60 min",
+    "overview": "Ashokan Minor Rock Edicts 1 and 2 on a cluster of boulders in fields, a short walk from Siddapura village and about 1 km from Brahmagiri.",
+    "whyFamous": "One of three edict sites within about 5 km: Brahmagiri, Siddapura and Jatinga-Rameshwara. Wikipedia's Molakalmuru article also mentions a nearby hillock, Ramagiri, with Ramayana links and a Rameshwara temple dated 926 CE.",
+    "bestTime": "Cooler months and mornings.",
+    "notes": "A 2014 visitor blog says the Siddapura edicts are small and disturbed and a guide helps in finding them; check locally.",
+    "mapQuery": "Ashoka Siddapura edicts Molakalmuru",
+    "nearby": [
+     "brahmagiri-edict-chitradurga",
+     "jatinga-rameshwara"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "jatinga-rameshwara",
+   "destinationId": "molakalmuru-challakere",
+   "fields": {
+    "name": "Jatinga-Rameshwara Temple and Edict",
+    "area": "Devasamudra, Molakalmuru taluk",
+    "circuit": "Ashoka sites",
+    "tags": [
+     "temple",
+     "hill",
+     "edict",
+     "Ramayana"
+    ],
+    "crowd": "Almost no visitors",
+    "duration": "1 hour",
+    "overview": "A rocky hill with a Rameshwara temple on top, where tradition says Rama worshipped Shiva. An Ashokan Minor Rock Edict is engraved on the ground in front of the staircase to the temple.",
+    "whyFamous": "The third of the Ashokan sites in the group; Wikipedia's Molakalmuru article places Jatinga-Rameshwara hill in Devasamudra village, about 3 km from Rampura.",
+    "bestTime": "Cooler months; the climb is on rock steps.",
+    "notes": "Distances differ between sources. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Jatinga Rameshwara Temple Molakalmuru",
+    "nearby": [
+     "brahmagiri-edict-chitradurga",
+     "siddapura-edicts"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jatinga_Rameshwara_Ashoka_Minor_Rock_inscription.jpg",
+     "caption": "Ashokan minor rock inscription at Jatinga Rameshwara"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jatinga_Rameshwara_Ashoka_Minor_Rock.jpg",
+     "caption": "Inscribed rock at Jatinga Rameshwara"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "molakalmuru-sarees",
+   "destinationId": "molakalmuru-challakere",
+   "fields": {
+    "name": "Molakalmuru Silk Sarees",
+    "area": "Molakalmuru town",
+    "circuit": "Molakalmuru",
+    "tags": [
+     "crafts",
+     "silk",
+     "handloom",
+     "GI tag"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "The small border town of Molakalmuru is the home of traditional handwoven silk sarees, sometimes called the Karnataka Kanchipuram, that carry a Geographical Indication tag.",
+    "whyFamous": "Visitors can see handloom weaving and buy sarees direct from weavers.",
+    "bestTime": "Any time; weaving continues year-round.",
+    "notes": "Which workshops accept visitors changes; ask locally. The GI tag number given on Wikipedia is not repeated here.",
+    "mapQuery": "Molakalmuru silk sarees weavers",
+    "nearby": [
+     "nunkemale-siddeshwara-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "nunkemale-siddeshwara-temple",
+   "destinationId": "molakalmuru-challakere",
+   "fields": {
+    "name": "Nunkemale Siddeshwara Temple and Kugo Bande",
+    "area": "Molakalmuru taluk",
+    "circuit": "Molakalmuru",
+    "tags": [
+     "temple",
+     "hill",
+     "fair",
+     "echo rock"
+    ],
+    "crowd": "Crowded at the jatre",
+    "duration": "1 hour",
+    "overview": "A well-known temple on Nunkemale hill, where a three-yearly jatre and a three-day yearly fair are held. Wikipedia also mentions a large reservoir and a huge rock called Kugo Bande, the screaming rock, where voices echo.",
+    "whyFamous": "The Wikipedia Molakalmuru article places the Sri Rama temple, reservoir and Kugo Bande in the same region of hills known for custard apples.",
+    "bestTime": "Around the festival or the cooler months.",
+    "notes": "The blog places a Kugo Bande inside Chitradurga Fort instead, so the location of the 'shouting rock' is unclear; Wikipedia's wording is used here. The exact site is vague, so ask locally.",
+    "mapQuery": "Nunkemale Siddeshwara Temple Molakalmuru",
+    "nearby": [
+     "molakalmuru-sarees"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "nayakanahatti-thipperudraswamy",
+   "destinationId": "molakalmuru-challakere",
+   "fields": {
+    "name": "Nayakanahatti Thipperudraswamy Temple",
+    "area": "Nayakanahatti, Challakere taluk",
+    "circuit": "Challakere",
+    "tags": [
+     "temple",
+     "pilgrimage",
+     "festival",
+     "math"
+    ],
+    "crowd": "Very crowded at the jathara",
+    "duration": "45-60 min",
+    "overview": "A pilgrim shrine at Nayakanahatti associated with the saint Guru Thipperudraswamy, the biggest temple draw in Challakere taluk.",
+    "whyFamous": "Karnataka Tourism says it is the seat of a 16th-century saint and holds a chariot festival (jathara) in February or March; Wikipedia lists it first among Challakere's spiritual places.",
+    "bestTime": "February-March for the jathara; very crowded then.",
+    "notes": "The blog dates the saint to the 15th/16th century. Distances are given as 35-45 km from Chitradurga. Opening hours, fees and closures change; check locally before you go.",
+    "mapQuery": "Nayakanahatti Thipperudraswamy Temple Challakere",
+    "nearby": [
+     "molakalmuru-sarees"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nayakanahatti_temple_horamatha.jpg",
+     "caption": "Temple at Nayakanahatti"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  }
+ ]
+}
