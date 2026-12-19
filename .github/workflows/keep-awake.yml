@@ -1,0 +1,30 @@
+name: Keep API awake
+# Render's free instance sleeps after ~15 minutes without traffic, and the next request then waits 50 s or more.
+# This pings the health endpoint every 5 minutes so it stays warm. The URL comes from the repository variable
+# API_BASE_URL (the same one the Pages build uses); nothing is hardcoded here. If the variable is unset, the job
+# does nothing. GitHub may start scheduled runs a few minutes late and pauses them after 60 days without repo activity.
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: keep-awake
+  cancel-in-progress: true
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      API_BASE_URL: ${{ vars.API_BASE_URL }}
+    steps:
+      - name: Ping /actuator/health
+        run: |
+          if [ -z "$API_BASE_URL" ]; then
+            echo "API_BASE_URL is not set; nothing to ping."
+            exit 0
+          fi
+          # A sleeping instance can take about a minute to answer, so allow a long timeout and retry once.
+          curl --silent --show-error --fail --max-time 90 --retry 2 --retry-delay 10 --retry-all-errors \
+            --output /dev/null --write-out "health status: %{http_code}, %{time_total}s\n" \
+            "${API_BASE_URL%/}/actuator/health"
