@@ -1,0 +1,443 @@
+[
+ {
+  "name": "Siddaganga Matha",
+  "altNames": [],
+  "taluk": "Tumakuru",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Siddaganga_Matha"
+ },
+ {
+  "name": "Kaidala Chennakeshava Temple",
+  "altNames": [],
+  "taluk": "Tumakuru",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://tumkur.nic.in/?p=2811"
+ },
+ {
+  "name": "Gubbi Gosala Channabasaveshwara Temple and Chidambarashrama",
+  "altNames": [],
+  "taluk": "Gubbi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gubbi"
+ },
+ {
+  "name": "Devarayanadurga",
+  "altNames": [],
+  "taluk": "Tumakuru",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Devarayanadurga"
+ },
+ {
+  "name": "Namada Chilume",
+  "altNames": [],
+  "taluk": "Tumakuru",
+  "kind": "other",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Namada_Chilume"
+ },
+ {
+  "name": "Mandaragiri Jain Hill (Basadi Betta)",
+  "altNames": [],
+  "taluk": "Tumakuru",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mandaragiri"
+ },
+ {
+  "name": "Seebi Narasimha Swamy Temple",
+  "altNames": [],
+  "taluk": "Sira",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Narasimha_Swamy_Temple,_Seebi"
+ },
+ {
+  "name": "Siddarabetta (Koratagere)",
+  "altNames": [],
+  "taluk": "Koratagere",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://tumkur.nic.in/?p=2820"
+ },
+ {
+  "name": "Goravanahalli Mahalakshmi Temple",
+  "altNames": [],
+  "taluk": "Koratagere",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://tumkur.nic.in/?p=2820"
+ },
+ {
+  "name": "Madhugiri Fort",
+  "altNames": [],
+  "taluk": "Madhugiri",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://tumkur.nic.in/?p=2811"
+ },
+ {
+  "name": "Channarayanadurga",
+  "altNames": [],
+  "taluk": "Madhugiri",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Channarayana_Durga"
+ },
+ {
+  "name": "Dandina Maramma Temple",
+  "altNames": [],
+  "taluk": "Madhugiri",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Madhugiri"
+ },
+ {
+  "name": "Jayamangali Blackbuck Conservation Reserve",
+  "altNames": [],
+  "taluk": "Madhugiri",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jayamangali_Blackbuck_Conservation_Reserve"
+ },
+ {
+  "name": "Pavagada Fort",
+  "altNames": [],
+  "taluk": "Pavagada",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://tumkur.nic.in/?p=2820"
+ },
+ {
+  "name": "Pavagada Solar Park (Shakti Sthala)",
+  "altNames": [],
+  "taluk": "Pavagada",
+  "kind": "other",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pavagada_Solar_Park"
+ },
+ {
+  "name": "Nidugal Fort",
+  "altNames": [],
+  "taluk": "Pavagada",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tumkur_district"
+ },
+ {
+  "name": "Sira Fort (Kasturi Rangappa Nayaka Fort)",
+  "altNames": [],
+  "taluk": "Sira",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kasturi_Rangappa_Nayaka_Fort"
+ },
+ {
+  "name": "Malik Rihan Tomb and Juma Masjid, Sira",
+  "altNames": [],
+  "taluk": "Sira",
+  "kind": "other",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mallik_Rehan_Tomb,_Sira"
+ },
+ {
+  "name": "Ibrahim Rauza, Sira",
+  "altNames": [],
+  "taluk": "Sira",
+  "kind": "other",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://tumkur.nic.in/?p=2811"
+ },
+ {
+  "name": "Kallambella Tank",
+  "altNames": [],
+  "taluk": "Sira",
+  "kind": "lake",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kallambella"
+ },
+ {
+  "name": "Hutridurga",
+  "altNames": [],
+  "taluk": "Kunigal",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hutridurga"
+ },
+ {
+  "name": "Huliyurdurga",
+  "altNames": [],
+  "taluk": "Kunigal",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kunigal"
+ },
+ {
+  "name": "Sondalagere Kambada Narasimha Temple",
+  "altNames": [],
+  "taluk": "Kunigal",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hutridurga"
+ },
+ {
+  "name": "Bettada Ranganathaswamy Temple, Kunigal",
+  "altNames": [],
+  "taluk": "Kunigal",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kunigal"
+ },
+ {
+  "name": "Kunigal Lake",
+  "altNames": [],
+  "taluk": "Kunigal",
+  "kind": "lake",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kunigal"
+ },
+ {
+  "name": "Kunigal Narasimha and Hoysala Temples",
+  "altNames": [],
+  "taluk": "Kunigal",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kunigal"
+ },
+ {
+  "name": "Kunigal Stud Farm",
+  "altNames": [],
+  "taluk": "Kunigal",
+  "kind": "other",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kunigal"
+ },
+ {
+  "name": "Shimsha Marconahalli Dam",
+  "altNames": [],
+  "taluk": "Kunigal",
+  "kind": "dam",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kunigal"
+ },
+ {
+  "name": "Yedeyur Siddalingeshwara Temple",
+  "altNames": [],
+  "taluk": "Kunigal",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kunigal"
+ },
+ {
+  "name": "Amruturu Chennakeshava and Someshvara Temples",
+  "altNames": [],
+  "taluk": "Kunigal",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kunigal"
+ },
+ {
+  "name": "Kalleshwara Temple, Aralaguppe",
+  "altNames": [],
+  "taluk": "Tiptur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kalleshvara_Temple,_Aralaguppe"
+ },
+ {
+  "name": "Chennakeshava Temple, Aralaguppe",
+  "altNames": [],
+  "taluk": "Tiptur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Aralaguppe"
+ },
+ {
+  "name": "Chennakeshava Temple, Turuvekere",
+  "altNames": [],
+  "taluk": "Turuvekere",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Turuvekere"
+ },
+ {
+  "name": "Gangadhareshwara Temple, Turuvekere",
+  "altNames": [],
+  "taluk": "Turuvekere",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://tumkur.nic.in/?p=2811"
+ },
+ {
+  "name": "Moole Shankareshwara Temple, Turuvekere",
+  "altNames": [],
+  "taluk": "Turuvekere",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://tumkur.nic.in/?p=2811"
+ },
+ {
+  "name": "Nonavinakere",
+  "altNames": [],
+  "taluk": "Tiptur",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nonavinakere"
+ },
+ {
+  "name": "Borana Kanive Dam",
+  "altNames": [],
+  "taluk": "Chikkanayakanahalli",
+  "kind": "dam",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://sateesh-mane.blogspot.com/2010/09/borankanive.html"
+ },
+ {
+  "name": "Yoga Narasimha Temple Devarayanadurga",
+  "altNames": [],
+  "taluk": "Tumakuru",
+  "kind": "temple",
+  "status": "merged-into:devarayanadurga",
+  "reason": "Same hill complex",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Devarayanadurga"
+ },
+ {
+  "name": "Madhugiri Monolithic Hill",
+  "altNames": [],
+  "taluk": "Madhugiri",
+  "kind": "hill",
+  "status": "merged-into:madhugiri-fort",
+  "reason": "Same hill as the fort",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Madhugiri"
+ },
+ {
+  "name": "Shivagange",
+  "altNames": [],
+  "taluk": "Nelamangala (Bengaluru Rural)",
+  "kind": "hill",
+  "status": "left-out",
+  "reason": "Not in Tumakuru district",
+  "sourceUrl": "https://ssahe.edu.in/ssdc/in-and-around-tumakuru.html"
+ },
+ {
+  "name": "Nijagal Betta / Siddara Betta (Dobbaspet)",
+  "altNames": [],
+  "taluk": "Nelamangala (Bengaluru Rural)",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "Listed under Bengaluru Rural district portal",
+  "sourceUrl": "https://bangalorerural.nic.in/en/tourist-place/nijgal-siddara-betta/"
+ },
+ {
+  "name": "Theetha Reservoir",
+  "altNames": [],
+  "taluk": "Koratagere",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "Only a village page found; no reservoir confirmed",
+  "sourceUrl": "https://villageinfo.in/karnataka/tumakuru/koratagere/theetha/"
+ },
+ {
+  "name": "Pavagada Shani Mahatma Temple",
+  "altNames": [],
+  "taluk": "Pavagada",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "No founding facts beyond a one-line mention; covered in Pavagada Fort notes",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pavagada"
+ },
+ {
+  "name": "Gubbi Gosala Siddeshwara Temple",
+  "altNames": [],
+  "taluk": "Gubbi",
+  "kind": "temple",
+  "status": "merged-into:gubbi-gosala-channabasaveshwara-temple",
+  "reason": "Same Gubbi Gosala temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gubbi"
+ },
+ {
+  "name": "Honnavalli",
+  "altNames": [],
+  "taluk": "Tiptur",
+  "kind": "village",
+  "status": "left-out",
+  "reason": "Wikipedia page has no temple or visit information",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Honnavalli"
+ },
+ {
+  "name": "Hagalavadi / Chikkanayakanahalli palegar seat",
+  "altNames": [],
+  "taluk": "Chikkanayakanahalli",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "Only dynasty history, no visitable site named",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hagalavadi"
+ },
+ {
+  "name": "Kairigiri Hills",
+  "altNames": [],
+  "taluk": "unknown",
+  "kind": "hill",
+  "status": "left-out",
+  "reason": "One mention with no location",
+  "sourceUrl": "https://ssahe.edu.in/ssdc/in-and-around-tumakuru.html"
+ },
+ {
+  "name": "Mallinatha Jain Basti, Madhugiri",
+  "altNames": [],
+  "taluk": "Madhugiri",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Named on district portal with no details",
+  "sourceUrl": "https://tumkur.nic.in/?p=2820"
+ },
+ {
+  "name": "Kenkere, Huliyar",
+  "altNames": [],
+  "taluk": "Chikkanayakanahalli",
+  "kind": "village",
+  "status": "left-out",
+  "reason": "No tourist information found",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Huliyar"
+ }
+]
