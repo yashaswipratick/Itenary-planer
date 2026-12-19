@@ -1,0 +1,600 @@
+{
+  "destinations": [
+    {
+      "id": "davanagere-harihar",
+      "fields": {
+        "name": "Davanagere and Harihar",
+        "country": "India",
+        "state": "Karnataka",
+        "district": "Davanagere",
+        "tagline": "A Hoysala temple on the Tungabhadra and the city sights of Davanagere",
+        "summary": "The east of the district: the Hoysala Harihareshwara Temple at Harihar, Kondajji lake, the Durgambika and Anjaneya temples, the Glass House and Kundavada lake in Davanagere city, and the Chola-style Kalleshwara temple at Betur.",
+        "bestTime": "October to February is cooler. The Durgambika jatre is held every two years in March-April.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Davanagere_district"
+      },
+      "heroPhoto": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoysala_Empire's_Magnificent_arcitectural_site_in_Davangere.jpg",
+        "caption": "Harihareshwara Temple, Harihar"
+      }
+    },
+    {
+      "id": "channagiri-honnali",
+      "fields": {
+        "name": "Channagiri, Honnali and Nyamathi",
+        "country": "India",
+        "state": "Karnataka",
+        "district": "Davanagere",
+        "tagline": "A giant medieval tank, a stepped pushkarani and Tungabhadra pilgrim towns",
+        "summary": "The west of the district: Shanti Sagara, the Santebennur pushkarani and the hill fort at Channagiri, then Honnali (the Raghavendra mutt and Hirekalmatha), the Kuruve river island, the hill temple of Thirtha Rameshwara, Belagutti and the windmill country around Nyamathi.",
+        "bestTime": "Post-monsoon (September to December) for water and green hills; the Honnali aradhana is in August.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Davanagere_district"
+      },
+      "heroPhoto": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Shanthi_Sagar_(Soole_Kere)_ಸೂಳೆ_ಕೆರೆ_near_channagiri,davengere_karnataka.JPG",
+        "caption": "Shanti Sagara (Sulekere)"
+      }
+    },
+    {
+      "id": "jagalur-rangayyanadurga",
+      "fields": {
+        "name": "Jagalur and Rangayyanadurga",
+        "country": "India",
+        "state": "Karnataka",
+        "district": "Davanagere",
+        "tagline": "Home of the four-horned antelope",
+        "summary": "Jagalur taluk in the north-west of the district holds the Rangayyanadurga Wildlife Sanctuary, protecting the four-horned antelope.",
+        "bestTime": "October to March, in the dry season.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Rangayyanadurga_Four–horned_antelope_Wildlife_Sanctuary"
+      },
+      "heroPhoto": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Four-horned_Antelope_Tetracerus_quadricornis_by_Raju_Kasambe_DSCN3810_05.jpg",
+        "caption": "A four-horned antelope (species photo taken at Tadoba, Maharashtra, not at this sanctuary)"
+      }
+    }
+  ],
+  "places": [
+    {
+      "id": "harihareshwara-temple-harihar",
+      "destinationId": "davanagere-harihar",
+      "fields": {
+        "name": "Harihareshwara Temple",
+        "area": "Harihar",
+        "circuit": "Harihar and Kondajji",
+        "tags": [
+          "temple",
+          "Hoysala",
+          "Tungabhadra",
+          "heritage"
+        ],
+        "crowd": "Moderate; busier on festival days",
+        "duration": "1 hour",
+        "overview": "A Hoysala-era temple on the Tungabhadra bank at Harihar. The main image is Harihara, a single figure that is half Shiva and half Vishnu. The temple is built of soapstone, with a large open hall of lathe-turned pillars laid out in a staggered square plan.",
+        "whyFamous": "It is the best-known monument of Harihar and a good example of Hoysala temple work in the plains. Visitors come for the polished pillars of the mantapa, the old Kannada inscriptions and hero stones kept in the compound, and the legend of Harihara defeating the demon Guha.",
+        "bestTime": "October to February is the most comfortable season for Davanagere district; summers are hot.",
+        "notes": "The Wikipedia article gives no opening hours, festival dates or protection status. A town listing also names Raghavendra Swamy and Banashankari temples on the riverbank. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Harihareshwara Temple, Harihar, Karnataka",
+        "nearby": [
+          "kondajji-lake"
+        ],
+        "history": "Wikipedia says the temple was built by Polalva, a commander and minister of the Hoysala king Vira Narasimha II, around 1223-1224 CE, and that Soma, a commander of Narasimha III, made additions in 1268 CE. The original tower over the shrine is missing and a modern brick-and-mortar tower replaced it. Kannada inscriptions and hero stones are preserved in the premises. Local legend ties the site to Harihara's victory over the demon Guha.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Harihareshwara_Temple"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoysala_Empire's_Magnificent_arcitectural_site_in_Davangere.jpg",
+          "caption": "The temple and its open mantapa"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harihareshwara_Temple,_Harihar,_Karnataka,_India.jpg",
+          "caption": "Pillared mantapa interior"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inner_mantapa_with_lathe_turned_pillars_in_the_Harihareshwara_temple_at_Harihar.JPG",
+          "caption": "Inner mantapa with lathe-turned pillars"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiling_relief_in_outer_mantapa_in_the_Harihareshwara_temple_at_Harihar.JPG",
+          "caption": "Ceiling relief in the outer mantapa"
+        }
+      ]
+    },
+    {
+      "id": "kondajji-lake",
+      "destinationId": "davanagere-harihar",
+      "fields": {
+        "name": "Kondajji Lake",
+        "area": "Kondajji, Harihar taluk",
+        "circuit": "Harihar and Kondajji",
+        "tags": [
+          "lake",
+          "picnic",
+          "hill",
+          "birdwatching"
+        ],
+        "crowd": "Low on weekdays; local picnickers on weekends",
+        "duration": "1-2 hours",
+        "overview": "Kondajji is a village in Harihar taluk with a lake running through its centre and minor hills around it. It is a quiet picnic spot a short drive from Davanagere city.",
+        "whyFamous": "Wikipedia calls Kondajji a picnic spot and a major scout and guide training centre in south India. A travel blogger who visited describes a normal lake with a bund and a nearby hill suited to a mild hike, and suggests boating could be added.",
+        "bestTime": "Post-monsoon months (September to December) when the lake is fuller.",
+        "notes": "Wikipedia places Kondajji about 13 km from Davanagere city; the eNidhi blog gives about 20 km. Facilities are minimal, so carry water. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Kondajji lake, Davanagere district, Karnataka",
+        "nearby": [
+          "harihareshwara-temple-harihar"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "durgambika-temple-davanagere",
+      "destinationId": "davanagere-harihar",
+      "fields": {
+        "name": "Durgambika Temple",
+        "area": "Davanagere city centre",
+        "circuit": "Davanagere city",
+        "tags": [
+          "temple",
+          "goddess",
+          "festival"
+        ],
+        "crowd": "Busy on Tuesdays, Fridays and during the jatre",
+        "duration": "45 minutes",
+        "overview": "Sri Durgambika is the city goddess of Davanagere, worshipped in a temple in the central Shivaji Nagar area. The goddess is worshipped in the form of a sacred stone.",
+        "whyFamous": "The temple is the spiritual heart of the city and is known for its biennial jatre (fair) of about ten days in March and April, and for Navaratri celebrations.",
+        "bestTime": "The jatre is in March-April and Navaratri in September-October; at other times it is a short, quiet visit.",
+        "notes": "Sources disagree on timings (one says open 24 hours, another 6 to 10 AM), so check locally. Jatre dates come from a travel listing and should be confirmed.",
+        "mapQuery": "Sri Durgambika Temple, Davanagere",
+        "nearby": [
+          "davanagere-glass-house",
+          "kundavada-lake-davanagere",
+          "anjaneya-swamy-temple-davanagere"
+        ],
+        "history": "A temple listing says the temple was built in 1932, and that a stone brought from Dugatti village about 200 years earlier was already being worshipped as the goddess.",
+        "historySourceUrl": "https://temple.yatradham.org/temple/shri-durgambika-temple"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "kundavada-lake-davanagere",
+      "destinationId": "davanagere-harihar",
+      "fields": {
+        "name": "Kundavada Lake",
+        "area": "Davanagere outskirts",
+        "circuit": "Davanagere city",
+        "tags": [
+          "lake",
+          "sunset",
+          "birdwatching"
+        ],
+        "crowd": "Low",
+        "duration": "1 hour",
+        "overview": "A lake on the outskirts of Davanagere, listed by Karnataka Tourism as a place for evening walks, birdwatching and watching the sunset.",
+        "whyFamous": "It is the easiest nature stop from Davanagere city and is named on the district's official tourism page and in Wikipedia's Davanagere article.",
+        "bestTime": "Evenings, October to February.",
+        "notes": "Karnataka Tourism gives no distance or facilities. Water levels vary by season. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Kundavada Kere, Davanagere",
+        "nearby": [
+          "durgambika-temple-davanagere",
+          "davanagere-glass-house"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "davanagere-glass-house",
+      "destinationId": "davanagere-harihar",
+      "fields": {
+        "name": "Davanagere Glass House",
+        "area": "Davanagere city",
+        "circuit": "Davanagere city",
+        "tags": [
+          "garden",
+          "park",
+          "family"
+        ],
+        "crowd": "Moderate on weekends",
+        "duration": "1 hour",
+        "overview": "A glass-roofed garden building in Davanagere, used for horticultural shows and public events. A travel blogger compares it to the Lalbagh glass house in Bengaluru.",
+        "whyFamous": "It is the city's main garden attraction, with lawns and a children's play area around the glass building.",
+        "bestTime": "Daytime; October to February is pleasant.",
+        "notes": "The eNidhi blog (May 2022) reports an entry fee of Rs 20 per person and Rs 100 for a camera, and a dry lake behind it that was being rebuilt, so fees and condition may have changed. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Glass House, Davanagere",
+        "nearby": [
+          "durgambika-temple-davanagere",
+          "kundavada-lake-davanagere"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:HBPA_N_1107_Davanagere_Glass_House.jpg",
+          "caption": "The glass house building"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "anjaneya-swamy-temple-davanagere",
+      "destinationId": "davanagere-harihar",
+      "fields": {
+        "name": "Sri Anjaneya Swamy Temple",
+        "area": "Davanagere city",
+        "circuit": "Davanagere city",
+        "tags": [
+          "temple",
+          "Hanuman"
+        ],
+        "crowd": "Busy on Saturdays",
+        "duration": "30 minutes",
+        "overview": "A prominent Hanuman temple in the city that Karnataka Tourism describes as revered and drawing devotees from across the region.",
+        "whyFamous": "It is one of the two city temples named on the district's tourism page, along with the Durgambika temple.",
+        "bestTime": "Saturdays are the main day for Hanuman worship; mornings are quieter.",
+        "notes": "The Karnataka Tourism page gives no street address, history or timings, so use a map search and ask locally. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Sri Anjaneya Swamy Temple, Davanagere",
+        "nearby": [
+          "durgambika-temple-davanagere"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "betur-kalleshwara-temple",
+      "destinationId": "davanagere-harihar",
+      "fields": {
+        "name": "Betur Kalleshwara Temple",
+        "area": "Betur, near Davanagere",
+        "circuit": "Davanagere city",
+        "tags": [
+          "temple",
+          "Shiva",
+          "heritage",
+          "architecture"
+        ],
+        "crowd": "Very low",
+        "duration": "45 minutes",
+        "overview": "An old Shiva temple at Betur, about 6 km from Davanagere on the Jagalur road. Its stepped tower has a square top with one window motif on each side. The ceiling of the later hall carries a panel of Shiva as Gajasamhara with the eight directional guardians.",
+        "whyFamous": "Puratattva describes it as a Chola-style temple in Kannada territory, unusual in a region of Chalukya and Hoysala temples. It also has Saraswati and Sapta-matrika sculptures and hero stones in the compound.",
+        "bestTime": "Daytime, October to February.",
+        "notes": "Puratattva gives no precise date, only a broad early-period assignment, so no history is stated here. The temple is a lesser-known stop; ask locally for the key. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Kalleshwara Temple, Betur, Davanagere",
+        "nearby": []
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "shanti-sagara-sulekere",
+      "destinationId": "channagiri-honnali",
+      "fields": {
+        "name": "Shanti Sagara (Sulekere)",
+        "area": "Channagiri taluk",
+        "circuit": "Channagiri",
+        "tags": [
+          "lake",
+          "reservoir",
+          "scenic",
+          "irrigation"
+        ],
+        "crowd": "Low",
+        "duration": "1-2 hours",
+        "overview": "A huge reservoir in Channagiri taluk, also called Sulekere. Wikipedia calls it the second largest built lake in Asia, with a surface area of about 2,651 ha. Hills rise from its shore and small shrines stand at the water edge.",
+        "whyFamous": "The size of the water and the hill-backed views make it the district's best-known scenic spot, and it supplies irrigation and drinking water to Chitradurga.",
+        "bestTime": "Post-monsoon (September to December) for a full lake.",
+        "notes": "Wikipedia says there are fears the lake could dry up in drought years. The eNidhi blog places it about 60 km from Davanagere and mentions viewpoints. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Shanthi Sagara Sulekere, Channagiri",
+        "nearby": [
+          "santebennur-pushkarani",
+          "channagiri-fort"
+        ],
+        "history": "Wikipedia says the tank was built in 1128 (elsewhere in the article, in the 11th or 12th century), over three years, and credits Princess Shantava by tradition. It is held by an embankment about 290 m long with two sluices, Sidda and Basava, and irrigates about 1,900 ha. Karnataka Tourism calls it one of Asia's largest irrigation tanks, built in the 12th century.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Shanti_Sagara"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Shanthi_Sagar_(Soole_Kere)_ಸೂಳೆ_ಕೆರೆ_near_channagiri,davengere_karnataka.JPG",
+          "caption": "Shanti Sagara and the hills beside it"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shanthi_Sagar_(Soole_Kere)_ಸೂಳೆ_ಕೆರೆ_near_channagiri,davengere_karnataka.JPG",
+          "caption": "Shoreline shrine on the lake"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_Shanthi_Sagar_(Soole_Kere)_ಸೂಳೆ_ಕೆರೆ_near_channagiri,davengere_karnataka.JPG",
+          "caption": "Lakeside shrine and jetty"
+        }
+      ]
+    },
+    {
+      "id": "santebennur-pushkarani",
+      "destinationId": "channagiri-honnali",
+      "fields": {
+        "name": "Santebennur Pushkarani",
+        "area": "Santebennur, Channagiri taluk",
+        "circuit": "Channagiri",
+        "tags": [
+          "stepped tank",
+          "heritage",
+          "Nayaka",
+          "architecture"
+        ],
+        "crowd": "Low",
+        "duration": "1 hour",
+        "overview": "A large granite stepped tank at Santebennur with a pillared Vasanta Mantapa in the middle. The tank is about 76 m by 73 m and more than 9 m deep, and six of its original eight corner towers remain.",
+        "whyFamous": "The tank is a rare, well-kept example of Palegar-era water architecture, with a central tower and a 17th-century rest house for travellers beside it.",
+        "bestTime": "Daytime; October to February.",
+        "notes": "The Wikipedia article carries a citation warning, so dimensions are approximate. A blogger saw repair work in progress in 2022. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Santebennur Pushkarini, Channagiri",
+        "nearby": [
+          "shanti-sagara-sulekere",
+          "channagiri-fort"
+        ],
+        "history": "Wikipedia says a local palegar, Kenga Hanumantappa Nayaka, built the pond in the 16th century, and that the Musafirkhana rest house nearby (about 46 m by 12 m) was built in the 17th century by Ranadullakhan, a Bijapur army commander.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Santhebennur_Pushkarini"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "channagiri-fort",
+      "destinationId": "channagiri-honnali",
+      "fields": {
+        "name": "Channagiri Fort",
+        "area": "Channagiri town",
+        "circuit": "Channagiri",
+        "tags": [
+          "fort",
+          "hill",
+          "viewpoint"
+        ],
+        "crowd": "Very low",
+        "duration": "1 hour",
+        "overview": "A small hill fort west of Channagiri town on a hill about 200 feet high. It has two rubble walls with moats and a north-facing gate, and a Ranganatha temple sits at the top.",
+        "whyFamous": "The reward is the all-round view from the top of the hill. A blogger calls it nothing exceptional but notes the 360-degree view.",
+        "bestTime": "Early morning or late afternoon, October to February.",
+        "notes": "The hilltop has the Bete-Ranganatha temple, with a small shrine to Bhutappa nearby. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Channagiri Fort, Davanagere district",
+        "nearby": [
+          "shanti-sagara-sulekere",
+          "santebennur-pushkarani"
+        ],
+        "history": "Wikipedia says the fort was built around 1770, while also saying Rani Chennamma of Keladi (1672-1697) fortified the hill and the town was named after her; the dates do not match, so the founding is uncertain.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Channagiri"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_Channagiri_,_Davangere_District.jpg",
+          "caption": "The fort hill seen from the plain"
+        }
+      ]
+    },
+    {
+      "id": "raghavendra-swamy-mutt-honnali",
+      "destinationId": "channagiri-honnali",
+      "fields": {
+        "name": "Raghavendra Swamy Mutt, Honnali",
+        "area": "Honnali town",
+        "circuit": "Honnali and Nyamathi",
+        "tags": [
+          "mutt",
+          "pilgrimage",
+          "Tungabhadra"
+        ],
+        "crowd": "Very busy at the August aradhana",
+        "duration": "1 hour",
+        "overview": "A riverside mutt in Honnali on the Tungabhadra, known as the Second Mantralaya. It is the town's best-known landmark.",
+        "whyFamous": "Pilgrims come for the saint Raghavendra Swami's yearly aradhana, a three-day event with special pujas, a car festival and discourses.",
+        "bestTime": "Second week of August (Shravana Krishnapaksha) for the aradhana; otherwise any time.",
+        "notes": "Expect crowds and heavy accommodation demand around the aradhana; dates move each year. Ruins of a fort and a palatial structure are reported on the opposite (left) bank of the river. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Raghavendra Swamy Mutt, Honnali",
+        "nearby": [
+          "hirekalmatha-honnali",
+          "kuruve-gadde-honnali"
+        ],
+        "history": "Deccan Herald says an ancient monastery with a shrine to the sixteenth-century saint of Mantralaya was founded here in 1674, giving the town the name Dwithiya (Second) Mantralaya.",
+        "historySourceUrl": "https://www.deccanherald.com/content/429806/town-holy-rustic-charm.html"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "hirekalmatha-honnali",
+      "destinationId": "channagiri-honnali",
+      "fields": {
+        "name": "Hirekalmatha (Chennappaswamy Mutt)",
+        "area": "Honnali outskirts",
+        "circuit": "Honnali and Nyamathi",
+        "tags": [
+          "mutt",
+          "Veerashaiva",
+          "heritage"
+        ],
+        "crowd": "Low",
+        "duration": "45 minutes",
+        "overview": "A Veerashaiva monastery on the outskirts of Honnali, with a gurukula, an anubhava mantapa and old temples to Chenna Mallikarjuna, Veerabhadra and the goddess Chowdeshwari.",
+        "whyFamous": "Its twelfth-century stone hall is held up by 136 pillars, each carved from a single stone, 10 to 15 ft high.",
+        "bestTime": "Daytime.",
+        "notes": "No second source confirms the date or pillar count. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Hirekalmatha, Honnali",
+        "nearby": [
+          "raghavendra-swamy-mutt-honnali"
+        ],
+        "history": "Deccan Herald calls it a twelfth-century Bruhachila mutt. This is from a single travel article.",
+        "historySourceUrl": "https://www.deccanherald.com/content/429806/town-holy-rustic-charm.html"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "kuruve-gadde-honnali",
+      "destinationId": "channagiri-honnali",
+      "fields": {
+        "name": "Kuruve Gadde (Gadde Rameshwara)",
+        "area": "Honnali taluk",
+        "circuit": "Honnali and Nyamathi",
+        "tags": [
+          "island",
+          "temple",
+          "Tungabhadra",
+          "Ramayana"
+        ],
+        "crowd": "Low",
+        "duration": "1-2 hours",
+        "overview": "Kuruve, or Kuruve Gadde, is a small island formed by two streams of the Tungabhadra, about 10 km from Honnali on the Honnali-Shimoga road. It has a Rameshwara temple linked with the Ramayana, so the island is also called Gadde Rameshwara.",
+        "whyFamous": "A river-island temple setting. The eNidhi blogger calls the area scenic after the monsoon.",
+        "bestTime": "Just after the monsoon; avoid peak flood days.",
+        "notes": "The blog (2022) notes lots of construction, and river levels change access, so check locally. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Kuruve Gadde Rameshwara temple, Honnali",
+        "nearby": [
+          "raghavendra-swamy-mutt-honnali"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "thirtha-rameshwara-honnali",
+      "destinationId": "channagiri-honnali",
+      "fields": {
+        "name": "Thirtha Rameshwara Temple",
+        "area": "Honnali taluk",
+        "circuit": "Honnali and Nyamathi",
+        "tags": [
+          "temple",
+          "Shiva",
+          "hill",
+          "spring"
+        ],
+        "crowd": "Low",
+        "duration": "1-2 hours",
+        "overview": "A hilltop Shiva temple among rocky hillocks in Honnali taluk. The shrine holds a Shivalinga said to have been worshipped by Rama. A small tank called Kashi Ganga is the main attraction, its water said locally to come from Kashi.",
+        "whyFamous": "A quiet forest-hill temple with a perennial water source and an unusual Brahma idol, with a mirror placed so deities can see Brahma's fourth face.",
+        "bestTime": "Post-monsoon, daylight hours.",
+        "notes": "A blog gives the road distance as about 22 km from Honnali via Belagutti and about 39 km from Shivamogga via Savalanga-Nyamathi. The water-source claim is local belief. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Thirtha Rameshwara temple, Honnali",
+        "nearby": [
+          "belagutti-durgambika-temple"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "belagutti-durgambika-temple",
+      "destinationId": "channagiri-honnali",
+      "fields": {
+        "name": "Durgambika Temple, Belagutti",
+        "area": "Belagutti, Honnali taluk",
+        "circuit": "Honnali and Nyamathi",
+        "tags": [
+          "temple",
+          "goddess",
+          "festival",
+          "Chalukya"
+        ],
+        "crowd": "Busy at the October festival",
+        "duration": "45 minutes",
+        "overview": "Belagutti, about 20 km from Honnali, was originally called Belagavathi. Its main attraction is the Durgambika temple, known for its annual festival in October.",
+        "whyFamous": "Deccan Herald says the town's history goes back to the Kalyana Chalukyas, the Hoysalas and the Yadavas.",
+        "bestTime": "October for the annual festivities.",
+        "notes": "Only one article names this temple, and it gives no architecture or dates for it. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Durgambika Temple, Belagutti",
+        "nearby": [
+          "thirtha-rameshwara-honnali"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "nyamathi-town-windmills",
+      "destinationId": "channagiri-honnali",
+      "fields": {
+        "name": "Nyamathi and its windmills",
+        "area": "Nyamathi",
+        "circuit": "Honnali and Nyamathi",
+        "tags": [
+          "town",
+          "windmills",
+          "history",
+          "scenic drive"
+        ],
+        "crowd": "Very low",
+        "duration": "2 hours",
+        "overview": "Nyamathi is the headquarters of the newest taluk of Davanagere district, about 14 km from Honnali. The area around it has several windmills along roads that a blogger says suit SUVs and jeeps.",
+        "whyFamous": "Nyamathi is a trading town founded in the late 18th century under Dewan Purnaiah of Mysore, with a landmark pyate (market extension). Stone age tools were found nearby in the 1880s.",
+        "bestTime": "Post-monsoon, when the hills are green.",
+        "notes": "Wikipedia's infobox gives a different establishment date (1846), so treat the founding date as approximate. The blogger puts the windmills about 70 km from Davanagere on rough roads. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Nyamathi, Davanagere district",
+        "nearby": [],
+        "history": "Wikipedia says the town was founded in the late 18th century during Purnaiah's tenure as Dewan of Mysore, was Honnali taluk's headquarters from 1869 to 1882 and became a taluk headquarters again in 2018. Deccan Herald adds that early stone age tools were found in the area in the 1880s.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Nyamati"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "rangayyanadurga-sanctuary",
+      "destinationId": "jagalur-rangayyanadurga",
+      "fields": {
+        "name": "Rangayyanadurga Four-horned Antelope Sanctuary",
+        "area": "Jagalur taluk",
+        "circuit": "Jagalur",
+        "tags": [
+          "wildlife",
+          "sanctuary",
+          "four-horned antelope",
+          "forest"
+        ],
+        "crowd": "Very low",
+        "duration": "Half day",
+        "overview": "A wildlife sanctuary of 77.24 sq km in Jagalur taluk, set up to protect the four-horned antelope (chousingha), an endemic, vulnerable species.",
+        "whyFamous": "It is one of the few protected homes of the four-horned antelope. Wikipedia lists sloth bear, pangolin, jungle cat, porcupine and hyena among its mammals, and the vulnerable white-naped tit among its birds.",
+        "bestTime": "Dry season, October to March, when animals are easier to see.",
+        "notes": "Sightings are not guaranteed. Entry rules and permits come from the Forest Department and were not found online, so ask locally. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Rangayyanadurga Wildlife Sanctuary, Jagalur",
+        "nearby": [],
+        "history": "Wikipedia says it was notified on 10 January 2011 and declared an eco-sensitive zone in 2017. Antelope numbers rose from about 50 to about 200 over ten years to 2022.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Rangayyanadurga_Four–horned_antelope_Wildlife_Sanctuary"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    }
+  ]
+}
