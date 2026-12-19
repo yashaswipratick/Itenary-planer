@@ -1,0 +1,696 @@
+[
+ {
+  "name": "Badami Cave Temples",
+  "altNames": [
+   "Badami Caves"
+  ],
+  "taluk": "Badami",
+  "kind": "cave",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Badami_Cave_Temples"
+ },
+ {
+  "name": "Agastya Lake Badami",
+  "altNames": [
+   "Agastya Teertha",
+   "Vatapi lake"
+  ],
+  "taluk": "Badami",
+  "kind": "lake",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Agastya_Lake"
+ },
+ {
+  "name": "Badami Fort",
+  "altNames": [
+   "Badami Kote",
+   "Upper Shivalaya",
+   "Lower Shivalaya"
+  ],
+  "taluk": "Badami",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Badami_Fort"
+ },
+ {
+  "name": "Bhutanatha Temples Badami",
+  "altNames": [
+   "Bhootnath Temple"
+  ],
+  "taluk": "Badami",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Badami"
+ },
+ {
+  "name": "Malegitti Shivalaya",
+  "altNames": [
+   "Mallegitti Shivalaya"
+  ],
+  "taluk": "Badami",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Badami_Shivalaya"
+ },
+ {
+  "name": "Badami Archaeological Museum",
+  "altNames": [],
+  "taluk": "Badami",
+  "kind": "museum",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Badami_Fort"
+ },
+ {
+  "name": "Jambulinga Temple Badami",
+  "altNames": [
+   "Jambulingesvara"
+  ],
+  "taluk": "Badami",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Badami"
+ },
+ {
+  "name": "Banashankari Temple",
+  "altNames": [
+   "Banashankari Amma",
+   "Shakambari"
+  ],
+  "taluk": "Badami",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Banashankari_Amma_Temple"
+ },
+ {
+  "name": "Mahakuta Temples",
+  "altNames": [
+   "Mahakuteshwara Temple",
+   "Mahakuta Pushkarini"
+  ],
+  "taluk": "Badami",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mahakuta"
+ },
+ {
+  "name": "Guledgudda hill sites",
+  "altNames": [
+   "Guledgudd"
+  ],
+  "taluk": "Guledgudda",
+  "kind": "hills",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2017/07/what-to-see-in-bagalkot-district.html"
+ },
+ {
+  "name": "Pattadakal",
+  "altNames": [],
+  "taluk": "Badami",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pattadakal"
+ },
+ {
+  "name": "Virupaksha Temple Pattadakal",
+  "altNames": [],
+  "taluk": "Badami",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Virupaksha_Temple"
+ },
+ {
+  "name": "Sangameshwara Temple Pattadakal",
+  "altNames": [
+   "Vijayeshvara"
+  ],
+  "taluk": "Badami",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pattadakal"
+ },
+ {
+  "name": "Pattadakal Papanatha Jain Narayana Temple (Jain Narayana)",
+  "altNames": [],
+  "taluk": "Badami",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jain_Narayana_Temple"
+ },
+ {
+  "name": "Papanatha Temple",
+  "altNames": [],
+  "taluk": "Badami",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pattadakal"
+ },
+ {
+  "name": "Galaganatha / Kashi Vishwanatha / Jambulingeshwara / Kadasiddheshwara",
+  "altNames": [],
+  "taluk": "Badami",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pattadakal"
+ },
+ {
+  "name": "Aihole",
+  "altNames": [
+   "Aihole Temples"
+  ],
+  "taluk": "Hungund",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Aihole"
+ },
+ {
+  "name": "Durga Temple Aihole",
+  "altNames": [],
+  "taluk": "Hungund",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Durga_temple,_Aihole"
+ },
+ {
+  "name": "Lad Khan Temple",
+  "altNames": [
+   "Ladkhan Temple"
+  ],
+  "taluk": "Hungund",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lad_Khan_Temple"
+ },
+ {
+  "name": "Meguti Jain Temple",
+  "altNames": [
+   "Meguti Temple"
+  ],
+  "taluk": "Hungund",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Aihole"
+ },
+ {
+  "name": "Ravana Phadi Cave",
+  "altNames": [
+   "Ravanaphadi"
+  ],
+  "taluk": "Hungund",
+  "kind": "cave",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Aihole"
+ },
+ {
+  "name": "Hucchimalli Gudi / Hucchappayya Matha",
+  "altNames": [],
+  "taluk": "Hungund",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Aihole"
+ },
+ {
+  "name": "Konti Gudi group",
+  "altNames": [
+   "Kunti group"
+  ],
+  "taluk": "Hungund",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Aihole"
+ },
+ {
+  "name": "Ramalinga temples",
+  "altNames": [],
+  "taluk": "Hungund",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Aihole"
+ },
+ {
+  "name": "Gaudar Gudi and Chakra Gudi",
+  "altNames": [],
+  "taluk": "Hungund",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Aihole"
+ },
+ {
+  "name": "Aihole Museum",
+  "altNames": [],
+  "taluk": "Hungund",
+  "kind": "museum",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Aihole"
+ },
+ {
+  "name": "Jyotirlinga and Mallikarjuna complexes Aihole",
+  "altNames": [],
+  "taluk": "Hungund",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Aihole"
+ },
+ {
+  "name": "Kudalasangama",
+  "altNames": [
+   "Kudala Sangama",
+   "Sangameshwara Temple Kudalasangama"
+  ],
+  "taluk": "Hungund",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kudalasangama"
+ },
+ {
+  "name": "Kudalasangama Aikya Mantapa",
+  "altNames": [],
+  "taluk": "Hungund",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kudalasangama"
+ },
+ {
+  "name": "Ilkal Sarees Weaving Centre",
+  "altNames": [],
+  "taluk": "Ilkal",
+  "kind": "craft",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ilkal"
+ },
+ {
+  "name": "Aminagad Temples",
+  "altNames": [
+   "Amingad"
+  ],
+  "taluk": "Hungund",
+  "kind": "town",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Aminagad"
+ },
+ {
+  "name": "Yadahalli Chinkara Wildlife Sanctuary",
+  "altNames": [],
+  "taluk": "Bilgi",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Yadahalli_Chinkara_Wildlife_Sanctuary"
+ },
+ {
+  "name": "Arettina Bavi",
+  "altNames": [],
+  "taluk": "Bilgi",
+  "kind": "stepwell",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bilagi"
+ },
+ {
+  "name": "Bilgi Mallikarjuna / Siddeshwara Temple",
+  "altNames": [],
+  "taluk": "Bilgi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bilagi"
+ },
+ {
+  "name": "Kaladgi",
+  "altNames": [],
+  "taluk": "Bagalkot",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kaladgi"
+ },
+ {
+  "name": "Chikka Sangama",
+  "altNames": [],
+  "taluk": "Bilgi",
+  "kind": "confluence",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://bagalkot.nic.in/en/places-of-interest"
+ },
+ {
+  "name": "Rameshwara Temple Ramtirth",
+  "altNames": [],
+  "taluk": "Jamkhandi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2017/07/what-to-see-in-bagalkot-district.html"
+ },
+ {
+  "name": "Jamkhandi Palace",
+  "altNames": [
+   "Ramatirtha Palace"
+  ],
+  "taluk": "Jamkhandi",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jamakhandi"
+ },
+ {
+  "name": "Jambukeshwara Temple",
+  "altNames": [],
+  "taluk": "Jamkhandi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jamakhandi"
+ },
+ {
+  "name": "Katti Kere",
+  "altNames": [],
+  "taluk": "Jamkhandi",
+  "kind": "lake",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jamakhandi"
+ },
+ {
+  "name": "Halingali Bhadragiri Jain Basadis",
+  "altNames": [],
+  "taluk": "Jamkhandi",
+  "kind": "Jain",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Halingali"
+ },
+ {
+  "name": "Mudhol Hound Kennel",
+  "altNames": [],
+  "taluk": "Mudhol",
+  "kind": "other",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mudhol_Hound"
+ },
+ {
+  "name": "Nelagudi",
+  "altNames": [],
+  "taluk": "Mudhol",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mudhol"
+ },
+ {
+  "name": "Mahalingapura",
+  "altNames": [
+   "Naragatti"
+  ],
+  "taluk": "Mudhol",
+  "kind": "town",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mahalingapura"
+ },
+ {
+  "name": "Rabakavi Banhatti Weaving",
+  "altNames": [],
+  "taluk": "Rabkavi Banhatti",
+  "kind": "craft",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Rabkavi_Banhatti"
+ },
+ {
+  "name": "Kadasiddheshwara Temple Banhatti",
+  "altNames": [],
+  "taluk": "Rabkavi Banhatti",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Rabkavi_Banhatti"
+ },
+ {
+  "name": "Terdal Neminatha Basadi",
+  "altNames": [],
+  "taluk": "Terdal",
+  "kind": "Jain",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Terdal"
+ },
+ {
+  "name": "Almatti Dam",
+  "altNames": [],
+  "taluk": "Bagalkot",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "Wikipedia places the dam geographically in Vijayapura district (reservoir submerges parts of Bagalkot); left to the Vijayapura pack",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Almatti_Dam"
+ },
+ {
+  "name": "Almatti Rock Garden",
+  "altNames": [],
+  "taluk": "Bagalkot",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "Same as Almatti Dam; no source names it in Bagalkot",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Almatti_Dam"
+ },
+ {
+  "name": "Hippargi Barrage",
+  "altNames": [],
+  "taluk": "Jamkhandi",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "Lies on the Krishna on the Vijayapura-Bagalkot border; no source read confirming it as a visit place or its district side",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bagalkot_district"
+ },
+ {
+  "name": "Bagalkot Fort",
+  "altNames": [],
+  "taluk": "Bagalkot",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "No source read names or confirms it",
+  "sourceUrl": "https://bagalkot.nic.in/en/places-of-interest"
+ },
+ {
+  "name": "Bilgi Fort",
+  "altNames": [],
+  "taluk": "Bilgi",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "No source confirms it",
+  "sourceUrl": "https://bagalkot.nic.in/en/places-of-interest"
+ },
+ {
+  "name": "Ilkal Fort",
+  "altNames": [],
+  "taluk": "Ilkal",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "No source confirms it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ilkal"
+ },
+ {
+  "name": "Chitrabhanukote Hungund",
+  "altNames": [],
+  "taluk": "Hungund",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "No source confirms it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hungund"
+ },
+ {
+  "name": "Mudhol Fort",
+  "altNames": [],
+  "taluk": "Mudhol",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "No source read confirms it; Tripadvisor listing found for other Mudhol sights but not read",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mudhol"
+ },
+ {
+  "name": "Kerur Temple",
+  "altNames": [],
+  "taluk": "Badami",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Only the town of Kerur is sourced (Wikipedia); no temple named",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kerura"
+ },
+ {
+  "name": "Nagaral Temple",
+  "altNames": [],
+  "taluk": "Badami",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "No source confirms it",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2017/07/what-to-see-in-bagalkot-district.html"
+ },
+ {
+  "name": "Sidlaphadi Cave",
+  "altNames": [
+   "Sidlaphadi"
+  ],
+  "taluk": "Badami",
+  "kind": "cave",
+  "status": "merged-into:guledgudda-hills",
+  "reason": "Single blog source only (karnatakatravel); folded into the Guledgudda hill sites note",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2017/07/what-to-see-in-bagalkot-district.html"
+ },
+ {
+  "name": "Kutkankeri hills",
+  "altNames": [],
+  "taluk": "Guledgudda",
+  "kind": "heritage",
+  "status": "merged-into:guledgudda-hills",
+  "reason": "Single blog source only; folded into the Guledgudda note",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2017/07/what-to-see-in-bagalkot-district.html"
+ },
+ {
+  "name": "Guddada Ranganathaswami / Naganatha Kolla",
+  "altNames": [],
+  "taluk": "Badami",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Single blog source only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2017/07/what-to-see-in-bagalkot-district.html"
+ },
+ {
+  "name": "Hallur Melgudi and Vishveshvara temples",
+  "altNames": [],
+  "taluk": "Bagalkot",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Single blog source only, no encyclopaedic confirmation",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2017/07/what-to-see-in-bagalkot-district.html"
+ },
+ {
+  "name": "Bevoor (Bewoor) temples",
+  "altNames": [],
+  "taluk": "Bagalkot",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Single blog source only, no encyclopaedic confirmation",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2017/07/what-to-see-in-bagalkot-district.html"
+ },
+ {
+  "name": "Galagali elephant tomb",
+  "altNames": [],
+  "taluk": "Bilgi",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "Single blog source; Wikipedia confirms the village only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2017/07/what-to-see-in-bagalkot-district.html"
+ },
+ {
+  "name": "Belur Fort",
+  "altNames": [],
+  "taluk": "Badami",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "Single blog source only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2017/07/what-to-see-in-bagalkot-district.html"
+ },
+ {
+  "name": "Akkargal Fort, Maliyavvana Gudi, Motar Maradi, Arshibeedu temples, Kelur, Chikanal and Gudur forts",
+  "altNames": [],
+  "taluk": "Hungund",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "Single blog source only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2017/07/what-to-see-in-bagalkot-district.html"
+ },
+ {
+  "name": "Shuleshwara Gudi, Sulebaavi",
+  "altNames": [],
+  "taluk": "Hungund",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Single blog source only; the Wikipedia Sulebhavi article is a Belagavi village",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2017/07/what-to-see-in-bagalkot-district.html"
+ },
+ {
+  "name": "Shivayogi Mandir",
+  "altNames": [],
+  "taluk": "Badami",
+  "kind": "monastery",
+  "status": "left-out",
+  "reason": "Named only on the Bagalkot district site with one line; no second source",
+  "sourceUrl": "https://bagalkot.nic.in/en/places-of-interest"
+ },
+ {
+  "name": "Sheelavanta",
+  "altNames": [],
+  "taluk": "Bagalkot",
+  "kind": "unknown",
+  "status": "left-out",
+  "reason": "No source found that names a Sheelavanta in Bagalkot district",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Kolhar Dam Basavanna Bagalkot / Sutagundar / Teggi / Gaddanakeri Cross / Chikkamaglur Basadi",
+  "altNames": [],
+  "taluk": "Bagalkot",
+  "kind": "various",
+  "status": "left-out",
+  "reason": "No source confirms them",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Muchkundi and Kendur reservoirs",
+  "altNames": [],
+  "taluk": "Bagalkot",
+  "kind": "reservoir",
+  "status": "left-out",
+  "reason": "Named in Wikipedia district article as irrigation reservoirs only; no visit value",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bagalkot_district"
+ },
+ {
+  "name": "Gokak Falls",
+  "altNames": [],
+  "taluk": "Belagavi district",
+  "kind": "waterfall",
+  "status": "left-out",
+  "reason": "Belongs to Belagavi district; not in Bagalkot",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Terdal fort remains",
+  "altNames": [],
+  "taluk": "Terdal",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "Only one web summary; unconfirmed",
+  "sourceUrl": ""
+ }
+]
