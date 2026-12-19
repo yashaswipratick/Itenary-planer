@@ -1,0 +1,1587 @@
+{
+ "destinations": [
+  {
+   "id": "belagavi-city",
+   "fields": {
+    "name": "Belagavi city",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Belagavi",
+    "tagline": "A 13th-century fort, lotus-ceilinged Jain basadi and a cool border city",
+    "summary": "Belagavi (Belgaum) is the district headquarters near the Goa and Maharashtra borders. Its oval fort, begun in 1204, holds the Kamal Basadi and Safa Masjid and is now an army area, and the city also has the Suvarna Vidhana Soudha and quiet hilltop forts and reservoirs around it.",
+    "bestTime": "October to February, cool and dry. June to September is rainy.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Belgaum"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_jain_temple_belgaum_(1).jpg",
+    "caption": "Kamal Basadi, Belagavi Fort"
+   }
+  },
+  {
+   "id": "khanapur-ghats",
+   "fields": {
+    "name": "Khanapur and the Western Ghats",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Belagavi",
+    "tagline": "Forest forts, Mahadayi falls and the Kadamba temples of Halasi",
+    "summary": "West of Belagavi, Khanapur taluk reaches into the Western Ghats: Bhimgad Fort and Wildlife Sanctuary, Vajrapoha Falls and the Mandovi source around Jamboti, plus the Kadamba temples of Halasi and Degaon.",
+    "bestTime": "October to February for trekking; June to September for waterfalls, with leeches and slippery trails.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Halasi"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Resplendent_Shri_Bhu_Varaha_Lakshmi_Narasimha_Temple.jpg",
+    "caption": "Varaha Narasimha Temple, Halasi"
+   }
+  },
+  {
+   "id": "gokak-falls-area",
+   "fields": {
+    "name": "Gokak and the Ghataprabha",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Belagavi",
+    "tagline": "Twin waterfalls, a suspension bridge and a 1887 power station",
+    "summary": "Gokak is the district's waterfall country: Gokak Falls on the Ghataprabha, Godchinamalaki Falls on the Markandeya, the riverside Mahalingeshwara temple and the Hidkal reservoir.",
+    "bestTime": "June to September for full falls; November to February is pleasant.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gokak"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gokak_Waterfall.jpg",
+    "caption": "Gokak Falls"
+   }
+  },
+  {
+   "id": "saundatti-ramdurg",
+   "fields": {
+    "name": "Saundatti, Hooli and Ramdurg",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Belagavi",
+    "tagline": "Yellamma pilgrimage, Ratta forts and Chalukya temples",
+    "summary": "The eastern taluks hold the Yellamma Temple at Saundatti, Ratta-era forts at Parasgad and Saundatti, the ruined temples of Hooli and the old princely town of Ramdurg with Torgal and Godachi.",
+    "bestTime": "October to February; fairs fall in the cool months.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Saundatti"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Renuka_Yellamma_temple_outer_wall_having_turned_peach_yellow_due_to_excessive_turmeric_powder_thrown_in_it_for_years.._dated_12_January_2026.jpg",
+    "caption": "Yellamma Temple, Saundatti"
+   }
+  },
+  {
+   "id": "kittur-bailhongal",
+   "fields": {
+    "name": "Kittur and Bailhongal",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Belagavi",
+    "tagline": "Rani Chennamma's fort, museum and memorials",
+    "summary": "Kittur and Bailhongal are the heartland of Rani Chennamma's 1824 revolt, with the ruined fort and palace, a memorial museum, her samadhi at Bailhongal, Rayanna's memorial garden and the temples of Sogal.",
+    "bestTime": "October to February.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kittur"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kittur_fort.jpeg",
+    "caption": "Kittur Fort"
+   }
+  },
+  {
+   "id": "chikkodi-athani",
+   "fields": {
+    "name": "Chikkodi, Athani and Raybag",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Belagavi",
+    "tagline": "Krishna river temples and Mayakka's fair on the Maharashtra border",
+    "summary": "The north of the district along the Krishna has the riverside Veerabhadra temple at Yadur, the Mayakka Devi fair at Chinchali and the big Siddheshwara temple at Athani.",
+    "bestTime": "October to February; avoid the flood season.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Yadur"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lord_Veerabhadra_of_yadur.jpg",
+    "caption": "Veerabhadra Temple, Yadur"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "belagavi-fort",
+   "destinationId": "belagavi-city",
+   "fields": {
+    "name": "Belagavi Fort",
+    "area": "Fort area, Belagavi",
+    "circuit": "Fort and city",
+    "tags": [
+     "fort",
+     "Ratta",
+     "Adil Shahi",
+     "heritage",
+     "Jain"
+    ],
+    "crowd": "Moderate; the fort is still an army area",
+    "duration": "1.5-2 hours",
+    "overview": "An oval fort in the middle of Belagavi, begun in 1204 by a Ratta officer, with a wide moat, an Adil Shahi gateway, two Jain temples and two mosques inside. The Indian Army uses it today.",
+    "whyFamous": "It is the city's oldest landmark and holds the lotus-ceilinged Kamal Basadi and the Safa Masjid. Wikipedia also notes that Mahatma Gandhi was once imprisoned here by the British.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Part of the fort is an army area, so access can change and ID may be asked at the gate. Wikipedia names a lake in front of the fort (Killa Lake). A travel blog also lists the Military Durga shrine at the entrance and the Ramakrishna Ashram, which it says hosted Swami Vivekananda in 1892, inside the fort; these are single-source and not given their own entries. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Belagavi Fort, Belagavi, Karnataka",
+    "nearby": [
+     "kamal-basadi-belagavi",
+     "safa-masjid-belagavi",
+     "kapileshwar-temple-belagavi"
+    ],
+    "history": "Wikipedia says the fort was begun in 1204 by Bichiraja (Jaya Raya), an ally of the Ratta dynasty, and later held by the Yadavas, Vijayanagara, the Bahmani and Bijapur sultans, Marathas and finally the British. Ismail Adil Shah reinforced it with Asad Khan Lari and much of what stands dates from 1519. The British besieged it from 21 March to 12 April 1818 and took it from the Peshwa. The fort is oval, with internal dimensions of about 1,000 by 800 yards, a deep moat cut in soft red stone, and a main gate (said to date from 1631) carrying a Persian inscription naming Jakub Ali Khan. It now serves as an army regional headquarters.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Belgaum_Fort"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nagarkhana-gate_0.jpg",
+     "caption": "Nagarkhana Gate of Belagavi Fort in an early postcard"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort-belgaum_0.jpg",
+     "caption": "A gateway of the fort in an early photograph"
+    }
+   ]
+  },
+  {
+   "id": "kamal-basadi-belagavi",
+   "destinationId": "belagavi-city",
+   "fields": {
+    "name": "Kamal Basadi",
+    "area": "Inside Belagavi Fort",
+    "circuit": "Fort and city",
+    "tags": [
+     "Jain",
+     "temple",
+     "Ratta",
+     "lotus",
+     "heritage"
+    ],
+    "crowd": "Quiet to moderate",
+    "duration": "30-45 min",
+    "overview": "A 13th-century Jain temple inside Belagavi Fort, named for the 72-petal lotus carved on its ceiling. The main idol is of Neminatha in black stone.",
+    "whyFamous": "The mukhamantapa with its polished pillars and lotus pendant is called an architectural masterpiece by Wikipedia, and the temple is a rare dated Ratta-period monument in the city.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Inside the fort, so fort access rules apply. Dress modestly; remove footwear. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Kamal Basadi, Belagavi Fort",
+    "nearby": [
+     "belagavi-fort",
+     "safa-masjid-belagavi"
+    ],
+    "history": "Wikipedia says Kamal Basadi was built about 1204 CE by Bichiraja, an officer of the Ratta king Kartavirya IV, under the guidance of the Jain monk Subhachandra; an inscription of 1205 is also mentioned. The lotus on the ceiling has 72 petals, taken to stand for the tirthankaras of past, present and future. The black Neminatha idol is the main deity, with images of Rishabhanatha, Sumatinatha and Parshvanatha. The Archaeology Department renovated it in 1996. A smaller ruined Chikki Basadi stands nearby.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kamal_Basadi"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_jain_temple_belgaum_(1).jpg",
+     "caption": "Kamal Basadi inside Belagavi Fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamal_Basti_Lotus_of_Petals_on_the_ceiling,_Belgaum.jpg",
+     "caption": "The lotus pendant of the ceiling"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamal_Basti_view,_Belgaum.jpg",
+     "caption": "The basadi among palms"
+    }
+   ]
+  },
+  {
+   "id": "safa-masjid-belagavi",
+   "destinationId": "belagavi-city",
+   "fields": {
+    "name": "Safa Masjid",
+    "area": "Inside Belagavi Fort",
+    "circuit": "Fort and city",
+    "tags": [
+     "mosque",
+     "Adil Shahi",
+     "heritage",
+     "Persian inscription"
+    ],
+    "crowd": "Quiet outside prayer times",
+    "duration": "20-30 min",
+    "overview": "An Adil Shahi mosque inside Belagavi Fort, said by Wikipedia to be the one most used by the city's Muslim community.",
+    "whyFamous": "It is the best-known of the two mosques within the fort walls and carries a Persian inscription naming its builder.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "A working mosque: dress modestly and avoid prayer times. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Safa Masjid, Belagavi Fort",
+    "nearby": [
+     "belagavi-fort",
+     "kamal-basadi-belagavi"
+    ],
+    "history": "Wikipedia's article on Belgaum says a Persian inscription states that the mosque was built by Asad Khan, a Bijapur commander, and the Belgaum Fort article says Asad Khan Lari completed the Masjid Safa in 1519. The fort article names two mosques, Safa Masjid and Jamia Masjid, and describes their style as Indo-Saracenic and Deccan.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Belgaum_Fort"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Safa_masjid_at_Belagavi_fort.jpg",
+     "caption": "Safa Masjid in Belagavi Fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inside_safa_masjid_Belagavi_fort.jpg",
+     "caption": "Pillared prayer hall inside the mosque"
+    }
+   ]
+  },
+  {
+   "id": "kapileshwar-temple-belagavi",
+   "destinationId": "belagavi-city",
+   "fields": {
+    "name": "Kapileshwar Temple",
+    "area": "Kapileshwar Road, Belagavi",
+    "circuit": "Fort and city",
+    "tags": [
+     "temple",
+     "Shiva",
+     "pilgrimage",
+     "old city"
+    ],
+    "crowd": "Busy on Mondays and festivals",
+    "duration": "30 min",
+    "overview": "An old Shiva temple in the heart of Belagavi, nicknamed Dakshina Kashi by Karnataka Tourism for its self-manifested Jyotirlinga.",
+    "whyFamous": "It is the best-known temple of the old city and a regular stop for pilgrims.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Karnataka Tourism and the Journeys across Karnataka blog both name the temple and call it Dakshina Kashi; neither gives a founding date, so none is claimed here. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Kapileshwar Temple, Belagavi",
+    "nearby": [
+     "belagavi-fort",
+     "kamal-basadi-belagavi"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "suvarna-vidhana-soudha-belagavi",
+   "destinationId": "belagavi-city",
+   "fields": {
+    "name": "Suvarna Vidhana Soudha",
+    "area": "Halga-Bastwad, Belagavi",
+    "circuit": "Fort and city",
+    "tags": [
+     "modern",
+     "architecture",
+     "legislature",
+     "landmark"
+    ],
+    "crowd": "Few visitors; it is a working government building",
+    "duration": "30 min (view from outside)",
+    "overview": "Karnataka's second legislature building, inaugurated on 11 October 2012 on the Bengaluru-Mumbai highway about 10 km outside Belagavi.",
+    "whyFamous": "It was built to assert the state's claim on Belagavi in its border dispute with Maharashtra. The four-floor building carries the Ashoka Chakra on its dome and the motto 'Work is Worship' of Basavanna on its facade.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "It is a working building used mainly for the winter legislature session; interior entry is normally restricted, so plan to see it from outside. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Suvarna Vidhana Soudha, Belagavi",
+    "nearby": [
+     "belagavi-fort"
+    ],
+    "history": "Wikipedia says the building was inaugurated by President Pranab Mukherjee on 11 October 2012, has about 60,398 sq m of built-up area, and a 300-seat assembly hall. The project was moved from Tilakwadi to the Halga-Bastwad site and was built partly to reinforce Karnataka's control over Belagavi against Maharashtra's claim.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Suvarna_Vidhana_Soudha"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suvarna_Soudha.jpg",
+     "caption": "Suvarna Vidhana Soudha, Belagavi"
+    }
+   ]
+  },
+  {
+   "id": "rakaskop-reservoir-belagavi",
+   "destinationId": "belagavi-city",
+   "fields": {
+    "name": "Rakaskop (Markandeya reservoir)",
+    "area": "Rakaskop, west of Belagavi",
+    "circuit": "Fort and city",
+    "tags": [
+     "reservoir",
+     "picnic",
+     "sunset",
+     "village"
+    ],
+    "crowd": "Local picnickers, quiet on weekdays",
+    "duration": "1-2 hours",
+    "overview": "A reservoir on the Markandeya river west of Belagavi that the Journeys across Karnataka blog describes as a picnic spot known for sunsets.",
+    "whyFamous": "The blog adds a local folktale about a demon (rakshasa) that gave the village its name. Wikipedia lists Rakaskop under the district's tourist attractions.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Short entry: the sources give about 17 km west of Belagavi and little else; no facilities or entry rules are confirmed. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Rakaskop, Belagavi, Karnataka",
+    "nearby": [
+     "belagavi-fort",
+     "rajhansgad-fort-yellur"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "rajhansgad-fort-yellur",
+   "destinationId": "belagavi-city",
+   "fields": {
+    "name": "Rajhansgad Fort (Yellur)",
+    "area": "Yellur, south of Belagavi",
+    "circuit": "Fort and city",
+    "tags": [
+     "fort",
+     "hilltop",
+     "Ratta",
+     "viewpoint",
+     "trek"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A small hilltop fort above Yellur village, with a small Shiva temple and a well inside its walls and wide views over the plain.",
+    "whyFamous": "Karnataka Tourism describes it as a hill fort about 1,000 m above sea level near heritage temples of Yellur; the Journeys across Karnataka blog calls it a small fort about 12 km south of the city.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Karnataka Tourism puts it about 20 km south of Belagavi and the blog about 12 km; the distance is not consistent between sources, so check the map before you set out. A walk-up; wear sturdy shoes. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Rajhansgad Fort, Yellur, Belagavi",
+    "nearby": [
+     "belagavi-fort",
+     "rakaskop-reservoir-belagavi"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rajhansgad_belgaum.jpg",
+     "caption": "Curved stone bastion of Rajhansgad Fort"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "bhimgad-fort",
+   "destinationId": "khanapur-ghats",
+   "fields": {
+    "name": "Bhimgad Fort",
+    "area": "Bhimgad forest, near Jamboti",
+    "circuit": "Western Ghats and Halasi",
+    "tags": [
+     "fort",
+     "Maratha",
+     "forest",
+     "trek",
+     "Shivaji"
+    ],
+    "crowd": "Very quiet; trekkers only",
+    "duration": "Half day",
+    "overview": "A ruined hill fort on a rock outcrop in the Bhimgad forest, said to have been built by Shivaji in the 17th century against the Portuguese in Goa.",
+    "whyFamous": "The fort sits 1,800 ft above the plains to the west, with natural defences, a single gateway and walls that are still mostly intact. It is the namesake of the surrounding wildlife sanctuary.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "It lies inside the Bhimgad Wildlife Sanctuary, so forest department permission and a guide are likely needed; confirm with the Jamboti forest office. Carry water; the interior is overgrown. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Bhimgad Fort, Khanapur, Karnataka",
+    "nearby": [
+     "bhimgad-wildlife-sanctuary",
+     "jamboti-hills",
+     "vajrapoha-falls"
+    ],
+    "history": "Wikipedia says the fort was built and held by Shivaji in the mid-17th century to defend against the Portuguese in Goa. It was among the forts Shivaji still held at his death in 1680, was included in the lands given to Shahu in 1719, and the British occupied it in 1844 to guard Belagavi against insurgents. The ruins measure about 1,380 ft by 825 ft with one gateway, a spring on the west side and a small reservoir in the north that both dry in the hottest months.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bhimgad_Fort"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "bhimgad-wildlife-sanctuary",
+   "destinationId": "khanapur-ghats",
+   "fields": {
+    "name": "Bhimgad Wildlife Sanctuary",
+    "area": "Near Jamboti, Khanapur taluk",
+    "circuit": "Western Ghats and Halasi",
+    "tags": [
+     "wildlife",
+     "forest",
+     "Western Ghats",
+     "bats",
+     "caves"
+    ],
+    "crowd": "Very quiet",
+    "duration": "Full day",
+    "overview": "A 19,042 ha Western Ghats sanctuary declared in December 2011, the source of the Mhadei (Mandovi) river and home to the Barapede caves bat colony.",
+    "whyFamous": "Wikipedia notes the Barapede caves as the only known breeding area of the threatened Wroughton's free-tailed bat, and describes tigers, gaur and elephants in a forest that links tiger corridors between Dandeli, Goa and Maharashtra.",
+    "bestTime": "October to February for dry forest walks; June to September is the wettest, with leeches and slippery trails.",
+    "notes": "Wildlife is elusive; this is a quiet forest visit. Entry, guides and any camping need forest department approval; check at Jamboti or Belagavi. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Bhimgad Wildlife Sanctuary, Khanapur",
+    "nearby": [
+     "bhimgad-fort",
+     "jamboti-hills",
+     "vajrapoha-falls"
+    ],
+    "history": "Wikipedia says the sanctuary covers 19,042.58 ha and was declared in December 2011. It is named after Bhimgad Fort and sits about 35 km south-west of Belagavi, next to the Mhadei and Netravali sanctuaries in Goa.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bhimgad_Wildlife_Sanctuary"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "vajrapoha-falls",
+   "destinationId": "khanapur-ghats",
+   "fields": {
+    "name": "Vajrapoha Falls",
+    "area": "Near Jamboti and Chapoli",
+    "circuit": "Western Ghats and Halasi",
+    "tags": [
+     "waterfall",
+     "trek",
+     "Mahadayi",
+     "Western Ghats"
+    ],
+    "crowd": "Very quiet",
+    "duration": "Full day trek",
+    "overview": "A tall waterfall of the Mandovi (Mahadayi) river in the forest south-west of Jamboti, reached on a guided trek.",
+    "whyFamous": "Wikipedia puts the drop at up to about 200 m and says it is best seen after the monsoon, June to October; it is about 8.5 km south-west of Jamboti village. Karnataka Tourism calls it an offbeat Western Ghats fall.",
+    "bestTime": "June to September, when the monsoon feeds the river, is when falls run fullest (Wikipedia); the forest paths are slippery then, so go with care and check locally. Through winter the flow thins but the surroundings stay pleasant.",
+    "notes": "A forest department permit is reported to be needed from the Jamboti office, with an ID copy; the trek crosses the river and is best done in rains and the weeks after, with a guide. Do not attempt in high flood. Rules change, so confirm before travelling. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Vajrapoha Falls, Jamboti, Khanapur",
+    "nearby": [
+     "jamboti-hills",
+     "bhimgad-fort",
+     "bhimgad-wildlife-sanctuary"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "jamboti-hills",
+   "destinationId": "khanapur-ghats",
+   "fields": {
+    "name": "Jamboti Hills",
+    "area": "Jamboti, west of Khanapur",
+    "circuit": "Western Ghats and Halasi",
+    "tags": [
+     "hills",
+     "village",
+     "Mandovi source",
+     "forest"
+    ],
+    "crowd": "Quiet",
+    "duration": "2-3 hours",
+    "overview": "A forested hill area 28 km south-west of Belagavi and 18 km west of Khanapur, where Wikipedia says the Mandovi river, Goa's longest, has its origin.",
+    "whyFamous": "Jamboti is the road head for Bhimgad Fort, the sanctuary and Vajrapoha Falls, and the forest office that issues permits is here.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Wikipedia also names the hilltop forests of Parwad and Kankumbi nearby. Treat Jamboti as the base for the other Khanapur forest places rather than a sight in itself. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Jamboti, Khanapur, Karnataka",
+    "nearby": [
+     "bhimgad-fort",
+     "bhimgad-wildlife-sanctuary",
+     "vajrapoha-falls",
+     "kankumbi-malaprabha-source"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jamboti,_Mandovi_River.jpg",
+     "caption": "The Mandovi (Mahadayi) river at Jamboti"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kankumbi-malaprabha-source",
+   "destinationId": "khanapur-ghats",
+   "fields": {
+    "name": "Kankumbi and the Malaprabha source",
+    "area": "Kankumbi, Khanapur taluk",
+    "circuit": "Western Ghats and Halasi",
+    "tags": [
+     "river source",
+     "temple",
+     "village",
+     "Western Ghats"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A hill village near the Goa border where the Malaprabha river rises, with the Mauli Devi temple.",
+    "whyFamous": "Wikipedia says the Malaprabha flows past Kankumbi and that the Shree Mauli Devi Temple is a pilgrimage centre of ancient tradition. The Journeys across Karnataka blog calls the spring the Malaprabha ugamasthala (source).",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Konkani and Marathi are widely spoken here. The trip combines well with Jamboti. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Kankumbi, Khanapur, Karnataka",
+    "nearby": [
+     "jamboti-hills",
+     "bhimgad-wildlife-sanctuary"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "chorla-ghat",
+   "destinationId": "khanapur-ghats",
+   "fields": {
+    "name": "Chorla Ghat",
+    "area": "Western Ghats border, Karnataka-Goa-Maharashtra",
+    "circuit": "Western Ghats and Halasi",
+    "tags": [
+     "ghat",
+     "forest",
+     "nature",
+     "viewpoint"
+    ],
+    "crowd": "Quiet",
+    "duration": "Half day",
+    "overview": "A Western Ghats pass at about 800 m where Karnataka, Goa and Maharashtra meet, roughly 55 km from Belagavi.",
+    "whyFamous": "Wikipedia says it has a nature conservation field station for researchers and lists the twin Vajra waterfalls and the Lasni Temb peak among things to see, with foot trails and jungle walks.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Wikipedia places it at a tri-state border and Panaji is about 50 km away by road; the road side is mostly in Goa and Maharashtra, so check which side your route uses. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Chorla Ghat",
+    "nearby": [
+     "jamboti-hills",
+     "vajrapoha-falls"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "halasi-varaha-narasimha-temple",
+   "destinationId": "khanapur-ghats",
+   "fields": {
+    "name": "Halasi Varaha Narasimha Temple",
+    "area": "Halasi, Khanapur taluk",
+    "circuit": "Western Ghats and Halasi",
+    "tags": [
+     "temple",
+     "Kadamba",
+     "ASI",
+     "Vishnu",
+     "heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 min",
+    "overview": "A twelfth-century Goa Kadamba temple in the old Kadamba town of Halasi, protected by the ASI, with two shrines facing each other.",
+    "whyFamous": "One shrine holds Vishnu with Surya Narayana and Mahalakshmi behind, the other Bhuvaraha Swami. A long inscription inside records 1169 gifts by the Goa Kadamba king Permadi (Shivachitta).",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Halasi lies about 14 km from Khanapur and 25 km from Kittur. Near the temple Wikipedia also describes the Kalmeshwara temple (mature Kadamba pillars, stepped entrance) and a ruined Digambar Jain temple, so it is a good walk through several monuments. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Bhoo Varaha Narasimha Temple, Halasi, Karnataka",
+    "nearby": [
+     "halasi-suvarneshwara-temple",
+     "ramatirtha-halasi",
+     "machigad-fort-halasi",
+     "degaon-kamala-narayana-temple"
+    ],
+    "history": "Wikipedia says Halasi (ancient Palasika) was an early Kadamba centre around 500 and a minor capital of the Goa Kadambas in 980-1025. The Varaha Narasimha temple is under ASI protection and holds a 60-line stone inscription: the first part, dated 1169, records a village gift by the Goa Kadamba king Permadi (Shivachitta, 1147-1175) for rites to Narasimha, whose shrine was set up by Matayogi; the second part belongs to Vijayaditya II. Inside there are two sanctums facing each other. A yearly fair is held on Ashvin full moon.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Halasi"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Resplendent_Shri_Bhu_Varaha_Lakshmi_Narasimha_Temple.jpg",
+     "caption": "Varaha Narasimha Temple, Halasi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halasi_12.jpg",
+     "caption": "The temple at dusk"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halasi_13.jpg",
+     "caption": "Mandapa and tower of the temple"
+    }
+   ]
+  },
+  {
+   "id": "halasi-suvarneshwara-temple",
+   "destinationId": "khanapur-ghats",
+   "fields": {
+    "name": "Suvarneshwara Temple, Halasi",
+    "area": "East Halasi",
+    "circuit": "Western Ghats and Halasi",
+    "tags": [
+     "temple",
+     "Shiva",
+     "Kadamba",
+     "ruins"
+    ],
+    "crowd": "Very quiet",
+    "duration": "20-30 min",
+    "overview": "A 12th-century Shiva temple on the east side of Halasi with large Nandi and Ganesha figures, though its spire is missing.",
+    "whyFamous": "Wikipedia describes the style as austere, with a large hall that preserves only columns and lintels.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Short entry; walk from the Narasimha temple. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Suvarneshwara Temple, Halasi",
+    "nearby": [
+     "halasi-varaha-narasimha-temple",
+     "ramatirtha-halasi"
+    ],
+    "history": "Wikipedia places the Suvarneshwara temple on the eastern side of Halasi, enshrining a Shivalinga, and dates the building to the 12th century. The spire is missing and the large hall keeps only its columns and lintels.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Halasi"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "ramatirtha-halasi",
+   "destinationId": "khanapur-ghats",
+   "fields": {
+    "name": "Ramatirtha, Halasi",
+    "area": "South-west of Halasi",
+    "circuit": "Western Ghats and Halasi",
+    "tags": [
+     "pilgrimage",
+     "temple",
+     "tank",
+     "hill"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A rocky hill south-west of Halasi with a natural water tank and two small temples, one a Shiva (Rameshwara) shrine with pillars standing in the tank.",
+    "whyFamous": "Wikipedia says the spire of the Rameshwara shrine is similar in style to the Varaha Narasimha temple and probably of the same age; a third ruined temple lies a little to the south.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "A karnatakatourism entry and the blog both place Ramtheerth near a cliff overlooking the Ghats. Footpath access; take water. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Ramatirtha, Halasi, Khanapur",
+    "nearby": [
+     "halasi-varaha-narasimha-temple",
+     "halasi-suvarneshwara-temple"
+    ],
+    "history": "Wikipedia says that a short distance south-west of Halasi, on a rocky outcrop, a natural water tank holds two temples; the main one is dedicated to Shiva as Rameshwara and the pillars of its hall stand in the tank. The spire resembles the Varaha Narasimha temple and probably dates from the same period. On Kartik Purnima the Varahanarasimha palanquin is carried to the Rameshwara temple.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Halasi"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "machigad-fort-halasi",
+   "destinationId": "khanapur-ghats",
+   "fields": {
+    "name": "Machigad Fort",
+    "area": "Hill west of Halasi",
+    "circuit": "Western Ghats and Halasi",
+    "tags": [
+     "fort",
+     "hill",
+     "trek",
+     "ruins"
+    ],
+    "crowd": "Almost none",
+    "duration": "2-3 hours",
+    "overview": "A ruined fort on a prominent wooded hill directly west of Halasi, reached by a jungle trek, with rock-cut cisterns and large-block masonry.",
+    "whyFamous": "Wikipedia's Halasi article names Machigadh and its remains; the Journeys across Karnataka blog describes it as a fort on a wooded hill reached by trek.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Short entry. Trail conditions are unknown; go with a local guide or ask in Halasi. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Machigad Fort, Halasi, Karnataka",
+    "nearby": [
+     "halasi-varaha-narasimha-temple",
+     "ramatirtha-halasi"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "degaon-kamala-narayana-temple",
+   "destinationId": "khanapur-ghats",
+   "fields": {
+    "name": "Kamala Narayana Temple, Degaon",
+    "area": "Degaon, near Kittur",
+    "circuit": "Western Ghats and Halasi",
+    "tags": [
+     "temple",
+     "Kadamba",
+     "Vishnu",
+     "12th century",
+     "heritage"
+    ],
+    "crowd": "Very quiet",
+    "duration": "30 min",
+    "overview": "A 12th-century Kadamba trikuta temple at Degaon with three shrines, a lotus-carved ceiling and pillars with lions and dancing figures.",
+    "whyFamous": "Wikipedia says it was built in 1174 by the architect Tippoja for Queen Kamala Devi of the Goa Kadamba king Sivachitta Permadi, with shrines to Narayana, Lakshmi Narayana and the queen herself.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "About 7 km south-west of Kittur per the blog; it fits a Kittur day with Halasi. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Kamala Narayana Temple, Degaon, Belagavi",
+    "nearby": [
+     "halasi-varaha-narasimha-temple",
+     "ramatirtha-halasi"
+    ],
+    "history": "Wikipedia says Kamala Narayana Temple at Degaon was built by the Kadamba dynasty: it was constructed by the chief architect Tippoja for Kamala Devi, queen of the Kadamba king Sivachitta Permadi, in the 12th century, in 1174. It has three cells (trikuta). The first shrine holds Narayana, the second Lakshmi Narayana and the third a figure of the queen with attendants. The ceiling has an inverted lotus and the facade panels carry Kadamba emblems.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kamala_Narayana_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamala_Narayana_Temple_01.jpg",
+     "caption": "Carved pillars"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamala_Narayana_Temple_14.jpg",
+     "caption": "Lotus carved in the ceiling"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamala_Narayana_Temple_25.jpg",
+     "caption": "Temple hall at Degaon"
+    }
+   ]
+  },
+  {
+   "id": "gokak-falls",
+   "destinationId": "gokak-falls-area",
+   "fields": {
+    "name": "Gokak Falls",
+    "area": "Gokak Falls, 6 km from Gokak",
+    "circuit": "Gokak and Ghataprabha",
+    "tags": [
+     "waterfall",
+     "Ghataprabha",
+     "hanging bridge",
+     "heritage",
+     "hydropower"
+    ],
+    "crowd": "Busy on weekends in the monsoon",
+    "duration": "1-2 hours",
+    "overview": "The Ghataprabha river drops about 52 m over a sandstone cliff into a gorge, with a horseshoe crest 177 m wide and a suspension (hanging) bridge across it.",
+    "whyFamous": "It is the district's best-known waterfall, often compared to a small Niagara by local writers. A hydroelectric station and a textile mill at the base date from 1887.",
+    "bestTime": "June to September, when the monsoon feeds the river, is when falls run fullest (Wikipedia); the forest paths are slippery then, so go with care and check locally. Through winter the flow thins but the surroundings stay pleasant.",
+    "notes": "Several sources report no entry fee, with parking charged; the suspension bridge and viewpoints can close in high flood. Karnataka Tourism advises leaving before sunset. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Gokak Falls, Karnataka",
+    "nearby": [
+     "mahalingeshwara-temple-gokak",
+     "godchinamalaki-falls",
+     "hidkal-dam"
+    ],
+    "history": "Wikipedia's Gokak article says the Forbes Gokak spinning mill was established in 1887 at Gokak Falls, about 6 km north-west of the town, with a hydroelectric plant built there in the same year to power it; the mill is now Gokak Textiles. Temples and basadis were built nearby under the Rattas between about 850 and 1250 CE. Wikipedia's Gokak Falls page gives the drop as 52 m and the crest as 177 m.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gokak"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gokak_Waterfall.jpg",
+     "caption": "Gokak Falls in the monsoon"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gokak_waterfalls_01.jpg",
+     "caption": "The horseshoe crest of the falls in spate"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gokak_08.jpg",
+     "caption": "The gorge and mill buildings beside the falls"
+    }
+   ]
+  },
+  {
+   "id": "godchinamalaki-falls",
+   "destinationId": "gokak-falls-area",
+   "fields": {
+    "name": "Godchinamalaki Falls",
+    "area": "Godchinamalaki, 15 km from Gokak",
+    "circuit": "Gokak and Ghataprabha",
+    "tags": [
+     "waterfall",
+     "Markandeya",
+     "trek",
+     "monsoon"
+    ],
+    "crowd": "Quiet to moderate in the monsoon",
+    "duration": "2-3 hours",
+    "overview": "A pair of falls on the Markandeya river in a rugged valley: about 25 m first, then about 20 m after a rocky stretch. Also called Markandeya Falls.",
+    "whyFamous": "Wikipedia says it is reached on foot or by vehicle over an irregular forest route of about 2 km from Godchinamalaki village, and that the river later joins the Ghataprabha near Gokak.",
+    "bestTime": "June to September, when the monsoon feeds the river, is when falls run fullest (Wikipedia); the forest paths are slippery then, so go with care and check locally. Through winter the flow thins but the surroundings stay pleasant.",
+    "notes": "Wikipedia lists three routes in, including one via the Gurusiddeshwar (Hatti Siddeshwar) temple. The nearest railway station is Pachhapur, about 8 km. Wikipedia says June to September is best. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Godchinamalaki Falls, Gokak",
+    "nearby": [
+     "gokak-falls",
+     "mahalingeshwara-temple-gokak"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Godachinmalki_falls.jpg",
+     "caption": "Godchinamalaki Falls on the Markandeya river"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "mahalingeshwara-temple-gokak",
+   "destinationId": "gokak-falls-area",
+   "fields": {
+    "name": "Mahalingeshwara Temple, Gokak Falls",
+    "area": "Banks of the Ghataprabha near the falls",
+    "circuit": "Gokak and Ghataprabha",
+    "tags": [
+     "temple",
+     "Shiva",
+     "Chalukya",
+     "riverside"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 min",
+    "overview": "A later-Chalukyan style Shiva temple beside the Ghataprabha near the falls, unusual in facing north.",
+    "whyFamous": "Wikipedia notes the sanctum, ardhamantapa and open mukhamantapa, and says other temples along the river date to the Kalyani Chalukyas.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Short walk from the falls viewpoint. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Mahalingeshwara Temple, Gokak Falls",
+    "nearby": [
+     "gokak-falls",
+     "godchinamalaki-falls"
+    ],
+    "history": "Wikipedia's Gokak article says the Mahalingeshwara temple stands on the bank of the Ghataprabha near the falls in later Chalukyan style, with a garbhagriha, an ardhamantapa and an open mukhamantapa, and faces north. It places temple building at Konnur, Gokak Falls, Gokak and Mamadapur in the Ratta period (about 850 to 1250).",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gokak"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "hidkal-dam",
+   "destinationId": "gokak-falls-area",
+   "fields": {
+    "name": "Hidkal Dam (Raja Lakhamagouda Dam)",
+    "area": "Hidkal, Hukkeri taluk",
+    "circuit": "Gokak and Ghataprabha",
+    "tags": [
+     "dam",
+     "reservoir",
+     "Ghataprabha",
+     "irrigation"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A 62.5 m dam across the Ghataprabha at Hidkal with ten crest gates and a reservoir of about 63 sq km, named after the philanthropist Raja Lakhamagouda Sardesai.",
+    "whyFamous": "Wikipedia says it irrigates over 8,20,000 acres and generates hydropower; the Hidkal village article adds that the Hunnur inspection bungalow and Hunnur fort on the backwaters are attractions.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Photography and access to the dam top can be restricted; ask at the gate. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Hidkal Dam, Hukkeri, Karnataka",
+    "nearby": [
+     "hunnur-fort-hidkal",
+     "gokak-falls"
+    ],
+    "history": "Wikipedia says the dam is part of the Ghataprabha irrigation project, completed in three phases and finished in 2009, and is named after Raja Lakhamagouda Sardesai of Vantamuri; the dam is 62.48 m high with 10 vertical crest gates and a storage capacity of 51.16 tmcft.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Raja_Lakhamagouda_dam"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "hunnur-fort-hidkal",
+   "destinationId": "gokak-falls-area",
+   "fields": {
+    "name": "Hunnur (Honnurgad) Fort",
+    "area": "Hidkal reservoir shore, Hukkeri taluk",
+    "circuit": "Gokak and Ghataprabha",
+    "tags": [
+     "fort",
+     "reservoir",
+     "ruins",
+     "laterite"
+    ],
+    "crowd": "Almost none",
+    "duration": "1 hour",
+    "overview": "A hill fort cut from the laterite top of a hillock on the north shore of the Hidkal reservoir.",
+    "whyFamous": "The Hidkal village article on Wikipedia lists the Hunnur fort and the Hunnur inspection bungalow as attractions on the backwaters; the Journeys across Karnataka blog describes the fort.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Short entry: sources give about 48 km north-east of Belagavi and no visiting rules. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Hunnur Fort, Hidkal, Karnataka",
+    "nearby": [
+     "hidkal-dam",
+     "gokak-falls"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "yellamma-temple-saundatti",
+   "destinationId": "saundatti-ramdurg",
+   "fields": {
+    "name": "Yellamma Temple (Renuka Yellamma), Saundatti",
+    "area": "Yellammanagudda, 5 km from Saundatti",
+    "circuit": "Saundatti, Hooli and Ramdurg",
+    "tags": [
+     "temple",
+     "pilgrimage",
+     "Renuka",
+     "goddess",
+     "festival"
+    ],
+    "crowd": "Very busy at fairs; calm on ordinary days",
+    "duration": "2-3 hours",
+    "overview": "One of North India's largest goddess pilgrimages: a hilltop temple of Yellamma (Renuka), mother of Parashurama, above the Malaprabha at Saundatti.",
+    "whyFamous": "Pilgrims from Karnataka, Maharashtra, Goa and Andhra Pradesh come in lakhs for the festivals. The hill has holy tanks and a shrine of Parashurama beside the temple.",
+    "bestTime": "Fairs fall between about October and April. For a calmer visit choose an ordinary weekday outside fair weeks.",
+    "notes": "Sources disagree on festival dates (Banada Hunnime and Bharat Hunnime fairs fall in separate months): get the current calendar from the temple office. Expect very large crowds at fairs; the temple is linked to the former devadasi practice, banned in 1982, so be respectful. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Yellamma Temple, Saundatti",
+    "nearby": [
+     "parasgad-fort",
+     "saundatti-fort",
+     "navilutirtha-renuka-sagara",
+     "hooli-temples"
+    ],
+    "history": "Wikipedia says Bomappa Nayaka of Raybag built the temple in 1514, though archaeology suggests a shrine stood here between the mid-8th and mid-11th centuries, and megalithic tombs on the hill go back to the 3rd century BCE. The hill is called Yellammanna Gudda (formerly Siddhachal). The Government of Karnataka has managed the temple since 1975. Shrines to Ganesh, Mallikarjuna, Parashurama, Eknath and Siddheshwar stand in the precincts; three tanks (Kumkum, Yoni and Arihan kundam) are held sacred.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Yellamma_Temple,_Saundatti"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Renuka_Yellamma_temple_outer_wall_having_turned_peach_yellow_due_to_excessive_turmeric_powder_thrown_in_it_for_years.._dated_12_January_2026.jpg",
+     "caption": "Yellamma Temple at Saundatti"
+    }
+   ]
+  },
+  {
+   "id": "parasgad-fort",
+   "destinationId": "saundatti-ramdurg",
+   "fields": {
+    "name": "Parasgad Fort",
+    "area": "South-west of Yellamma Gudda, Saundatti",
+    "circuit": "Saundatti, Hooli and Ramdurg",
+    "tags": [
+     "fort",
+     "Ratta",
+     "hill",
+     "trek",
+     "Ramatirtha"
+    ],
+    "crowd": "Almost none",
+    "duration": "2 hours",
+    "overview": "A ruined Ratta hill fort about 2 km south of Saundatti with steep rocky sides, a ruined Maruti shrine on top and a long flight of steps down to a spring and cave shrine.",
+    "whyFamous": "Wikipedia says the descent of several hundred steps passes the Ramatheertha tank and a cave with statues of Jamadagni, Parashurama, Rama and Sita to Yadravi village.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "The fort is uninhabited and overgrown: take water and sturdy shoes. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Parasgad Fort, Saundatti",
+    "nearby": [
+     "yellamma-temple-saundatti",
+     "saundatti-fort"
+    ],
+    "history": "Wikipedia says the fort dates to the 10th century and was built by the Ratta dynasty; its hill is about 500 m by 300 m with an almost vertical rocky side and a deep gorge. The Yadravi village below is called Elarame in an inscription dated Shaka 901.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Parasgad_Fort"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parasgad_Fort_3.jpg",
+     "caption": "Rock-cut steps at Parasgad"
+    }
+   ]
+  },
+  {
+   "id": "saundatti-fort",
+   "destinationId": "saundatti-ramdurg",
+   "fields": {
+    "name": "Saundatti (Savadatti) Fort",
+    "area": "Western Saundatti town",
+    "circuit": "Saundatti, Hooli and Ramdurg",
+    "tags": [
+     "fort",
+     "Desai",
+     "heritage"
+    ],
+    "crowd": "Almost none",
+    "duration": "1 hour",
+    "overview": "A nine-sided fort with eight bastions on a small hill in Saundatti, with a moat and a smaller fort holding the Kadasiddheshwara temple.",
+    "whyFamous": "The walls are large dressed stone, 7 to 18 m high, and the main gate has two sally ports.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Roads reach the main gate; the climb inside is steep with a stairway of about 30 steps. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Saundatti Fort, Karnataka",
+    "nearby": [
+     "yellamma-temple-saundatti",
+     "parasgad-fort"
+    ],
+    "history": "Wikipedia says the fort was built in the 18th century (in 1734 by the Naralgund Desai, or 1743-1751 by Jayappa Desai of Navalgund-Sirasangi, by different accounts) after the Savanur Nawab gifted Savadatti in 1730; it fell under Hyder Ali. It is a nine-sided polygon about 325 by 450 ft with a moat and eight bastions. Saundatti was the Ratta capital from the 9th to 13th centuries before it shifted to Belagavi.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Savadatti_Fort"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saundatti_Fort.jpg",
+     "caption": "Saundatti Fort on its hill"
+    }
+   ]
+  },
+  {
+   "id": "navilutirtha-renuka-sagara",
+   "destinationId": "saundatti-ramdurg",
+   "fields": {
+    "name": "Navilutirtha and Renuka Sagara",
+    "area": "Navilutirtha, near Saundatti",
+    "circuit": "Saundatti, Hooli and Ramdurg",
+    "tags": [
+     "dam",
+     "gorge",
+     "picnic",
+     "Malaprabha"
+    ],
+    "crowd": "Quiet; local picnickers",
+    "duration": "1-2 hours",
+    "overview": "A Malaprabha gorge and dam (also called Renuka Sagara) near Saundatti, a well-known picnic spot named for the peafowl found here.",
+    "whyFamous": "Wikipedia says the dam was built in 1974. Karnataka Tourism lists Navilutheertha among the district's sights.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Wikipedia's numbers for the dam's size are unclear (it says 155 m high and 41 m long, clearly a mix-up), so none are given here. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Navilutirtha Dam, Saundatti",
+    "nearby": [
+     "yellamma-temple-saundatti",
+     "parasgad-fort"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Navila_Teertha_Dam_1,_Savadatti_21.11.2008.jpg",
+     "caption": "Navilutirtha dam"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Navilu_theertha_dam.jpg",
+     "caption": "Panorama of the dam and gorge"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "hooli-temples",
+   "destinationId": "saundatti-ramdurg",
+   "fields": {
+    "name": "Hooli (Panchalingeshwara and other temples)",
+    "area": "Hooli, 9 km from Saundatti",
+    "circuit": "Saundatti, Hooli and Ramdurg",
+    "tags": [
+     "temples",
+     "Chalukya",
+     "ASI",
+     "ruins",
+     "heritage"
+    ],
+    "crowd": "Very quiet",
+    "duration": "1-2 hours",
+    "overview": "A village with a cluster of Chalukyan-style temples, including the ASI-protected Panchalingeshwara, plus a ruined hill fort.",
+    "whyFamous": "Wikipedia lists about ten other temples, most in ruins, including the Andhakeshwara, Kashi Vishwanatha, Suryanarayana and Tarkeshwara temples; many were originally Jain basadis.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Many of the lesser temples are ruined and sometimes dug up by treasure hunters; look, do not climb. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Panchalingeshwara Temple, Hooli",
+    "nearby": [
+     "yellamma-temple-saundatti",
+     "parasgad-fort"
+    ],
+    "history": "Wikipedia says Hooli, 9 km from Saundatti, was ruled by the Rattas of Saundatti and the Patwardhans of Ramdurg, and that most of its temples are Chalukya style. The Panchalingeshwara temple is an ASI-protected monument; other temples, many ruined, include Andhakeshwara, Bhavanishankara, Kalmeshwara, Kashi Vishwanatha, Madaneshwara, Suryanarayana and Tarkeshwara. The village was once called Mahishpatinagar and has a ruined fort atop a hill.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hooli"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hooli_Panchalingesavara_Gudi.JPG",
+     "caption": "Panchalingeshwara temple, Hooli"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panchalingeshwara_temple_Hooli_1.jpg",
+     "caption": "Temple tower and hall"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historical_temple_Hooli_4.jpg",
+     "caption": "Temple doorway"
+    }
+   ]
+  },
+  {
+   "id": "torgal-fort",
+   "destinationId": "saundatti-ramdurg",
+   "fields": {
+    "name": "Torgal Fort",
+    "area": "Torgal, 13 km west of Ramdurg",
+    "circuit": "Saundatti, Hooli and Ramdurg",
+    "tags": [
+     "fort",
+     "Kadamba",
+     "temples",
+     "ruins"
+    ],
+    "crowd": "Almost none",
+    "duration": "1-2 hours",
+    "overview": "A large fort with seven rings of wall, gateways and two temples of Kadamba date, according to the Journeys across Karnataka blog.",
+    "whyFamous": "Wikipedia's Ramdurg article names Torgal among the forts near Ramdurg.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Short entry: the blog is the only detailed source and gives about 86 km east of Belagavi. Sources do not state a founding date. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Torgal Fort, Ramdurg, Karnataka",
+    "nearby": [
+     "ramdurg-fort",
+     "shabari-kolla-ramdurg"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torgal_Land_Fort_by_Sachin_Kondke.jpg",
+     "caption": "Bastion of Torgal Fort"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "ramdurg-fort",
+   "destinationId": "saundatti-ramdurg",
+   "fields": {
+    "name": "Ramdurg Fort and Palace",
+    "area": "Ramdurg town",
+    "circuit": "Saundatti, Hooli and Ramdurg",
+    "tags": [
+     "fort",
+     "palace",
+     "princely state",
+     "Malaprabha"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A fort and palace on a hillock by the Malaprabha in Ramdurg, the capital of a former princely state founded in 1799.",
+    "whyFamous": "Wikipedia says Ramdurg was a non-salute princely state of the Bombay Presidency until it joined India on 8 March 1948, and the name comes from Rama who is believed to have lived here in exile.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "The palace is not a regular museum; check locally for access. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Ramdurg Fort, Karnataka",
+    "nearby": [
+     "torgal-fort",
+     "shabari-kolla-ramdurg"
+    ],
+    "history": "Wikipedia says the royal state of Ramdurg was founded in 1799, covered 438 sq km and acceded to India on 8 March 1948. The Journeys across Karnataka blog describes the fort and palace of the former state on a hillock beside the Malaprabha.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ramdurg"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramdurg_Palace.jpg",
+     "caption": "Ramdurg Palace in an old photograph"
+    }
+   ]
+  },
+  {
+   "id": "shabari-kolla-ramdurg",
+   "destinationId": "saundatti-ramdurg",
+   "fields": {
+    "name": "Shabari Kolla",
+    "area": "Near Ramdurg",
+    "circuit": "Saundatti, Hooli and Ramdurg",
+    "tags": [
+     "hill",
+     "pilgrimage",
+     "cleft",
+     "Ramayana"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A shrine in a cleft of a rocky hillock linked to the Ramayana's Shabari, named by Wikipedia among the notable places near Ramdurg.",
+    "whyFamous": "Wikipedia lists Shabari Kolla among places near Ramdurg; the Journeys across Karnataka blog describes an ancient shrine in the rocky cleft linked to Shabari and Rama.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Short entry: no further facts are confirmed. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Shabari Kolla, Ramdurg, Karnataka",
+    "nearby": [
+     "ramdurg-fort",
+     "torgal-fort"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shabarikolla.jpg",
+     "caption": "Shabari Kolla in a rocky cleft"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "godachi-veerabhadra-temple",
+   "destinationId": "saundatti-ramdurg",
+   "fields": {
+    "name": "Veerabhadreshwara Temple, Godachi",
+    "area": "Godachi, 14 km from Ramdurg",
+    "circuit": "Saundatti, Hooli and Ramdurg",
+    "tags": [
+     "temple",
+     "Veerabhadra",
+     "pilgrimage",
+     "fair"
+    ],
+    "crowd": "Busy at the December fair",
+    "duration": "1 hour",
+    "overview": "A major Veerabhadra pilgrimage temple in Vijayanagara style with a Chalukyan doorway, much visited by families for whom Veerabhadra is the family deity.",
+    "whyFamous": "Wikipedia says its yearly fair, held in December, draws crowds from many surrounding villages and that the village is named after the godachi (Zizyphus) shrub.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Weddings are held at the temple in many months; expect crowds at the December fair. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Veerabhadreshwara Temple, Godachi",
+    "nearby": [
+     "ramdurg-fort",
+     "shabari-kolla-ramdurg"
+    ],
+    "history": "Wikipedia says the Veerabhadra temple at Godachi, 14 km from Ramdurg, is Vijayanagara in style with a garbhagriha with a Chalukyan doorway and a spacious hall; the Veerabhadra image is of later date. The village is named after the kodachi or godachi plant.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Godachi"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple_Godachi_Bhadrakali_Veerabhadreshwara.png",
+     "caption": "Devotees at the Godachi temple"
+    }
+   ]
+  },
+  {
+   "id": "sirasangi-kalika-devi-temple",
+   "destinationId": "saundatti-ramdurg",
+   "fields": {
+    "name": "Kalika Devi Temple, Sirasangi",
+    "area": "Sirasangi, near Saundatti",
+    "circuit": "Saundatti, Hooli and Ramdurg",
+    "tags": [
+     "temple",
+     "Shakti",
+     "caves",
+     "pilgrimage"
+    ],
+    "crowd": "Quiet to moderate",
+    "duration": "1-2 hours",
+    "overview": "A Shakti temple at Sirasangi with two small hills nearby holding cave shrines, one with a Shivalinga reached by about 200 steps.",
+    "whyFamous": "Wikipedia says the temple's mythology links it to the goddesses Chikkumbasura and Hirekumbasura who killed demons that disturbed the sage Vrushya Shrunga, and notes an inscription naming the place as Rishishringapura in 1148.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "The Journeys across Karnataka blog also lists Lingaraj Desai's vaade (mansion) and a Sufi durgah at Sirasangi. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Kalika Devi Temple, Sirasangi",
+    "nearby": [
+     "yellamma-temple-saundatti",
+     "hooli-temples"
+    ],
+    "history": "Wikipedia says Sirasangi appears in two inscriptions (Rishishringapura/Hirishingi) dated 1148 and 1186 and was a noted commercial centre. The village has caves at the hillocks Kalluru Gudda and a cave called Siddeshwaragavi with a Shivalinga, up about 200 steps.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Shri_Kalika_Devi_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalika_devi_temple.jpg",
+     "caption": "Kalika Devi temple, Sirasangi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahadwara_of_Kalammadevi_temple,Shirasangi.jpg",
+     "caption": "Entrance gate of the temple"
+    }
+   ]
+  },
+  {
+   "id": "munavalli-panchalingeshwara-temple",
+   "destinationId": "saundatti-ramdurg",
+   "fields": {
+    "name": "Munavalli Panchalingeshwara Temple and Fort",
+    "area": "Munavalli, east of Belagavi",
+    "circuit": "Saundatti, Hooli and Ramdurg",
+    "tags": [
+     "temple",
+     "fort",
+     "Malaprabha",
+     "Maratha"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A town with a Panchalingeshwara temple that Wikipedia says has stood for a thousand years and a riverside fort on the Malaprabha.",
+    "whyFamous": "The Journeys across Karnataka blog adds a Hanuman temple at the fort and Maratha-Indo-Saracenic architecture.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Short entry: sources are thin, so no date is given beyond Wikipedia's 'a thousand years' claim. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Munavalli, Belagavi district, Karnataka",
+    "nearby": [
+     "yellamma-temple-saundatti"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kittur-fort",
+   "destinationId": "kittur-bailhongal",
+   "fields": {
+    "name": "Kittur Fort and Palace",
+    "area": "Kittur town",
+    "circuit": "Kittur and Bailhongal",
+    "tags": [
+     "fort",
+     "Rani Chennamma",
+     "1824",
+     "heritage",
+     "museum"
+    ],
+    "crowd": "Moderate; school and heritage groups",
+    "duration": "1-1.5 hours",
+    "overview": "The ruined palace and fort of Rani Chennamma's Kittur kingdom, where the 1824 revolt against the British East India Company began.",
+    "whyFamous": "Chennamma's resistance, in which the British commissioner St John Thackeray was killed, made Kittur a symbol of Indian freedom struggles. The compound also holds a museum, Maruti, Kalmeshwara, Dyamavva and Basavanna temples.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Kittur was declared a separate taluk on 23 October 2012. The Kittur Utsav is held in the town; confirm dates locally. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Kittur Fort, Karnataka",
+    "nearby": [
+     "kittur-museum",
+     "rani-chennamma-samadhi-bailhongal",
+     "sangolli-rayanna-rock-garden"
+    ],
+    "history": "Wikipedia says the fort was built by Allappa Gowda Sardesai of the Desai dynasty between 1650 and 1681. Mallasarja's second wife Chennamma took the throne in 1816; in 1824 Thackeray was killed when approaching the fort, after which the British stormed Kittur and captured her. She died in Bailhongal jail and became a legend; her general Sangolli Rayanna fought on until his hanging in 1831. The palace stands in ruins.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kittur_Fort"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kittur_fort.jpeg",
+     "caption": "Ruins of Kittur Fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kittur_09.jpg",
+     "caption": "Fort wall and bastion"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kittur_11.jpg",
+     "caption": "Fort ruins and gardens"
+    }
+   ]
+  },
+  {
+   "id": "kittur-museum",
+   "destinationId": "kittur-bailhongal",
+   "fields": {
+    "name": "Kittur Rani Chennamma Memorial Museum",
+    "area": "Inside Kittur Fort",
+    "circuit": "Kittur and Bailhongal",
+    "tags": [
+     "museum",
+     "archaeology",
+     "Rani Chennamma"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 min",
+    "overview": "A state archaeology museum inside Kittur Fort holding local antiquities, weapons, inscriptions and carved doors from the palace.",
+    "whyFamous": "Wikipedia says it opened on 10 January 1967 and displays swords, a mail coat, shields, herostones and carved Vishnu and Surya sculptures from nearby villages such as Kadrolli.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Opening days and ticket price are not confirmed; check locally. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Kittur Rani Chennamma Memorial Museum, Kittur",
+    "nearby": [
+     "kittur-fort",
+     "rani-chennamma-samadhi-bailhongal"
+    ],
+    "history": "Wikipedia says the Kittur Rani Chennamma memorial government museum is run by the state's department of archaeology and museums and was opened by Prime Minister Indira Gandhi on 10 January 1967. Its collection includes weapons, sword, mail coat, shield, carved wooden doors and windows of the palace, inscriptions, herostones, and sculptures of Surya, Vishnu, Subrahmanya and Durga.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kittur_Fort"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "rani-chennamma-samadhi-bailhongal",
+   "destinationId": "kittur-bailhongal",
+   "fields": {
+    "name": "Rani Chennamma Samadhi, Bailhongal",
+    "area": "Bailhongal town",
+    "circuit": "Kittur and Bailhongal",
+    "tags": [
+     "memorial",
+     "Rani Chennamma",
+     "freedom struggle"
+    ],
+    "crowd": "Quiet",
+    "duration": "20 min",
+    "overview": "A memorial with a bust of Rani Chennamma in a mantapa at Bailhongal, where she was imprisoned and died.",
+    "whyFamous": "Wikipedia names the Kittur Channamma samadhi among Bailhongal's pilgrim places and says she died in Bailhongal jail.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "A small town-centre memorial; pair it with Kittur. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Rani Chennamma Samadhi, Bailhongal",
+    "nearby": [
+     "kittur-fort",
+     "sogal-someshwara-temple"
+    ],
+    "history": "Wikipedia's Kittur article says that after the British captured Queen Chennamma she was imprisoned in Bailhongal Jail, where she died; the Bailhongal article lists the Kittur Channamma samadhi among its important places.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kittur"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "sangolli-rayanna-rock-garden",
+   "destinationId": "kittur-bailhongal",
+   "fields": {
+    "name": "Sangolli Rayanna Rock Garden",
+    "area": "Sangolli, near Kittur",
+    "circuit": "Kittur and Bailhongal",
+    "tags": [
+     "memorial",
+     "garden",
+     "Rayanna",
+     "statues"
+    ],
+    "crowd": "Moderate; school groups",
+    "duration": "1-1.5 hours",
+    "overview": "A 10-acre memorial garden at Sangolli with hundreds of statues telling the life of Sangolli Rayanna, Chennamma's general who was hanged in 1831.",
+    "whyFamous": "Wikipedia confirms Rayanna's birthplace as Sangolli and says a memorial statue stands there; the blog describes the garden.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "The blog puts Sangolli about 15 km from Kittur and 50 km from Belagavi. Fees and hours are unconfirmed. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Sangolli Rayanna Rock Garden, Sangolli, Belagavi",
+    "nearby": [
+     "kittur-fort",
+     "kittur-museum"
+    ],
+    "history": "Wikipedia says Sangolli Rayanna was born on 15 August 1798 in Sangolli, served as senior commander of Kittur, continued resistance after 1824 and was captured and hanged on 26 January 1831.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sangolli_Rayanna"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "sogal-someshwara-temple",
+   "destinationId": "kittur-bailhongal",
+   "fields": {
+    "name": "Sogal Someshwara Temple",
+    "area": "Sogal, Bailhongal taluk",
+    "circuit": "Kittur and Bailhongal",
+    "tags": [
+     "temple",
+     "Shiva",
+     "waterfall",
+     "ruins",
+     "fort"
+    ],
+    "crowd": "Quiet outside festivals",
+    "duration": "1.5 hours",
+    "overview": "A hillside temple town with the Someshwara temple, a Kalyana mantapa, old sculptures and a ruined hill fort called Kadambarayan Kote.",
+    "whyFamous": "Wikipedia says the site is of antiquarian interest, with statues of Panchanana Shiva and Parvati and four of the Ashtadikpalakas, and a folk tale of tigers listening to teachings here.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "The blog adds a waterfall in a cleft near the shrine, best seen after rain. Not confirmed by a second source. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Sogal Someshwara Temple, Bailhongal",
+    "nearby": [
+     "rani-chennamma-samadhi-bailhongal",
+     "kittur-fort"
+    ],
+    "history": "Wikipedia says Sogal is named after the sage Sugola Muni and that one inscription calls it Sovala. The Someshwara temple stands on a hillside among other temples; on the hill to the east are the ruins of a fort called Kadambarayan Kote, and Ajjappana Gudi and a stone Surya-Chandra shrine lie to the east of the temple.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sogal"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sogal_1.jpg",
+     "caption": "Waterfall at Sogal"
+    }
+   ]
+  },
+  {
+   "id": "veerabhadra-temple-yadur",
+   "destinationId": "chikkodi-athani",
+   "fields": {
+    "name": "Veerabhadra Temple, Yadur",
+    "area": "Yadur, Chikkodi taluk",
+    "circuit": "North Belagavi",
+    "tags": [
+     "temple",
+     "Veerabhadra",
+     "Krishna river",
+     "Dravidian"
+    ],
+    "crowd": "Busy on festival days",
+    "duration": "45 min",
+    "overview": "A Dravidian-style Shiva (Veerabhadra) temple on the Krishna river with carved pillars and sculptures, about 94 km from Belagavi.",
+    "whyFamous": "Wikipedia says it was built between the 9th and 12th centuries; the Krishna's floods can submerge the temple, as in 2019.",
+    "bestTime": "October to February; avoid the monsoon when the Krishna floods.",
+    "notes": "Visit only when the Krishna is not in flood. The Krishna is shared with Maharashtra, so check which side you are on. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Veerabhadra Temple, Yadur, Karnataka",
+    "nearby": [
+     "mayakka-temple-chinchali",
+     "siddheshwara-temple-athani"
+    ],
+    "history": "Wikipedia says the temple was built at some point between the 9th and 12th centuries, reflects Dravidian architecture and is dedicated to Virabhadra, a form of Shiva. In 2019 it was submerged for 15 days by flooding.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Yadur"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yadur_temple.JPG",
+     "caption": "Veerabhadra Temple, Yadur"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lord_Veerabhadra_of_yadur.jpg",
+     "caption": "Temple tower"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krishna_River_yadur.jpg",
+     "caption": "The Krishna river at Yadur"
+    }
+   ]
+  },
+  {
+   "id": "mayakka-temple-chinchali",
+   "destinationId": "chikkodi-athani",
+   "fields": {
+    "name": "Mayakka Devi Temple, Chinchali",
+    "area": "Chinchali, Raybag taluk",
+    "circuit": "North Belagavi",
+    "tags": [
+     "temple",
+     "goddess",
+     "fair",
+     "pilgrimage"
+    ],
+    "crowd": "Very busy during the February fair",
+    "duration": "1 hour",
+    "overview": "A temple of the goddess Mayakka Devi (Mahakali) at Chinchali, famed for its month-long fair each February.",
+    "whyFamous": "The fair includes chariot pulling, bull races and cultural events; devotees come from Karnataka and Maharashtra.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Expect heavy crowds during the fair; traffic is congested. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Mayakka Devi Temple, Chinchali",
+    "nearby": [
+     "veerabhadra-temple-yadur",
+     "siddheshwara-temple-athani"
+    ],
+    "history": "Wikipedia says records of 1881 describe the goddess as coming from Maanadesh (Atpadi, Sangli) and killing two demons here. A fair is held every February and runs about a month; the temple trust was formed in 1998.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mayakka_Temple,_Chinchali"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "siddheshwara-temple-athani",
+   "destinationId": "chikkodi-athani",
+   "fields": {
+    "name": "Siddheshwara Temple, Athani",
+    "area": "Athani town",
+    "circuit": "North Belagavi",
+    "tags": [
+     "temple",
+     "Shiva",
+     "pilgrimage",
+     "town"
+    ],
+    "crowd": "Busy on festival days",
+    "duration": "30 min",
+    "overview": "The largest temple in Athani, the Siddheshwara Devastana, which the Journeys across Karnataka blog says draws thousands of devotees.",
+    "whyFamous": "Karnataka Tourism lists Athani among the district's places of worship.",
+    "bestTime": "October to February is the comfortable season: cool and dry after the monsoon. Summers (March to May) are hot and the monsoon (June to September) is wet.",
+    "notes": "Short entry: the sources do not give a founding date or detailed description; the blog notes the old Athani fort is gone. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Siddheshwara Temple, Athani, Karnataka",
+    "nearby": [
+     "veerabhadra-temple-yadur",
+     "mayakka-temple-chinchali"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  }
+ ]
+}

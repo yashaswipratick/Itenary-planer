@@ -1,0 +1,826 @@
+[
+ {
+  "name": "Belagavi Fort",
+  "altNames": [
+   "Belgaum Fort",
+   "Belagavi Kote"
+  ],
+  "taluk": "Belagavi",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Belgaum_Fort"
+ },
+ {
+  "name": "Kamal Basadi",
+  "altNames": [
+   "Kamala Basti"
+  ],
+  "taluk": "Belagavi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kamal_Basadi"
+ },
+ {
+  "name": "Safa Masjid Belagavi",
+  "altNames": [],
+  "taluk": "Belagavi",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Belgaum_Fort"
+ },
+ {
+  "name": "Kapileshwar Temple Belagavi",
+  "altNames": [
+   "Kapileshwara",
+   "Dakshina Kashi"
+  ],
+  "taluk": "Belagavi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "two sources name it (Karnataka Tourism and blog), no encyclopaedic page; short entry",
+  "sourceUrl": "https://karnatakatourism.org/places-to-see-in-belagavi/"
+ },
+ {
+  "name": "Suvarna Vidhana Soudha",
+  "altNames": [],
+  "taluk": "Belagavi",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Suvarna_Vidhana_Soudha"
+ },
+ {
+  "name": "Rakaskop",
+  "altNames": [
+   "Markandeya reservoir",
+   "Rakkaskoppa"
+  ],
+  "taluk": "Belagavi",
+  "kind": "reservoir",
+  "status": "written",
+  "reason": "Wikipedia lists it; short entry",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Rakaskop"
+ },
+ {
+  "name": "Rajhansgad Fort",
+  "altNames": [
+   "Yellur Fort",
+   "Yellurgad"
+  ],
+  "taluk": "Belagavi",
+  "kind": "fort",
+  "status": "written",
+  "reason": "Karnataka Tourism and blog",
+  "sourceUrl": "https://karnatakatourism.org/places-to-see-in-belagavi/"
+ },
+ {
+  "name": "Military Mahadev Temple",
+  "altNames": [],
+  "taluk": "Belagavi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "single blog source, no encyclopaedic page",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Military Durga Temple",
+  "altNames": [],
+  "taluk": "Belagavi",
+  "kind": "temple",
+  "status": "merged-into:belagavi-fort",
+  "reason": "at the fort entrance, blog only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Ramakrishna Ashram, Belagavi",
+  "altNames": [],
+  "taluk": "Belagavi",
+  "kind": "heritage",
+  "status": "merged-into:belagavi-fort",
+  "reason": "single blog source, mentioned in notes",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Mallikarjuna Temple Belagavi",
+  "altNames": [],
+  "taluk": "Belagavi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "blog lists with no description",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "St Mary's Church Belagavi",
+  "altNames": [],
+  "taluk": "Belagavi",
+  "kind": "church",
+  "status": "left-out",
+  "reason": "only Karnataka Tourism lists it, no second source or detail",
+  "sourceUrl": "https://karnatakatourism.org/places-to-see-in-belagavi/"
+ },
+ {
+  "name": "Kakati Fort",
+  "altNames": [],
+  "taluk": "Belagavi",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "blog only; no encyclopaedic page read",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Congress Well",
+  "altNames": [],
+  "taluk": "Belagavi",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "named by Karnataka Tourism without detail; Wikipedia Belgaum mentions only the 1924 session",
+  "sourceUrl": "https://karnatakatourism.org/places-to-see-in-belagavi/"
+ },
+ {
+  "name": "Sri Sai Mandir, Belagavi",
+  "altNames": [],
+  "taluk": "Belagavi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "modern temple, Wikipedia stub only",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sri_Sai_Mandir_(Belagavi)"
+ },
+ {
+  "name": "Tilakwadi Vaccine Depot Garden",
+  "altNames": [],
+  "taluk": "Belagavi",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "candidate unconfirmed by any page",
+  "sourceUrl": "https://karnatakatourism.org/places-to-see-in-belagavi/"
+ },
+ {
+  "name": "Fort Lake Belagavi",
+  "altNames": [
+   "Killa Lake"
+  ],
+  "taluk": "Belagavi",
+  "kind": "lake",
+  "status": "merged-into:belagavi-fort",
+  "reason": "Killa Lake mentioned in fort article",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Belgaum_Fort"
+ },
+ {
+  "name": "Kanabargi Peacock Park / Mahantesh Nagar Kanabargi",
+  "altNames": [],
+  "taluk": "Belagavi",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "searched, no page names a visit-worthy place; one search only mentions Ramateerth near Kanbargi without detail",
+  "sourceUrl": "https://karnatakatourism.org/places-to-see-in-belagavi/"
+ },
+ {
+  "name": "Kalleshwara Temple Bagewadi",
+  "altNames": [],
+  "taluk": "Belagavi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "search found no page for the Belagavi Bagewadi temple",
+  "sourceUrl": "https://karnatakatourism.org/places-to-see-in-belagavi/"
+ },
+ {
+  "name": "Sri Siddheshwara Temple Belagavi",
+  "altNames": [],
+  "taluk": "Belagavi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "candidate unconfirmed",
+  "sourceUrl": "https://karnatakatourism.org/places-to-see-in-belagavi/"
+ },
+ {
+  "name": "Siddeshwar Maruti Temple",
+  "altNames": [],
+  "taluk": "Belagavi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "candidate unconfirmed",
+  "sourceUrl": "https://karnatakatourism.org/places-to-see-in-belagavi/"
+ },
+ {
+  "name": "Mugalkhod Math",
+  "altNames": [],
+  "taluk": "Belagavi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "candidate unconfirmed",
+  "sourceUrl": "https://karnatakatourism.org/places-to-see-in-belagavi/"
+ },
+ {
+  "name": "Mallikarjun Temple Murgod",
+  "altNames": [],
+  "taluk": "Belagavi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Murgod village stub only; unconfirmed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Murgod"
+ },
+ {
+  "name": "Bhimgad Fort",
+  "altNames": [],
+  "taluk": "Khanapur",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bhimgad_Fort"
+ },
+ {
+  "name": "Bhimgad Wildlife Sanctuary",
+  "altNames": [
+   "Barapede Caves"
+  ],
+  "taluk": "Khanapur",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bhimgad_Wildlife_Sanctuary"
+ },
+ {
+  "name": "Vajrapoha Falls",
+  "altNames": [
+   "Sada Falls",
+   "Vajra Falls"
+  ],
+  "taluk": "Khanapur",
+  "kind": "falls",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Vajrapoha_Falls"
+ },
+ {
+  "name": "Jamboti Hills",
+  "altNames": [],
+  "taluk": "Khanapur",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jamboti"
+ },
+ {
+  "name": "Kankumbi",
+  "altNames": [
+   "Malaprabha Ugamasthala"
+  ],
+  "taluk": "Khanapur",
+  "kind": "village",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kankumbi"
+ },
+ {
+  "name": "Mahadayi Kankumbi / Dudhsagar border trek",
+  "altNames": [],
+  "taluk": "Khanapur",
+  "kind": "trek",
+  "status": "left-out",
+  "reason": "no page confirming a Belagavi-side trek route",
+  "sourceUrl": "https://karnatakatourism.org/places-to-see-in-belagavi/"
+ },
+ {
+  "name": "Talewadi",
+  "altNames": [],
+  "taluk": "Khanapur",
+  "kind": "village",
+  "status": "left-out",
+  "reason": "blog only, remote hamlet, forest permission",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Chorla Ghat",
+  "altNames": [],
+  "taluk": "Khanapur",
+  "kind": "ghat",
+  "status": "written",
+  "reason": "Wikipedia; the road side is largely in Goa",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chorla_Ghat"
+ },
+ {
+  "name": "Halasi Bhoo Varaha Narasimha Temple",
+  "altNames": [
+   "Halasi Narasimha Temple"
+  ],
+  "taluk": "Khanapur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Halasi"
+ },
+ {
+  "name": "Suvarneshwara Temple Halasi",
+  "altNames": [],
+  "taluk": "Khanapur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Halasi"
+ },
+ {
+  "name": "Kalmeshwara Temple Halasi",
+  "altNames": [],
+  "taluk": "Khanapur",
+  "kind": "temple",
+  "status": "merged-into:halasi-varaha-narasimha-temple",
+  "reason": "in notes",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Halasi"
+ },
+ {
+  "name": "Digambar Jain Temple Halasi",
+  "altNames": [],
+  "taluk": "Khanapur",
+  "kind": "temple",
+  "status": "merged-into:halasi-varaha-narasimha-temple",
+  "reason": "in notes",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Halasi"
+ },
+ {
+  "name": "Ramatirtha, Halasi",
+  "altNames": [
+   "Ramtheerth"
+  ],
+  "taluk": "Khanapur",
+  "kind": "pilgrimage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Halasi"
+ },
+ {
+  "name": "Machigad Fort",
+  "altNames": [
+   "Macigadh"
+  ],
+  "taluk": "Khanapur",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Halasi"
+ },
+ {
+  "name": "Kamala Narayana Temple, Degaon",
+  "altNames": [],
+  "taluk": "Khanapur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kamala_Narayana_Temple"
+ },
+ {
+  "name": "Nandgad Fort / Sangolli Rayanna tomb",
+  "altNames": [],
+  "taluk": "Khanapur",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "blog only for the Nandgad memorial; Rayanna article names Sangolli, not Nandgad",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Gokak Falls",
+  "altNames": [
+   "Gokak Waterfalls"
+  ],
+  "taluk": "Gokak",
+  "kind": "falls",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gokak_Falls"
+ },
+ {
+  "name": "Gokak Hanging Bridge",
+  "altNames": [],
+  "taluk": "Gokak",
+  "kind": "heritage",
+  "status": "merged-into:gokak-falls",
+  "reason": "suspension bridge named in Wikipedia Gokak Falls",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gokak_Falls"
+ },
+ {
+  "name": "Gokak Mills",
+  "altNames": [],
+  "taluk": "Gokak",
+  "kind": "heritage",
+  "status": "merged-into:gokak-falls",
+  "reason": "mill and power plant of 1887 described in Gokak article",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gokak"
+ },
+ {
+  "name": "Godchinamalaki Falls",
+  "altNames": [
+   "Godachinamalki",
+   "Markandeya Falls"
+  ],
+  "taluk": "Gokak",
+  "kind": "falls",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Godchinamalaki_Falls"
+ },
+ {
+  "name": "Mahalingeshwara Temple, Gokak",
+  "altNames": [],
+  "taluk": "Gokak",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gokak"
+ },
+ {
+  "name": "Gokak Fort",
+  "altNames": [],
+  "taluk": "Gokak",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "blog only, ruins",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Konnur dolmens and Chikaleshwara temples",
+  "altNames": [],
+  "taluk": "Gokak",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "blog only; Konnur Wikipedia page is a stub without them",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Ghataprabha Bird Sanctuary",
+  "altNames": [],
+  "taluk": "Gokak",
+  "kind": "wildlife",
+  "status": "left-out",
+  "reason": "candidate unconfirmed by any page read",
+  "sourceUrl": "https://karnatakatourism.org/places-to-see-in-belagavi/"
+ },
+ {
+  "name": "Arabhavi Math and Mallasarja Desai memorial",
+  "altNames": [],
+  "taluk": "Mudalagi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "blog only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Hidkal Dam",
+  "altNames": [
+   "Raja Lakhamagouda Dam",
+   "Hidkal Dam Park"
+  ],
+  "taluk": "Hukkeri",
+  "kind": "dam",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Raja_Lakhamagouda_dam"
+ },
+ {
+  "name": "Hunnur (Honnurgad) Fort",
+  "altNames": [],
+  "taluk": "Hukkeri",
+  "kind": "fort",
+  "status": "written",
+  "reason": "Wikipedia Hidkal and blog",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hidkal"
+ },
+ {
+  "name": "Yamakanmardi Fort",
+  "altNames": [],
+  "taluk": "Hukkeri",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "blog only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Gumbaz of Hukkeri",
+  "altNames": [],
+  "taluk": "Hukkeri",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "blog only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Yellamma Temple, Saundatti",
+  "altNames": [
+   "Renuka Yellamma Temple",
+   "Yellammanagudda"
+  ],
+  "taluk": "Saundatti",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Yellamma_Temple,_Saundatti"
+ },
+ {
+  "name": "Parasgad Fort",
+  "altNames": [],
+  "taluk": "Saundatti",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Parasgad_Fort"
+ },
+ {
+  "name": "Saundatti Fort",
+  "altNames": [
+   "Savadatti Fort"
+  ],
+  "taluk": "Saundatti",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Savadatti_Fort"
+ },
+ {
+  "name": "Navilutirtha and Renuka Sagara",
+  "altNames": [],
+  "taluk": "Saundatti",
+  "kind": "dam",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Navilatirtha"
+ },
+ {
+  "name": "Hooli temples",
+  "altNames": [],
+  "taluk": "Saundatti",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hooli"
+ },
+ {
+  "name": "Sirasangi Kalika Devi Temple",
+  "altNames": [],
+  "taluk": "Saundatti",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shri_Kalika_Devi_Temple"
+ },
+ {
+  "name": "Munavalli Panchalingeshwara",
+  "altNames": [],
+  "taluk": "Saundatti",
+  "kind": "temple",
+  "status": "written",
+  "reason": "short entry: Wikipedia stub plus blog",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Munavalli"
+ },
+ {
+  "name": "Subapur Fort",
+  "altNames": [],
+  "taluk": "Saundatti",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "blog only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Torgal Fort",
+  "altNames": [],
+  "taluk": "Ramdurg",
+  "kind": "fort",
+  "status": "written",
+  "reason": "blog plus Wikipedia Ramdurg naming it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ramdurg"
+ },
+ {
+  "name": "Ramdurg Fort",
+  "altNames": [],
+  "taluk": "Ramdurg",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ramdurg"
+ },
+ {
+  "name": "Shabari Kolla",
+  "altNames": [],
+  "taluk": "Ramdurg",
+  "kind": "pilgrimage",
+  "status": "written",
+  "reason": "short entry",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ramdurg"
+ },
+ {
+  "name": "Godachi Veerabhadra Temple",
+  "altNames": [],
+  "taluk": "Ramdurg",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Godachi"
+ },
+ {
+  "name": "Mudkavi Fort",
+  "altNames": [],
+  "taluk": "Ramdurg",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "blog only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Kittur Fort",
+  "altNames": [
+   "Rani Chennamma Kittur Fort"
+  ],
+  "taluk": "Kittur",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kittur_Fort"
+ },
+ {
+  "name": "Kittur Palace Museum",
+  "altNames": [],
+  "taluk": "Kittur",
+  "kind": "museum",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kittur_Fort"
+ },
+ {
+  "name": "Rani Chennamma Samadhi",
+  "altNames": [],
+  "taluk": "Bailhongal",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kittur"
+ },
+ {
+  "name": "Sangolli Rayanna Rock Garden",
+  "altNames": [],
+  "taluk": "Kittur",
+  "kind": "memorial",
+  "status": "written",
+  "reason": "blog plus Wikipedia confirming Sangolli memorial",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sangolli_Rayanna"
+ },
+ {
+  "name": "Sogal Someshwara Temple",
+  "altNames": [
+   "Sogal Waterfalls"
+  ],
+  "taluk": "Bailhongal",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sogal"
+ },
+ {
+  "name": "Vakkund Yellamma and Jain temples",
+  "altNames": [],
+  "taluk": "Bailhongal",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "blog only; no encyclopaedic page",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Ramalingeshwara Temple Kalgudi, Bailhongal",
+  "altNames": [],
+  "taluk": "Bailhongal",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "blog only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Jama Masjid Sampgaon",
+  "altNames": [],
+  "taluk": "Bailhongal",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "blog only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Bailhongal water tower",
+  "altNames": [],
+  "taluk": "Bailhongal",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "blog only, neglected",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Veerabhadra Temple, Yadur",
+  "altNames": [],
+  "taluk": "Chikkodi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Yadur"
+ },
+ {
+  "name": "Mayakka Temple, Chinchali",
+  "altNames": [
+   "Chinchali Mayakka"
+  ],
+  "taluk": "Raybag",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mayakka_Temple,_Chinchali"
+ },
+ {
+  "name": "Athani Siddheshwara Temple",
+  "altNames": [],
+  "taluk": "Athani",
+  "kind": "temple",
+  "status": "written",
+  "reason": "short entry: blog and Karnataka Tourism",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Chikkodi Kallolli Mahalakshmi",
+  "altNames": [],
+  "taluk": "Chikkodi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "candidate unconfirmed",
+  "sourceUrl": "https://karnatakatourism.org/places-to-see-in-belagavi/"
+ },
+ {
+  "name": "Kudachi Miraj Railway Site",
+  "altNames": [],
+  "taluk": "Raybag",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "no page confirms visit value",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kudachi"
+ },
+ {
+  "name": "Raibag Sri Anjaneya",
+  "altNames": [],
+  "taluk": "Raybag",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "candidate unconfirmed",
+  "sourceUrl": "https://karnatakatourism.org/places-to-see-in-belagavi/"
+ },
+ {
+  "name": "Nipani Fort",
+  "altNames": [
+   "Nipani Kolhapuri Handloom Market"
+  ],
+  "taluk": "Nippani",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "blog only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Chachadi Vaade",
+  "altNames": [],
+  "taluk": "Ramdurg",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "blog only, private residence",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Ananthapur Fort",
+  "altNames": [],
+  "taluk": "Athani",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "blog only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Vallabhgad Fort",
+  "altNames": [],
+  "taluk": "Chikkodi",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "blog only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Nerli, Kuternatti, Mamadapur forts",
+  "altNames": [],
+  "taluk": "Belagavi",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "blog only, small ruins",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2020/12/what-to-see-in-belagavi-district.html"
+ },
+ {
+  "name": "Kagwad and Mudalagi taluk sights",
+  "altNames": [],
+  "taluk": "Kagwad",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "Wikipedia stubs; no named visit site found",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kagwad"
+ }
+]
