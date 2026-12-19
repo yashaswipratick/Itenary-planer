@@ -1,0 +1,386 @@
+[
+ {
+  "name": "Ballari Fort",
+  "altNames": [
+   "Bellary Fort"
+  ],
+  "taluk": "Ballari",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bellary_Fort"
+ },
+ {
+  "name": "Kote Anjaneya Temple",
+  "altNames": [],
+  "taluk": "Ballari",
+  "kind": "temple",
+  "status": "merged-into:ballari-fort",
+  "reason": "outside fort east gate",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bellary_Fort"
+ },
+ {
+  "name": "Ballari Fort hilltop view",
+  "altNames": [],
+  "taluk": "Ballari",
+  "kind": "viewpoint",
+  "status": "merged-into:ballari-fort",
+  "reason": "same hill",
+  "sourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Sanganakallu",
+  "altNames": [],
+  "taluk": "Ballari",
+  "kind": "archaeology",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sanganakallu"
+ },
+ {
+  "name": "Kupgal petroglyphs / Kappagallu ash mound",
+  "altNames": [
+   "Kappagallu"
+  ],
+  "taluk": "Ballari",
+  "kind": "archaeology",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kupgal_petroglyphs"
+ },
+ {
+  "name": "Kudathini ash mound",
+  "altNames": [
+   "Kudatini"
+  ],
+  "taluk": "Ballari",
+  "kind": "archaeology",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-ballari-jille.html"
+ },
+ {
+  "name": "Beerappa rock shelter",
+  "altNames": [],
+  "taluk": "Ballari",
+  "kind": "archaeology",
+  "status": "left-out",
+  "reason": "single blog source",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-ballari-jille.html"
+ },
+ {
+  "name": "Moka Malleshwaraswamy temple",
+  "altNames": [],
+  "taluk": "Ballari",
+  "kind": "temple",
+  "status": "written",
+  "reason": "thin, NIC only",
+  "sourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Dammur cave temple and samadhi",
+  "altNames": [],
+  "taluk": "Ballari",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "single gazetteer line, no photo or detail",
+  "sourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Chellagurki (Yerri Tata samadhi)",
+  "altNames": [],
+  "taluk": "Ballari",
+  "kind": "pilgrim",
+  "status": "left-out",
+  "reason": "single gazetteer line",
+  "sourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Bhyradevanahalli aqueduct",
+  "altNames": [],
+  "taluk": "Ballari",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "utility works, low visit value",
+  "sourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Seedaragadda research station",
+  "altNames": [],
+  "taluk": "Ballari",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "no visit value",
+  "sourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Yemmiganur samadhi",
+  "altNames": [],
+  "taluk": "Ballari",
+  "kind": "pilgrim",
+  "status": "left-out",
+  "reason": "thin, outside district context",
+  "sourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Holy Trinity Church, Bruce Pettah, Cantonment",
+  "altNames": [],
+  "taluk": "Ballari",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "mentioned only in a gazetteer note; no detail fetched",
+  "sourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Kurugodu fort and Dodda Basaveshwara temple",
+  "altNames": [],
+  "taluk": "Kurugodu",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Halekurugodu Sangameshwara temples",
+  "altNames": [],
+  "taluk": "Kurugodu",
+  "kind": "temple",
+  "status": "written",
+  "reason": "thin",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-ballari-jille.html"
+ },
+ {
+  "name": "Kampli",
+  "altNames": [
+   "Kampli Fort"
+  ],
+  "taluk": "Kampli",
+  "kind": "town/fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kampli"
+ },
+ {
+  "name": "Kampli hill temple",
+  "altNames": [],
+  "taluk": "Kampli",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "no source found",
+  "sourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Sandur Fort",
+  "altNames": [],
+  "taluk": "Sandur",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-ballari-jille.html"
+ },
+ {
+  "name": "Sandur Palace (Shiv Vilas)",
+  "altNames": [],
+  "taluk": "Sandur",
+  "kind": "palace",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-ballari-jille.html"
+ },
+ {
+  "name": "Kumaraswamy and Parvati temples, Krauncha Giri",
+  "altNames": [
+   "Parvati Temple Sandur",
+   "Swamimale"
+  ],
+  "taluk": "Sandur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kumaraswamy_Temple,_Sandur"
+ },
+ {
+  "name": "Gandi Narasimhaswamy temple",
+  "altNames": [],
+  "taluk": "Sandur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "thin",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-ballari-jille.html"
+ },
+ {
+  "name": "Ramanadurga",
+  "altNames": [
+   "Ramandurg"
+  ],
+  "taluk": "Sandur",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Narihalla reservoir",
+  "altNames": [
+   "Narihalla Dam"
+  ],
+  "taluk": "Sandur",
+  "kind": "dam",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-ballari-jille.html"
+ },
+ {
+  "name": "Bommaghatta Hulikunteraya temple",
+  "altNames": [],
+  "taluk": "Sandur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Daroji Sloth Bear Sanctuary",
+  "altNames": [],
+  "taluk": "Sandur",
+  "kind": "wildlife",
+  "status": "left-out",
+  "reason": "live place id daroji-bear-sanctuary exists in hampi destination",
+  "sourceUrl": "https://roamplan-api.onrender.com/api/destinations/hampi/places"
+ },
+ {
+  "name": "Deogiri and Donimalai (iron ore)",
+  "altNames": [],
+  "taluk": "Sandur",
+  "kind": "mining",
+  "status": "left-out",
+  "reason": "mining areas, no visit value",
+  "sourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Somalapura pot-stone",
+  "altNames": [],
+  "taluk": "Sandur",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "single gazetteer line",
+  "sourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Toranagal / Jindal Vidyanagar",
+  "altNames": [],
+  "taluk": "Sandur",
+  "kind": "township",
+  "status": "left-out",
+  "reason": "steel township, no heritage visit value",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Toranagallu"
+ },
+ {
+  "name": "Hampi, Anjaneya Hill, Gudekote bear sanctuary, Kudligi",
+  "altNames": [],
+  "taluk": "Vijayanagara",
+  "kind": "n/a",
+  "status": "left-out",
+  "reason": "belong to Vijayanagara district (other agent)",
+  "sourceUrl": "https://karnatakatourism.org/tour-item/ballari/"
+ },
+ {
+  "name": "Tekkalakote fort",
+  "altNames": [],
+  "taluk": "Siruguppa",
+  "kind": "fort",
+  "status": "written",
+  "reason": "no Commons photo (existing Commons photos show Mallayya temple area)",
+  "sourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Tekkalakote hill rock paintings",
+  "altNames": [],
+  "taluk": "Siruguppa",
+  "kind": "archaeology",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tekkalakote"
+ },
+ {
+  "name": "Varavina Malleshwara temple (Mallayyana Gudi)",
+  "altNames": [],
+  "taluk": "Siruguppa",
+  "kind": "temple",
+  "status": "written",
+  "reason": "thin",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tekkalakote"
+ },
+ {
+  "name": "Nittur Ashokan edicts",
+  "altNames": [],
+  "taluk": "Siruguppa",
+  "kind": "inscription",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tekkalakote"
+ },
+ {
+  "name": "Udegolam Ashokan edicts",
+  "altNames": [],
+  "taluk": "Siruguppa",
+  "kind": "inscription",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Udegolam"
+ },
+ {
+  "name": "Kenchanagudda",
+  "altNames": [],
+  "taluk": "Siruguppa",
+  "kind": "river shrine",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Siruguppa Shambhulingeshwara temple",
+  "altNames": [],
+  "taluk": "Siruguppa",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Siruguppa"
+ },
+ {
+  "name": "Halekote ruins",
+  "altNames": [],
+  "taluk": "Siruguppa",
+  "kind": "ruins",
+  "status": "written",
+  "reason": "thin, one blog",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-ballari-jille.html"
+ },
+ {
+  "name": "Nadivi fort",
+  "altNames": [],
+  "taluk": "Siruguppa",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "single blog source",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-ballari-jille.html"
+ },
+ {
+  "name": "Tungabhadra-Hagari confluence (Kududarhal/Siddaragonde)",
+  "altNames": [],
+  "taluk": "Siruguppa",
+  "kind": "river",
+  "status": "left-out",
+  "reason": "only a Wikipedia mention",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Siruguppa"
+ },
+ {
+  "name": "Haragolu ghat, Kotturu Basavanna temple",
+  "altNames": [],
+  "taluk": "Siruguppa",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "single-line mentions",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Siruguppa"
+ }
+]
