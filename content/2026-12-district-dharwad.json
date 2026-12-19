@@ -1,0 +1,1331 @@
+{
+ "destinations": [
+  {
+   "id": "hubballi-unkal",
+   "fields": {
+    "name": "Hubballi and Unkal",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Dharwad",
+    "tagline": "North Karnataka's commercial hub with Chalukya temples, a lake and a great math",
+    "summary": "Hubballi is the largest city of North Karnataka and half of the twin city Hubballi-Dharwad. Beyond the markets and railway workshops it has the 11th-12th century Chandramauleshwara temple at Unkal, a lakeside picnic spot, the Siddharoodha Math and the Old Hubballi temples. Amargol, Varur and Adargunchi add temples and a giant Jain statue on the edge of the city.",
+    "bestTime": "Late October to early February, when it is moderate and dry. Summers from late February to early June are hot; the monsoon is wet.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hubli"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monument_ID_N-KA-D255,_Chandramouleshwar_Temple,_Main_entrance_of_the_temple_from_outside.jpg",
+    "caption": "Chandramauleshwara Temple, Unkal, Hubballi"
+   }
+  },
+  {
+   "id": "dharwad-city",
+   "fields": {
+    "name": "Dharwad and Kalghatgi Road",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Dharwad",
+    "tagline": "Cultural capital of Karnataka: poets, music, lakes and hill-road temples",
+    "summary": "Dharwad, the district headquarters, is known as the cultural capital of Karnataka for its poets and Hindustani musicians, its pedha and its university. The town has the gates of an old fort, a lakeside bhavan for the poet Bendre and colonial churches. Villages around it hold Jain basadis, the national-flag khadi centre of Garag, and the road to Kalghatgi leads to Nuggikeri lake and the forest-edge Tamboor temple.",
+    "bestTime": "Late October to early February; the monsoon makes the Kalghatgi side green but wet.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Dharwad"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karnataka_University_Clock_Tower,_Dharwad,_India_240531.jpg",
+    "caption": "Clock tower of Karnatak University, Dharwad"
+   }
+  },
+  {
+   "id": "kundgol-annigeri-navalgund",
+   "fields": {
+    "name": "Kundgol, Annigeri and Navalgund",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Dharwad",
+    "tagline": "Chalukya temples and durrie weavers east of Hubballi",
+    "summary": "East and south of Hubballi, the small towns of Kundgol, Annigeri and Navalgund hold the district's best Western Chalukya temples (Shambhulingeshwara and Amrutheshwara) and the weaving tradition of Navalgund durries. They make an easy day trip from Hubballi and link to the Gadag temple towns.",
+    "bestTime": "Late October to February; summers are hot.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Annigeri"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Amritesvara_temple,_Annigeri,_Karnataka_India_-_89.jpg",
+    "caption": "Carved tower of the Amrutheshwara Temple, Annigeri"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "unkal-lake-hubballi",
+   "destinationId": "hubballi-unkal",
+   "fields": {
+    "name": "Unkal Lake",
+    "area": "Unkal, Hubballi",
+    "circuit": "Unkal and Nrupatunga",
+    "tags": [
+     "lake",
+     "boating",
+     "picnic",
+     "garden"
+    ],
+    "crowd": "Popular with local families, busiest evenings and weekends",
+    "duration": "1-2 hours",
+    "overview": "A large lake on the Dharwad side of Hubballi with a public garden on its shore, boating and a statue of Swami Vivekananda at its centre.",
+    "whyFamous": "It is the twin city's best-known picnic spot. Wikipedia describes it as one of the water sources of Hubballi-Dharwad and names it as the origin of the river Bedti, which flows west to the Arabian Sea.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Listed by Karnataka travel writers (Journeys across Karnataka) as having a Vivekananda statue in the middle and a public garden on the shore. The Chandramauleshwara temple is a short walk away. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Unkal Lake, Hubballi, Karnataka",
+    "nearby": [
+     "chandramauleshwara-temple-unkal",
+     "nrupatunga-betta-hubballi"
+    ],
+    "history": "Wikipedia's article on the Chandramauleshwara Temple says Unkal Lake is one of the water sources of Hubli-Dharwad and a picnic spot with boating, and that the river Bedti rises here and later joins the Shalmala near Kalghatgi to form the Gangavali. The district article puts the lake about 3 km from Hubli.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chandramauleshwara_Temple,_Unkal"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unkal_lake.jpg",
+     "caption": "Unkal Lake at dusk"
+    }
+   ]
+  },
+  {
+   "id": "chandramauleshwara-temple-unkal",
+   "destinationId": "hubballi-unkal",
+   "fields": {
+    "name": "Chandramauleshwara Temple, Unkal",
+    "area": "Unkal, Hubballi",
+    "circuit": "Unkal and Nrupatunga",
+    "tags": [
+     "temple",
+     "Chalukya",
+     "Shiva",
+     "ASI",
+     "heritage"
+    ],
+    "crowd": "Quiet; a few visitors and worshippers",
+    "duration": "45 min",
+    "overview": "A Western (Kalyani) Chalukya Shiva temple east of Unkal Lake, with four carved doorways facing the four directions. It is a Monument of National Importance.",
+    "whyFamous": "Its square plan with an entrance on every side is a rare early example of the sandhara layout; the eastern doorway is singled out as one of the finest of the 11th century.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Protected by the ASI. The temple is a 5 minute walk from Unkal Lake. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Chandramouleshwara Temple, Unkal, Hubballi",
+    "nearby": [
+     "unkal-lake-hubballi",
+     "nrupatunga-betta-hubballi"
+    ],
+    "history": "Wikipedia says the temple has no foundation inscription. Scholars Dhaky and Meister suggest a date no later than the 1080s on style; the ASI assigns it to the 12th century, and two 12th-century inscriptions in Unkal show it existed by then. It was built on a square-cross plan with one door in each cardinal direction and originally held a four-faced (chaturmukha) linga at the centre; the surviving building is much smaller than the original. The linga was later moved to the west side and the temple was taken over by Lingayats after a period of disuse and damage. It carries images of Shaiva, Vaishnava, Shakta and Vedic deities and is protected by the ASI Dharwad circle.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chandramauleshwara_Temple,_Unkal"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monument_ID_N-KA-D255,_Chandramouleshwar_Temple,_Main_entrance_of_the_temple_from_outside.jpg",
+     "caption": "Main entrance of the Chandramauleshwara Temple, Unkal"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monument_ID_N-KA-D255,_Chandramouleshwar_Temple,_minute_designs_made_in_the_inner_walls_of_the_temple.jpg",
+     "caption": "Carved inner wall detail"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chandramouleshwar_Temple,_Gopuram_with_minute_and_delicate_art_carved_in_Chalukya_style_on_the_outer_walls_of_the_temple.jpg",
+     "caption": "Fine Chalukya carving on the outer wall and tower"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaturmukhalingam.JPG",
+     "caption": "The chaturmukha linga"
+    }
+   ]
+  },
+  {
+   "id": "nrupatunga-betta-hubballi",
+   "destinationId": "hubballi-unkal",
+   "fields": {
+    "name": "Nrupatunga Betta",
+    "area": "North-east Hubballi",
+    "circuit": "Unkal and Nrupatunga",
+    "tags": [
+     "hill",
+     "viewpoint",
+     "walk"
+    ],
+    "crowd": "Morning walkers; quiet otherwise",
+    "duration": "1 hour",
+    "overview": "A hillock on the north-east fringe of Hubballi, now inside the city, with views over the town.",
+    "whyFamous": "Wikipedia's district article says the view from the top stretches from Amargol in the north to the airport in the west and the southern parts of Hubballi. Local travel writers add that it is popular for morning walks.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "A temple of Shirdi Sai Baba is listed by one travel blog on the slopes. Sources do not give an official name for the hill's history, so none is claimed here. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Nrupatunga Betta, Hubballi",
+    "nearby": [
+     "unkal-lake-hubballi",
+     "chandramauleshwara-temple-unkal"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "glass-house-garden-hubballi",
+   "destinationId": "hubballi-unkal",
+   "fields": {
+    "name": "Indira Gandhi Glass House Garden",
+    "area": "Hubballi",
+    "circuit": "Unkal and Nrupatunga",
+    "tags": [
+     "garden",
+     "glass house",
+     "family"
+    ],
+    "crowd": "Families on weekends",
+    "duration": "1 hour",
+    "overview": "A public garden with a glass conservatory, sometimes called Mini Lalbagh because its style resembles Bengaluru's Lalbagh.",
+    "whyFamous": "The Dharwad district article describes it as a palace of glass inaugurated by former Prime Minister Indira Gandhi. The Journeys across Karnataka blog calls the garden Mini Lalbagh.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Entry fees and opening hours are not given in the sources used. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Indira Gandhi Glass House Garden, Hubballi",
+    "nearby": [
+     "nrupatunga-betta-hubballi",
+     "siddharoodha-math-hubballi"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Glass_house_in_Hubli_-_panoramio.jpg",
+     "caption": "The glass house in the Hubballi garden"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Glass_House_in_Hubli_-_panoramio.jpg",
+     "caption": "Inside the garden pavilion"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Glass_House_in_Hubli_-_panoramio.jpg",
+     "caption": "Entrance to the Glass House"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "siddharoodha-math-hubballi",
+   "destinationId": "hubballi-unkal",
+   "fields": {
+    "name": "Siddharoodha Math",
+    "area": "Hubballi",
+    "circuit": "Old Hubballi and Maths",
+    "tags": [
+     "math",
+     "pilgrimage",
+     "Advaita",
+     "Lingayat"
+    ],
+    "crowd": "Busy on festival days and Maha Shivaratri",
+    "duration": "45 min",
+    "overview": "A major monastery in Hubballi that holds the samadhi of Siddharudha Swami (1836-1929) and is a centre of the Advaita philosophy he taught.",
+    "whyFamous": "The Hubballi Junction railway station was renamed in his honour in 2020, which shows how widely he is revered in North Karnataka.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Karnataka.com gives the opening hours as 6 am to 6 pm; dress modestly and check locally. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Siddharoodha Math, Hubballi",
+    "nearby": [
+     "moorusavira-math-hubballi",
+     "bhavani-shankar-temple-hubballi"
+    ],
+    "history": "Wikipedia says Siddharudha Swami lived from 26 March 1836 to 21 August 1929. An ascetic from the age of six, he travelled widely before settling in Hubli and drawing followers from neighbouring states, including a Muslim disciple. He died in Hubballi in 1929 and was entombed at his ashram, where the math stands. His disciple Gurunatharudha's samadhi is beside his. The Hubli article notes the Union cabinet approved renaming Hubli Junction railway station after him in September 2020.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Siddharudha_Swami"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siddharodh_Math_in_Hubli_-_panoramio.jpg",
+     "caption": "Siddharoodha Math, Hubballi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siddharodh_Math_in_Hubli_-_panoramio_(1).jpg",
+     "caption": "Interior shrine of the math"
+    }
+   ]
+  },
+  {
+   "id": "moorusavira-math-hubballi",
+   "destinationId": "hubballi-unkal",
+   "fields": {
+    "name": "Moorusavira Math",
+    "area": "Hubballi",
+    "circuit": "Old Hubballi and Maths",
+    "tags": [
+     "math",
+     "Lingayat",
+     "pilgrimage"
+    ],
+    "crowd": "Local devotees",
+    "duration": "30 min",
+    "overview": "A Lingayat monastery in Hubballi, one of the best-known mathas of the city.",
+    "whyFamous": "Wikipedia's Hubli article says the math is claimed to have been established by a sharana of Basaveshwara's period, which would place its origin in the 12th century.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "A working religious institution; behave as at any matha and ask before photographing. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Moorusavira Math, Hubballi",
+    "nearby": [
+     "siddharoodha-math-hubballi",
+     "bhavani-shankar-temple-hubballi"
+    ],
+    "history": "The Wikipedia article on Hubli says the Moorusavira Matha is claimed to have been established by a Sharana of Basaveshwara's period. The Journeys across Karnataka blog adds that it is a Lingayat monastery traditionally linked to the 12th century and Channabasaveshwara. This is a tradition rather than a documented date.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hubli"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "bhavani-shankar-temple-hubballi",
+   "destinationId": "hubballi-unkal",
+   "fields": {
+    "name": "Bhavani Shankar Temple",
+    "area": "Old Hubballi (Rayara Hubli)",
+    "circuit": "Old Hubballi and Maths",
+    "tags": [
+     "temple",
+     "Chalukya",
+     "heritage",
+     "old town"
+    ],
+    "crowd": "Local devotees, quiet",
+    "duration": "30-45 min",
+    "overview": "A Chalukyan temple in Old Hubballi with Narayana and Bhavani Shankara shrines, the oldest temple in the city according to Wikipedia.",
+    "whyFamous": "The Hubli article cites an inscription in this temple saying Old Hubli was founded in the 11th century. The district article says the Chalukyan temple has an image of Sri Narayana flanked by the ten incarnations.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "A travel blog describes it as a Chalukyan trikuta temple with daily rituals. The old town lanes are narrow; go on foot or by auto. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Bhavani Shankar Temple, Old Hubballi",
+    "nearby": [
+     "siddharoodha-math-hubballi",
+     "moorusavira-math-hubballi",
+     "fathesha-wali-dargah-hubballi"
+    ],
+    "history": "Wikipedia says that according to an inscription in the Bhavani Shankar Temple, the oldest temple in the city, Rayara Hubli (also called Eleya Purvada Halli or Purballi) was founded in the 11th century. Under Vijayanagara it grew into a trading centre for cotton, saltpetre and iron.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hubli"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "fathesha-wali-dargah-hubballi",
+   "destinationId": "hubballi-unkal",
+   "fields": {
+    "name": "Sayed Fathesha Wali Dargah",
+    "area": "Old Hubballi, near Indipump Circle",
+    "circuit": "Old Hubballi and Maths",
+    "tags": [
+     "dargah",
+     "Sufi",
+     "old town"
+    ],
+    "crowd": "Local devotees",
+    "duration": "20-30 min",
+    "overview": "A Sufi shrine in Old Hubballi that Tipu Sultan is recorded as having visited.",
+    "whyFamous": "It is one of the few shrines named in Wikipedia's article on Hubli, which mentions the visit by Tipu Sultan.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Short entry: only one source names this shrine. Remove shoes and cover the head as is customary. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Sayed Fathesha Wali Dargah, Old Hubballi",
+    "nearby": [
+     "bhavani-shankar-temple-hubballi",
+     "moorusavira-math-hubballi"
+    ],
+    "history": "The Wikipedia article on Hubli says the Sufi shrine Sayed Fathesha Wali, near Indipump Circle in Old Hubli, was visited by Tipu Sultan. Nothing else about its founding is given in that source.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hubli"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "railway-museum-hubballi",
+   "destinationId": "hubballi-unkal",
+   "fields": {
+    "name": "Railway Museum, Hubballi",
+    "area": "Gadag Road, Hubballi",
+    "circuit": "Around Hubballi",
+    "tags": [
+     "museum",
+     "railway",
+     "family"
+    ],
+    "crowd": "Families; quiet on weekdays",
+    "duration": "1 hour",
+    "overview": "A railway museum on the Hubballi-Gadag highway with old artefacts and a toy train, opened in August 2020 according to a Karnataka travel blog.",
+    "whyFamous": "Hubballi is the headquarters of South Western Railway and the town grew as a railway centre after the British started a railway workshop here in 1880 (Wikipedia).",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Incredible India also lists the museum for Hubballi. Timings are not confirmed. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Railway Museum, Hubballi",
+    "nearby": [
+     "glass-house-garden-hubballi",
+     "siddharoodha-math-hubballi"
+    ],
+    "history": "Wikipedia says the British started the railway workshop in Hubli in 1880 and the town came to be reckoned an industrial centre, and that the city has a Heritage Rail museum. The Journeys across Karnataka blog says the museum opened in August 2020 and was the second railway museum in Karnataka.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hubli"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "banashankari-sankaralinga-temples-amargol",
+   "destinationId": "hubballi-unkal",
+   "fields": {
+    "name": "Banashankari and Sankaralinga Temples, Amargol",
+    "area": "Amargol, between Hubballi and Dharwad",
+    "circuit": "Around Hubballi",
+    "tags": [
+     "temple",
+     "Chalukya",
+     "ASI",
+     "heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 min",
+    "overview": "Two old temples at Amargol, the Banashankari temple (with one Dravida and one Nagara shrine) and the Sankaralinga temple, on the Hubballi-Dharwad road.",
+    "whyFamous": "The Sankaralinga temple is a Monument of National Importance (ASI N-KA-D225), and Wikipedia cites the Banashankari temple as one of the notable stepped-diamond Nagara temples.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "About 9 km from Hubballi centre and about 4 km from Unkal Lake, per Wikipedia. A blog places it about 12 km out on the Dharwad-Hubli road. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Banashankari Temple, Amargol, Hubballi",
+    "nearby": [
+     "chandramauleshwara-temple-unkal",
+     "unkal-lake-hubballi"
+    ],
+    "history": "Wikipedia says a Shankaralinga temple near the Banashankari temple was built by Jakkanacharya, and lists the Banashankari temple among stepped-diamond Nagara temples, with one Dravida and one Nagara shrine. A Karnataka travel blog calls it a 12th-century Kalyana Chalukya temple, and a second blog gives an inscription date of 1120 CE; neither date is independently verified. Wikipedia says conservation work by the ASI was in progress.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Banashankari_Temple,_Amargol"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banashankaridevi_temple_2.JPG",
+     "caption": "Shrine doorway of the Amargol temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amargol23.jpg",
+     "caption": "Amargol temple exterior"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banashankaridevi_temple.JPG",
+     "caption": "Carved temple at Amargol (black and white)"
+    }
+   ]
+  },
+  {
+   "id": "navagraha-teertha-varur",
+   "destinationId": "hubballi-unkal",
+   "fields": {
+    "name": "Navagraha Teertha, Varur",
+    "area": "Varur, off the Pune-Bengaluru highway",
+    "circuit": "Around Hubballi",
+    "tags": [
+     "Jain",
+     "pilgrimage",
+     "statue",
+     "modern"
+    ],
+    "crowd": "Pilgrims; busy at Mahamastakabhisheka",
+    "duration": "1 hour",
+    "overview": "A modern Digambara Jain pilgrimage complex at Varur, centred on a 61-foot monolithic statue of Parshvanatha.",
+    "whyFamous": "The complex pairs nine Tirthankara images with the nine Navagrahas. Wikipedia calls the Parshvanatha image the tallest of that Tirthankara in India.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "The complex is on the Pune-Bengaluru highway near Hubballi. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Navagraha Teertha, Varur, Hubballi",
+    "nearby": [
+     "adargunchi-budarsinghi-temples"
+    ],
+    "history": "Wikipedia says construction began in January 2005 under the Jain monk Gunadhar Nandi Maharaj and the carving of the monolithic statues was completed in about a year. The Parshvanatha statue is 61 ft high on a 48 ft pedestal, about 109 ft in all, weighs about 185 tonnes and stands in kayotsarga posture. A Mahamastakabhisheka was held in January 2007.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Navagraha_Jain_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jain-navagraha-temple.jpg",
+     "caption": "Navagraha Jain temple at Varur"
+    }
+   ]
+  },
+  {
+   "id": "adargunchi-budarsinghi-temples",
+   "destinationId": "hubballi-unkal",
+   "fields": {
+    "name": "Adargunchi and Budarsinghi Temples",
+    "area": "Adargunchi, 10 km from Hubballi",
+    "circuit": "Around Hubballi",
+    "tags": [
+     "temple",
+     "village",
+     "heritage"
+    ],
+    "crowd": "Quiet; few visitors",
+    "duration": "45 min",
+    "overview": "Two village temples near Adargunchi with old idols, about 10 km from Hubballi off the Hubballi-Bengaluru highway.",
+    "whyFamous": "A Karnataka travel blog lists them among the lesser-known temples of Hubballi taluk; Wikipedia confirms Adargunchi is a suburb in Hubli taluk.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Short entry: the only source naming the temples is a single travel blog, so no dates are given. Ask locally for the exact shrines before going. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Adargunchi, Hubballi, Karnataka",
+    "nearby": [
+     "navagraha-teertha-varur"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "dharwad-fort-gates",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "Dharwad Fort Gates",
+    "area": "Fort area, Dharwad",
+    "circuit": "Dharwad Town",
+    "tags": [
+     "fort",
+     "ASI",
+     "heritage",
+     "gate"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 min",
+    "overview": "Two surviving gateways, the inner and the outer, of what was once a great fort in the middle of Dharwad.",
+    "whyFamous": "Only the gates remain, protected by the ASI as Monuments of National Importance. The fort changed hands among Vijayanagara, Bijapur, Mughal, Maratha, Mysore and British rulers.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "The ASI list names two fort gates (inner and outer). A travel blog notes the gates still have old wooden doors. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Dharwad Fort, Dharwad, Karnataka",
+    "nearby": [
+     "durgadevi-temple-dharwad",
+     "all-saints-church-dharwad",
+     "someshwara-temple-dharwad"
+    ],
+    "history": "Wikipedia says that by local tradition an official called Dharav built the fort in 1403 under Vijayanagara. The Bijapur sultan Adil Shah captured it in 1573 and built another fort in the area later called Manna Killa or Nazratabad. Aurangzeb took it in 1685, Hyder Ali in 1778, the Marathas retook it in 1791 and the British took over after 1818. A stone inscription at the Durgadevi temple in the fort area records a ruler named Bhaskaradeva in 1117.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Dharwad"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_fort_gates_inner.JPG",
+     "caption": "Inner gate of the Dharwad Fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_fort_gates_outer.JPG",
+     "caption": "Outer gate of the Dharwad Fort"
+    }
+   ]
+  },
+  {
+   "id": "someshwara-temple-dharwad",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "Someshwara Temple",
+    "area": "Dharwad city",
+    "circuit": "Dharwad Town",
+    "tags": [
+     "temple",
+     "Shiva",
+     "Chalukya",
+     "heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 min",
+    "overview": "A Shiva temple in Dharwad that a travel blog calls 12th-century, with a black stone Nandi about 2.5 feet tall.",
+    "whyFamous": "Travel writers list it as one of the oldest temples in the city.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Short entry: the sources give differing dates (a 2018 blog says 12th century, a later blog says 10th-century Alupa with a 15th-century renovation), so no history is given. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Someshwara Temple, Dharwad",
+    "nearby": [
+     "dharwad-fort-gates",
+     "durgadevi-temple-dharwad"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Someshwara_Temple,_Dharwad.jpg",
+     "caption": "Someshwara Temple, Dharwad"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "durgadevi-temple-dharwad",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "Durgadevi Temple (Prashantadhama)",
+    "area": "Police headquarters campus, Dharwad",
+    "circuit": "Dharwad Town",
+    "tags": [
+     "temple",
+     "inscription",
+     "heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 min",
+    "overview": "A temple complex inside the police headquarters campus, next to Sadhankeri, linked to an old inscription found in the fort area.",
+    "whyFamous": "Wikipedia's Dharwad article says an inscription at the Durgadevi temple in the fort area names a ruler, Bhaskaradeva, in 1117.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "It is inside a police campus, so ask at the gate before entering. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Durgadevi Temple, Police Headquarters, Dharwad",
+    "nearby": [
+     "dharwad-fort-gates",
+     "sadhankeri-dharwad"
+    ],
+    "history": "Wikipedia says a stone inscription at the Durgadevi temple in the Dharwad Fort area indicates a ruler named Bhaskaradeva in 1117. A travel blog places a Prashantadhama Durgadevi temple complex inside the police headquarters campus beside Sadhankeri and also mentions a collection of ancient sculptures on that campus. The two descriptions may or may not refer to the same temple.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Dharwad"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "all-saints-church-dharwad",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "All Saints Church",
+    "area": "Dharwad city",
+    "circuit": "Dharwad Town",
+    "tags": [
+     "church",
+     "Gothic Revival",
+     "colonial"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 min",
+    "overview": "A Gothic Revival church in Dharwad with stained glass and a pipe organ, a short walk from the fort.",
+    "whyFamous": "It is one of the colonial-era churches listed for Dharwad by the Incredible India site.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Incredible India gives 1869 as the year and names Rev. W. G. Farrington; this comes from a single tourism page of uncertain reliability, so no history is given. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "All Saints Church, Dharwad",
+    "nearby": [
+     "dharwad-fort-gates",
+     "hebich-memorial-church-dharwad"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "hebich-memorial-church-dharwad",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "Hebich Memorial Church",
+    "area": "Central Dharwad",
+    "circuit": "Dharwad Town",
+    "tags": [
+     "church",
+     "Basel Mission",
+     "colonial"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 min",
+    "overview": "A church in central Dharwad named after a Swiss missionary of the Basel Mission.",
+    "whyFamous": "Dharwad was an early Basel Mission station; a Karnataka travel blog calls the Basel Mission church probably the city's oldest church.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Incredible India says it was built in memory of the Swiss missionary Hebich and lists 7 am to 6 pm; the dates it gives could not be verified, so none are used. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Hebich Memorial Church, Dharwad",
+    "nearby": [
+     "all-saints-church-dharwad",
+     "dharwad-fort-gates"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "regional-science-centre-dharwad",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "Regional Science Centre",
+    "area": "Dharwad",
+    "circuit": "Dharwad Town",
+    "tags": [
+     "museum",
+     "science",
+     "family"
+    ],
+    "crowd": "School groups and families",
+    "duration": "1-2 hours",
+    "overview": "A science museum in Dharwad listed by Incredible India with interactive exhibits and planetarium shows.",
+    "whyFamous": "A good wet-weather stop for children, according to the sources.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Two sources (Incredible India and a travel blog) name it. Show times and fees are not given. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Regional Science Centre, Dharwad",
+    "nearby": [
+     "dharwad-fort-gates",
+     "karnatak-university-dharwad"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dharwad_Regional_Science_Center.jpg",
+     "caption": "Dharwad Regional Science Centre"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "muruga-matha-dharwad",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "Murugha Math",
+    "area": "Dharwad",
+    "circuit": "Dharwad Town",
+    "tags": [
+     "math",
+     "Lingayat",
+     "education"
+    ],
+    "crowd": "Local devotees",
+    "duration": "20-30 min",
+    "overview": "A Lingayat monastery in Dharwad that, per a travel blog, gives boarding and lodging to village boys attending school and college.",
+    "whyFamous": "It is among the city's best-known mathas; Incredible India lists it as a main attraction.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Short entry from two tourism listings. Visit as you would any working matha. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Murugha Math, Dharwad",
+    "nearby": [
+     "dharwad-fort-gates"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "dattatreya-temple-dharwad",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "Dattatreya Temple",
+    "area": "Dharwad",
+    "circuit": "Dharwad Town",
+    "tags": [
+     "temple",
+     "Maratha style",
+     "Sanskrit school"
+    ],
+    "crowd": "Quiet",
+    "duration": "20 min",
+    "overview": "A temple in Maratha style from British times, which the poet Da Ra Bendre is said to have often visited.",
+    "whyFamous": "A travel blog notes a Sanskrit school attached to the temple.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Short entry: named by a travel blog and travel guides but no dated source. Location detail is not confirmed. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Dattatreya Temple, Dharwad",
+    "nearby": [
+     "bendre-bhavan-dharwad",
+     "sadhankeri-dharwad"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "sadhankeri-dharwad",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "Sadhankeri",
+    "area": "Dharwad",
+    "circuit": "Lakes and Culture",
+    "tags": [
+     "lake",
+     "garden",
+     "boating",
+     "poet"
+    ],
+    "crowd": "Locals in the evening",
+    "duration": "1 hour",
+    "overview": "A small lake with landscaped gardens, boating and a musical fountain in Dharwad.",
+    "whyFamous": "Wikipedia says the poet Da Ra Bendre described Sadhankeri as a place of inspiration for his nature poems.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Fountain show timings are from a 2018 blog and may have changed. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Sadhankeri, Dharwad",
+    "nearby": [
+     "bendre-bhavan-dharwad",
+     "durgadevi-temple-dharwad",
+     "kelgeri-lake-dharwad"
+    ],
+    "history": "Wikipedia's Dharwad article says Da Ra Bendre described Sadhankeri as a place of inspiration for his poems praising the beauty of nature. A travel blog adds that the park is open from dawn to 8 pm, with fountain shows on weekends and government holidays.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Dharwad"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sadhankeri_Park.jpg",
+     "caption": "Sadhankeri Park and lake"
+    }
+   ]
+  },
+  {
+   "id": "bendre-bhavan-dharwad",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "D. R. Bendre Bhavan",
+    "area": "Near Sadhankeri, Dharwad",
+    "circuit": "Lakes and Culture",
+    "tags": [
+     "museum",
+     "poet",
+     "literature"
+    ],
+    "crowd": "Quiet; literature fans",
+    "duration": "45 min",
+    "overview": "A memorial to the Kannada poet Da Ra Bendre, next to his home Shree Matha, with his manuscripts, letters and personal items.",
+    "whyFamous": "Bendre (born 1896) is one of the great Kannada poets and one of Dharwad's three Jnanpith winners; he won the Jnanpith in 1973.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Incredible India lists 10 am to 6 pm and says the memorial is beside his house; verify before travel. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "D R Bendre Bhavan, Dharwad",
+    "nearby": [
+     "sadhankeri-dharwad",
+     "dattatreya-temple-dharwad"
+    ],
+    "history": "Wikipedia says Da Ra Bendre, pen name Ambikatanayadatta, is regarded as one of the greatest Kannada lyric poets of the 20th century; he received the Padma Shri in 1968, and his collection Naaku Tanti earned the Jnanpith award. Dharwad has three of Karnataka's eight Jnanpith laureates (Bendre, V. K. Gokak and Girish Karnad).",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Dharwad"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kelgeri-lake-dharwad",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "Kelgeri Lake",
+    "area": "Kelgeri, Dharwad",
+    "circuit": "Lakes and Culture",
+    "tags": [
+     "lake",
+     "birding",
+     "sunrise"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "Dharwad's biggest lake, on the Dharwad-Hubballi bypass, with migratory waterbirds in winter.",
+    "whyFamous": "A travel blog says the lake is over 100 years old and that waterbirds are seen between November and April, best early in the morning.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Wikipedia describes Kelgeri as a locality surrounded by the lake and known for Dharwad buffaloes. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Kelgeri Lake, Dharwad",
+    "nearby": [
+     "sadhankeri-dharwad",
+     "karnatak-university-dharwad"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kelgeri_lake.jpg",
+     "caption": "Kelgeri Lake at sunset"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "karnatak-university-dharwad",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "Karnatak University Campus",
+    "area": "Pavate Nagar, Dharwad",
+    "circuit": "Lakes and Culture",
+    "tags": [
+     "campus",
+     "botanical garden",
+     "museum",
+     "heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "The campus of Karnatak University, with a botanical garden and history and geology museums, according to a local travel blog.",
+    "whyFamous": "Karnatak University is the second-oldest university in Karnataka after the University of Mysore.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Wikipedia's Saptapur article puts the campus at about 750 acres in Pavate Nagar. Visitor access rules to the museums are not confirmed. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Karnatak University, Dharwad",
+    "nearby": [
+     "kelgeri-lake-dharwad",
+     "bendre-bhavan-dharwad"
+    ],
+    "history": "Wikipedia says Karnatak University was established in 1950 under the Karnatak University Act of 1949, passed by the Bombay Province legislature, with R. A. Jahagirdar as its first vice chancellor. It is the second-oldest university in the state.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Karnatak_University"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karnataka_University_Clock_Tower,_Dharwad,_India_240531.jpg",
+     "caption": "Clock tower of Karnatak University"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karnataka-University-Dharwad.jpg",
+     "caption": "Main building of Karnatak University"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karnataka-University-Library-Dharwad.jpg",
+     "caption": "University library"
+    }
+   ]
+  },
+  {
+   "id": "dharwad-peda-line-bazaar",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "Dharwad Peda (Line Bazaar)",
+    "area": "Line Bazaar, Dharwad",
+    "circuit": "Lakes and Culture",
+    "tags": [
+     "food",
+     "sweet",
+     "GI"
+    ],
+    "crowd": "Busy with shoppers",
+    "duration": "30 min",
+    "overview": "The home of the Dharwad peda, a milk sweet with a Geographical Indication tag, sold in shops around Line Bazaar.",
+    "whyFamous": "The sweet is about 175 years old and uses the milk of Dharwadi buffaloes.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Several shops sell it; a travel blog lists the Babusingh Thakur shop as 19th century. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Line Bazaar, Dharwad",
+    "nearby": [
+     "sadhankeri-dharwad",
+     "dharwad-fort-gates"
+    ],
+    "history": "Wikipedia says Dharwad peda was started by the Thakur family, who came from Unnao to Dharwad in the late 18th century; the first confectioner was Ram Ratan Singh Thakur, and the shop at Line Bazaar made it known locally as Line Bazaar peda. The sweet has GI number 80.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Dharwad_pedha"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dharwad_pedha.jpg",
+     "caption": "Dharwad peda"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dharwad_peda2.jpg",
+     "caption": "Dharwad pedas"
+    }
+   ]
+  },
+  {
+   "id": "nuggikeri-hanuman-temple",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "Nuggikeri Hanuman Temple",
+    "area": "Nuggikeri, off Dharwad-Kalghatgi road",
+    "circuit": "Kalghatgi Road",
+    "tags": [
+     "temple",
+     "Hanuman",
+     "lake",
+     "pilgrimage"
+    ],
+    "crowd": "Very busy on Saturdays and Hanuman Jayanti",
+    "duration": "1 hour",
+    "overview": "A popular Hanuman temple on the bank of Nuggikeri lake, with shrines to Rama, Shiva, Saraswati, Durga and others in the complex.",
+    "whyFamous": "Wikipedia calls it one of the oldest and most popular temples in Dharwad; crowds gather every Saturday and on Hanuman Jayanti.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "A travel blog says the sunset over the lake is calm and pleasant. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Nuggikeri Hanuman Temple, Dharwad",
+    "nearby": [
+     "neerasagar-reservoir",
+     "tamboor-basavanna-temple"
+    ],
+    "history": "Wikipedia says the image of Balabheema was installed by Sri Vyasatirtha, the saint of Krishnadevaraya's court. The Peshwas handed management to the Nuggikeri Desai family in the 18th century and a senior member still looks after it, with a Ratha Mahotsava on Hanuman Jayanti.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Nuggikeri_Hanuman_Temple"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "neerasagar-reservoir",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "Neera Sagar Reservoir",
+    "area": "Neerasagar, off Dharwad-Kalghatgi road",
+    "circuit": "Kalghatgi Road",
+    "tags": [
+     "reservoir",
+     "lake",
+     "scenic"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A large man-made lake about 20 km off the Dharwad-Kalghatgi road, which supplies water to Hubballi and nearby farms.",
+    "whyFamous": "A travel blog says a check dam holds the Bedthi Halla stream.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Wikipedia lists Neerasagar only as a village; the reservoir details come from one travel blog. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Neerasagar Reservoir, Dharwad",
+    "nearby": [
+     "nuggikeri-hanuman-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "tamboor-basavanna-temple",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "Tamboor Basavanna Temple",
+    "area": "Tamboor, Kalghatgi taluk",
+    "circuit": "Kalghatgi Road",
+    "tags": [
+     "temple",
+     "Lingayat",
+     "forest",
+     "pilgrimage"
+    ],
+    "crowd": "Pilgrims at the jatre; quiet otherwise",
+    "duration": "1-2 hours",
+    "overview": "A pilgrimage temple of Basavanna at Tamboor, at the end of the Devikoppa forest road from Kalghatgi.",
+    "whyFamous": "Wikipedia says Tamboor is an important pilgrimage centre for Lingayats and the annual Tamboor jatre draws pilgrims from across Karnataka.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Public transport is thin; Wikipedia advises a private vehicle. Incredible India lists 6 am to 8 pm. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Tamboor Basavanna Temple, Kalghatgi",
+    "nearby": [
+     "kalmeshwara-temple-kamadhenu",
+     "nuggikeri-hanuman-temple"
+    ],
+    "history": "Wikipedia says the village name comes from the copper once found nearby ('Tamra nagar'), that Chalukya and Ganga dynasties ruled the area in the 12th century, and that the Basavanna temple stands 11 km from Kalghatgi at the end of the Devikoppa forest. Nearby sights listed are Tamboor Lake, Satoo Shahid Durga, the Kali river, Anashi reserve forest and Supa dam.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Tamboor"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kalmeshwara-temple-kamadhenu",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "Kalmeshwara Temple, Kamadhenu",
+    "area": "Kamadhenu, off Hubballi-Kalghatgi highway",
+    "circuit": "Kalghatgi Road",
+    "tags": [
+     "temple",
+     "Chalukya",
+     "village"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 min",
+    "overview": "An old Shiva temple in the village of Kamadhenu, said by a travel blog to date from Chalukyan times.",
+    "whyFamous": "A Kalmeshwara temple is also recorded in Wikipedia's article on Sangameshwara village, 10 km west of Kalghatgi, which calls it an 11th-century temple.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "The blog places the temple at Kamadhenu; Wikipedia places an 11th-century Kalmeshwara temple at Sangameshwara. These may be two temples or one, so the date is not stated. Check the exact village locally. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Kalmeshwara Temple, Kamadhenu, Kalghatgi",
+    "nearby": [
+     "tamboor-basavanna-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "amminabhavi-basadi-cave-temple",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "Amminabhavi Jain Basadi and Cave Temple",
+    "area": "Amminabhavi, about 6 km from Dharwad",
+    "circuit": "Villages Around Dharwad",
+    "tags": [
+     "Jain",
+     "basadi",
+     "cave",
+     "village"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A village near Dharwad with an old Jain basadi, a hand-dug cave temple in a graveyard and the Hire Matha.",
+    "whyFamous": "Wikipedia's district article lists a 24 Tirthankara Basadi, the Hire Matha and a cave temple here.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "A travel blog says the cave is man-made and was dug by a single ascetic. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Amminabhavi, Dharwad",
+    "nearby": [
+     "devarahubballi-ranganatha-temple",
+     "garag-khadi-centre"
+    ],
+    "history": "The Dharwad district article says Aminbhavi, about 6 km from Dharwad, has the 24 Tirthankara Basadi, the Hire Matha and a cave temple, and that the Hire Matha has paintings on a wooden plank brought from Kittur. Wikipedia's village article adds that a Jain Matha headed by Bhattaraka Dharmasena exists in the village.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Dharwad_district"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "devarahubballi-ranganatha-temple",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "Ranganatha Temple, Devara Hubballi",
+    "area": "Devara Hubballi, 12 km south-west of Dharwad",
+    "circuit": "Villages Around Dharwad",
+    "tags": [
+     "temple",
+     "Vishnu",
+     "village"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 min",
+    "overview": "An ancient Vishnu temple in the village of Devara Hubballi.",
+    "whyFamous": "Wikipedia says it was built by the Goa Kadambas.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "The two sources differ on age; no single date is given. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Ranganatha Temple, Devarahubballi, Dharwad",
+    "nearby": [
+     "amminabhavi-basadi-cave-temple"
+    ],
+    "history": "Wikipedia's article on Devarhubli says the Shree Ranganatha Temple, built by the Goa Kadamba emperors, stands in the village, which lies 12 km south-west of Dharwad. A travel blog describes a stone idol estimated 500 to 600 years old.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Devarhubli"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "garag-khadi-centre",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "Garag Khadi Centre (National Flag)",
+    "area": "Garag, about 18 km from Dharwad",
+    "circuit": "Villages Around Dharwad",
+    "tags": [
+     "khadi",
+     "national flag",
+     "crafts"
+    ],
+    "crowd": "Quiet; visitors by arrangement",
+    "duration": "1 hour",
+    "overview": "The village centre where the hand-woven khadi for India's national flag is made.",
+    "whyFamous": "Wikipedia says Garag is the only place in India where hand-woven Indian national flags are made; the Karnataka Khadi Gramodyoga Samyukta Sangha is one of five units authorised by the Bureau of Indian Standards to make the flag.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Visiting arrangements are not documented in the sources; ask the centre first. Garag is about 18 km north-west of Dharwad per a travel blog. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Karnataka Khadi Gramodyoga Samyukta Sangha, Garag, Dharwad",
+    "nearby": [
+     "bokyapur-lake-garag",
+     "amminabhavi-basadi-cave-temple"
+    ],
+    "history": "Wikipedia says a centre was set up at Garag in 1954 by freedom fighters under the Dharwad Taluk Kshetriya Seva Sangh. The KKGSS federation was founded on 1 November 1957; it began producing khadi in 1982 and got ISI certification for the flag on 18 February 2004. Its head office is in Hubli and the flag unit is at Garag.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Karnataka_Khadi_Gramodyoga_Samyukta_Sangha"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "bokyapur-lake-garag",
+   "destinationId": "dharwad-city",
+   "fields": {
+    "name": "Bokyapur Lake, Garag",
+    "area": "Garag",
+    "circuit": "Villages Around Dharwad",
+    "tags": [
+     "lake",
+     "birding",
+     "temple",
+     "inscription"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A lake near Garag where rare waterfowl gather in winter, with an old Hanuman temple close to the shore.",
+    "whyFamous": "Wikipedia says the temple holds a Halegannada inscription dating to the 10th or 11th century.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Tupri Halla stream nearby flows only in the rainy season. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Bokyapur Lake, Garag, Dharwad",
+    "nearby": [
+     "garag-khadi-centre"
+    ],
+    "history": "Wikipedia's Garag article says the Bokyapur lake once irrigated nearby fields, that rare waterfowl migrate there in winter and that very close to the lake is an ancient Hanuman temple with a Halegannada inscription dating to the 10th or 11th century.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Garag"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "shambhulingeshwara-temple-kundgol",
+   "destinationId": "kundgol-annigeri-navalgund",
+   "fields": {
+    "name": "Shambhulingeshwara Temple, Kundgol",
+    "area": "Kundgol",
+    "circuit": "Kundgol and Annigeri",
+    "tags": [
+     "temple",
+     "Chalukya",
+     "Shiva",
+     "soapstone"
+    ],
+    "crowd": "Quiet; a few visitors",
+    "duration": "45 min",
+    "overview": "An 11th-century Western Chalukya Shiva temple in Kundgol, known for its lathe-turned pillars and polished stones fitted with dovetail joints.",
+    "whyFamous": "Carvings near the entrance show lion faces with scrolls from their mouths, and the walls carry lotus motifs, kirtimukhas and many Brahmanical figures. Kundgol is also the birthplace of the Hindustani singer Sawai Gandharva.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Kundgol is about 14 km south-west of Hubballi. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Shambulingeshwara Temple, Kundgol",
+    "nearby": [
+     "amrutheshwara-temple-annigeri"
+    ],
+    "history": "Wikipedia says the temple dates to the 11th century and was built by the Western Chalukyas, that it was damaged in historical conflicts and repaired by a local chief in 1808-1809, and that it stands in a town which was part of the Jamkhandi princely state until 1948. Kundgol is the birthplace of Rambhau Kundgolkar (Sawai Gandharva, born 1886), guru of Bhimsen Joshi and Gangubai Hangal.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kundgol"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "amrutheshwara-temple-annigeri",
+   "destinationId": "kundgol-annigeri-navalgund",
+   "fields": {
+    "name": "Amrutheshwara Temple, Annigeri",
+    "area": "Annigeri",
+    "circuit": "Kundgol and Annigeri",
+    "tags": [
+     "temple",
+     "Chalukya",
+     "Shiva",
+     "ASI",
+     "soapstone"
+    ],
+    "crowd": "Quiet; a few visitors",
+    "duration": "1 hour",
+    "overview": "A black-stone Kalyani Chalukya Shiva temple in Annigeri with a roof carried on 76 pillars and carved mythological figures on its walls. It is a Monument of National Importance.",
+    "whyFamous": "Wikipedia calls it among the finest examples of Western Chalukya architecture and a prototype for the later Mahadeva temple at Itagi. Annigeri is also the traditional birthplace of the Kannada poet Adikavi Pampa.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "The temple is protected by the ASI (N-KA-D226). Annigeri is about 35 km from Hubballi. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Amruteshwara Temple, Annigeri",
+    "nearby": [
+     "shambhulingeshwara-temple-kundgol"
+    ],
+    "history": "Wikipedia says the temple was built around 1050 CE in the Dravida style and was the first temple made of soapstone. Annigeri was the last capital of the Chalukyas, under Someshwara IV in 1184-89, after the Kalachuris took Basavakalyan in 1157. The town was headquarters of the Belvola-300 province. Six more temples (Ramalinga, Banashankari, Gajina Basappa, Hire Hanuman, Puradhireshwara and Kambada Hanuman) stand in the town. In 2010, 471 skulls were found in a drain at Annigeri; archaeologists were still searching for an explanation in 2011.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Annigeri"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Amritesvara_temple,_Annigeri,_Karnataka_India_-_94.jpg",
+     "caption": "Amrutheshwara Temple, Annigeri"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Amritesvara_temple,_Annigeri,_Karnataka_India_-_89.jpg",
+     "caption": "Carved tower of the temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Amritesvara_temple,_Annigeri,_Karnataka_India_-_07.jpg",
+     "caption": "Pillared hall"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Amritesvara_temple,_Annigeri,_Karnataka_India_-_05.jpg",
+     "caption": "Nandi at the temple"
+    }
+   ]
+  },
+  {
+   "id": "navalgund-durries",
+   "destinationId": "kundgol-annigeri-navalgund",
+   "fields": {
+    "name": "Navalgund Durries (Jamkhana weaving)",
+    "area": "Navalgund",
+    "circuit": "Navalgund",
+    "tags": [
+     "craft",
+     "weaving",
+     "GI",
+     "town"
+    ],
+    "crowd": "Few visitors; ask at weavers' homes",
+    "duration": "1 hour",
+    "overview": "Navalgund town is the home of hand-woven cotton rugs called durries or jamkhanas, with a Geographical Indication tag.",
+    "whyFamous": "Wikipedia says the durries are made only here, mostly by women weavers working at home.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Weaving is a home craft, so there is no single museum or shop confirmed by the sources. Ask in the town. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Navalgund, Dharwad district, Karnataka",
+    "nearby": [
+     "ajata-nagalingaswami-matha-navalgund",
+     "navileshwara-temple-navalgund"
+    ],
+    "history": "Wikipedia says Navalgund durries were first made by Bijapur weavers from the Jumkhaan Gulli, who migrated to Navalgund during the wars between the Adil Shahs and Vijayanagara. They were registered under the GI Act in 2011. Once about 75 women wove them, but only around 35 were still weaving at the time of that article; the craft is made by women of the Sheikh Sayeed community and taught to daughters-in-law.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Navalgund_durries"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "ajata-nagalingaswami-matha-navalgund",
+   "destinationId": "kundgol-annigeri-navalgund",
+   "fields": {
+    "name": "Ajata Nagalingaswami Matha, Navalgund",
+    "area": "Navalgund",
+    "circuit": "Navalgund",
+    "tags": [
+     "math",
+     "Lingayat",
+     "town"
+    ],
+    "crowd": "Local devotees",
+    "duration": "30 min",
+    "overview": "A Lingayat matha in Navalgund, noted by a travel blog for a book with a hole through its pages that is said to be slowly closing and is shown monthly.",
+    "whyFamous": "Wikipedia's Navalgund article names the Ajata Nagalinga Swamy temple in the town.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "The blog's claim about the book is a local tradition; the sources do not give the matha's founding date. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Ajata Nagalingaswami Matha, Navalgund",
+    "nearby": [
+     "navalgund-durries",
+     "navileshwara-temple-navalgund"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "navileshwara-temple-navalgund",
+   "destinationId": "kundgol-annigeri-navalgund",
+   "fields": {
+    "name": "Navileshwara Temple, Navalgund",
+    "area": "Behind the hill, Navalgund",
+    "circuit": "Navalgund",
+    "tags": [
+     "temple",
+     "Shiva",
+     "old town"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 min",
+    "overview": "An old temple behind the hill of Navalgund, which Wikipedia says still holds relics of the town's many rulers; the name Navalgund means hill of peacocks.",
+    "whyFamous": "Wikipedia also says the Ganapati temple in the town is said to have been carved by the sculptor Jakanachari.",
+    "bestTime": "Late October to early February is the comfortable season (Wikipedia: temperatures are moderate with virtually no rain); summers (late February to early June) are warm and the monsoon is wet.",
+    "notes": "Short entry: only one source names the temple, so no date is given. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Navileshwara Temple, Navalgund",
+    "nearby": [
+     "navalgund-durries",
+     "ajata-nagalingaswami-matha-navalgund"
+    ],
+    "history": "Wikipedia says Navalgund was ruled by Pulakeshi II, the Vijayanagara dynasty and the Deccan sultanates (especially Ali Adil Shah), and relics can be seen at Navileshwara Temple behind the town's hill. The Sardesai family built a fort wada and water tanks.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Navalgund"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,790 @@
+[
+ {
+  "name": "Unkal Lake",
+  "altNames": [
+   "Unkal Kere"
+  ],
+  "taluk": "Hubballi",
+  "kind": "lake",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chandramauleshwara_Temple,_Unkal"
+ },
+ {
+  "name": "Chandramauleshwara Temple, Unkal",
+  "altNames": [],
+  "taluk": "Hubballi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chandramauleshwara_Temple,_Unkal"
+ },
+ {
+  "name": "Nrupatunga Betta",
+  "altNames": [
+   "Nrupatunga Hill"
+  ],
+  "taluk": "Hubballi",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharwad_district"
+ },
+ {
+  "name": "Indira Gandhi Glass House Garden",
+  "altNames": [
+   "Mini Lalbagh"
+  ],
+  "taluk": "Hubballi",
+  "kind": "park",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharwad_district"
+ },
+ {
+  "name": "Siddharoodha Math",
+  "altNames": [],
+  "taluk": "Hubballi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Siddharudha_Swami"
+ },
+ {
+  "name": "Moorusavira Math",
+  "altNames": [],
+  "taluk": "Hubballi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "Hubli article names it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hubli"
+ },
+ {
+  "name": "Bhavani Shankar Temple",
+  "altNames": [],
+  "taluk": "Hubballi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hubli"
+ },
+ {
+  "name": "Sayed Fathesha Wali Dargah",
+  "altNames": [],
+  "taluk": "Hubballi",
+  "kind": "shrine",
+  "status": "written",
+  "reason": "single source (Wikipedia Hubli); short entry",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hubli"
+ },
+ {
+  "name": "Railway Museum Hubballi",
+  "altNames": [],
+  "taluk": "Hubballi",
+  "kind": "museum",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2018/10/?m=0"
+ },
+ {
+  "name": "Banashankari and Sankaralinga Temples, Amargol",
+  "altNames": [],
+  "taluk": "Hubballi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "ASI N-KA-D225",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Banashankari_Temple,_Amargol"
+ },
+ {
+  "name": "Navagraha Teertha, Varur",
+  "altNames": [],
+  "taluk": "Hubballi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Navagraha_Jain_Temple"
+ },
+ {
+  "name": "Adargunchi and Budarsinghi temples",
+  "altNames": [],
+  "taluk": "Hubballi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "one blog plus Wikipedia confirming Adargunchi; short entry",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2018/10/?m=0"
+ },
+ {
+  "name": "Ulavi Channabasaveshwara Temple, Unkal",
+  "altNames": [],
+  "taluk": "Hubballi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "one blog only, no encyclopaedic source; Karnataka sources conflict on Ulavi location",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2018/10/?m=0"
+ },
+ {
+  "name": "ISKCON Krishna Balarama Temple, Hubballi",
+  "altNames": [],
+  "taluk": "Hubballi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "modern temple, listed only by Wikipedia Hubli list and Incredible India; no visit-value detail",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hubli"
+ },
+ {
+  "name": "Hubballi Fort / Durgadabail",
+  "altNames": [
+   "Hubli Fort"
+  ],
+  "taluk": "Hubballi",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "Wikipedia (Hubli) mentions the 1727 fort of new Hubli but no surviving structure is described",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hubli"
+ },
+ {
+  "name": "Chennamma Circle",
+  "altNames": [
+   "Rani Chennamma Circle"
+  ],
+  "taluk": "Hubballi",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "roundabout/monument; no source describing a visit",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2018/10/?m=0"
+ },
+ {
+  "name": "Shirdi Sai Baba temples, Hubballi",
+  "altNames": [],
+  "taluk": "Hubballi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "modern temples; generic",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2018/10/?m=0"
+ },
+ {
+  "name": "Saint Joseph Catholic Church, Hubballi",
+  "altNames": [],
+  "taluk": "Hubballi",
+  "kind": "church",
+  "status": "left-out",
+  "reason": "single tourism-page listing only",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en/karnataka/dharwad"
+ },
+ {
+  "name": "Tolankere Lake",
+  "altNames": [],
+  "taluk": "Hubballi",
+  "kind": "lake",
+  "status": "left-out",
+  "reason": "candidate not confirmed by any page naming it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharwad_district"
+ },
+ {
+  "name": "Bhairidevarakoppa Park",
+  "altNames": [],
+  "taluk": "Hubballi",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "not confirmed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharwad_district"
+ },
+ {
+  "name": "Gudikatti Fort",
+  "altNames": [],
+  "taluk": "Hubballi",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "not confirmed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharwad_district"
+ },
+ {
+  "name": "Chikkunda Lake",
+  "altNames": [],
+  "taluk": "Hubballi",
+  "kind": "lake",
+  "status": "left-out",
+  "reason": "not confirmed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharwad_district"
+ },
+ {
+  "name": "Kadasiddeshwara Temple Hubballi",
+  "altNames": [],
+  "taluk": "Hubballi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "not confirmed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharwad_district"
+ },
+ {
+  "name": "Hubli Idgah Maidan",
+  "altNames": [],
+  "taluk": "Hubballi",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "disputed site, no visit value",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hubli_Idgah_Maidan_dispute"
+ },
+ {
+  "name": "Dharwad Fort Gates",
+  "altNames": [
+   "Dharwad Fort"
+  ],
+  "taluk": "Dharwad",
+  "kind": "fort",
+  "status": "written",
+  "reason": "ASI N-KA-D233",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharwad"
+ },
+ {
+  "name": "Someshwara Temple, Dharwad",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2018/10/?m=0"
+ },
+ {
+  "name": "Durgadevi Temple (Prashantadhama)",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharwad"
+ },
+ {
+  "name": "All Saints Church",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "church",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en/karnataka/dharwad/all-saints-church"
+ },
+ {
+  "name": "Hebich Memorial Church",
+  "altNames": [
+   "Basel Mission Church"
+  ],
+  "taluk": "Dharwad",
+  "kind": "church",
+  "status": "written",
+  "reason": "also Basel Mission Church per blog",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en/karnataka/dharwad/hebich-memorial-church"
+ },
+ {
+  "name": "Regional Science Centre",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "museum",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en/karnataka/dharwad"
+ },
+ {
+  "name": "Murugha Math",
+  "altNames": [
+   "Muruga Matha"
+  ],
+  "taluk": "Dharwad",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en/karnataka/dharwad"
+ },
+ {
+  "name": "Dattatreya Temple",
+  "altNames": [
+   "Dattatreya Gudi"
+  ],
+  "taluk": "Dharwad",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2018/10/?m=0"
+ },
+ {
+  "name": "Sadhankeri",
+  "altNames": [
+   "Sadhankeri Park"
+  ],
+  "taluk": "Dharwad",
+  "kind": "lake",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharwad"
+ },
+ {
+  "name": "D. R. Bendre Bhavan",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "museum",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en/karnataka/dharwad/d-r-bendre-bhavan"
+ },
+ {
+  "name": "Kelgeri Lake",
+  "altNames": [
+   "Kelageri Kere"
+  ],
+  "taluk": "Dharwad",
+  "kind": "lake",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2018/10/?m=0"
+ },
+ {
+  "name": "Karnatak University Campus",
+  "altNames": [
+   "Karnataka University Museum"
+  ],
+  "taluk": "Dharwad",
+  "kind": "museum",
+  "status": "written",
+  "reason": "includes botanical garden and museums",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Karnatak_University"
+ },
+ {
+  "name": "Dharwad Peda, Line Bazaar",
+  "altNames": [
+   "Dharwad Peda Shops"
+  ],
+  "taluk": "Dharwad",
+  "kind": "other",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharwad_pedha"
+ },
+ {
+  "name": "Nuggikeri Hanuman Temple",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nuggikeri_Hanuman_Temple"
+ },
+ {
+  "name": "Neera Sagar Reservoir",
+  "altNames": [
+   "Neerasagar",
+   "Neeru Sagar"
+  ],
+  "taluk": "Dharwad",
+  "kind": "dam",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2018/10/?m=0"
+ },
+ {
+  "name": "Amminabhavi Jain Basadi and cave temple",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "temple",
+  "status": "written",
+  "reason": "includes Hire Matha, Parshvanath basti",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharwad_district"
+ },
+ {
+  "name": "Ranganatha Temple, Devara Hubballi",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Devarhubli"
+ },
+ {
+  "name": "Garag Khadi Centre",
+  "altNames": [
+   "Garag Khadi Gramodyoga"
+  ],
+  "taluk": "Dharwad",
+  "kind": "other",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Garag"
+ },
+ {
+  "name": "Bokyapur Lake and Hanuman temple, Garag",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "lake",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Garag"
+ },
+ {
+  "name": "Dharwad Banashankari Temple",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "not confirmed (Amargol Banashankari is written separately)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharwad_district"
+ },
+ {
+  "name": "Hebbal Lake Dharwad",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "lake",
+  "status": "left-out",
+  "reason": "not confirmed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharwad_district"
+ },
+ {
+  "name": "Mylaralinga Temple Dharwad",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "not confirmed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharwad_district"
+ },
+ {
+  "name": "Kallapur Shiva Temple Dharwad",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "not confirmed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharwad_district"
+ },
+ {
+  "name": "Shri Shringeri Shankar Math Dharwad",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "not confirmed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Dharwad_district"
+ },
+ {
+  "name": "Ulavi Basaveshwara Temple (hillock)",
+  "altNames": [
+   "Ulavi Channabasaveshwara Temple Dharwad"
+  ],
+  "taluk": "Dharwad",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "one blog only; Ulavi sources conflict on district",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2018/10/?m=0"
+ },
+ {
+  "name": "Shalmala Ugamasthala",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "one blog only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2018/10/?m=0"
+ },
+ {
+  "name": "Sanjeevini Park",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "one blog only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2018/10/?m=0"
+ },
+ {
+  "name": "Tapovan ashram",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "one blog only; ordinary ashram",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2018/10/?m=0"
+ },
+ {
+  "name": "Kittur Chennamma Park",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "one blog only; Kittur Fort itself is in Belagavi district",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2018/10/?m=0"
+ },
+ {
+  "name": "Karnatak College heritage building",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "one blog only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2018/10/?m=0"
+ },
+ {
+  "name": "Kargil Stupa",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "memorial",
+  "status": "left-out",
+  "reason": "generic memorial",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2018/10/?m=0"
+ },
+ {
+  "name": "Veerabhadreshwara Temple, Tadakod",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "one blog only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2018/10/?m=0"
+ },
+ {
+  "name": "Madiwaleshwara Matha and Jain Basadi, Garag",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "one blog only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2018/10/?m=0"
+ },
+ {
+  "name": "Bhagavad Gita Jnana Loka Art Gallery",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "museum",
+  "status": "left-out",
+  "reason": "single listing, unreliable page",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en/karnataka/dharwad/bhagavad-gita-jnana-loka-art-gallery"
+ },
+ {
+  "name": "Mallikarjun Mansur Memorial",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "memorial",
+  "status": "left-out",
+  "reason": "single listing only",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en/karnataka/dharwad"
+ },
+ {
+  "name": "Sun Ray Solar Museum",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "museum",
+  "status": "left-out",
+  "reason": "single listing only",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en/karnataka/dharwad"
+ },
+ {
+  "name": "Ramakrishna Ashram, Shirdi Sai temple, UAS Dharwad",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "generic institutions",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2018/10/?m=0"
+ },
+ {
+  "name": "Kittur Fort",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "in Belagavi district",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en/karnataka/dharwad"
+ },
+ {
+  "name": "Dandeli National Park",
+  "altNames": [],
+  "taluk": "Dharwad",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "in Uttara Kannada district",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en/karnataka/dharwad"
+ },
+ {
+  "name": "Tamboor Basavanna Temple",
+  "altNames": [],
+  "taluk": "Kalghatgi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "also Tamboor lake, Anashi forest named by Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tamboor"
+ },
+ {
+  "name": "Kalmeshwara Temple, Kamadhenu",
+  "altNames": [
+   "Kalmeshwara Temple, Sangameshwara"
+  ],
+  "taluk": "Kalghatgi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "possibly the same as Kalmeshwara at Sangameshwara; flagged",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2018/10/?m=0"
+ },
+ {
+  "name": "Mishrikoti and Galagi ponds",
+  "altNames": [],
+  "taluk": "Kalghatgi",
+  "kind": "lake",
+  "status": "left-out",
+  "reason": "Wikipedia names only \"large ponds\"; no visit detail",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kalaghatagi"
+ },
+ {
+  "name": "Kalghatgi Mahalakshmi Temple, Shantinatha Basadi",
+  "altNames": [],
+  "taluk": "Kalghatgi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "headings only in Wikipedia, no content",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kalaghatagi"
+ },
+ {
+  "name": "Kalghatgi wooden toys / cradle",
+  "altNames": [],
+  "taluk": "Kalghatgi",
+  "kind": "craft",
+  "status": "left-out",
+  "reason": "no source found",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kalaghatagi"
+ },
+ {
+  "name": "Tamboor Basavanna (Kalghatgi Moola Siddi)",
+  "altNames": [],
+  "taluk": "Kalghatgi",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "not confirmed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kalaghatagi"
+ },
+ {
+  "name": "Alnavar taluk",
+  "altNames": [],
+  "taluk": "Alnavar",
+  "kind": "town",
+  "status": "left-out",
+  "reason": "Wikipedia stub; no tourist place with a naming source found (Dharwad-Alnavar rains noted only)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Alnavar"
+ },
+ {
+  "name": "Shambhulingeshwara Temple, Kundgol",
+  "altNames": [
+   "Kundgol Shambhulinga Temple"
+  ],
+  "taluk": "Kundgol",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kundgol"
+ },
+ {
+  "name": "Kundgol Fort",
+  "altNames": [],
+  "taluk": "Kundgol",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "not confirmed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kundgol"
+ },
+ {
+  "name": "Kundgol Kadasiddheshwara",
+  "altNames": [],
+  "taluk": "Kundgol",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "not confirmed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kundgol"
+ },
+ {
+  "name": "Murugharajendra Math, Kundgol",
+  "altNames": [],
+  "taluk": "Kundgol",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "named in one Wikipedia sentence only",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kundgol"
+ },
+ {
+  "name": "Amrutheshwara Temple, Annigeri",
+  "altNames": [],
+  "taluk": "Annigeri",
+  "kind": "temple",
+  "status": "written",
+  "reason": "ASI N-KA-D226",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Annigeri"
+ },
+ {
+  "name": "Other Annigeri temples (Ramalinga, Banashankari, Gajina Basappa, Hire Hanuman, Puradhireshwara, Kambada Hanuman)",
+  "altNames": [],
+  "taluk": "Annigeri",
+  "kind": "temple",
+  "status": "merged-into:amrutheshwara-temple-annigeri",
+  "reason": "names only, listed in the Annigeri history text",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Annigeri"
+ },
+ {
+  "name": "Annigeri Fort",
+  "altNames": [],
+  "taluk": "Annigeri",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "not confirmed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Annigeri"
+ },
+ {
+  "name": "Navalgund Durries",
+  "altNames": [
+   "Navalgund Durries Centre"
+  ],
+  "taluk": "Navalgund",
+  "kind": "craft",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Navalgund_durries"
+ },
+ {
+  "name": "Ajata Nagalingaswami Matha, Navalgund",
+  "altNames": [],
+  "taluk": "Navalgund",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Navalgund"
+ },
+ {
+  "name": "Navileshwara Temple, Navalgund",
+  "altNames": [
+   "Navalgund Sangameshwara Temple"
+  ],
+  "taluk": "Navalgund",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Navalgund"
+ },
+ {
+  "name": "Navalgund Fort / Sardesai wada",
+  "altNames": [],
+  "taluk": "Navalgund",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "Wikipedia mentions a wada but no surviving structure described",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Navalgund"
+ },
+ {
+  "name": "Mahlang Shah Wali Sufi shrine and Asar, Navalgund",
+  "altNames": [],
+  "taluk": "Navalgund",
+  "kind": "shrine",
+  "status": "left-out",
+  "reason": "Wikipedia text conflicting with Hubli/Bijapur Asar descriptions; no detail",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Navalgund"
+ },
+ {
+  "name": "Yamanur",
+  "altNames": [],
+  "taluk": "Navalgund",
+  "kind": "village",
+  "status": "left-out",
+  "reason": "Wikipedia stub only calls it a holy place; nothing visitable named",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Yamanur"
+ }
+]
