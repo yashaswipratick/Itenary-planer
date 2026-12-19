@@ -213,6 +213,11 @@ The token file can be the JSON downloaded from Astra or a text file containing o
 
 Free Render services sleep after about 15 minutes idle; the first request after that takes about a minute while the API wakes.
 
+**Keeping the API awake (free tier).** Render's free instance sleeps after about 15 minutes without requests. Two pings keep it warm:
+
+- **UptimeRobot (primary):** a free HTTP(s) monitor on `https://<service>.onrender.com/actuator/health`, checked every 5 minutes. It also emails the account owner if the API goes down. It lives in the owner's UptimeRobot account (dashboard.uptimerobot.com), not in this repo. If the API URL ever changes, edit that monitor, and use "Test Notification" to confirm alerts still arrive.
+- **GitHub Actions (backup):** `.github/workflows/keep-awake.yml` pings the same endpoint every 5 minutes using the `API_BASE_URL` repository variable. GitHub may delay or skip scheduled runs, which is why it is only the backup. It can also be run by hand from the Actions tab. If the repository is made private, remove this workflow (it would use up the free monthly Actions minutes) and rely on UptimeRobot.
+
 **3. Web app — GitHub Pages**
 1. In the repository, go to **Settings → Pages** and set *Source* to **GitHub Actions** (this is already done).
 2. In **Settings → Secrets and variables → Actions → Variables**, add `API_BASE_URL` = `https://<service>.onrender.com`.

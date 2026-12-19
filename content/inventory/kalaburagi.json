@@ -1,0 +1,544 @@
+[
+ {
+  "name": "Gulbarga Fort",
+  "altNames": [],
+  "taluk": "Kalaburagi",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gulbarga_Fort"
+ },
+ {
+  "name": "Jama Masjid, Gulbarga Fort",
+  "altNames": [],
+  "taluk": "Kalaburagi",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gulbarga_Fort"
+ },
+ {
+  "name": "Haft Gumbaz (Bahmani Tombs)",
+  "altNames": [],
+  "taluk": "Kalaburagi",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Haft_Gumbaz"
+ },
+ {
+  "name": "Khwaja Bande Nawaz Dargah",
+  "altNames": [],
+  "taluk": "Kalaburagi",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://kalaburagi.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Sharana Basaveshwara Temple",
+  "altNames": [],
+  "taluk": "Kalaburagi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sharana_Basaveshwara_Temple"
+ },
+ {
+  "name": "Buddha Vihar",
+  "altNames": [],
+  "taluk": "Kalaburagi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://kalaburagi.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Chor Gumbaz (Shor Gumbad)",
+  "altNames": [],
+  "taluk": "Kalaburagi",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikivoyage.org/wiki/Kalaburagi"
+ },
+ {
+  "name": "Kalaburagi Government Museum",
+  "altNames": [],
+  "taluk": "Kalaburagi",
+  "kind": "museum",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://www.outlooktraveller.com/explore/city-breaks/kalaburagi-for-a-weekend-break-in-karnataka"
+ },
+ {
+  "name": "Chandrala Parameshwari Temple, Sannati",
+  "altNames": [],
+  "taluk": "Chittapur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sannati"
+ },
+ {
+  "name": "Kanaganahalli Buddhist Stupa",
+  "altNames": [],
+  "taluk": "Chittapur",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kanaganahalli"
+ },
+ {
+  "name": "Hongunti Hingulambika Temple",
+  "altNames": [],
+  "taluk": "Shahabad",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sannati"
+ },
+ {
+  "name": "Malkhed Fort (Manyakheta)",
+  "altNames": [],
+  "taluk": "Sedam",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Malkhed"
+ },
+ {
+  "name": "Neminath Jain Temple, Malkhed",
+  "altNames": [],
+  "taluk": "Sedam",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Malkhed"
+ },
+ {
+  "name": "Uttaradi Math and Jayatirtha Brindavana",
+  "altNames": [],
+  "taluk": "Sedam",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://kalaburagi.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Sedam Old Temples and Fort",
+  "altNames": [],
+  "taluk": "Sedam",
+  "kind": "town",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sedam"
+ },
+ {
+  "name": "Ganagapur Dattatreya Temple",
+  "altNames": [],
+  "taluk": "Afzalpur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ganagapura"
+ },
+ {
+  "name": "Ladle Mashak Dargah, Aland",
+  "altNames": [],
+  "taluk": "Aland",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Aland,_Karnataka"
+ },
+ {
+  "name": "Chandrampalli Dam",
+  "altNames": [],
+  "taluk": "Chincholi",
+  "kind": "dam",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://kalaburagi.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Chincholi Wildlife Sanctuary",
+  "altNames": [],
+  "taluk": "Chincholi",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chincholi_Wildlife_Sanctuary"
+ },
+ {
+  "name": "Yetipote (Etti Potta) Falls",
+  "altNames": [],
+  "taluk": "Chincholi",
+  "kind": "falls",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://kalaburagi.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Gottam Gutta",
+  "altNames": [],
+  "taluk": "Chincholi",
+  "kind": "other",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://kalaburagi.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Neelakantha Kaleshwara Temple, Kalagi",
+  "altNames": [],
+  "taluk": "Kalagi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en/karnataka/kalaburagi/kalgi"
+ },
+ {
+  "name": "Bala Hisar and fort gate",
+  "altNames": [],
+  "taluk": "Kalaburagi",
+  "kind": "fort",
+  "status": "merged-into:gulbarga-fort-kalaburagi",
+  "reason": "Parts of the fort",
+  "sourceUrl": "https://en.wikivoyage.org/wiki/Kalaburagi"
+ },
+ {
+  "name": "Choti Masjid",
+  "altNames": [],
+  "taluk": "Kalaburagi",
+  "kind": "heritage",
+  "status": "merged-into:jama-masjid-gulbarga-fort",
+  "reason": "Small mosque beside the Jama Masjid; Wikivoyage only",
+  "sourceUrl": "https://en.wikivoyage.org/wiki/Kalaburagi"
+ },
+ {
+  "name": "Jami Masjid Kalaburagi",
+  "altNames": [
+   "Gulbarga Jama Masjid"
+  ],
+  "taluk": "Kalaburagi",
+  "kind": "heritage",
+  "status": "merged-into:jama-masjid-gulbarga-fort",
+  "reason": "Same mosque",
+  "sourceUrl": "https://kalaburagi.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Bahmani Tombs Kalaburagi",
+  "altNames": [],
+  "taluk": "Kalaburagi",
+  "kind": "heritage",
+  "status": "merged-into:haft-gumbaz-kalaburagi",
+  "reason": "Same complex",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Haft_Gumbaz"
+ },
+ {
+  "name": "Sharanabasaveshwara Samadhi",
+  "altNames": [],
+  "taluk": "Kalaburagi",
+  "kind": "heritage",
+  "status": "merged-into:sharana-basaveshwara-temple-kalaburagi",
+  "reason": "Samadhi is inside the temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sharana_Basaveshwara_Temple"
+ },
+ {
+  "name": "Sufi Saint Bandenawaz Library",
+  "altNames": [],
+  "taluk": "Kalaburagi",
+  "kind": "museum",
+  "status": "merged-into:khwaja-bande-nawaz-dargah-kalaburagi",
+  "reason": "Library of the dargah",
+  "sourceUrl": "https://kalaburagi.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Sannati Ashoka Edict",
+  "altNames": [],
+  "taluk": "Chittapur",
+  "kind": "heritage",
+  "status": "merged-into:chandrala-parameshwari-sannati",
+  "reason": "Found at the Chandralamba temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sannati"
+ },
+ {
+  "name": "Sannati Kanaganahalli Stupa",
+  "altNames": [],
+  "taluk": "Chittapur",
+  "kind": "heritage",
+  "status": "merged-into:kanaganahalli-stupa",
+  "reason": "Same site",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kanaganahalli"
+ },
+ {
+  "name": "Chandrampalli Wildlife Sanctuary",
+  "altNames": [],
+  "taluk": "Chincholi",
+  "kind": "wildlife",
+  "status": "merged-into:chincholi-wildlife-sanctuary",
+  "reason": "Wikipedia says the sanctuary includes Chandrampalli dam",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chincholi_Wildlife_Sanctuary"
+ },
+ {
+  "name": "Ganagapur Sangama",
+  "altNames": [],
+  "taluk": "Afzalpur",
+  "kind": "temple",
+  "status": "merged-into:ganagapur-dattatreya-temple",
+  "reason": "Sangam of Bhima and Amarja is part of the Ganagapur pilgrimage",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ganagapura"
+ },
+ {
+  "name": "Aland Ladle Mashak Urs",
+  "altNames": [],
+  "taluk": "Aland",
+  "kind": "heritage",
+  "status": "merged-into:ladle-mashak-dargah-aland",
+  "reason": "Annual fair of the same dargah",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Aland,_Karnataka"
+ },
+ {
+  "name": "Ali Farhad Khan's Mosque, Aland",
+  "altNames": [],
+  "taluk": "Aland",
+  "kind": "heritage",
+  "status": "merged-into:ladle-mashak-dargah-aland",
+  "reason": "State protected monument per Wikipedia; one line only, mentioned in notes",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Aland,_Karnataka"
+ },
+ {
+  "name": "Malkhed Jain Basadi",
+  "altNames": [],
+  "taluk": "Sedam",
+  "kind": "heritage",
+  "status": "merged-into:neminath-basadi-malkhed",
+  "reason": "Same Jain tradition at Malkhed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Malkhed"
+ },
+ {
+  "name": "Malkhed Uttaradi Math",
+  "altNames": [],
+  "taluk": "Sedam",
+  "kind": "temple",
+  "status": "merged-into:uttaradi-math-malkhed",
+  "reason": "Same",
+  "sourceUrl": "https://kalaburagi.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Sedam Fort",
+  "altNames": [],
+  "taluk": "Sedam",
+  "kind": "fort",
+  "status": "merged-into:sedam-town",
+  "reason": "Named only in the Sedam article",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sedam"
+ },
+ {
+  "name": "Sedam Sri Mallikarjuna Temple",
+  "altNames": [],
+  "taluk": "Sedam",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "No source names this temple; Sedam article lists other temples",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Kodla Cave Shrine",
+  "altNames": [],
+  "taluk": "Sedam",
+  "kind": "cave",
+  "status": "left-out",
+  "reason": "Only 'Jain cave ruins' near Sedam are named, no Kodla cave",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Chittapur Fort",
+  "altNames": [],
+  "taluk": "Chittapur",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "No page naming a fort at Chittapur",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chittapur"
+ },
+ {
+  "name": "Chittapur town",
+  "altNames": [],
+  "taluk": "Chittapur",
+  "kind": "town",
+  "status": "left-out",
+  "reason": "Known for polished stone and toor dal; no sights",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chittapur"
+ },
+ {
+  "name": "Afzalpur Fort",
+  "altNames": [],
+  "taluk": "Afzalpur",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "No page confirming a fort; Afzalpur article has no sights",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Afzalpur"
+ },
+ {
+  "name": "Aland Fort",
+  "altNames": [],
+  "taluk": "Aland",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "Named only on Incredible India with no description or location detail",
+  "sourceUrl": "https://incredibleindia.gov.in/en/karnataka/kalaburagi"
+ },
+ {
+  "name": "Jewargi Fort",
+  "altNames": [],
+  "taluk": "Jewargi",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "No source names a fort",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jewargi"
+ },
+ {
+  "name": "Jewargi Sri Siddalingeshwara",
+  "altNames": [],
+  "taluk": "Jewargi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "No confirming source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jewargi"
+ },
+ {
+  "name": "Jewargi (town)",
+  "altNames": [],
+  "taluk": "Jewargi",
+  "kind": "town",
+  "status": "left-out",
+  "reason": "Listed as a nearby attraction on Incredible India with no description",
+  "sourceUrl": "https://incredibleindia.gov.in/en/karnataka/kalaburagi"
+ },
+ {
+  "name": "Chincholi Fort",
+  "altNames": [],
+  "taluk": "Chincholi",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "No confirming source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chincholi"
+ },
+ {
+  "name": "Sukshetra Buggi",
+  "altNames": [],
+  "taluk": "Chincholi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Named only in a list in the Chincholi article with no details",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chincholi"
+ },
+ {
+  "name": "Nagaral reservoir",
+  "altNames": [],
+  "taluk": "Chincholi",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "One-line list mention only (with Gottamgotta)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chincholi"
+ },
+ {
+  "name": "Kamalapur Fort",
+  "altNames": [],
+  "taluk": "Kamalapur",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "Kamalapur article has no sights",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kamalapur,_Kalaburagi"
+ },
+ {
+  "name": "Yadrami Temple",
+  "altNames": [],
+  "taluk": "Yedrami",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Yedrami article has no sights",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Yedrami"
+ },
+ {
+  "name": "Shahabad Fort (gadi)",
+  "altNames": [],
+  "taluk": "Shahabad",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "A news article mentions a 14th-century fort but could not be read (HTTP 403)",
+  "sourceUrl": "https://www.deccanherald.com/lifestyle/travel/an-enduring-fortress-of-stone-and-history-3612997"
+ },
+ {
+  "name": "Kambharganvi",
+  "altNames": [],
+  "taluk": "Kalaburagi",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "Named only on Incredible India, nothing else",
+  "sourceUrl": "https://incredibleindia.gov.in/en/karnataka/kalaburagi"
+ },
+ {
+  "name": "Narayanapura Dam",
+  "altNames": [],
+  "taluk": "Unconfirmed",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "Named only on Incredible India; likely in Yadgir district",
+  "sourceUrl": "https://incredibleindia.gov.in/en/karnataka/kalaburagi"
+ },
+ {
+  "name": "Gurudwara Sri Guru Nanak Math",
+  "altNames": [],
+  "taluk": "Unconfirmed",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Name only, location not confirmed",
+  "sourceUrl": "https://incredibleindia.gov.in/en/karnataka/kalaburagi"
+ },
+ {
+  "name": "Mannur",
+  "altNames": [],
+  "taluk": "Unconfirmed",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "Name only on Incredible India",
+  "sourceUrl": "https://incredibleindia.gov.in/en/karnataka/kalaburagi"
+ },
+ {
+  "name": "Upploan Hills",
+  "altNames": [],
+  "taluk": "Kalaburagi",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "District site gives only 'about 10 km from Gulbarga'",
+  "sourceUrl": "https://kalaburagi.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Kesaratagi Garden and Appa Lake Garden",
+  "altNames": [],
+  "taluk": "Kalaburagi",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "Local parks with no visit value beyond a listing",
+  "sourceUrl": "https://kalaburagi.nic.in/en/places-of-interest/"
+ },
+ {
+  "name": "Sri Narasimha Swamy Temple",
+  "altNames": [],
+  "taluk": "Kalaburagi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Named on Karnataka Tourism with no details or location",
+  "sourceUrl": "https://karnatakatourism.org/en/destinations/kalaburagi"
+ },
+ {
+  "name": "Azad Chowk, Shahbazar Mosque, Kote Mosque, Shimogi Narasimha, Sonnam, Mahagaon Dargah, Devalagangapur",
+  "altNames": [],
+  "taluk": "Kalaburagi",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "Unsourced candidates; no page found naming them with details",
+  "sourceUrl": ""
+ }
+]
