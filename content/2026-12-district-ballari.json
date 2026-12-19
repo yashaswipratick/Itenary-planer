@@ -1,0 +1,822 @@
+{
+  "destinations": [
+    {
+      "id": "ballari",
+      "fields": {
+        "name": "Ballari",
+        "country": "India",
+        "state": "Karnataka",
+        "district": "Ballari",
+        "tagline": "A granite-hill fort city with Neolithic hill sites and old temple towns",
+        "summary": "Ballari (formerly Bellary) is a city on a wide plain of black cotton soil, spread around two granite hills, Ballari Hill and Kumbara Gudda. Its hill fort, the Neolithic settlement of Sanganakallu, the petroglyphs of Kupgal, the Kudatini ash mound and the old temple town of Kurugodu make it a good base for travellers interested in archaeology and fortified history, within reach of Hampi.",
+        "bestTime": "Winter (November to February) is the most comfortable; the area is hot and semi-arid, with light rain through the year. Karnataka Tourism lists the monsoon (July to September) and winter as the best times.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Ballari"
+      },
+      "heroPhoto": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ballari-Fort-01.JPG",
+        "caption": "Ballari Fort gateway"
+      }
+    },
+    {
+      "id": "sandur",
+      "fields": {
+        "name": "Sandur",
+        "country": "India",
+        "state": "Karnataka",
+        "district": "Ballari",
+        "tagline": "Hill-ringed former princely capital with an early Karttikeya temple",
+        "summary": "Sandur was the capital of a small Maratha princely state ruled by the Ghorpade family. It lies among hills in western Ballari district. Around the town are the early temples of Krauncha Giri, a square-plan fort, a palace now run as a hotel, the Narihalla reservoir, the old hill-fort site of Ramanadurga and the Hulikunteraya temple at Bommaghatta. Iron-ore mining shapes the roads and the landscape.",
+        "bestTime": "The monsoon, when the hills are green, is recommended by a travel writer who visited; evenings are best at the Narihalla backwaters for light. Mining trucks share the roads, so drive with care.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Sandur_State"
+      },
+      "heroPhoto": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kumaraswami temple Sandur.jpg",
+        "caption": "Kumaraswami temple, Krauncha Giri near Sandur"
+      }
+    },
+    {
+      "id": "siruguppa",
+      "fields": {
+        "name": "Siruguppa and Tekkalakote",
+        "country": "India",
+        "state": "Karnataka",
+        "district": "Ballari",
+        "tagline": "Ashokan edicts, a square fort and Tungabhadra riverbank shrines in north Ballari",
+        "summary": "The Siruguppa taluk in the north of Ballari district runs along the Tungabhadra. Tekkalakote, on NH150A between Ballari and Siruguppa, has a square fort, Neolithic rock paintings and old temples. The nearby villages of Nittur and Udegolam have minor rock edicts of the Mauryan emperor Ashoka that are protected by the Archaeological Survey of India. Riverbank shrines such as Kenchanagudda and Shambhulingeshwara lie near Siruguppa town.",
+        "bestTime": "October to February is the most comfortable period for visiting open-air sites in this hot, dry region (check locally for conditions on the day).",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Tekkalakote"
+      },
+      "heroPhoto": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ashoka Minor Rock Edict, Nittur.jpg",
+        "caption": "Ashoka edict pavilions at Nittur"
+      }
+    }
+  ],
+  "places": [
+    {
+      "id": "ballari-fort",
+      "destinationId": "ballari",
+      "fields": {
+        "name": "Ballari Fort",
+        "area": "Ballari city",
+        "circuit": "Ballari city",
+        "tags": [
+          "fort",
+          "hill fort",
+          "heritage",
+          "views"
+        ],
+        "crowd": "Moderate; quiet on weekdays",
+        "duration": "1.5 to 2 hours",
+        "overview": "A granite hill fort rising about 140 m above the Ballari plain, with an upper fort on the summit and a lower fort at the eastern foot. A winding rocky path is the only way up. Kote Anjaneya Temple stands just outside the lower fort east gate.",
+        "whyFamous": "The upper fort is said to be built in the 16th century by Hanumappa Nayaka, a Vijayanagara feudatory. Haider Ali restored it and built the lower fort in the later 18th century. The citadel has three tiers of fortification, rock-cut cisterns and a small summit temple, and gives wide views of the city and its two granite hills.",
+        "bestTime": "Early morning or late afternoon, outside the hot months.",
+        "notes": "Climb is on a rocky path; wear sturdy shoes and carry water. Opening rules and any ticketing change, so check locally. Kote Anjaneya Temple (Hanuman) at the lower fort east gate is part of this stop.",
+        "mapQuery": "Ballari Fort, Ballari, Karnataka",
+        "nearby": [
+          "sanganakallu",
+          "kupgal-petroglyphs",
+          "moka-malleshwara"
+        ],
+        "history": "Wikipedia says the upper fort was built by Hanumappa Nayaka, a feudatory of the Vijayanagara Empire, in the 16th century, and that Haider Ali restored it and built the lower fort with a French engineer in the later 18th century. The French engineer grave dated 1769 is at the east gate. Shivaji seized the fort in 1678 and later returned it on condition of tribute; the Nawab of Kurnool, Muzzaffar Khan, was confined there from 1823 to 1864. The upper fort is about 1,976 ft (602 m) above sea level and about 460 ft (140 m) above the plains, with a circumference of about 1.5 miles (2.4 km).",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Bellary_Fort"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ballari-Fort-01.JPG",
+          "caption": "Gateway of Ballari Fort"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:BELLARY FORT1.jpg",
+          "caption": "Rock-cut citadel structures at Ballari Fort"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:BELLARY FORT 2.jpg",
+          "caption": "View over Ballari city from the fort"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bellary Fort3.jpg",
+          "caption": "Upper fort bastion on the hill"
+        }
+      ]
+    },
+    {
+      "id": "sanganakallu",
+      "destinationId": "ballari",
+      "fields": {
+        "name": "Sanganakallu Neolithic Site",
+        "area": "Sanganakallu, near Ballari",
+        "circuit": "Prehistoric sites",
+        "tags": [
+          "archaeology",
+          "neolithic",
+          "prehistoric",
+          "hills"
+        ],
+        "crowd": "Very quiet",
+        "duration": "1 to 1.5 hours",
+        "overview": "A group of hills about 7 km from Ballari, south of a horseshoe-shaped valley with Kupgal to the north. The hills hold traces of one of the earliest settlements in South India, spread over about 1,000 acres.",
+        "whyFamous": "It is regarded as a Neolithic factory site because surface finds include large numbers of pottery pieces, stone axes and other stone tools. Excavation in 1946 on Sannarasamma hill and again in 1964 revealed a one-room circular house with bamboo-and-clay walls and a central hearth. The ash mounds of the early cattle keepers are another feature of the area.",
+        "bestTime": "Cooler months, early morning.",
+        "notes": "This is an open hill site with little signage, so go with a local guide or a driver who knows the place. Check locally for access and any restrictions.",
+        "mapQuery": "Sanganakallu, Ballari, Karnataka",
+        "nearby": [
+          "kupgal-petroglyphs",
+          "ballari-fort",
+          "kudathini-ash-mound"
+        ],
+        "history": "Wikipedia dates the Neolithic site to about 3000 BC and notes a red-brown fossilised soil layer over Sanganakallu and Kupgal that can be dated back to 9000 BC. Bendapudi Subbarao excavated it in 1946 and described three phases: pre-Mesolithic, Mesolithic and Neolithic. The 1964 excavation uncovered a one-room circular Neolithic house with bamboo and clay walls, a central hearth, terracotta bird or bull figurines and mostly cow bones.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Sanganakallu"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "kupgal-petroglyphs",
+      "destinationId": "ballari",
+      "fields": {
+        "name": "Kupgal Petroglyphs and Kappagallu Ash Mound",
+        "area": "Kupgal and Kappagallu, near Ballari",
+        "circuit": "Prehistoric sites",
+        "tags": [
+          "petroglyphs",
+          "rock art",
+          "archaeology",
+          "neolithic"
+        ],
+        "crowd": "Very quiet",
+        "duration": "1 to 1.5 hours",
+        "overview": "Thousands of petroglyphs bruised or engraved on black rocks along a dolerite dyke on the granitic hills of Kupgal, about 5 km north-east of Ballari. The largest concentration is on the northernmost hill, called Hiregudda.",
+        "whyFamous": "The art ranges from the Neolithic, and possibly the Old Stone Age, to the present day. The same area holds the Kappagallu village sites: Peacock Hill and a prehistoric settlement with three ash mounds, the largest about 54 m by 48 m and 4.2 m high.",
+        "bestTime": "Cooler months, morning light.",
+        "notes": "Quarrying has damaged parts of the hill and a nearby rock shelter, so the rock art is fragile: do not touch or chalk it. A local guide is advised. Beerappa rock shelter (red paintings, a shrine used for rituals) is reported near here on one travel blog; check locally.",
+        "mapQuery": "Kupgal petroglyphs, Ballari, Karnataka",
+        "nearby": [
+          "sanganakallu",
+          "kudathini-ash-mound",
+          "ballari-fort"
+        ],
+        "history": "Wikipedia says the site was first reported in 1892 in the Asiatic Quarterly Review, then lost to researchers until Boivin and Korisettar studied it again in 2002. Recent research dates the main Neolithic occupation of the hilltop to between 4,000 and 3,300 years ago. The district gazetteer text on the NIC page records the Kappagallu ash mounds as studied in 1965 by Mujumdar and Rajaguru.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Kupgal_petroglyphs"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "kudathini-ash-mound",
+      "destinationId": "ballari",
+      "fields": {
+        "name": "Kudathini Ash Mound",
+        "area": "Kudathini, near Ballari",
+        "circuit": "Prehistoric sites",
+        "tags": [
+          "archaeology",
+          "ash mound",
+          "neolithic"
+        ],
+        "crowd": "Very quiet",
+        "duration": "30 to 45 minutes",
+        "overview": "A prehistoric ash mound at Kudatini, a large village about 20 km west-north-west of Ballari. A travel blog describes it as a Neolithic site about 700 by 150 ft where pottery and animal bones were found.",
+        "whyFamous": "Ash mounds are the dung-dumping areas of early cattle keepers, and Wikipedia says they may have been used for ritual burning; they are a distinctive feature of Neolithic Ballari. Kudatini also has Rashtrakuta inscriptions dated 947 and 971 AD and Western Chalukya grants of the 11th and 12th centuries, according to the gazetteer text, and is known for blanket weaving.",
+        "bestTime": "Cooler months.",
+        "notes": "Few visitor facilities; this is a thin entry and the site is best combined with Sanganakallu and Kupgal. Check locally for how to reach the mound.",
+        "mapQuery": "Kudatini, Ballari district, Karnataka",
+        "nearby": [
+          "sanganakallu",
+          "kupgal-petroglyphs",
+          "ballari-fort"
+        ],
+        "history": "The NIC page records Rashtrakuta inscriptions dated 947 and 971 AD at Kudatini and Western Chalukya grants of the 11th to 12th centuries. The ash mound is described on the Karnataka travel blog as a Neolithic site of about 700 by 150 ft.",
+        "historySourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "moka-malleshwara",
+      "destinationId": "ballari",
+      "fields": {
+        "name": "Moka Malleshwaraswamy Temple",
+        "area": "Moka, near Ballari",
+        "circuit": "Ballari city",
+        "tags": [
+          "temple",
+          "pilgrimage",
+          "village"
+        ],
+        "crowd": "Busy at the car festival only",
+        "duration": "30 to 45 minutes",
+        "overview": "The Malleshwaraswamy temple at Moka, headquarters of Moka hobli on the Hagari river about 17 km from Ballari. It draws pilgrims during its car festival.",
+        "whyFamous": "A village temple of local importance in Ballari taluk; the place also has an agricultural farm, according to the district gazetteer text.",
+        "bestTime": "Around the car festival; check locally for the date.",
+        "notes": "Thin entry from a single district source; check locally for timings and the festival date.",
+        "mapQuery": "Moka, Ballari, Karnataka",
+        "nearby": [
+          "ballari-fort",
+          "sanganakallu"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "kurugodu-fort",
+      "destinationId": "ballari",
+      "fields": {
+        "name": "Kurugodu Fort and Dodda Basaveshwara Temple",
+        "area": "Kurugodu",
+        "circuit": "Kurugodu and Kampli",
+        "tags": [
+          "fort",
+          "temple",
+          "nandi",
+          "village"
+        ],
+        "crowd": "Quiet",
+        "duration": "1 hour",
+        "overview": "Kurugodu, 28 km from Ballari on the Siruguppa road, has a fort and the Dodda Basaveshwara temple with a monolithic Nandi about 12 feet tall. The Ratha Mahotsava of the deity is held every year on a full-moon day.",
+        "whyFamous": "The district gazetteer text says the fort and village were built by Devappa in 1701-02 and that Haidar Ali took it in 1775. Wikipedia says Kurugodu was the site of a prominent hillfort in the 1100s, and two inscriptions record donations to a Shiva temple dated 6 December 1173 and 24 October 1181.",
+        "bestTime": "October to February.",
+        "notes": "Another Kurugodu entry, the Halekurugodu temples, lies on the old site. Facilities are basic; check locally.",
+        "mapQuery": "Dodda Basaveshwara Temple, Kurugodu, Karnataka",
+        "nearby": [
+          "halekurugodu-temples",
+          "kampli"
+        ],
+        "history": "Wikipedia says Kurugodu was a prominent hillfort in the 1100s, named in lists of fortresses captured by the Hoysala kings Vishnuvardhana and Viraballala II; inscriptions from the place date donations to a Shiva temple to 1173 and 1181 under the Sinda ruler Rachamalla II. The NIC gazetteer text says the fort and village date from 1701-02 and that nine granite temples stand on the old site, one with an inscription of 1175-76 AD.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Kurugodu"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dodda Basaveshwara Temple.jpg",
+          "caption": "Dodda Basaveshwara Temple, Kurugodu"
+        }
+      ]
+    },
+    {
+      "id": "halekurugodu-temples",
+      "destinationId": "ballari",
+      "fields": {
+        "name": "Halekurugodu Temples (Sangameshwara)",
+        "area": "Halekurugodu, Kurugodu",
+        "circuit": "Kurugodu and Kampli",
+        "tags": [
+          "temple",
+          "shiva",
+          "boulders",
+          "old site"
+        ],
+        "crowd": "Very quiet",
+        "duration": "45 minutes",
+        "overview": "A cluster of old granite temples on the older site of Kurugodu, including the Sangameshwara temple among boulder heaps where a large Ganesha image is worshipped.",
+        "whyFamous": "The gazetteer text records nine granite temples on the old site, one carrying an inscription of 1175-76 AD.",
+        "bestTime": "October to February.",
+        "notes": "Thin entry; the cluster is described by a travel blog and the district gazetteer text only. Check locally for access.",
+        "mapQuery": "Sangameshwara Temple, Halekurugodu, Karnataka",
+        "nearby": [
+          "kurugodu-fort",
+          "kampli"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "kampli",
+      "destinationId": "ballari",
+      "fields": {
+        "name": "Kampli",
+        "area": "Kampli",
+        "circuit": "Kurugodu and Kampli",
+        "tags": [
+          "fort",
+          "river town",
+          "history",
+          "crafts"
+        ],
+        "crowd": "Quiet",
+        "duration": "1 hour",
+        "overview": "A fortified town on the Tungabhadra about 15 km from Hampi and the headquarters of Kampli taluk. It was a capital in Chalukyan times and is noted for wood carving, toy making and coracle making.",
+        "whyFamous": "The district gazetteer text says Kampli was the headquarters of its taluk until 1851 and a Chalukyan capital in 1064, with a fort built by a Palayagar. Kampila Raya and Kadugali Kumara Rama died fighting Muslim forces. A travel blog links the hill fort at Ramanadurga near Sandur to Kampli Kumara Rama.",
+        "bestTime": "October to February.",
+        "notes": "Combine with Hampi (separate destination) on a day trip. Town market day is Tuesday per Wikipedia. Check locally for the state of the fort.",
+        "mapQuery": "Kampli, Karnataka",
+        "nearby": [
+          "kurugodu-fort",
+          "halekurugodu-temples"
+        ],
+        "history": "The NIC district text records Kampli as a Chalukyan capital in 1064 and its fort as the work of a Palayagar; Wikipedia places the town about 15 km from Hampi.",
+        "historySourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "sandur-fort",
+      "destinationId": "sandur",
+      "fields": {
+        "name": "Sandur Fort",
+        "area": "Sandur town",
+        "circuit": "Sandur town",
+        "tags": [
+          "fort",
+          "heritage",
+          "town"
+        ],
+        "crowd": "Quiet",
+        "duration": "45 minutes",
+        "overview": "A fort on plain land in Sandur, square in plan with bastions and a zigzag entrance. It now sits inside the living town.",
+        "whyFamous": "Travel sources say the fort may be Hindu in origin and was later modified by Haider Ali; the district gazetteer text names a Krishnanagar fort built by Haider Ali at Sandur.",
+        "bestTime": "Cooler months.",
+        "notes": "Weakly documented; the sources disagree on origin, so treat dates as unverified. Check locally for access.",
+        "mapQuery": "Sandur Fort, Sandur, Karnataka",
+        "nearby": [
+          "sandur-palace",
+          "narihalla-reservoir"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "sandur-palace",
+      "destinationId": "sandur",
+      "fields": {
+        "name": "Sandur Palace (Shiv Vilas)",
+        "area": "Sandur town",
+        "circuit": "Sandur town",
+        "tags": [
+          "palace",
+          "heritage",
+          "ghorpade"
+        ],
+        "crowd": "Quiet",
+        "duration": "30 to 60 minutes",
+        "overview": "The former residence of the Ghorpade rulers of Sandur, now run as a heritage hotel.",
+        "whyFamous": "Sandur State was ruled by Maratha royals from 1731 until accession to India in 1947 and its capital was Sandur town; the Ghorpades also opened the Kumaraswamy temple to Harijans in the 1930s, according to Wikipedia.",
+        "bestTime": "Cooler months.",
+        "notes": "Because it operates as a hotel, entry for non-guests is not guaranteed; check with the property. A travel writer calls it a great but expensive stay.",
+        "mapQuery": "Shiv Vilas Palace, Sandur, Karnataka",
+        "nearby": [
+          "sandur-fort",
+          "narihalla-reservoir"
+        ],
+        "history": "Wikipedia: Sandur State was a Maratha princely state whose capital was Sandur. From 1731 until accession it was ruled by Maratha royals; Yeshwantrao Ghorpade signed the instrument of accession on 10 August 1947 and the state merged with Madras Presidency in 1949.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Sandur_State"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "krauncha-giri-kumaraswamy",
+      "destinationId": "sandur",
+      "fields": {
+        "name": "Kumaraswamy and Parvati Temples, Krauncha Giri",
+        "area": "Krauncha Giri, 10 km from Sandur",
+        "circuit": "Sandur hills and valleys",
+        "tags": [
+          "temple",
+          "kartikeya",
+          "chalukya",
+          "rashtrakuta",
+          "protected monument"
+        ],
+        "crowd": "Busy on festival days",
+        "duration": "1 to 1.5 hours",
+        "overview": "Two ancient temples in one compound on Swamimale hill, about 10 km from Sandur: the Kumaraswami Temple, believed to be the first abode in south India of Murugan, and the Parvati Temple beside it.",
+        "whyFamous": "Wikipedia dates the Kumaraswami temple to the 8th-10th century (Rashtrakuta period) and the Parvati temple to the 7th-8th century, with unusual early features including a long antarala. Both are protected monuments. The Ganesha idol in the Kumaraswami temple is more popular today than the main deity.",
+        "bestTime": "Monsoon for green hills; avoid crowded festival days if you want quiet.",
+        "notes": "The last kilometres climb with hairpin bends and the road is dusty with mining trucks. Dress and entry customs are those of an active temple; check locally.",
+        "mapQuery": "Kumaraswamy Temple, Krauncha Giri, Sandur, Karnataka",
+        "nearby": [
+          "gandi-narasimhaswamy",
+          "ramanadurga",
+          "narihalla-reservoir",
+          "sandur-palace"
+        ],
+        "history": "Wikipedia: the complex of Parvati and Kumaraswami temples is protected. It was discovered by the Ghorpades in thick forest on Swamimale hill in the 15th century. Women were barred until Murarirao Ghorpade lifted the ban in October 1996. The NIC page adds an 1206 AD inscription of the Hoysala king Ballala II and a Mahayatra festival held twice in five years.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Kumaraswamy_Temple,_Sandur"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kumaraswami temple Sandur.jpg",
+          "caption": "Kumaraswami temple seen among the forest of Swamimale hill"
+        }
+      ]
+    },
+    {
+      "id": "gandi-narasimhaswamy",
+      "destinationId": "sandur",
+      "fields": {
+        "name": "Gandi Narasimhaswamy Temple",
+        "area": "Sandur Yeshwantnagar road",
+        "circuit": "Sandur hills and valleys",
+        "tags": [
+          "temple",
+          "narasimha",
+          "stream",
+          "hill"
+        ],
+        "crowd": "Quiet",
+        "duration": "45 minutes",
+        "overview": "An old shrine at the edge of a hill by a stream, about 4.5 km out on the Sandur-Yeshwantnagar road.",
+        "whyFamous": "A travel blog notes that the setting has been used as a filming location for a TV serial named Manasa Sarovara.",
+        "bestTime": "Monsoon and cooler months.",
+        "notes": "Thin entry from a single travel source; check locally for timings.",
+        "mapQuery": "Gandi Narasimha Swamy Temple, Sandur, Karnataka",
+        "nearby": [
+          "krauncha-giri-kumaraswamy",
+          "sandur-fort"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "ramanadurga",
+      "destinationId": "sandur",
+      "fields": {
+        "name": "Ramanadurga",
+        "area": "Ramanadurga, about 16 km from Sandur",
+        "circuit": "Sandur hills and valleys",
+        "tags": [
+          "hill",
+          "fort ruins",
+          "temple",
+          "views"
+        ],
+        "crowd": "Quiet",
+        "duration": "2 hours",
+        "overview": "A small hill settlement about 16 km from Sandur and 20 km from Hosapete, on a hill with a trigonometrical station at 3,256 feet. It has the Ramadeva temple, whose inscription is dated Shaka 1450 in the time of Krishnadeva Raya, and the ruins of an old hill fort.",
+        "whyFamous": "The district gazetteer text calls Ramanadurga a hill station, and Wikipedia says it was the military sanatorium of the Sandur state. Tradition links the fort to the prince of Kampli.",
+        "bestTime": "Cooler months and monsoon.",
+        "notes": "Karnataka forest treks usually need a permit from the Forest Department; check locally for current rules, timings and fees. The fort is in ruins.",
+        "mapQuery": "Ramanadurga, Sandur, Karnataka",
+        "nearby": [
+          "krauncha-giri-kumaraswamy",
+          "narihalla-reservoir"
+        ],
+        "history": "The NIC gazetteer text records the trigonometrical station at 3,256 feet, the Ramadeva temple inscription dated Shaka 1450 and rich haematite deposits. Wikipedia (Sandur State) names Ramandurg as a military sanatorium in the hills on the western border.",
+        "historySourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "narihalla-reservoir",
+      "destinationId": "sandur",
+      "fields": {
+        "name": "Narihalla Reservoir",
+        "area": "Narihalla, near Sandur",
+        "circuit": "Sandur hills and valleys",
+        "tags": [
+          "reservoir",
+          "backwaters",
+          "sunset",
+          "boating"
+        ],
+        "crowd": "Quiet to moderate",
+        "duration": "1 hour",
+        "overview": "A reservoir on the Sandur road, about 25 km from Ballari, completed in 1979. The road to Sandur runs along its backwaters and there is a viewpoint over the valley off the Sandur-Kudligi road.",
+        "whyFamous": "A banana-boat ride is listed as an activity at the dam. A travel writer found the evening the best time, as harsh midday light makes photographs difficult.",
+        "bestTime": "Evening; monsoon and winter months.",
+        "notes": "Facilities and boating availability change; check locally.",
+        "mapQuery": "Narihalla Dam, Sandur, Karnataka",
+        "nearby": [
+          "sandur-fort",
+          "krauncha-giri-kumaraswamy",
+          "ramanadurga"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "bommaghatta-hulikunteraya",
+      "destinationId": "sandur",
+      "fields": {
+        "name": "Hulikunteraya Temple, Bommaghatta",
+        "area": "Bommaghatta, Sandur taluk",
+        "circuit": "Sandur hills and valleys",
+        "tags": [
+          "temple",
+          "hanuman",
+          "village",
+          "stepped well"
+        ],
+        "crowd": "Busy at festivals",
+        "duration": "45 minutes",
+        "overview": "A small interior village with an old temple of Hulikunteraya (Anjaneyaswamy) that draws devotees from Ballari and neighbouring districts. The temple has an ancient stepped well.",
+        "whyFamous": "Wikipedia says Bommaghatta hosts the deity Hanuman as Hulikunteraya.",
+        "bestTime": "Cooler months.",
+        "notes": "Sources disagree on distance from Sandur (about 27 km south on one, about 48 km on another); confirm the route locally.",
+        "mapQuery": "Hulikunteraya Temple, Bommaghatta, Karnataka",
+        "nearby": [
+          "krauncha-giri-kumaraswamy",
+          "gandi-narasimhaswamy"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "tekkalakote-fort",
+      "destinationId": "siruguppa",
+      "fields": {
+        "name": "Tekkalakote Fort",
+        "area": "Tekkalakote",
+        "circuit": "Tekkalakote",
+        "tags": [
+          "fort",
+          "square fort",
+          "vijayanagara",
+          "haidar ali"
+        ],
+        "crowd": "Quiet",
+        "duration": "45 minutes",
+        "overview": "A square fort at Tekkalakote, a town on NH150A about 45 km from Ballari and 11 km from Siruguppa. A travel blog describes four bastions.",
+        "whyFamous": "Wikipedia calls it an 18th-century square fort; the district gazetteer text says Haidar Ali captured Tekkalakote in 1775 and built a stone fort, and that the town has the Amareshvara temple, built in 1511 in honour of Krishnadeva Raya.",
+        "bestTime": "October to February.",
+        "notes": "Sources differ on the fort origin (Vijayanagara vs 18th century); treat the date as uncertain. Check locally for access.",
+        "mapQuery": "Tekkalakote Fort, Karnataka",
+        "nearby": [
+          "varavina-malleshwara",
+          "tekkalakote-rock-paintings",
+          "nittur-ashokan-edict"
+        ],
+        "history": "The NIC gazetteer text records the Papekallu inscription (1021 AD), the Amareshvara temple of 1511, Haidar Ali capturing the town in 1775 and Neolithic excavations in 1963-64. Wikipedia lists the town as a pre-historic Neolithic site.",
+        "historySourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "tekkalakote-rock-paintings",
+      "destinationId": "siruguppa",
+      "fields": {
+        "name": "Tekkalakote Hill Rock Paintings",
+        "area": "Tekkalakote hill",
+        "circuit": "Tekkalakote",
+        "tags": [
+          "rock art",
+          "neolithic",
+          "archaeology",
+          "hill"
+        ],
+        "crowd": "Very quiet",
+        "duration": "1 hour",
+        "overview": "Tekkalakote hill has evidence of prehistoric Neolithic rock paintings, which Wikipedia groups with those of Kupgal, Piklihal, Lakhudiyar, Bhimbetka and Jogimara. The town also yielded evidence of elaborate gold ear ornaments.",
+        "whyFamous": "A travel blog places a large prehistoric site with rock shelters, Hudeda Gudda, about 2.5 km south-west of the fort.",
+        "bestTime": "Cooler months.",
+        "notes": "Thin entry; locations are described loosely, so go with a local guide. Check locally for access.",
+        "mapQuery": "Tekkalakote hill, Karnataka",
+        "nearby": [
+          "tekkalakote-fort",
+          "varavina-malleshwara"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "varavina-malleshwara",
+      "destinationId": "siruguppa",
+      "fields": {
+        "name": "Varavina Malleshwara Temple (Mallayyana Gudi)",
+        "area": "Tekkalakote",
+        "circuit": "Tekkalakote",
+        "tags": [
+          "temple",
+          "ruins",
+          "vijayanagara style"
+        ],
+        "crowd": "Very quiet",
+        "duration": "45 minutes",
+        "overview": "A temple named in the Wikipedia list of Tekkalakote devasthanas as Varavina Malleshwar, popularly Mallayyana Gudi. A travel blog describes Vijayanagara-style ruins resembling Hampi about 4 km east of Tekkalakote.",
+        "whyFamous": "One of fourteen devasthanas listed for the town.",
+        "bestTime": "Cooler months.",
+        "notes": "Thin entry; the travel blog distance and description are unverified elsewhere. Check locally.",
+        "mapQuery": "Varavina Malleshwara Temple, Tekkalakote, Karnataka",
+        "nearby": [
+          "tekkalakote-fort",
+          "tekkalakote-rock-paintings"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "nittur-ashokan-edict",
+      "destinationId": "siruguppa",
+      "fields": {
+        "name": "Nittur Ashokan Rock Edicts",
+        "area": "Nittur village",
+        "circuit": "Ashokan edicts",
+        "tags": [
+          "ashoka",
+          "inscription",
+          "mauryan"
+        ],
+        "crowd": "Very quiet",
+        "duration": "30 minutes",
+        "overview": "A site of minor rock edicts of the Mauryan emperor Ashoka at Nittur village in Siruguppa taluk, about 6.5 km west of Tekkalakote by a travel blog.",
+        "whyFamous": "Wikipedia lists Nittur in Siruguppa taluk as a site of Ashokan minor edicts. Wikipedia describes the Udegolam edict as found in the village and cites an Archaeological Survey of India Bangalore Circle page on the inscriptions of Ashoka.",
+        "bestTime": "Cooler months, daylight.",
+        "notes": "Check locally for the current state of the site, signage and access.",
+        "mapQuery": "Ashoka Minor Rock Edict, Nittur, Karnataka",
+        "nearby": [
+          "udegolam-ashokan-edict",
+          "tekkalakote-fort"
+        ],
+        "history": "Wikipedia (Tekkalakote) says the villages of Nittur and Udegolam, 5-7 km from the town, are well known for the minor edicts of the Mauryan emperor Ashoka.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Tekkalakote"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ashoka Minor Rock Edict, Nittur.jpg",
+          "caption": "Ashoka minor rock edict pavilions at Nittur"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset movement in Nitturu.jpg",
+          "caption": "Edict pavilion at Nittur at sunset"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nittur Minor Rock inscription.jpg",
+          "caption": "Minor rock inscription at Nittur"
+        }
+      ]
+    },
+    {
+      "id": "udegolam-ashokan-edict",
+      "destinationId": "siruguppa",
+      "fields": {
+        "name": "Udegolam Ashokan Rock Edicts",
+        "area": "Udegolam village",
+        "circuit": "Ashokan edicts",
+        "tags": [
+          "ashoka",
+          "inscription",
+          "mauryan"
+        ],
+        "crowd": "Very quiet",
+        "duration": "30 minutes",
+        "overview": "A village in Siruguppa taluk famous for a minor edict of the emperor Ashoka found there. A travel blog says there are two sub-sites about 150 m apart, about 10 km west of Tekkalakote.",
+        "whyFamous": "Together with Nittur it is one of nine Ashokan rock edict sites in Karnataka according to the travel blog.",
+        "bestTime": "Cooler months, daylight.",
+        "notes": "Check locally for access and signage.",
+        "mapQuery": "Ashoka Minor Rock Edict, Udegolam, Karnataka",
+        "nearby": [
+          "nittur-ashokan-edict",
+          "tekkalakote-fort"
+        ],
+        "history": "Wikipedia states the village is famous for the minor edict of Ashoka found there. Wikipedia cites an Archaeological Survey of India Bangalore Circle page on the inscriptions of Ashoka for the edict; the village name is also spelt Udeyegolam or Udayagolam in other sources.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Udegolam"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ashoka Minor Rock Edict, Udegolam.jpg",
+          "caption": "Ashoka minor rock edict pavilion at Udegolam"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ashoka Minor Rock Edict 2, Udegolam.jpg",
+          "caption": "Second edict rock at Udegolam"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ashoka Minor Rock Edict location, Udegolam.jpg",
+          "caption": "Edict locations in the fields at Udegolam"
+        }
+      ]
+    },
+    {
+      "id": "kenchanagudda",
+      "destinationId": "siruguppa",
+      "fields": {
+        "name": "Kenchanagudda",
+        "area": "Kenchanagudda, near Siruguppa",
+        "circuit": "Siruguppa and the Tungabhadra",
+        "tags": [
+          "river",
+          "temple",
+          "fort ruins",
+          "pilgrimage"
+        ],
+        "crowd": "Quiet",
+        "duration": "1 hour",
+        "overview": "A village on the Tungabhadra bank about 6 km south-west of Siruguppa with a Gangadhara temple and an upper fort. An inscription dated 1708 records the genealogy of the chief Kenchana Gowda.",
+        "whyFamous": "It also has the cave of Siddha Mallayya and a brindavana of a disciple of Raghavendraswami; Wikipedia lists the Vasudhendra teertha vrindavana here as a riverbank sight.",
+        "bestTime": "Cooler months.",
+        "notes": "River levels vary with the season, so be careful near the bank. Check locally for access.",
+        "mapQuery": "Kenchanagudda, Siruguppa, Karnataka",
+        "nearby": [
+          "siruguppa-shambhulingeshwara",
+          "halekote-siruguppa"
+        ],
+        "history": "The NIC gazetteer text records the Gangadhara temple, upper fort and the inscription dated 1708 at Kenchanagudda.",
+        "historySourceUrl": "https://ballari.nic.in/en/places-of-interest/"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "siruguppa-shambhulingeshwara",
+      "destinationId": "siruguppa",
+      "fields": {
+        "name": "Shambhulingeshwara Temple, Siruguppa",
+        "area": "Siruguppa town",
+        "circuit": "Siruguppa and the Tungabhadra",
+        "tags": [
+          "temple",
+          "fort bastion",
+          "shiva",
+          "tungabhadra"
+        ],
+        "crowd": "Quiet",
+        "duration": "30 minutes",
+        "overview": "A Shambhulinga temple standing on a fort bastion in Siruguppa town; Wikipedia lists it as a sight on the Desnur road along the Tungabhadra riverbank.",
+        "whyFamous": "The district gazetteer text also records the Kotturu Basavanna temple, built in 1887 by a local merchant.",
+        "bestTime": "Cooler months.",
+        "notes": "Dates are unverified for the Shambhulinga temple; check locally.",
+        "mapQuery": "Shambhulingeshwara Temple, Siruguppa, Karnataka",
+        "nearby": [
+          "kenchanagudda",
+          "halekote-siruguppa"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "halekote-siruguppa",
+      "destinationId": "siruguppa",
+      "fields": {
+        "name": "Halekote Ruins",
+        "area": "Halekote, near Siruguppa",
+        "circuit": "Siruguppa and the Tungabhadra",
+        "tags": [
+          "ruins",
+          "fort",
+          "temples"
+        ],
+        "crowd": "Very quiet",
+        "duration": "1 hour",
+        "overview": "Ruins of an unfinished fort on hills about 6 km south of Siruguppa, with several Veerabhadreshwara temples, according to a travel blog.",
+        "whyFamous": "A single-source entry; the travel blog describes unfinished fortifications on the hills.",
+        "bestTime": "Cooler months.",
+        "notes": "Thin entry from one travel blog; verify locally before travelling.",
+        "mapQuery": "Halekote, Siruguppa, Karnataka",
+        "nearby": [
+          "kenchanagudda",
+          "siruguppa-shambhulingeshwara"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    }
+  ]
+}
