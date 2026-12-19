@@ -1,0 +1,1816 @@
+{
+  "destinations": [
+    {
+      "id": "badami-banashankari",
+      "fields": {
+        "name": "Badami and Banashankari",
+        "country": "India",
+        "state": "Karnataka",
+        "district": "Bagalkot",
+        "tagline": "Chalukya capital, cave temples and a lakeside hill town",
+        "summary": "Badami was the capital of the Badami Chalukyas from 540 to 757. Its cave temples, fort, lake and early temples sit in a red sandstone ravine, with the Banashankari goddess temple and the Mahakuta spring temples within a short drive.",
+        "bestTime": "October to February is the pleasant window for Bagalkot district; summers are hot and dry.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Bagalkot_district"
+      },
+      "heroPhoto": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agastya_Lake_-_Badami,_views_from_caves_-_hamvrvb102k22_(35).jpg",
+        "caption": "Agastya lake and the Badami cliffs"
+      }
+    },
+    {
+      "id": "pattadakal-aihole",
+      "fields": {
+        "name": "Pattadakal and Aihole",
+        "country": "India",
+        "state": "Karnataka",
+        "district": "Bagalkot",
+        "tagline": "UNESCO temples and the cradle of Indian temple architecture on the Malaprabha",
+        "summary": "Pattadakal is a UNESCO World Heritage Site of 7th and 8th century temples, and Aihole is a scattered site of over 120 temples where Chalukya builders experimented with plans and towers.",
+        "bestTime": "October to February is the pleasant window for Bagalkot district; summers are hot and dry.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Bagalkot_district"
+      },
+      "heroPhoto": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aihole-2020.jpg",
+        "caption": "Durga temple, Aihole"
+      }
+    },
+    {
+      "id": "kudalasangama-ilkal",
+      "fields": {
+        "name": "Kudalasangama and Ilkal",
+        "country": "India",
+        "state": "Karnataka",
+        "district": "Bagalkot",
+        "tagline": "Basavanna pilgrimage, river confluence and loom towns",
+        "summary": "Kudalasangama is a major Lingayat pilgrimage at the meeting of the Krishna and Malaprabha, with Ilkal's sarees and Aminagad's karadantu nearby.",
+        "bestTime": "October to February is the pleasant window for Bagalkot district; summers are hot and dry.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Bagalkot_district"
+      },
+      "heroPhoto": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kudalasangama_15.jpg",
+        "caption": "Kudalasangama on the Krishna"
+      }
+    },
+    {
+      "id": "bagalkot-bilgi",
+      "fields": {
+        "name": "Bagalkot and Bilgi",
+        "country": "India",
+        "state": "Karnataka",
+        "district": "Bagalkot",
+        "tagline": "Chinkara sanctuary, stepwells and a quiet Ghataprabha valley",
+        "summary": "The district headquarters region has Karnataka's first chinkara sanctuary, old wells and temples around Bilgi, and the British-era village of Kaladgi.",
+        "bestTime": "October to February is the pleasant window for Bagalkot district; summers are hot and dry.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Bagalkot_district"
+      },
+      "heroPhoto": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Siddeshwara_swamy_temple,_bilagi.jpg",
+        "caption": "Siddeshwara temple, Bilgi"
+      }
+    },
+    {
+      "id": "jamkhandi-mudhol",
+      "fields": {
+        "name": "Jamkhandi and Mudhol",
+        "country": "India",
+        "state": "Karnataka",
+        "district": "Bagalkot",
+        "tagline": "Princely-state towns, Jain hills and the Mudhol Hound",
+        "summary": "The north-western taluks of the district include the former Patwardhan state of Jamkhandi, the Ghorpade town of Mudhol with its famous hound, the Halingali Jain hills and the saree-weaving twin town of Rabkavi Banhatti.",
+        "bestTime": "October to February is the pleasant window for Bagalkot district; summers are hot and dry.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Bagalkot_district"
+      },
+      "heroPhoto": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramatirtha_Palace_-_Front_view.jpg",
+        "caption": "Ramatirtha (Patwardhan) Palace, Jamkhandi"
+      }
+    }
+  ],
+  "places": [
+    {
+      "id": "badami-cave-temples",
+      "destinationId": "badami-banashankari",
+      "fields": {
+        "name": "Badami Cave Temples",
+        "area": "Badami town, south-east hill",
+        "circuit": "Badami town",
+        "tags": [
+          "cave temples",
+          "Chalukya",
+          "rock-cut",
+          "Hindu",
+          "Jain"
+        ],
+        "crowd": "Busiest site in the district; peaks on weekends and holidays",
+        "duration": "2-3 hours",
+        "overview": "Four rock-cut cave temples cut into a sandstone cliff above Agastya lake, linked by a stepped path with terraces that look over the town and the lake. Caves 1 to 3 are Hindu (Shiva and Vishnu) and Cave 4 is Jain.",
+        "whyFamous": "Cave 3, a Vishnu temple, carries an inscription dating it to 578/579 CE, which makes it the oldest firmly dated Hindu cave temple in India according to Wikipedia. Highlights are the 18-armed Nataraja in Cave 1, the Trivikrama and Harihara reliefs, and Vishnu seated on the serpent Ananta in Cave 3.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Karnataka Tourism's Badami page lists the cave temples as open 6:00 AM to 6:00 PM with a ticket of Rs 40 for Indians and Rs 600 for foreign visitors; this was read on a 2026 web page, so check locally. Expect steep steps and wear shoes with grip. The Archaeological Survey of India protects the site.",
+        "mapQuery": "Badami Cave Temples, Badami, Karnataka",
+        "nearby": [
+          "agastya-lake-badami",
+          "bhutanatha-temples-badami",
+          "badami-fort",
+          "badami-museum",
+          "malegitti-shivalaya-badami"
+        ],
+        "history": "Wikipedia dates the caves to the late 6th century onwards, in the time of the Early (Badami) Chalukyas, whose capital was Vatapi, now Badami. Only Cave 3 has an exact date: its Old Kannada inscription records a dedication by Mangalesha in Saka 500 (578/579 CE). The caves are numbered 1 to 4 in ascending order up the hill, which does not follow the order they were excavated. The article calls them part of a candidate UNESCO listing, 'Evolution of Temple Architecture - Aihole-Badami-Pattadakal'. Cave 3 also shows some of the earliest surviving colour fresco paintings in Karnataka.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Badami_Cave_Temples",
+        "officialUrl": "https://karnatakatourism.org/en/destinations/badami/"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Badami_Cave_Temple_Complex.jpg",
+          "caption": "Entrance steps to a cave temple at Badami"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Badami_-_Jaina_&_Vaishnava_Caves_2.jpg",
+          "caption": "Interior of a Badami cave temple"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:92-BadamiOrnamentation.jpg",
+          "caption": "Carved garland frieze in a Badami cave"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Badami_13.jpg",
+          "caption": "Sculpted guardian figure in a Badami cave"
+        }
+      ]
+    },
+    {
+      "id": "agastya-lake-badami",
+      "destinationId": "badami-banashankari",
+      "fields": {
+        "name": "Agastya Lake (Agastya Tirtha)",
+        "area": "Badami town",
+        "circuit": "Badami town",
+        "tags": [
+          "lake",
+          "Chalukya",
+          "sunset",
+          "heritage"
+        ],
+        "crowd": "Moderate; locals wash clothes at the steps",
+        "duration": "30-60 minutes",
+        "overview": "A man-made lake ringed by an earthen wall with stone steps, at the foot of the red sandstone cliffs. The cave temples look down on it from the hill and the Bhutanatha temples stand on its east shore.",
+        "whyFamous": "It is the setting that most photographs of Badami use: cliffs, lake, and temples together. The water is regarded as holy because of the sage Agastya, who the tradition says created it.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "A stroll along the steps is free; the cave temples and Bhutanatha temples nearby are the ticketed sights. Bathing and washing practices change, so follow local signs. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Agastya Lake, Badami, Karnataka",
+        "nearby": [
+          "badami-cave-temples",
+          "bhutanatha-temples-badami",
+          "badami-fort",
+          "badami-museum"
+        ],
+        "history": "The Wikipedia article on Agastya Lake says it is artificial, built between about the 5th and 7th century, and also called Vatapi lake after Badami's old name. The Badami article describes it as a 7th century water project likely meant as a strategic water source for the capital, with many Hindu temples built around it. The article says it is not known exactly how it was built because no records survive. It also mentions a line in the Mahabharata that refers to Agastya's lake.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Agastya_Lake"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agastya_Lake_-_Badami,_views_from_caves_-_hamvrvb102k22_(35).jpg",
+          "caption": "Agastya lake below the Badami sandstone cliffs"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agastya_Lake_-_Badami,_views_from_caves_-_hamvrvb102k22_(10).jpg",
+          "caption": "Agastya lake with the town on its shore"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agastya_Lake_-_Badami,_views_from_caves_-_hamvrvb102k22_(15).jpg",
+          "caption": "Agastya lake seen past a tree"
+        }
+      ]
+    },
+    {
+      "id": "badami-fort",
+      "destinationId": "badami-banashankari",
+      "fields": {
+        "name": "Badami Fort (North and South Forts)",
+        "area": "Hills above Badami town",
+        "circuit": "Badami town",
+        "tags": [
+          "fort",
+          "Chalukya",
+          "ruins",
+          "viewpoint"
+        ],
+        "crowd": "Low; most visitors stop at the caves",
+        "duration": "1-2 hours",
+        "overview": "Hill fortifications on two rocky hilltops overlooking the town and lake, with walls, bastions, gateways, rock-cut passages, ruined temples and reservoirs. The Upper and Lower Shivalaya temples and a medieval Shivalaya group sit along the climb on the north fort.",
+        "whyFamous": "It was the stronghold of the early Chalukya capital and gives a high view of Agastya lake, the caves and the town.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "The climb is steep and uneven with deep clefts; go in the morning, carry water and avoid it in rain. Only the founding and ASI facts from Wikipedia are used here because later-period details in that article could not be cross-checked. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Badami Fort, Badami, Karnataka",
+        "nearby": [
+          "badami-cave-temples",
+          "agastya-lake-badami",
+          "badami-museum",
+          "malegitti-shivalaya-badami"
+        ],
+        "history": "Wikipedia says the fort was founded in the mid-6th century by Pulakeshin I, whose inscription of about 543-544 CE records the fortification of the hill above Vatapi. The fort was later extended by Vijayanagara rulers and held by the Bahmani and Adil Shahi sultans. It is maintained by the Archaeological Survey of India. The Wikipedia article on Badami Shivalaya says the Upper Shivalaya is actually a Vaishnava temple, and that the Lower Shivalaya stands on a rocky terrace along the climb.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Badami_Fort"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Badami_North_Fort_Gate_with_Shivalaya.jpg",
+          "caption": "Ruined mandapas on the Badami fort hill"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Upper_Shivalaya_-_Badami.jpg",
+          "caption": "Hilltop shrine reflected in a rock pool at Badami"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:HBPA_N_574_Badami_Lower_Shivalaya.jpg",
+          "caption": "Temple among the cliffs of the Badami fort hill"
+        }
+      ]
+    },
+    {
+      "id": "bhutanatha-temples-badami",
+      "destinationId": "badami-banashankari",
+      "fields": {
+        "name": "Bhutanatha Temples",
+        "area": "East shore of Agastya Lake, Badami",
+        "circuit": "Badami town",
+        "tags": [
+          "temple",
+          "Chalukya",
+          "lake",
+          "Dravida"
+        ],
+        "crowd": "Low to moderate; quiet at sunset",
+        "duration": "45 minutes",
+        "overview": "Two groups of early temples on the east side of Agastya lake: the Eastern group is early Chalukya and the Northern group is later, up to the early 13th century. They are small, well-proportioned stone shrines whose reflections fall in the lake.",
+        "whyFamous": "The Bhutanatha group is where Badami's lakeside is at its most photogenic, and Karnataka Tourism's Badami page mentions an evening at the waterfront.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Some travel sites call it 'Bhootnath temple'. Best in the late afternoon light. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Bhutanatha Temples, Badami, Karnataka",
+        "nearby": [
+          "agastya-lake-badami",
+          "badami-cave-temples",
+          "badami-museum"
+        ],
+        "history": "The Wikipedia article on Badami says the Eastern Bhutanatha group was built between the 6th and 8th century and is key to understanding early temple architecture, while the Northern Bhutanatha group was completed through the early 13th century under the Rashtrakutas and Later Chalukyas. The Agastya Lake article places the Bhutanatha group on the lake's east side.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Badami"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhutanatha_temple_in_Badami.jpg",
+          "caption": "Bhutanatha temples on the shore of Agastya lake"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Badami_Temples.jpg",
+          "caption": "Bhutanatha temple and lake steps"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:7th_to_8th_century_Bhutanatha_temple_reliefs,_statue_and_artwork,_Badami_Karnataka_-_6.jpg",
+          "caption": "Pillared hall inside a Bhutanatha shrine"
+        }
+      ]
+    },
+    {
+      "id": "malegitti-shivalaya-badami",
+      "destinationId": "badami-banashankari",
+      "fields": {
+        "name": "Malegitti Shivalaya",
+        "area": "Hill north of Badami town",
+        "circuit": "Badami town",
+        "tags": [
+          "temple",
+          "Chalukya",
+          "Dravida",
+          "hilltop"
+        ],
+        "crowd": "Low",
+        "duration": "30-45 minutes",
+        "overview": "A well-preserved Dravida-style Shiva temple on a rocky terrace north of Badami town. It is one of three Badami Shivalayas and is regarded as the best preserved.",
+        "whyFamous": "It is a fine early Chalukya temple with Shiva, Vishnu and Devi sculpture and scenes from the Ramayana and Mahabharata.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Spelled Malegitti, Mallegitti or Malgitti in different sources. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Malegitti Shivalaya, Badami, Karnataka",
+        "nearby": [
+          "badami-fort",
+          "badami-cave-temples",
+          "jambulingeshwara-temple-badami"
+        ],
+        "history": "Wikipedia's Badami Shivalaya article says the three Shivalayas (Upper, Lower and Malegitti) date from the 6th to 8th century CE, show the early Chalukya style and are among the better preserved examples of Dravida architecture, with Malegitti Shivalaya the best preserved of the three. The Badami article lists the Archaeological Survey of India's page for it.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Badami_Shivalaya"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malegitti_Temple_Badami.jpg",
+          "caption": "Malegitti Shivalaya, Badami"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:HBPA_N_1010_Malegitti_Shivalaya_Badami.jpg",
+          "caption": "Malegitti Shivalaya seen from above"
+        }
+      ]
+    },
+    {
+      "id": "badami-museum",
+      "destinationId": "badami-banashankari",
+      "fields": {
+        "name": "Badami Archaeological Museum",
+        "area": "Near the cave temple road, Badami",
+        "circuit": "Badami town",
+        "tags": [
+          "museum",
+          "sculpture",
+          "inscriptions",
+          "ASI"
+        ],
+        "crowd": "Low",
+        "duration": "30-45 minutes",
+        "overview": "A small Archaeological Survey of India museum next to the fort area that displays inscriptions and sculptures recovered from Badami and nearby sites. A regional travel blog singles out its Lajja Gowri sculpture.",
+        "whyFamous": "It helps put the caves and temples in context and has sculptures that no longer stand on their original sites.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Only two sources were found: the Wikipedia article on Badami Fort, which says an adjacent museum displays recovered inscriptions and sculptures, and a travel blog that mentions the Lajja Gowri piece. I could not verify opening days or ticket prices. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Archaeological Museum, Badami, Karnataka",
+        "nearby": [
+          "badami-cave-temples",
+          "badami-fort",
+          "agastya-lake-badami"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "jambulingeshwara-temple-badami",
+      "destinationId": "badami-banashankari",
+      "fields": {
+        "name": "Jambulingesvara Temple",
+        "area": "Badami town",
+        "circuit": "Badami town",
+        "tags": [
+          "temple",
+          "Chalukya",
+          "Shiva"
+        ],
+        "crowd": "Low",
+        "duration": "20-30 minutes",
+        "overview": "A small early Chalukya Shiva temple in Badami town, listed along with the Bhutanatha temples and the Shivalayas among the town's structural temples.",
+        "whyFamous": "It is part of Badami's cluster of 6th to 8th century stone temples and is valued by architecture enthusiasts.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "It is a low-profile stop; ask a local guide where it stands as signage can be thin. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Jambulingeshwara Temple, Badami, Karnataka",
+        "nearby": [
+          "bhutanatha-temples-badami",
+          "malegitti-shivalaya-badami",
+          "agastya-lake-badami"
+        ],
+        "history": "The Wikipedia article on Badami names the Jambulingesvara temple among the structural temples and says it was built between the 6th and 8th century. No further detail is given there.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Badami"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "banashankari-temple-cholachagudda",
+      "destinationId": "badami-banashankari",
+      "fields": {
+        "name": "Banashankari Temple (Cholachagudda)",
+        "area": "Cholachagudda, about 5 km from Badami",
+        "circuit": "Around Badami",
+        "tags": [
+          "temple",
+          "goddess",
+          "pilgrimage",
+          "tank"
+        ],
+        "crowd": "Busy on Tuesdays, full moon and during the January-February fair",
+        "duration": "1 hour",
+        "overview": "A hugely popular temple of the goddess Banashankari (Shakambhari), set in a former forest known as Tilakaranya. The black stone image shows an eight-armed goddess seated on a lioness. A large stone-lined water tank, called Haridra Tirtha, lies in front of the temple.",
+        "whyFamous": "She was the tutelary deity of the Chalukyas and is the family goddess of the Devanga weaver community and of some Deshastha Brahmins. The annual Banashankari Jatre in January or February includes a boat festival and a chariot procession.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Karnataka Tourism puts the jatre in January or February; exact dates follow the lunar calendar. Dress modestly and expect queues on festival days. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Banashankari Temple, Cholachagudda, Badami, Karnataka",
+        "nearby": [
+          "mahakuta-temples",
+          "badami-cave-temples",
+          "guledgudda-hills"
+        ],
+        "history": "Wikipedia says historians date the original temple to the 7th century CE, with an inscription crediting Jagadekamalla I in 603 CE. The present building was rebuilt in 1750 by Parusharam Agale, a Maratha chieftain, in the Vijayanagara style. A Kannada inscription of 1019 CE on a pillar on the northern side describes the Rashtrakuta king Bhimadeva's bravery. The article also describes a 360 ft square tank enclosed by stone mantapas on three sides and a pradakshina path.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Banashankari_Amma_Temple"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banashankari_2.jpg",
+          "caption": "Lamp tower and tank at Banashankari temple"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Temple_to_the_left_side_of_the_entrance_to_the_modern_Banashankari_temple.JPG",
+          "caption": "Stone mantapa around the Banashankari tank"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Courtyard_of_the_Banashankari_temple_with_ventilation_towers_or_deepa_stamba.JPG",
+          "caption": "Lamp towers (deepa stambhas) at the temple"
+        }
+      ]
+    },
+    {
+      "id": "mahakuta-temples",
+      "destinationId": "badami-banashankari",
+      "fields": {
+        "name": "Mahakuta Temples",
+        "area": "Mahakuta, about 14 km from Badami",
+        "circuit": "Around Badami",
+        "tags": [
+          "temple",
+          "Chalukya",
+          "spring",
+          "Shiva",
+          "Vesara"
+        ],
+        "crowd": "Low; mostly pilgrims and enthusiasts",
+        "duration": "1-1.5 hours",
+        "overview": "A quiet complex of early Chalukya Shiva temples around a natural spring and a large tank called the Vishnu Pushkarni. The two largest shrines are the Mahakuteshvara temple, in Dravida style, and the Mallikarjuna temple. A small shrine in the tank holds a five-faced Panchamukha linga.",
+        "whyFamous": "Mahakuta combines south Indian Dravida temples and north Indian Nagara temples side by side, a mix Wikipedia calls the beginnings of the Vesara style. It also has an important 7th-century pillar inscription and a Shaiva monastery, and it sees far fewer visitors than Badami.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Distance from Badami is given as 14 km on Karnataka Tourism's page; other sources give slightly different figures, so check on the way. The temples are active places of worship. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Mahakuteshwara Temple, Mahakuta, Badami, Karnataka",
+        "nearby": [
+          "banashankari-temple-cholachagudda",
+          "badami-cave-temples",
+          "guledgudda-hills"
+        ],
+        "history": "Wikipedia dates the temples to the 6th or 7th century CE under the early Badami Chalukyas, based on style and two inscriptions. The Mahakuta Pillar inscription, dated between 595 and 602 CE, records a grant by queen Durlabhadevi of ten villages, including Pattadakal and Aihole, to the god Mahakuteshvara Natha. The pillar itself is now displayed in a Bijapur archaeological museum. A second inscription, by Vinapoti, a concubine of king Vijayaditya, dated 696-733 CE, is carved in the porch of the Mahakuteshvara temple and records a gift of rubies, a silver umbrella and land.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Mahakuta"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahakuta_2.jpg",
+          "caption": "Mahakuta temple, Badami"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahakuta_3.jpg",
+          "caption": "Pushkarni tank at Mahakuta"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahakuta.jpg",
+          "caption": "Shrines beside the Mahakuta tank"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahakuta_group_of_temples1_at_Mahakuta.jpg",
+          "caption": "Small shrine in the Mahakuta complex"
+        }
+      ]
+    },
+    {
+      "id": "guledgudda-hills",
+      "destinationId": "badami-banashankari",
+      "fields": {
+        "name": "Guledgudda Town and Hill Sites",
+        "area": "Guledgudda taluk, near Badami",
+        "circuit": "Around Badami",
+        "tags": [
+          "hills",
+          "megaliths",
+          "weaving",
+          "offbeat"
+        ],
+        "crowd": "Very low",
+        "duration": "1-2 hours",
+        "overview": "Guledgudda is a town that became its own taluk after being part of Badami taluk. A regional travel blog describes a plateau near Badami and Kutkankeri with the remains of a small fort, stone structures, megalithic tombs and stone circles, and a travel itinerary lists the town for its traditional weaving.",
+        "whyFamous": "It is for offbeat travellers who want prehistoric and hill-fort remains away from the main Chalukya circuit.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Evidence is thin: Wikipedia confirms the town and taluk (headquarters of Guledgudda taluk, formerly in Badami taluk) and one regional travel blog describes the plateau remains and neighbouring Kutkankeri, Sidlaphadi and Guddada Ranganathaswami sites; no official source was found, so none of those hill sites are given separate entries. Ask locally before heading out and go with a guide.",
+        "mapQuery": "Guledgudda, Bagalkot district, Karnataka",
+        "nearby": [
+          "badami-cave-temples",
+          "mahakuta-temples",
+          "banashankari-temple-cholachagudda"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "pattadakal-group-of-monuments",
+      "destinationId": "pattadakal-aihole",
+      "fields": {
+        "name": "Pattadakal Group of Monuments",
+        "area": "Pattadakal, about 21-23 km from Badami",
+        "circuit": "Pattadakal",
+        "tags": [
+          "UNESCO",
+          "temples",
+          "Chalukya",
+          "Malaprabha"
+        ],
+        "crowd": "Moderate; the most visited paid site after Badami caves",
+        "duration": "2-3 hours",
+        "overview": "A UNESCO World Heritage Site of 7th and 8th century Hindu and Jain temples on the west bank of the Malaprabha River. Wikipedia counts eight monuments in the main cluster, including the Virupaksha, Sangameshwara, Mallikarjuna, Kashi Vishwanatha, Galaganatha, Kadasiddheshwara and Jambulingeshwara temples, with the Jain Narayana temple and Papanatha temple set apart.",
+        "whyFamous": "UNESCO describes Pattadakal as a harmonious blend of architectural forms from northern and southern India, an illustration of eclectic art at its height. The Virupaksha temple is an active place of worship.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Karnataka Tourism puts Pattadakal at 21 km from Badami and suggests allowing 2 to 3 hours; Wikipedia says 23 km. Ticket and timing details were not on the page read, so check locally. Carry water and a hat; the compound has little shade at noon.",
+        "mapQuery": "Pattadakal Group of Monuments, Karnataka",
+        "nearby": [
+          "virupaksha-temple-pattadakal",
+          "sangameshwara-temple-pattadakal",
+          "jain-narayana-temple-pattadakal",
+          "papanatha-temple-pattadakal",
+          "small-temples-pattadakal",
+          "aihole-heritage-site",
+          "durga-temple-aihole"
+        ],
+        "history": "The Wikipedia article says the oldest temple is Sangameshwara, built under Vijayaditya Satyashraya between 697 and 733 CE, and the largest is the Virupaksha temple, built between 740 and 745 CE. The last temple built in the group is the Jain Narayana temple, likely of the 9th century in the time of the Rashtrakuta king Krishna II. The site is protected under Indian law and managed by the Archaeological Survey of India.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Pattadakal"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galaganatha_temple_complex,_Pattadakal.jpg",
+          "caption": "Temples of the Pattadakal complex"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mallikarjuna_and_Virupaksha_Temples-Pattadakal.jpg",
+          "caption": "Pattadakal temple group"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pattadakal_000.JPG",
+          "caption": "Pattadakal complex with lawns"
+        }
+      ]
+    },
+    {
+      "id": "virupaksha-temple-pattadakal",
+      "destinationId": "pattadakal-aihole",
+      "fields": {
+        "name": "Virupaksha Temple, Pattadakal",
+        "area": "Pattadakal",
+        "circuit": "Pattadakal",
+        "tags": [
+          "temple",
+          "Shiva",
+          "Chalukya",
+          "Dravida",
+          "active worship"
+        ],
+        "crowd": "Moderate",
+        "duration": "45-60 minutes",
+        "overview": "The largest and most sophisticated temple at Pattadakal, a Dravida-style Shiva temple with richly carved pillars, still used for worship. Wikipedia says it stands just south of the Mallikarjuna temple.",
+        "whyFamous": "Its inscriptions call it 'Shri Lokeshvara Mahasila Prasada' after its sponsor, Queen Lokamahadevi. Its design is modelled on the Kailasanatha temple at Kanchipuram, and Karnataka Tourism says it served as the template for the Kailasa temple at Ellora.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "The Ellora link comes from Karnataka Tourism and the Kanchipuram link from Wikipedia. Dress modestly; the shrine is in daily worship. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Virupaksha Temple, Pattadakal, Karnataka",
+        "nearby": [
+          "pattadakal-group-of-monuments",
+          "sangameshwara-temple-pattadakal",
+          "papanatha-temple-pattadakal",
+          "small-temples-pattadakal"
+        ],
+        "history": "Wikipedia dates the temple to about 740 CE, after Vikramaditya II's military campaigns against the Pallavas, and says Queen Lokamahadevi sponsored it. The article says its style follows the Kailasanatha temple at Kanchipuram.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Virupaksha_Temple"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "sangameshwara-temple-pattadakal",
+      "destinationId": "pattadakal-aihole",
+      "fields": {
+        "name": "Sangameshwara Temple (Vijayeshvara), Pattadakal",
+        "area": "Pattadakal",
+        "circuit": "Pattadakal",
+        "tags": [
+          "temple",
+          "Shiva",
+          "Chalukya",
+          "Dravida",
+          "oldest"
+        ],
+        "crowd": "Low to moderate",
+        "duration": "30 minutes",
+        "overview": "A large east-facing Dravida-style temple, also called the Vijayeshvara temple, which is the oldest of the big temples at Pattadakal. It lies south of the Chandrashekhara temple.",
+        "whyFamous": "It is the earliest large temple here and was left unfinished at its patron's death.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Not to be confused with the Sangameshwara temple at Kudalasangama. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Sangameshwara Temple, Pattadakal, Karnataka",
+        "nearby": [
+          "pattadakal-group-of-monuments",
+          "virupaksha-temple-pattadakal",
+          "small-temples-pattadakal"
+        ],
+        "history": "Wikipedia says inscriptions and other evidence date it between 720 and 733 CE, and that the patron king Vijayaditya's death in 734 CE left the temple unfinished, though work continued intermittently in later centuries.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Pattadakal"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "jain-narayana-temple-pattadakal",
+      "destinationId": "pattadakal-aihole",
+      "fields": {
+        "name": "Jain Narayana Temple, Pattadakal",
+        "area": "Outskirts of Pattadakal",
+        "circuit": "Pattadakal",
+        "tags": [
+          "temple",
+          "Jain",
+          "Rashtrakuta",
+          "Dravida"
+        ],
+        "crowd": "Low",
+        "duration": "20-30 minutes",
+        "overview": "A Jain temple of the 9th century that stands separate from the main temple cluster. It has a square sanctum with a circumambulatory passage, a hall and a large entrance porch.",
+        "whyFamous": "It shows the later Rashtrakuta phase of Pattadakal, when the style moved from Badami Chalukya forms toward later Dravidian architecture.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Locally known as the Jain Narayana temple. It is a short walk or drive from the main complex; ask for directions. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Jain Narayana Temple, Pattadakal, Karnataka",
+        "nearby": [
+          "pattadakal-group-of-monuments",
+          "papanatha-temple-pattadakal",
+          "virupaksha-temple-pattadakal"
+        ],
+        "history": "Wikipedia dates the temple to the 9th century CE under the Rashtrakuta king Krishna II, and says earlier descriptions linked it to Amoghavarsha I or Krishna II. Adam Hardy sees it as a transition from Badami Chalukya architecture to Dravidian architecture.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Jain_Narayana_Temple"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jain_Narayana_temple_at_Pattadakal_1.jpg",
+          "caption": "Jain Narayana temple, Pattadakal"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jain_temple_aihole.JPG",
+          "caption": "Porch and sanctum of the Jain temple"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jain_Narayana_temple1_at_Pattadakal.jpg",
+          "caption": "Jain Narayana temple from the side"
+        }
+      ]
+    },
+    {
+      "id": "papanatha-temple-pattadakal",
+      "destinationId": "pattadakal-aihole",
+      "fields": {
+        "name": "Papanatha Temple, Pattadakal",
+        "area": "About 500 m south of the main group, Pattadakal",
+        "circuit": "Pattadakal",
+        "tags": [
+          "temple",
+          "Shiva",
+          "Chalukya",
+          "Dravida",
+          "Nagara"
+        ],
+        "crowd": "Low",
+        "duration": "20-30 minutes",
+        "overview": "A Shiva temple set apart from the main cluster, noted for mixing Dravida and Nagara styles. Its unusual layout is probably due to being built in three stages.",
+        "whyFamous": "It shows the late Early Chalukya period's fusion of northern and southern temple forms.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Just south of the main cluster. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Papanatha Temple, Pattadakal, Karnataka",
+        "nearby": [
+          "pattadakal-group-of-monuments",
+          "jain-narayana-temple-pattadakal",
+          "virupaksha-temple-pattadakal"
+        ],
+        "history": "Wikipedia says the temple is about half a kilometre south of the Virupaksha temple, dated towards the end of Early Chalukya rule, approximately the mid-8th century. It adds that there is no epigraphical evidence for the three-stage construction.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Pattadakal"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pap_NKAD219.JPG",
+          "caption": "Papanatha temple, Pattadakal"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Side_View_of_Papanatha_Temple.jpg",
+          "caption": "Papanatha temple and its platform"
+        }
+      ]
+    },
+    {
+      "id": "small-temples-pattadakal",
+      "destinationId": "pattadakal-aihole",
+      "fields": {
+        "name": "Galaganatha, Kashi Vishwanatha, Jambulingeshwara and Kadasiddheshwara Temples",
+        "area": "Pattadakal main cluster",
+        "circuit": "Pattadakal",
+        "tags": [
+          "temple",
+          "Chalukya",
+          "Nagara",
+          "small shrines"
+        ],
+        "crowd": "Low",
+        "duration": "30-45 minutes",
+        "overview": "Four smaller temples inside the main Pattadakal group. The Galaganatha is a northern-style rekha-nagara shrine. The Kashi Vishwanatha, Jambulingeshwara and Kadasiddheshwara are small, partly eroded shrines.",
+        "whyFamous": "They show the range of styles in a single compound.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Entries are summarised from the Wikipedia article on Pattadakal; separate pages were not read. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Galaganatha Temple, Pattadakal, Karnataka",
+        "nearby": [
+          "pattadakal-group-of-monuments",
+          "sangameshwara-temple-pattadakal",
+          "virupaksha-temple-pattadakal"
+        ],
+        "history": "Wikipedia describes the Galaganatha as lying east of the Jambulingeshwara and dated by the ASI to the mid-8th century (Michell says late 7th), in the rekha-nagara style with a linga and vestibule. The Kashi Vishwanatha is dated variously to the late 7th, early 8th or mid-8th century. The Jambulingeshwara is dated between the mid-7th and early 8th century and has devakoshtha niches with Vishnu images. The Kadasiddheshwara is dated by the ASI to the mid-7th century and by Michell to the early 8th, with a rekha-nagara tower and much weathering.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Pattadakal"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pattadakal_-_Galaganatha_temple_2.jpg",
+          "caption": "Galaganatha temple, Pattadakal"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galaganatha_templePradeep1.jpg",
+          "caption": "Nagara-style tower of the Galaganatha temple"
+        }
+      ]
+    },
+    {
+      "id": "aihole-heritage-site",
+      "destinationId": "pattadakal-aihole",
+      "fields": {
+        "name": "Aihole Heritage Site",
+        "area": "Aihole village, about 35 km from Badami",
+        "circuit": "Aihole",
+        "tags": [
+          "temples",
+          "Chalukya",
+          "UNESCO tentative",
+          "Malaprabha",
+          "cradle of architecture"
+        ],
+        "crowd": "Low to moderate; spread over the village and fields",
+        "duration": "Half a day",
+        "overview": "A large archaeological site of 6th to 12th century Buddhist, Hindu and Jain monuments around a small farming village on the Malaprabha. It has over 120 stone and cave temples across about 5 square kilometres, and many sit in narrow lanes between houses.",
+        "whyFamous": "Wikipedia calls Aihole a cradle of Hindu rock architecture, and Karnataka Tourism calls it the cradle of Indian architecture. Experiments here with roofs, plans and towers fed into what was later built at Pattadakal and Badami.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Karnataka Tourism puts Aihole at 36 km from Badami and suggests half a day. The sights are scattered; a local guide or hired auto helps. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Aihole, Bagalkot district, Karnataka",
+        "nearby": [
+          "durga-temple-aihole",
+          "lad-khan-temple-aihole",
+          "meguti-jain-temple-aihole",
+          "ravanaphadi-cave-aihole",
+          "hucchappayya-matha-aihole",
+          "konti-gudi-group-aihole",
+          "ramalinga-temples-aihole",
+          "gaudar-gudi-chakragudi-aihole",
+          "aihole-museum",
+          "jyotirlinga-mallikarjuna-aihole",
+          "pattadakal-group-of-monuments"
+        ],
+        "history": "Wikipedia says the documented history of Aihole is traceable to the rise of the Early Chalukya dynasty in the 6th century, and that most surviving monuments date from the 7th to 10th centuries. Over 100 of the temples are Hindu, a few are Jain and one is Buddhist. The article says the Durga temple area is part of a pending UNESCO World Heritage application. It was long a neglected site, with houses and sheds built up to and sometimes into the monuments.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Aihole"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aihole_view.jpg",
+          "caption": "Aihole village seen from the hill"
+        }
+      ]
+    },
+    {
+      "id": "durga-temple-aihole",
+      "destinationId": "pattadakal-aihole",
+      "fields": {
+        "name": "Durga Temple, Aihole",
+        "area": "Aihole village",
+        "circuit": "Aihole",
+        "tags": [
+          "temple",
+          "Chalukya",
+          "apsidal",
+          "Surya"
+        ],
+        "crowd": "Moderate; the most visited Aihole monument",
+        "duration": "45-60 minutes",
+        "overview": "Aihole's best-known temple, an early-8th-century apsidal temple with a pillared walkway and the richest relief panels in Aihole. It is originally dedicated to Surya.",
+        "whyFamous": "It is the most prominent Aihole attraction for tourists and scholars, and the apsidal plan is rare among early Chalukya temples.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Name misleads: it is not a temple of the goddess Durga. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Durga Temple, Aihole, Karnataka",
+        "nearby": [
+          "aihole-heritage-site",
+          "lad-khan-temple-aihole",
+          "aihole-museum",
+          "gaudar-gudi-chakragudi-aihole"
+        ],
+        "history": "Wikipedia dates the temple between the late 7th and early 8th century and says an inscription found in the 1970s confirms it was built by someone named Kumara for Surya, with a date no later than about 700 CE on lettering grounds. The name Durga comes from a durg, a fortified lookout on its roof built after the 13th century. The ruins were re-discovered by a British artillery officer in the early 1860s.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Durga_temple,_Aihole"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aihole-2020.jpg",
+          "caption": "Durga temple, Aihole"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aihole-2020-9D0A9578.jpg",
+          "caption": "Apsidal end of the Durga temple"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aihole_-_Durga_Temple_1.jpg",
+          "caption": "Durga temple and its garden"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beautiful_Temple_wall.jpg",
+          "caption": "Chalukya temple with stone lattice windows, Aihole"
+        }
+      ]
+    },
+    {
+      "id": "lad-khan-temple-aihole",
+      "destinationId": "pattadakal-aihole",
+      "fields": {
+        "name": "Lad Khan Temple, Aihole",
+        "area": "Aihole village",
+        "circuit": "Aihole",
+        "tags": [
+          "temple",
+          "Chalukya",
+          "timber-style",
+          "Shiva"
+        ],
+        "crowd": "Moderate",
+        "duration": "30 minutes",
+        "overview": "One of Aihole's oldest temples, on the south side of the Durga temple. It has a shrine with a mandapa in front and a covered circumambulatory path, and its stone roof copies earlier timber construction.",
+        "whyFamous": "It is a study in how stone temples grew out of wooden models, with 12 carved pillars in the entrance porch and lattice windows in northern style.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Lad Khan Temple, Aihole, Karnataka",
+        "nearby": [
+          "durga-temple-aihole",
+          "aihole-heritage-site",
+          "aihole-museum"
+        ],
+        "history": "Wikipedia says the temple, formerly dated to the 7th or 8th century, is now dated to about the 5th century. It was originally dedicated to Vishnu and now houses a Shiva linga with a Nandi. The panchayatana plan indicates a very early experiment in temple building.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Lad_Khan_Temple"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suryamandir_on_South_West_of_the_Durga_Temple,_Aihole.jpg",
+          "caption": "Lad Khan temple, Aihole"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ladkhan_temple_-image1.JPG",
+          "caption": "Lad Khan temple porch"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ladkhan_Temple,_Aihole_(1).JPG",
+          "caption": "Lad Khan temple from the lawn"
+        }
+      ]
+    },
+    {
+      "id": "meguti-jain-temple-aihole",
+      "destinationId": "pattadakal-aihole",
+      "fields": {
+        "name": "Meguti Jain Temple, Aihole",
+        "area": "Meguti hill, Aihole",
+        "circuit": "Aihole",
+        "tags": [
+          "temple",
+          "Jain",
+          "hilltop",
+          "inscription",
+          "viewpoint"
+        ],
+        "crowd": "Low",
+        "duration": "45 minutes",
+        "overview": "A Jain temple on the flat top of Meguti hill above Aihole, inside the old fort wall. It has an open portico, a pillared hall and a sanctum, and the hilltop gives a wide view of the village and surrounding sandstone hills.",
+        "whyFamous": "It is dated by an inscription, which is rare. A lower-level Buddhist rock-cut cave with a seated Buddha relief is just below the crest.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "The climb is a short walk up steps; the hilltop is open and exposed. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Meguti Jain Temple, Aihole, Karnataka",
+        "nearby": [
+          "aihole-heritage-site",
+          "durga-temple-aihole",
+          "ravanaphadi-cave-aihole"
+        ],
+        "history": "Wikipedia says the Meguti Jain temple faces north and is dedicated to the Tirthankara Mahavira, and that the name Meguti means 'upper temple'. A Sanskrit inscription in Old Kannada script dated Saka 556 (634 CE) by the Jain poet Ravikirti, who was in the court of Pulakeshin II, records that the king helped build the temple. The article also notes a nearby Jain cave temple and a Buddhist rock-cut cave on the hill.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Aihole"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meguti_Jain_temple_Aihole.jpg",
+          "caption": "Meguti temple on its hilltop, Aihole"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meguti_Jain_Temple,_Aihole_(1).JPG",
+          "caption": "Pillared porch of the Meguti temple"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meguti_Jain_Temple,_Aihole_(4).JPG",
+          "caption": "Meguti Jain temple and hill"
+        }
+      ]
+    },
+    {
+      "id": "ravanaphadi-cave-aihole",
+      "destinationId": "pattadakal-aihole",
+      "fields": {
+        "name": "Ravana Phadi Cave, Aihole",
+        "area": "Uphill north-east of Durga temple, Aihole",
+        "circuit": "Aihole",
+        "tags": [
+          "cave temple",
+          "Shiva",
+          "Chalukya",
+          "rock-cut"
+        ],
+        "crowd": "Low to moderate",
+        "duration": "30 minutes",
+        "overview": "One of the oldest rock-cut cave temples at Aihole, entered past an eroded fluted column and a seated Nandi. Inside are three near-square mandapas and a Shiva sanctum.",
+        "whyFamous": "It is an early rock-cut Shiva cave with fine sculpture near the village.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "The path from the village can be rough in the rainy season. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Ravana Phadi Cave, Aihole, Karnataka",
+        "nearby": [
+          "aihole-heritage-site",
+          "meguti-jain-temple-aihole",
+          "jyotirlinga-mallikarjuna-aihole",
+          "durga-temple-aihole"
+        ],
+        "history": "Wikipedia places Ravanaphadi less than a kilometre uphill northeast of the Durga temple complex, and dates it to the 6th century.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Aihole"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phadi_NKAD81.JPG",
+          "caption": "Ravanaphadi cave, Aihole"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:HBPA_N_901_Nataraja_and_others_Ravanaphadi.jpg",
+          "caption": "Dancing Shiva relief in Ravanaphadi cave"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:6th_century_Ravanaphadi_cave_temple,_Ardhanarishvara_and_Nataraja_with_Saptamatrikas,_Aihole_Hindu_monuments_Karnataka.jpg",
+          "caption": "Carved pillars inside Ravanaphadi cave"
+        }
+      ]
+    },
+    {
+      "id": "hucchappayya-matha-aihole",
+      "destinationId": "pattadakal-aihole",
+      "fields": {
+        "name": "Hucchappayya Matha (Hucchimalli Gudi)",
+        "area": "South of Aihole village",
+        "circuit": "Aihole",
+        "tags": [
+          "temple",
+          "Shiva",
+          "monastery",
+          "Chalukya"
+        ],
+        "crowd": "Very low",
+        "duration": "20-30 minutes",
+        "overview": "A walled Shiva temple and a disused monastery about a kilometre south of the Durga temple complex, away from the other clusters. A Hucchimalli temple with a Kartikeya carving is listed separately in the same Aihole list.",
+        "whyFamous": "It is a quiet stop for those who have time after the main temples.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Hucchimalli Gudi appears as a separate monument in the Wikipedia list; the two are listed under one entry here because their exact relation was not confirmed. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Hucchappayya Matha, Aihole, Karnataka",
+        "nearby": [
+          "aihole-heritage-site",
+          "durga-temple-aihole",
+          "gaudar-gudi-chakragudi-aihole"
+        ],
+        "history": "Wikipedia's Aihole article describes the Huchappayya matha as about a kilometre south of the Durga temple complex, with two Hindu monuments, a larger Shiva temple in front and a monastery no longer in use. The same article lists a Hucchimalli temple as operating in the late 6th century per a 708 CE inscription, with an intricate Kartikeya carving.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Aihole"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huchappayya_(gudi)_temple,_Aihole,_Karnataka.jpg",
+          "caption": "Huchappayya temple, Aihole"
+        }
+      ]
+    },
+    {
+      "id": "konti-gudi-group-aihole",
+      "destinationId": "pattadakal-aihole",
+      "fields": {
+        "name": "Konti Gudi Group, Aihole",
+        "area": "Aihole market street",
+        "circuit": "Aihole",
+        "tags": [
+          "temples",
+          "Chalukya",
+          "Hindu",
+          "village streets"
+        ],
+        "crowd": "Low",
+        "duration": "20-30 minutes",
+        "overview": "Four Hindu temples wedged into a market street, with temple walls running between houses and sheds. They have verandas and a sanctum without enclosed walls, and entrance colonnades with square pillars.",
+        "whyFamous": "They show how the monuments sit inside the living village.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Also spelled Kunti or Kontigudi. Respect residents and the people living beside the monuments. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Konti Gudi group, Aihole, Karnataka",
+        "nearby": [
+          "aihole-heritage-site",
+          "durga-temple-aihole",
+          "lad-khan-temple-aihole"
+        ],
+        "history": "Wikipedia says Gupte dates the Kunti group to the 6th century, while Michell says some may be from the 8th century.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Aihole"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kunti_gudi_temples_group_Aihole_Karnataka.jpg",
+          "caption": "Kunti Gudi temples group, Aihole"
+        }
+      ]
+    },
+    {
+      "id": "ramalinga-temples-aihole",
+      "destinationId": "pattadakal-aihole",
+      "fields": {
+        "name": "Ramalinga Temples, Aihole",
+        "area": "Malaprabha bank, 2.5 km south of the Durga temple",
+        "circuit": "Aihole",
+        "tags": [
+          "temples",
+          "Shiva",
+          "river",
+          "active worship"
+        ],
+        "crowd": "Low",
+        "duration": "30 minutes",
+        "overview": "A group of five Hindu temples on the banks of the Malaprabha, about 2.5 km south of the Durga temple complex, clustered near the Veniyar and Galaganatha groups. It is an active Shiva worship site, refurbished and whitewashed for seasonal festivals.",
+        "whyFamous": "A quieter riverside setting with a modern wooden chariot with old stone wheels at the entrance.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Check the route with a local guide. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Ramalingeshwara Temples, Aihole, Karnataka",
+        "nearby": [
+          "aihole-heritage-site",
+          "durga-temple-aihole",
+          "konti-gudi-group-aihole"
+        ],
+        "history": "Wikipedia's description of the Ramalinga group gives its location and describes the active worship, the chariot and an entrance portal with Shiva Nataraja and two lions.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Aihole"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "gaudar-gudi-chakragudi-aihole",
+      "destinationId": "pattadakal-aihole",
+      "fields": {
+        "name": "Gaudar Gudi and Chakra Gudi, Aihole",
+        "area": "Near the Durga temple, Aihole",
+        "circuit": "Aihole",
+        "tags": [
+          "temple",
+          "stepwell",
+          "Chalukya",
+          "early temples"
+        ],
+        "crowd": "Low",
+        "duration": "30 minutes",
+        "overview": "Two early temples near the Durga temple complex. Gaudar Gudi copies a wooden temple in stone, with a flat plinth-raised roof, square sanctum and ambulatory path. Chakra Gudi has a preserved 7th or 8th century Nagara-style tower.",
+        "whyFamous": "They show early experiments, and a stepwell with a shrine lies between them.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Both are described under the Aihole article; no dedicated pages were read. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Gaudar Gudi, Aihole, Karnataka",
+        "nearby": [
+          "durga-temple-aihole",
+          "aihole-heritage-site",
+          "hucchappayya-matha-aihole"
+        ],
+        "history": "Wikipedia says the Gaudar Gudi mimics a wooden temple design in stone with no superstructure. It says the stepwell between the Gaudar Gudi and Chakra Gudi was likely added in the 10th or 11th century according to Himanshu Ray, and that the Chakra Gudi has a 7th or 8th century tower with a later 9th-century Rashtrakuta mantapa.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Aihole"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gaudar_gudi_Temple,_Aihole_(2).jpg",
+          "caption": "Gaudar Gudi temple, Aihole"
+        }
+      ]
+    },
+    {
+      "id": "aihole-museum",
+      "destinationId": "pattadakal-aihole",
+      "fields": {
+        "name": "Aihole ASI Museum",
+        "area": "Next to the Durga temple, Aihole",
+        "circuit": "Aihole",
+        "tags": [
+          "museum",
+          "ASI",
+          "sculpture",
+          "inscriptions"
+        ],
+        "crowd": "Low",
+        "duration": "20-30 minutes",
+        "overview": "A small Archaeological Survey of India museum beside the Durga temple that holds sculptures and finds from the Aihole monuments.",
+        "whyFamous": "It is a quick stop that houses carvings that have been moved from the temples.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Opening days and tickets could not be confirmed. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Archaeological Museum, Aihole, Karnataka",
+        "nearby": [
+          "durga-temple-aihole",
+          "lad-khan-temple-aihole",
+          "aihole-heritage-site"
+        ],
+        "history": "Wikipedia's Aihole article mentions an ASI museum next to the Durga temple and notes one carved item in its indoor collection.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Aihole"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archaeological_Museum,_Aihole_-_hamvrvb102k22_(3).jpg",
+          "caption": "Entrance of the archaeological museum, Aihole"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archaeological_Museum,_Aihole_-_hamvrvb102k22_(28).jpg",
+          "caption": "Sculpture garden outside the Aihole museum"
+        }
+      ]
+    },
+    {
+      "id": "jyotirlinga-mallikarjuna-aihole",
+      "destinationId": "pattadakal-aihole",
+      "fields": {
+        "name": "Jyotirlinga and Mallikarjuna Temple Complexes, Aihole",
+        "area": "East of the Durga temple, Aihole",
+        "circuit": "Aihole",
+        "tags": [
+          "temples",
+          "Shiva",
+          "stepwell",
+          "Chalukya"
+        ],
+        "crowd": "Very low",
+        "duration": "30-45 minutes",
+        "overview": "Two ruin-heavy clusters east of the Durga temple. The Jyotirlinga group has sixteen small Shiva monuments and a large stepwell. The Mallikarjuna complex has five monuments, the main one dated to the Early Chalukya period.",
+        "whyFamous": "They are for visitors who like finding monuments among fields rather than in a main compound.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Both come from the same Wikipedia article; I have not seen them first-hand. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Mallikarjuna Temple Complex, Aihole, Karnataka",
+        "nearby": [
+          "aihole-heritage-site",
+          "ravanaphadi-cave-aihole",
+          "durga-temple-aihole"
+        ],
+        "history": "Wikipedia says the Jyotirlinga group is east of the Durga temple across the road and south of the Ravanaphadi cave, and is largely in ruins. It dates the main Mallikarjuna temple likely to about 700 CE, with stacked square mouldings in its tower.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Aihole"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "kudalasangama-sangameshwara-temple",
+      "destinationId": "kudalasangama-ilkal",
+      "fields": {
+        "name": "Kudalasangama (Sangameshwara Temple and Confluence)",
+        "area": "Kudalasangama, about 19 km from Hungund",
+        "circuit": "Kudalasangama",
+        "tags": [
+          "pilgrimage",
+          "Lingayat",
+          "confluence",
+          "temple",
+          "Basavanna"
+        ],
+        "crowd": "Busy on festival days; quiet otherwise",
+        "duration": "1.5-2 hours",
+        "overview": "A major Lingayat pilgrim centre where the Krishna and Malaprabha rivers meet and flow east. The Chalukya-style Sangamanatha temple stands on the bank, and a small stone mantapa with a Shiva linga sits in the river, now protected by a tall concrete well.",
+        "whyFamous": "It is revered as the place where the 12th-century reformer Basavanna, founder of Lingayatism, is said to have become one with God, and it holds his Aikya (samadhi) mantapa. The complex also has a large auditorium, a museum of Basava-related sculptures, a mini forest and a 200 ft tower.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Wikipedia places it about 15 km from Almatti Dam and about 19 km from Hungund. Water levels in the Almatti reservoir affect how much of the river mantapa is visible. Dress modestly. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Kudalasangama, Hungund, Bagalkot, Karnataka",
+        "nearby": [
+          "basava-aikya-mantapa-kudalasangama",
+          "ilkal-saree-weaving",
+          "aminagad-karadantu-temples"
+        ],
+        "history": "Wikipedia says an inscription in the temple dated AD 1213 records a gift to the god Acheshvara, and another stone record of AD 1160 mentions land grants to Kaleshvara and Acheshvara. Tradition says Jathaveda Muni Sarangamath ran an education centre here in the 12th century where Basaveshvara, Channabasavanna and Akkanagamma studied, and the place was earlier called Kappadi Sangama. The temple has a porch, navaranga and main shrine, with a richly carved door frame.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Kudalasangama"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kudalasangama_15.jpg",
+          "caption": "Walkway and temple at Kudalasangama"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koodal_sangam3.jpg",
+          "caption": "Banyan roots and shrine at the confluence"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koodal_sangam4.jpg",
+          "caption": "Boats on the river at Kudalasangama"
+        }
+      ]
+    },
+    {
+      "id": "basava-aikya-mantapa-kudalasangama",
+      "destinationId": "kudalasangama-ilkal",
+      "fields": {
+        "name": "Basava Aikya Mantapa and Basava Dharma Peetha Campus",
+        "area": "Kudalasangama",
+        "circuit": "Kudalasangama",
+        "tags": [
+          "samadhi",
+          "Lingayat",
+          "museum",
+          "Basavanna"
+        ],
+        "crowd": "Busy on festival days",
+        "duration": "1 hour",
+        "overview": "The samadhi (Aikya Mantapa) of Basavanna, with a self-born linga said to be here, and the nearby Mahamane campus of the Basava Dharma Peetha with a large hall, a 200 ft Basava Gopura and a visitors' ashram that has a museum of sculptures about Basavanna and Karnataka history.",
+        "whyFamous": "It is the heart of the Lingayat pilgrimage at Kudalasangama.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "The Wikipedia article says the original mantapa in the river is now enclosed in concrete. Treat as a place of worship. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Basava Aikya Mantapa, Kudalasangama, Karnataka",
+        "nearby": [
+          "kudalasangama-sangameshwara-temple"
+        ],
+        "history": "Wikipedia says the Aikya Mantapa or holy samadhi of Basavanna, founder of Lingayatism, and a linga believed to be self-born are here. The Kudala Sangama Development Board takes care of maintenance.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Kudalasangama"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Way_to_Aikya_Mantapa.jpg",
+          "caption": "Way to the Aikya Mantapa, Kudalasangama"
+        }
+      ]
+    },
+    {
+      "id": "ilkal-saree-weaving",
+      "destinationId": "kudalasangama-ilkal",
+      "fields": {
+        "name": "Ilkal Saree Weaving and Town",
+        "area": "Ilkal town",
+        "circuit": "Ilkal and Amingad",
+        "tags": [
+          "weaving",
+          "crafts",
+          "Ilkal saree",
+          "granite"
+        ],
+        "crowd": "Low; mainly traders and craft buyers",
+        "duration": "1-2 hours",
+        "overview": "A hand-loom weaving town known for the Ilkal saree, a cotton and silk-blend sari with a distinctive pattern. Weaving is the main occupation of many families here, mostly Devanga communities, and the town is also known for pink granite.",
+        "whyFamous": "Ilkal sarees are worn across North Karnataka, Andhra Pradesh and Maharashtra, and the weaving is part of the town's identity. Wikipedia also records an annual fair at the Vijay Mahantesh math in September.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Ilkal is now a taluk of its own. Weaving homes are private; ask before visiting or buying, and prefer shops that show the weaver's tag. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Ilkal, Bagalkot district, Karnataka",
+        "nearby": [
+          "aminagad-karadantu-temples",
+          "kudalasangama-sangameshwara-temple"
+        ],
+        "history": "Wikipedia's Ilkal article says the town is in the south-east of Bagalkot district, about 12 km south of Hungund, with an elevation of 585 m, and that Ilkal sarees have a distinctive pattern and are usually cotton. It is also famous for ruby-red pink granite exported around the world.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Ilkal"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "aminagad-karadantu-temples",
+      "destinationId": "kudalasangama-ilkal",
+      "fields": {
+        "name": "Aminagad (Amingad) Karadantu Town",
+        "area": "Aminagad, Hungund taluk",
+        "circuit": "Ilkal and Amingad",
+        "tags": [
+          "sweets",
+          "market",
+          "temples",
+          "Saturday market"
+        ],
+        "crowd": "Low; busy on Saturdays",
+        "duration": "1 hour",
+        "overview": "A town in Hungund taluk known for karadantu, a sweet made from edible gum, dried fruit and sugar or jaggery. It also has a Saturday cattle and sheep market and temples including a Banashankari Devi temple, a Sangameshwara temple and a Hanuman temple on the hilltop.",
+        "whyFamous": "Karadantu is a regional food specialty, and the weekly market is one of the district's livestock bazaars.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "The taluk page also lists Aminagad among the main towns. Market day is Saturday; check locally. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Aminagad, Hungund, Bagalkot district, Karnataka",
+        "nearby": [
+          "ilkal-saree-weaving",
+          "kudalasangama-sangameshwara-temple"
+        ],
+        "history": "Wikipedia says the town is in Hungund taluk, famous for its karadantu, and for a Saturday cattle, sheep and lamb bazaar that draws traders from as far as Tumakuru. It lists temples including Banashankari Devi, Sangameshwara and a hill-top Hanuman temple.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Aminagad"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "yadahalli-chinkara-sanctuary",
+      "destinationId": "bagalkot-bilgi",
+      "fields": {
+        "name": "Yadahalli Chinkara Wildlife Sanctuary",
+        "area": "Bilgi and Mudhol taluks",
+        "circuit": "Bagalkot and Bilgi",
+        "tags": [
+          "wildlife",
+          "chinkara",
+          "sanctuary",
+          "birds"
+        ],
+        "crowd": "Very low",
+        "duration": "Half a day",
+        "overview": "Karnataka's first chinkara (Indian gazelle) sanctuary, set up in 2016 and spread over about 96 square km of scrub forest in Bilgi and Mudhol taluks. Besides chinkara it has wolves, jackals, wildcats and striped hyenas, and over 80 tree species.",
+        "whyFamous": "It exists to protect the chinkara, whose numbers Wikipedia puts at about 85 in 2016 and about 92 in 2022. Incredible India lists it among the district's attractions.",
+        "bestTime": "October to February is cooler; the chinkara are most active at dawn and dusk. Summers are very hot.",
+        "notes": "Wikipedia does not give visiting rules. Contact the Forest Department office before going; permits, timings and safari options could not be confirmed. Early morning is best for gazelle and birds. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Yadahalli Chinkara Wildlife Sanctuary, Bagalkot, Karnataka",
+        "nearby": [
+          "arettina-bavi-bilgi",
+          "siddeshwara-temple-bilgi"
+        ],
+        "history": "Wikipedia says the sanctuary was established in 2016, is managed by the Forest Department, and covers 96.37 square km at about 16.38 N, 75.45 E.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Yadahalli_Chinkara_Wildlife_Sanctuary"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "arettina-bavi-bilgi",
+      "destinationId": "bagalkot-bilgi",
+      "fields": {
+        "name": "Arettina Bavi (Six-Bullock Well), Bilgi",
+        "area": "North of Bilgi town",
+        "circuit": "Bagalkot and Bilgi",
+        "tags": [
+          "stepwell",
+          "historic",
+          "Shiva temple",
+          "inscriptions"
+        ],
+        "crowd": "Very low",
+        "duration": "30 minutes",
+        "overview": "A large stone pond to the north of Bilgi known as the 'six-bullock well', which has a Mahadeva temple inside it and Kannada and Persian inscriptions in its walls.",
+        "whyFamous": "It is an unusual well-cum-pond from the early 18th century with Persian inscriptions.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "A travel blog also mentions it on the Bijapur-Bagalkot road. Inscriptions may be hard to read. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Arettina Bavi, Bilgi, Bagalkot, Karnataka",
+        "nearby": [
+          "siddeshwara-temple-bilgi",
+          "yadahalli-chinkara-sanctuary"
+        ],
+        "history": "Wikipedia says the stone inscriptions in Kannada and Persian built into the walls record that it was constructed by Visajipanta in 1708. The Shiva linga in the temple inside the well is broken, so it is not worshipped.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Bilagi"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "siddeshwara-temple-bilgi",
+      "destinationId": "bagalkot-bilgi",
+      "fields": {
+        "name": "Siddeshwara Temple, Bilgi",
+        "area": "About 1 km south of Bilgi",
+        "circuit": "Bagalkot and Bilgi",
+        "tags": [
+          "temple",
+          "Shiva",
+          "hills",
+          "inscription"
+        ],
+        "crowd": "Very low",
+        "duration": "30 minutes",
+        "overview": "A historic Shiva temple encircled by hillocks one kilometre south of Bilgi. An inscription on a footstep records the building of the eastern doorway.",
+        "whyFamous": "It is a small local pilgrimage site with a documented history.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Local festivals include Moharram and Karad Hunnime. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Siddeshwara Temple, Bilgi, Bagalkot, Karnataka",
+        "nearby": [
+          "arettina-bavi-bilgi",
+          "yadahalli-chinkara-sanctuary"
+        ],
+        "history": "Wikipedia says the temple of Shri Siddeshwara stands one km south of Bilgi, and that an inscription of 1695-96 on a footstep records construction of the eastern doorway by Khanderao Timmaji, a subordinate of Vazir Haidar Khan.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Bilagi"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Siddeshwara_swamy_temple,_bilagi.jpg",
+          "caption": "Siddeshwara temple, Bilgi"
+        }
+      ]
+    },
+    {
+      "id": "kaladgi",
+      "destinationId": "bagalkot-bilgi",
+      "fields": {
+        "name": "Kaladgi (Old District Headquarters)",
+        "area": "Kaladgi, about 25 km west of Bagalkot",
+        "circuit": "Bagalkot and Bilgi",
+        "tags": [
+          "history",
+          "British era",
+          "tombs",
+          "prehistory",
+          "orchards"
+        ],
+        "crowd": "Very low",
+        "duration": "1 hour",
+        "overview": "A village on the Ghataprabha, about 25 km west of Bagalkot, that was made the district headquarters in 1864 and moved to Bijapur in 1884. Old British-period buildings and tombs still stand, and it is known for fruit gardens.",
+        "whyFamous": "It is a place for heritage walkers: the old Kaladgi district buildings and the Kaladgi basin, where Wikipedia says over 190 Middle Palaeolithic localities have been found.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Limited visitor infrastructure; the tombs and buildings could not be individually named. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Kaladgi, Bagalkot, Karnataka",
+        "nearby": [
+          "arettina-bavi-bilgi",
+          "siddeshwara-temple-bilgi"
+        ],
+        "history": "Wikipedia's Kaladgi article says that in the early British period cavalry was stationed there, that it was made district headquarters in 1864 and shifted to Bijapur in 1884, and that several old buildings and tombs from British days remain. The Bagalkot district article says over 191 Middle Palaeolithic localities were found in the Kaladgi basin.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Kaladgi"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "chikka-sangama",
+      "destinationId": "bagalkot-bilgi",
+      "fields": {
+        "name": "Chikka Sangama (Krishna-Ghataprabha Confluence)",
+        "area": "Bilgi taluk, Krishna backwaters",
+        "circuit": "Bagalkot and Bilgi",
+        "tags": [
+          "confluence",
+          "temple",
+          "pilgrimage",
+          "river"
+        ],
+        "crowd": "Very low",
+        "duration": "1 hour",
+        "overview": "The meeting of the Ghataprabha and Krishna rivers, listed by the Bagalkot district site with a Sangamanath temple of notable architecture.",
+        "whyFamous": "It is a river confluence with a local pilgrim tradition, separate from Kudalasangama.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Evidence is thin and conflicting: the Bagalkot district site lists Chik Sangama with a Sangamanath temple, and Wikipedia's Ghataprabha article says the river joins the Krishna at Chikksangam, but a listing places it at Muthaladinni in Bilgi taluk and a 2013 blog says the temple may be submerged under Almatti waters. Confirm access locally before travelling. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Chikka Sangama, Bilgi, Bagalkot, Karnataka",
+        "nearby": [
+          "arettina-bavi-bilgi",
+          "yadahalli-chinkara-sanctuary"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "ramtirth-jamkhandi",
+      "destinationId": "jamkhandi-mudhol",
+      "fields": {
+        "name": "Rameshwara Temple and Ramtirth, Jamkhandi",
+        "area": "Jamkhandi hill",
+        "circuit": "Jamkhandi and Mudhol",
+        "tags": [
+          "temple",
+          "Shiva",
+          "hill",
+          "lake"
+        ],
+        "crowd": "Low; busier at festivals",
+        "duration": "45 minutes",
+        "overview": "A hilltop Rameshwara temple known as Ramtirth, with a lake and a Ganesha temple nearby. A blog says Rama, Sita and Lakshmana are said to have visited it, and that it dates to Chalukyan times.",
+        "whyFamous": "It is a hill temple site beside the ruins of the Patwardhan palace.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Sources are a 2017 travel blog and a Gorism listing. Wikipedia names the Ramatirtha Palace as the main attraction of Jamkhandi town, so the hill is real, but the temple's age and legend come from the blog only and were not confirmed. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Ramtirth Rameshwara Temple, Jamkhandi, Karnataka",
+        "nearby": [
+          "patwardhan-palace-jamkhandi",
+          "jambukeshwara-temple-jamkhandi",
+          "katti-kere-jamkhandi"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "patwardhan-palace-jamkhandi",
+      "destinationId": "jamkhandi-mudhol",
+      "fields": {
+        "name": "Patwardhan Palace (Ramatirtha Palace), Jamkhandi",
+        "area": "Jamkhandi hill",
+        "circuit": "Jamkhandi and Mudhol",
+        "tags": [
+          "palace",
+          "Patwardhan",
+          "ruins",
+          "Maratha"
+        ],
+        "crowd": "Low",
+        "duration": "30-45 minutes",
+        "overview": "The royal palace of the Patwardhan rulers of Jamkhandi, on the hill near the Rameshwara temple. Most of the palace is now in ruins.",
+        "whyFamous": "Wikipedia names the Royal Palace of Patwardhans (Ramatirtha Palace) as the main attraction of Jamkhandi.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "A local listing says most of the palace is destroyed; a part may be used for other purposes. Ask locally about access. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Patwardhan Palace, Jamkhandi, Karnataka",
+        "nearby": [
+          "ramtirth-jamkhandi",
+          "jambukeshwara-temple-jamkhandi",
+          "katti-kere-jamkhandi"
+        ],
+        "history": "Wikipedia says Jamkhandi State was a Maratha princely state of British India, founded in 1811 by Shrimant Gopalrao Patwardhan, with its capital at Jamkhandi, and that it was the first princely state to merge into the Indian Union. The name of the state came from the Jambukeshwar temple.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Jamakhandi"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "jambukeshwara-temple-jamkhandi",
+      "destinationId": "jamkhandi-mudhol",
+      "fields": {
+        "name": "Jambukeshwara Temple, Jamkhandi",
+        "area": "Jamkhandi town",
+        "circuit": "Jamkhandi and Mudhol",
+        "tags": [
+          "temple",
+          "Shiva",
+          "Chalukya"
+        ],
+        "crowd": "Very low",
+        "duration": "20 minutes",
+        "overview": "A Shiva temple in Jamkhandi that gave the princely state and taluk its name. It stood deep in a forest of jambul (black plum) trees, and a primary school now works in its precinct.",
+        "whyFamous": "The temple is the origin of the town's name.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Description is brief because few sources exist. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Jambukeshwara Temple, Jamkhandi, Karnataka",
+        "nearby": [
+          "patwardhan-palace-jamkhandi",
+          "ramtirth-jamkhandi"
+        ],
+        "history": "Wikipedia's Jamkhandi article says the state's name derives from the Jambukeshwar temple, which was named for being inside a jambul forest, and that a primary school functions in the precinct. The Bagalkot district article calls it a Jambukeshwara Chalukya temple.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Jamakhandi"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "katti-kere-jamkhandi",
+      "destinationId": "jamkhandi-mudhol",
+      "fields": {
+        "name": "Katti Kere, Jamkhandi",
+        "area": "Jamkhandi town",
+        "circuit": "Jamkhandi and Mudhol",
+        "tags": [
+          "lake",
+          "garden",
+          "park",
+          "sculpture"
+        ],
+        "crowd": "Low",
+        "duration": "30-45 minutes",
+        "overview": "A lake with a garden and statues showing village life, in the town of Jamkhandi.",
+        "whyFamous": "It is a pleasant local green space.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Wikipedia's Jamkhandi article lists it as an attraction; no other source was found, and details such as ticketing and upkeep could not be confirmed. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Katti Kere, Jamkhandi, Karnataka",
+        "nearby": [
+          "patwardhan-palace-jamkhandi",
+          "ramtirth-jamkhandi"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "halingali-bhadragiri-jain-basadis",
+      "destinationId": "jamkhandi-mudhol",
+      "fields": {
+        "name": "Halingali Bhadragiri Jain Basadis",
+        "area": "Halingali, Jamkhandi taluk",
+        "circuit": "Jamkhandi and Mudhol",
+        "tags": [
+          "Jain",
+          "pilgrimage",
+          "hills",
+          "basadi"
+        ],
+        "crowd": "Busy on festival days",
+        "duration": "1-2 hours",
+        "overview": "A Digambar Jain pilgrimage centre on hillocks spread across 58 acres at Halingali, with basadis that draw thousands of pilgrims from across the state. A Mahavira Jal Mandir built on a lake there resembles the Jal Mandir at Pawapuri in Bihar.",
+        "whyFamous": "It is a Jain holy place in the Krishna valley with a modern lake temple.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Follow Jain customs: no leather and modest dress. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Bhadragiri Jain Basadi, Halingali, Karnataka",
+        "nearby": [
+          "ramtirth-jamkhandi",
+          "patwardhan-palace-jamkhandi"
+        ],
+        "history": "Wikipedia's Halingali article says the Bhadragiri Betta hillocks cover 58 acres in the village and are a holy place for the Jain community with basadis that attract thousands of pilgrims; the head of the centre, Muni Kularatnabhushan Sagar Ji Maharaj, built a Mahavira Jal Temple on a lake.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Halingali"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "mudhol-hound",
+      "destinationId": "jamkhandi-mudhol",
+      "fields": {
+        "name": "Mudhol Hound and the Canine Research Centre, Thimmapur",
+        "area": "Mudhol and Thimmapur, Mudhol taluk",
+        "circuit": "Jamkhandi and Mudhol",
+        "tags": [
+          "dog breed",
+          "Mudhol",
+          "heritage",
+          "animal husbandry"
+        ],
+        "crowd": "Very low",
+        "duration": "1 hour",
+        "overview": "Mudhol is the home of the Mudhol Hound, a native sighthound. About 750 families in and around Mudhol raise the breed, and the Canine Research and Information Centre at Thimmapur near Mudhol breeds and studies it.",
+        "whyFamous": "The breed has international recognition through the Kennel Club of India, featured on a 2005 postage stamp, and has been tested by the Indian Army.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "The centre is a research unit of the Karnataka Veterinary, Animal and Fisheries Sciences University; permission to visit is not confirmed. Do not buy puppies without checking local rules. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Canine Research and Information Centre, Thimmapur, Mudhol, Karnataka",
+        "nearby": [
+          "nelagudi-mudhol",
+          "mahalingapura"
+        ],
+        "history": "Wikipedia says Shrimant Rajesaheb Malojirao Ghorpade of Mudhol State (1884-1937) is credited with reviving the breed, and that the Maharaja of Mudhol State presented a pair to King George V in the early 1900s.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Mudhol_Hound"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pashmi_Hound.JPG",
+          "caption": "Pashmi hound, the long-haired variety of the Mudhol Hound"
+        }
+      ]
+    },
+    {
+      "id": "nelagudi-mudhol",
+      "destinationId": "jamkhandi-mudhol",
+      "fields": {
+        "name": "Nelagudi (Underground Shiva Temple), Mudhol",
+        "area": "Mudhol town",
+        "circuit": "Jamkhandi and Mudhol",
+        "tags": [
+          "temple",
+          "underground",
+          "Shiva",
+          "princely state"
+        ],
+        "crowd": "Very low",
+        "duration": "20 minutes",
+        "overview": "An old underground Shiva temple in Mudhol, known locally as Nelagudi, which means underground temple.",
+        "whyFamous": "Mudhol is a former Ghorpade-Maratha princely state with a Mudhol Hound and wrestling tradition, and the Nelagudi is one of its older monuments.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Wikipedia's Mudhol article mentions the temple in one line with no date. A travel directory also lists Mudhol temples, but I could not read details. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Nelagudi Shiva Temple, Mudhol, Karnataka",
+        "nearby": [
+          "mudhol-hound",
+          "mahalingapura"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "mahalingapura",
+      "destinationId": "jamkhandi-mudhol",
+      "fields": {
+        "name": "Mahalingapura",
+        "area": "Mahalingapura, Mudhol taluk",
+        "circuit": "Jamkhandi and Mudhol",
+        "tags": [
+          "town",
+          "jaggery",
+          "weaving",
+          "Mahalingeshwara"
+        ],
+        "crowd": "Very low",
+        "duration": "1 hour",
+        "overview": "A busy commercial town about 19 km north-west of Mudhol, formerly called Naragatti and renamed after the saint Mahalingeshwara. Jaggery, weaving and agriculture are its main industries, and the Ghataprabha flows through nearby Nandagaon.",
+        "whyFamous": "It is a stop for jaggery, which a Kannada travel article says Mahalingapura is known for across the state, and for sarees.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Wikipedia's Mahalingapura article describes the town; a Kannada travel article lists Mahalingapura jaggery among district specialities. Ask locally about jaggery making units. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Mahalingapura, Bagalkot district, Karnataka",
+        "nearby": [
+          "mudhol-hound",
+          "nelagudi-mudhol"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "rabkavi-banhatti-sarees",
+      "destinationId": "jamkhandi-mudhol",
+      "fields": {
+        "name": "Rabkavi Banhatti Saree Weaving",
+        "area": "Rabkavi Banhatti twin town",
+        "circuit": "Jamkhandi and Mudhol",
+        "tags": [
+          "weaving",
+          "powerloom",
+          "sarees",
+          "textiles"
+        ],
+        "crowd": "Very low",
+        "duration": "1 hour",
+        "overview": "A twin town on the Krishna of Rabkavi, Banhatti, Hosur and Rampur that Wikipedia calls a textile hub, with more than 22,000 power looms and also hand looms. It became a separate taluk in 2018.",
+        "whyFamous": "It is one of the largest saree-producing towns in Karnataka, and its weaving supplies markets in Bengaluru, Dharwad, Mangaluru, Kalaburagi and other states.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Wikipedia gives the weaving and loom figures and says the town became a taluk in 2018. This is a working industrial town, not a ticketed attraction; ask before visiting a weaving shed. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Rabkavi Banhatti, Bagalkot district, Karnataka",
+        "nearby": [
+          "kadasiddheshwara-temple-banhatti"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "kadasiddheshwara-temple-banhatti",
+      "destinationId": "jamkhandi-mudhol",
+      "fields": {
+        "name": "Kadasiddheshwara Temple, Banhatti",
+        "area": "Banhatti, Rabkavi Banhatti taluk",
+        "circuit": "Jamkhandi and Mudhol",
+        "tags": [
+          "temple",
+          "fair",
+          "pilgrimage"
+        ],
+        "crowd": "Busy during the Bhadrapada fair",
+        "duration": "45 minutes",
+        "overview": "The main temple of the town, Sri Kadasiddheshwara, holds a fair in the month of Bhadrapada at Banhatti. Rabkavi's own Danamma Devi temple has a fair in Shravana.",
+        "whyFamous": "It is the town's main religious site.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Wikipedia's Rabkavi Banhatti article lists the temple and the fair months; no history source was found. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Kadasiddheshwara Temple, Banhatti, Karnataka",
+        "nearby": [
+          "rabkavi-banhatti-sarees"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "terdal-neminatha-basadi",
+      "destinationId": "jamkhandi-mudhol",
+      "fields": {
+        "name": "Terdal Neminatha Basadi",
+        "area": "Terdal town",
+        "circuit": "Jamkhandi and Mudhol",
+        "tags": [
+          "Jain",
+          "basadi",
+          "temple"
+        ],
+        "crowd": "Very low",
+        "duration": "30 minutes",
+        "overview": "A Digambar Jain basadi dedicated to Neminatha, listed among the famous temples of Terdal, a municipal town in the north-west of Bagalkot district on the Belagavi border.",
+        "whyFamous": "Terdal is the only town in this taluk with a named heritage temple in the sources found.",
+        "bestTime": "October to February is the comfortable season for Bagalkot district (a travel guide suggests October to February); summers are very hot and dry, and monsoon rain can make rock sites slippery.",
+        "notes": "Evidence is thin: a Wikiwand copy of the Terdal article lists the basadi, while the English Wikipedia text read gives only geography. No date or architecture is sourced, and an earlier web summary also mentions ancient fort remains in Terdal that could not be confirmed. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+        "mapQuery": "Neminatha Digambar Jain Basadi, Terdal, Karnataka",
+        "nearby": [
+          "mahalingapura"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    }
+  ]
+}
