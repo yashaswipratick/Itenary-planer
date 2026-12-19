@@ -1,11 +1,11 @@
 name: Keep API awake
 # Render's free instance sleeps after ~15 minutes without traffic, and the next request then waits 50 s or more.
-# This pings the health endpoint every 10 minutes so it stays warm. The URL comes from the repository variable
+# This pings the health endpoint every 5 minutes so it stays warm. The URL comes from the repository variable
 # API_BASE_URL (the same one the Pages build uses); nothing is hardcoded here. If the variable is unset, the job
 # does nothing. GitHub may start scheduled runs a few minutes late and pauses them after 60 days without repo activity.
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 permissions: {}
 concurrency:
