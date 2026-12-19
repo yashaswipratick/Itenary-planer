@@ -1,0 +1,1219 @@
+{
+ "destinations": [
+  {
+   "id": "gadag-lakkundi",
+   "fields": {
+    "name": "Gadag and Lakkundi",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Gadag",
+    "tagline": "Kalyani Chalukya temples, stepwells and the Gadag style",
+    "summary": "Gadag-Betageri city with the Trikuteshwara and Veeranarayana temples, nearby Lakkundi with its Kasivisvesvara and Brahma Jinalaya temples and stepwells, the star-shaped Dambal temple and old Chalukya villages.",
+    "bestTime": "October to March; the Lakkundi Utsav is held in December or January and the Veeranarayana car festival in March or April, per Karnataka Tourism.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gadag-Betageri"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Kasivisvesvara_temple,_Lakkundi,_Karnataka_India_-_12.jpg",
+    "caption": "Kasivisvesvara temple, Lakkundi"
+   }
+  },
+  {
+   "id": "lakshmeshwar-shirahatti",
+   "fields": {
+    "name": "Lakshmeshwar and Shirahatti",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Gadag",
+    "tagline": "Jain basadis, a Shiva fort-temple and birds at Magadi tank",
+    "summary": "The south of the district: the walled Someshwara complex and Jain basadis of Lakshmeshwar, the Adil Shahi mosque, the Fakireshwar Math at Shirahatti, Magadi bird sanctuary and the Kappatagudda hills.",
+    "bestTime": "October to March; November to February for birds at Magadi.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Lakshmeshwar"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Someshwara_temple,_Lakshmeswar,_Karnataka_India_-_04.jpg",
+    "caption": "Someshwara temple, Lakshmeshwar"
+   }
+  },
+  {
+   "id": "naragund-ron",
+   "fields": {
+    "name": "Naragund and Ron",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Gadag",
+    "tagline": "A Maratha hill fort, Rashtrakuta Naregal and the Ron temples",
+    "summary": "The north of the district: Nargund fort of 1857 fame, the Ron temples and the Siddharudha Matha, the Rashtrakuta Narayana temple at Naregal and the Veerabhadra of Belavanaki.",
+    "bestTime": "October to March; Ramanavami draws crowds to Ron.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Nargund"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biggest_Indian_National_Flag_hosted_on_Nargundh_Hill.JPG",
+    "caption": "Nargund hill, site of the Nargund fort"
+   }
+  },
+  {
+   "id": "gajendragad-sudi",
+   "fields": {
+    "name": "Gajendragad and Sudi",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Gadag",
+    "tagline": "A hill fort, a pilgrim temple in the rock and Chalukya Sudi",
+    "summary": "The north-east of the district: the hill fort and Kalakaleshwara temple of Gajendragad and the Chalukya monuments of Sudi.",
+    "bestTime": "October to March; the hills and fort are hot in summer.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gajendragad"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gajendragad_Fort_Entrance.JPG",
+    "caption": "Gate of Gajendragad Fort"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "trikuteshwara-temple-gadag",
+   "destinationId": "gadag-lakkundi",
+   "fields": {
+    "name": "Trikuteshwara Temple and Saraswati Shrine",
+    "area": "Gadag city",
+    "circuit": "Gadag city",
+    "tags": [
+     "temple",
+     "Chalukya",
+     "Shiva",
+     "Saraswati"
+    ],
+    "crowd": "Moderate; local devotees",
+    "duration": "1 hour",
+    "overview": "A Kalyani Chalukya Shiva temple in Gadag town with three lingas on the same stone, ornate carved pillars and chiselled stone screens. A shrine to Saraswati stands in the same complex.",
+    "whyFamous": "It is the best-known monument of the Gadag style of architecture, which Wikipedia describes as ornate pillars with intricate sculpture. Karnataka Tourism highlights its stone screens and decorative pillars and the life-sized carvings of the adjacent Saraswati temple.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "Wikipedia dates the Gadag style to 1050-1200 CE, but its Trikuteshwara article also contains a conflicting line that the Badami Chalukyas were the early exponents; use the Kalyani Chalukya date. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Trikuteshwara Temple, Gadag, Karnataka",
+    "nearby": [
+     "veeranarayana-temple-gadag",
+     "someshwara-temple-gadag"
+    ],
+    "history": "The Wikipedia article on the temple says it dates to the Kalyani Chalukyas, who ruled the region from about 1050 to 1200 CE, a period in which about 50 temples were built. It describes three Shivalingas in the sanctum representing Brahma, Maheshwara and Vishnu, a Saraswati shrine with carved columns, and inclined balcony-seat slabs with figurative panels. The article also says the Saraswati temple was vandalised early on and that puja is not offered there, while its architecture survives. The Wikipedia article on Gadag-Betageri names the Trikuteshwara complex as an example of the Gadag style, which it says flourished 1050-1200 CE.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Trikuteshwara_Temple,_Gadag"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Trikuteshvara_temple,_Gadag,_Karnataka_India_-_01.jpg",
+     "caption": "Trikuteshwara temple complex, Gadag"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Trikuteshvara_temple,_Gadag,_Karnataka_India_-_03.jpg",
+     "caption": "Mantapas of the Trikuteshwara complex"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Trikuteshvara_temple,_Gadag,_Karnataka_India_-_06.jpg",
+     "caption": "Carved wall of the Trikuteshwara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Trikuteshvara_temple,_Gadag,_Karnataka_India_-_103.jpg",
+     "caption": "Pillared porch detail, Trikuteshwara temple"
+    }
+   ]
+  },
+  {
+   "id": "veeranarayana-temple-gadag",
+   "destinationId": "gadag-lakkundi",
+   "fields": {
+    "name": "Veeranarayana Temple",
+    "area": "Gadag city",
+    "circuit": "Gadag city",
+    "tags": [
+     "temple",
+     "Vishnu",
+     "Kumara Vyasa",
+     "Chalukya",
+     "Hoysala"
+    ],
+    "crowd": "Moderate; busy during the car festival",
+    "duration": "45 minutes",
+    "overview": "A working Vishnu temple in the middle of Gadag that blends Chalukya, Hoysala and Vijayanagara styles. The deity Veeranarayana stands in warrior dress with conch, wheel, club and lotus.",
+    "whyFamous": "The poet Kumara Vyasa, who called Gadag home, is said to have written his Kannada Mahabharata before this deity. Karnataka Tourism lists the temple among Gadag's main sights.",
+    "bestTime": "The car festival falls in March or April according to Karnataka Tourism; otherwise october to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "A web search snippet gave a different build date (around 1117 under Vishnuvardhana); the Wikipedia article text used here says 11th century Kalyani Chalukya. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go. Temple customs may apply; dress modestly.",
+    "mapQuery": "Veeranarayana Temple, Gadag, Karnataka",
+    "nearby": [
+     "trikuteshwara-temple-gadag",
+     "someshwara-temple-gadag"
+    ],
+    "history": "The Wikipedia article on the temple says it is believed to have been built around the 11th century by the Chalukyas of Kalyani and was renovated in the 14th century under the Vijayanagara kings. The main gateway tower is Vijayanagara style, the garuda pillar and hall are Hoysala style, and the inner hall is Chalukya style. An inscription of about 1539 in the reign of Achyuta Deva Raya records a royal gift to the temple. Tradition says Kumara Vyasa completed his epic at a pillar in the hall. The article says the priests are Madhva Brahmins of the Uttaradi Matha and that it is a state-protected monument.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Veeranarayana_Temple,_Gadag"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Large_mantapa_(hall)_seen_from_entrance_gopura_of_the_Veeranarayana_temple_in_Gadag.JPG",
+     "caption": "Veeranarayana temple courtyard with deepastambha, Gadag"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahamantapa_leading_to_inner_mantapa_of_the_Veeranarayana_temple_in_Gadag.JPG",
+     "caption": "Mahamantapa of the Veeranarayana temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:12th_century_Veeranarayana_temple,_Gadag,_Karnataka_India_-_07.jpg",
+     "caption": "Carved temple doorway, Veeranarayana temple"
+    }
+   ]
+  },
+  {
+   "id": "someshwara-temple-gadag",
+   "destinationId": "gadag-lakkundi",
+   "fields": {
+    "name": "Someshwara Temple, Gadag",
+    "area": "Central Gadag",
+    "circuit": "Gadag city",
+    "tags": [
+     "temple",
+     "Chalukya",
+     "ruin"
+    ],
+    "crowd": "Low",
+    "duration": "20-30 minutes",
+    "overview": "An abandoned and dilapidated Chalukya temple in the middle of Gadag whose hall doorways still show densely carved figures and foliage.",
+    "whyFamous": "A quick stop for carving enthusiasts when visiting the Trikuteshwara and Veeranarayana temples in the same town.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "The only source fetched is the Wikipedia article on Trikuteshwara Temple, which says the temple stands in the middle of the city, is abandoned and in a dilapidated state, and that its intricate carvings are preserved. No date or builder is given. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Someshwara Temple, Gadag, Karnataka",
+    "nearby": [
+     "trikuteshwara-temple-gadag",
+     "veeranarayana-temple-gadag"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "binkadakatti-zoo-gadag",
+   "destinationId": "gadag-lakkundi",
+   "fields": {
+    "name": "Binkadakatti Zoo",
+    "area": "Outskirts of Gadag",
+    "circuit": "Gadag city",
+    "tags": [
+     "zoo",
+     "family",
+     "Forest Department"
+    ],
+    "crowd": "Low to moderate",
+    "duration": "1-2 hours",
+    "overview": "A Forest Department zoological park on the edge of Gadag city, listed by Karnataka Tourism among the district's attractions.",
+    "whyFamous": "It is a family stop in the Gadag city area and is promoted alongside the nearby Kappatagudda hills.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "The Karnataka Tourism Gadag page gives only a one-line description, no timings or fees. Confirm opening days and tickets locally.",
+    "mapQuery": "Binkadakatti Zoo, Gadag, Karnataka",
+    "nearby": [
+     "veereshwara-punyashrama-gadag",
+     "trikuteshwara-temple-gadag"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "veereshwara-punyashrama-gadag",
+   "destinationId": "gadag-lakkundi",
+   "fields": {
+    "name": "Veereshwara Punyashrama",
+    "area": "Gadag city",
+    "circuit": "Gadag city",
+    "tags": [
+     "music",
+     "Hindustani",
+     "institution"
+    ],
+    "crowd": "Low; mainly of interest to music lovers",
+    "duration": "30-60 minutes",
+    "overview": "A music school for the visually impaired in Gadag, known for Hindustani classical music.",
+    "whyFamous": "The Wikipedia article on Gadag-Betageri says it was founded by the blind singer Ganayogi Panchakshara Gawai and later headed by Puttaraj Gawai, a Padma Bhushan recipient, until he died in late 2010.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "It is a working institution rather than a sightseeing site; ask before visiting and respect the students. Sources: Karnataka Tourism Gadag page and the Wikipedia article on Gadag-Betageri. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Veereshwara Punyashrama, Gadag, Karnataka",
+    "nearby": [
+     "trikuteshwara-temple-gadag",
+     "binkadakatti-zoo-gadag"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kasivisvesvara-temple-lakkundi",
+   "destinationId": "gadag-lakkundi",
+   "fields": {
+    "name": "Kasivisvesvara Temple, Lakkundi",
+    "area": "Lakkundi village, about 12 km from Gadag",
+    "circuit": "Lakkundi and Dambal",
+    "tags": [
+     "temple",
+     "Chalukya",
+     "ASI",
+     "Shiva",
+     "Surya"
+    ],
+    "crowd": "Low to moderate",
+    "duration": "1 hour",
+    "overview": "A twin-shrined Kalyana Chalukya temple at the southern end of Lakkundi village, with one sanctum for Shiva and a facing one for Surya sharing a hall. It is rich in miniature carved reliefs.",
+    "whyFamous": "Wikipedia calls it one of the best illustrations of the fully developed Kalyana Chalukya style, notable for combining the Nagara, Vesara and Dravida temple styles. Karnataka Tourism lists it as Kashi Vishweshwara Temple.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot. Karnataka Tourism says the Lakkundi Utsav is held in December or January.",
+    "notes": "The Lakkundi village article says the major temples are maintained by the Archaeological Survey of India. A dig at another Lakkundi temple (Kote Veerabhadraswamy) began in January 2026 per Wikipedia; check locally whether any area is fenced. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Kasivisvesvara Temple, Lakkundi, Karnataka",
+    "nearby": [
+     "brahma-jinalaya-lakkundi",
+     "manikeshwara-temple-lakkundi",
+     "lakkundi-stepwells",
+     "lakkundi-museum"
+    ],
+    "history": "The Wikipedia article says the temple is generally dated between the early 11th and mid 12th century. Dhaky and Meister date the present building to 1020-1030 CE, Adam Hardy says it was complete before 1087 CE, and Ajay Sinha suggests about 1075 CE. It has two sanctums, the larger for Shiva facing east and the smaller for Surya, joined by a ranga-mandapa and a gudha-mandapa on a moulded platform. The article rejects the old idea that the Cholas damaged it and it was rebuilt in the 12th century.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kasivisvesvara_Temple,_Lakkundi"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Kasivisvesvara_temple,_Lakkundi,_Karnataka_India_-_12.jpg",
+     "caption": "Kasivisvesvara temple, Lakkundi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Kasivisvesvara_temple,_Lakkundi,_Karnataka_India_-_32.jpg",
+     "caption": "Carved walls of the Kasivisvesvara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Kasivisvesvara_temple,_Lakkundi,_Karnataka_India_-_30.jpg",
+     "caption": "Tower detail, Kasivisvesvara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Kasivisvesvara_temple,_Lakkundi,_Karnataka_India_-_08.jpg",
+     "caption": "Lathe-turned pillars inside the Kasivisvesvara temple"
+    }
+   ]
+  },
+  {
+   "id": "brahma-jinalaya-lakkundi",
+   "destinationId": "gadag-lakkundi",
+   "fields": {
+    "name": "Brahma Jinalaya, Lakkundi",
+    "area": "Southwest Lakkundi",
+    "circuit": "Lakkundi and Dambal",
+    "tags": [
+     "temple",
+     "Jain",
+     "Chalukya",
+     "ASI"
+    ],
+    "crowd": "Low",
+    "duration": "45 minutes",
+    "overview": "The largest Jain temple of Lakkundi and its oldest major temple, dedicated to Neminatha. Inside the hall are carved figures of Tirthankaras, Brahma and Saraswati.",
+    "whyFamous": "Wikipedia says it is the oldest major Jain temple in the region, built in the early 11th century by Attimabbe, and that the Archaeological Survey of India lists it as a must-see heritage site.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Brahma Jinalaya, Lakkundi, Karnataka",
+    "nearby": [
+     "kasivisvesvara-temple-lakkundi",
+     "manikeshwara-temple-lakkundi",
+     "lakkundi-stepwells",
+     "lakkundi-museum"
+    ],
+    "history": "The Wikipedia article says the temple was built in 1007 CE by Attimabbe, wife of the general Nagadeva, who served Taila II and Satyashraya Irivabedanga. It faces east, has a mukha-mandapa, a closed hall and a three-storeyed vimana, and an open hall of 32 pillars and pilasters. It was ruined in the wars of the 13th century and found by Henry Cousens occupied by bats with a beheaded Mahavira statue outside; it has since been cleaned and restored. In 1191 CE the Hoysala king Veera Ballala II made the town an important garrison.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Brahma_Jinalaya,_Lakkundi"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Brahma_Jinalaya_temple,_Lakkundi,_Karnataka_India_-_13.jpg",
+     "caption": "Brahma Jinalaya, Lakkundi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Brahma_Jinalaya_temple,_Lakkundi,_Karnataka_India_-_10.jpg",
+     "caption": "Brahma Jinalaya seen from the side"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Brahma_Jinalaya_temple,_Lakkundi,_Karnataka_India_-_21.jpg",
+     "caption": "Pillared hall of the Brahma Jinalaya"
+    }
+   ]
+  },
+  {
+   "id": "manikeshwara-temple-lakkundi",
+   "destinationId": "gadag-lakkundi",
+   "fields": {
+    "name": "Manikeshwara Temple, Lakkundi",
+    "area": "Lakkundi village",
+    "circuit": "Lakkundi and Dambal",
+    "tags": [
+     "temple",
+     "Chalukya"
+    ],
+    "crowd": "Low",
+    "duration": "20-30 minutes",
+    "overview": "One of the named major temples of Lakkundi. Fetched pages give no description of its form.",
+    "whyFamous": "It is part of the cluster of about 50 temples and ruins that make Lakkundi important for the study of Kalyana Chalukya architecture.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "The Wikipedia article on Lakkundi names the Manikeshwara temple among the major temples; no further facts were found, so no history is given. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Manikeshwara Temple, Lakkundi, Karnataka",
+    "nearby": [
+     "kasivisvesvara-temple-lakkundi",
+     "brahma-jinalaya-lakkundi",
+     "lakkundi-stepwells",
+     "lakkundi-museum"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_12th_century_Manikeshwara_temple,_Lakkundi,_Karnataka_India_-_26.jpg",
+     "caption": "Manikeshwara temple, Lakkundi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_12th_century_Manikeshwara_temple,_Lakkundi,_Karnataka_India_-_11.jpg",
+     "caption": "Wall of the Manikeshwara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_12th_century_Manikeshwara_temple,_Lakkundi,_Karnataka_India_-_02.jpg",
+     "caption": "Porch of the Manikeshwara temple"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "lakkundi-stepwells",
+   "destinationId": "gadag-lakkundi",
+   "fields": {
+    "name": "Lakkundi Stepwells (Musukina Bavi and others)",
+    "area": "Lakkundi village",
+    "circuit": "Lakkundi and Dambal",
+    "tags": [
+     "stepwell",
+     "heritage",
+     "Chalukya"
+    ],
+    "crowd": "Low",
+    "duration": "30-45 minutes",
+    "overview": "Lakkundi's stepped tanks, artistically built with small canopied niches holding lingas. The Chateer Bavi, Kanne Bavi and Musukina Bavi are named as the most significant.",
+    "whyFamous": "Wikipedia says Lakkundi has 101 stepwells, some serving as temple tanks, and lists these three as architecturally significant and popular for their carvings. Karnataka Tourism names Musukina Bavi.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "Wikipedia's wording for the count is '101 of them to be exact'; treat it as a source claim. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Musukina Bavi, Lakkundi, Karnataka",
+    "nearby": [
+     "kasivisvesvara-temple-lakkundi",
+     "brahma-jinalaya-lakkundi",
+     "manikeshwara-temple-lakkundi",
+     "lakkundi-museum"
+    ],
+    "history": "The Wikipedia article on Lakkundi says the earliest surviving inscription (790 CE) was found on a stone slab near the Kanner Bhanvi stepwell, where washermen were using it, and that inscriptions record gifts of stepwells for the public and pilgrims.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Lakkundi"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "lakkundi-museum",
+   "destinationId": "gadag-lakkundi",
+   "fields": {
+    "name": "Lakkundi Sculpture Gallery (ASI Museum)",
+    "area": "Lakkundi village",
+    "circuit": "Lakkundi and Dambal",
+    "tags": [
+     "museum",
+     "sculpture",
+     "ASI"
+    ],
+    "crowd": "Low",
+    "duration": "30 minutes",
+    "overview": "A sculpture gallery in Lakkundi maintained by the Archaeological Survey of India, displaying carvings recovered from the village's ruins.",
+    "whyFamous": "The Wikipedia articles on Lakkundi and Gadag district mention it as the place where ruins and sculptures from the ruined temples are displayed.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "Wikipedia gives no timings or fees. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "ASI Museum, Lakkundi, Karnataka",
+    "nearby": [
+     "kasivisvesvara-temple-lakkundi",
+     "brahma-jinalaya-lakkundi",
+     "manikeshwara-temple-lakkundi",
+     "lakkundi-stepwells"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "doddabasappa-temple-dambal",
+   "destinationId": "gadag-lakkundi",
+   "fields": {
+    "name": "Doddabasappa Temple, Dambal",
+    "area": "Dambal, about 20 km from Gadag",
+    "circuit": "Lakkundi and Dambal",
+    "tags": [
+     "temple",
+     "Chalukya",
+     "star-shaped",
+     "Shiva"
+    ],
+    "crowd": "Low",
+    "duration": "45 minutes",
+    "overview": "A 12th-century Western Chalukya Shiva temple at Dambal with an unusual 24-pointed star-shaped plan, built of soapstone, and a seven-tiered tower that looks like a cogged wheel.",
+    "whyFamous": "Wikipedia calls it a Western Chalukyan architectural innovation and says the 24-pointed uninterrupted stellate plan is unique in Karnataka and Maharashtra.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "Dambal also has a recently found stepwell locals call Jappadbavi (Wikipedia). The Kappatagudda hill is described as very near Dambal. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Doddabasappa Temple, Dambal, Karnataka",
+    "nearby": [
+     "kasivisvesvara-temple-lakkundi",
+     "brahma-jinalaya-lakkundi"
+    ],
+    "history": "The Wikipedia article on the temple says it is a 12th-century Western Chalukya temple at Dambal, about 20 km southeast of Gadag, with a sanctum, a vestibule and a main hall, a south and an east porch, and a large Nandi in the eastern open hall. Inside the hall are an image of five-headed Brahma with his goose and two of Surya. The Dambal article adds that Dambal was a Buddhist centre as late as the 12th century, with an inscription of 1095 CE about a temple for the deity Tara.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Doddabasappa_Temple"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:12th_century_Dodda_Basappa_temple,_Dambal,_Karnataka_India_-_130.jpg",
+     "caption": "Dodda Basappa temple, Dambal"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:12th_century_Dodda_Basappa_temple,_Dambal,_Karnataka_India_-_133.jpg",
+     "caption": "Dodda Basappa temple across the lawn"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:12th_century_Dodda_Basappa_temple,_Dambal,_Karnataka_India_-_09.jpg",
+     "caption": "Nandi mantapa, Dodda Basappa temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:12th_century_Dodda_Basappa_temple,_Dambal,_Karnataka_India_-_128.jpg",
+     "caption": "Tower of the Dodda Basappa temple"
+    }
+   ]
+  },
+  {
+   "id": "hombal-shankaralinga-temple",
+   "destinationId": "gadag-lakkundi",
+   "fields": {
+    "name": "Hombal Shankaralinga Temple",
+    "area": "Hombal, about 12 km from Gadag",
+    "circuit": "Villages around Gadag",
+    "tags": [
+     "temple",
+     "village",
+     "Shiva"
+    ],
+    "crowd": "Low",
+    "duration": "30 minutes",
+    "overview": "Hombal is famous for its ancient Shankaralinga temple. Other temples in the village include Neelakantha, Durga, Yoginarayana and Anjaneya.",
+    "whyFamous": "The Wikipedia article on Hombal names the Shankaralinga temple as the village's best-known shrine, and the Gadag district article says the village is known for old temples.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "Wikipedia gives no date or builder. The village is also the hometown of the singer Bhimsen Joshi per the same article. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Shankaralinga Temple, Hombal, Gadag, Karnataka",
+    "nearby": [
+     "mulgund-temples",
+     "kotumachagi-someshwara-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "mulgund-temples",
+   "destinationId": "gadag-lakkundi",
+   "fields": {
+    "name": "Mulgund Temples (Siddheshwara, Shobhaneshwara, Nagareshwara and the hill Jain temple)",
+    "area": "Mulgund",
+    "circuit": "Villages around Gadag",
+    "tags": [
+     "temple",
+     "Jain",
+     "hill",
+     "village"
+    ],
+    "crowd": "Low",
+    "duration": "1 hour",
+    "overview": "Mulgund was the capital of the Mulgund-12 province. It is known for the old Siddheshwara, Shobhaneshwara and Nagareshwara temples and for a Chandranatha Jain temple on a hill that Wikipedia calls unique.",
+    "whyFamous": "A small heritage stop that adds Jain and Shaiva sites to a Gadag itinerary.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "The Wikipedia article on Mulgund gives names only; no dates, builders or visiting details were found, so none are stated. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Mulgund, Gadag district, Karnataka",
+    "nearby": [
+     "hombal-shankaralinga-temple",
+     "kotumachagi-someshwara-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "kotumachagi-someshwara-temple",
+   "destinationId": "gadag-lakkundi",
+   "fields": {
+    "name": "Kotumachagi Someshwara Temple",
+    "area": "Kotumachagi, about 23 km from Gadag",
+    "circuit": "Villages around Gadag",
+    "tags": [
+     "temple",
+     "Chalukya",
+     "village",
+     "literature"
+    ],
+    "crowd": "Low",
+    "duration": "30 minutes",
+    "overview": "A Chalukya-style Someshwara temple in the village of Kotumachagi, which is also known for a Durga Devi temple and a Sufi dargah.",
+    "whyFamous": "The poet Chamarasa, author of Prabhulingaleele, was born near here and local tradition says he took inspiration from Lord Someshwara.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "Source: Wikipedia articles on Kotumachagi and Gadag district. The date of the temple is not given. Festival processions are held at Yugadi, Dasara and Deepavali per Wikipedia; check locally. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Kotumachagi, Gadag district, Karnataka",
+    "nearby": [
+     "hombal-shankaralinga-temple",
+     "mulgund-temples"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "someshwara-temple-lakshmeshwar",
+   "destinationId": "lakshmeshwar-shirahatti",
+   "fields": {
+    "name": "Someshwara Temple Complex, Lakshmeshwar",
+    "area": "Lakshmeshwar town",
+    "circuit": "Lakshmeshwar",
+    "tags": [
+     "temple",
+     "Chalukya",
+     "Shiva",
+     "inscriptions",
+     "stepwell"
+    ],
+    "crowd": "Low to moderate",
+    "duration": "1-1.5 hours",
+    "overview": "A fort-like walled compound with three main entrances, a central Someshwara temple and many small Shiva shrines along the wall. A carved open stepwell lies behind the main temple and the complex holds over 50 inscriptions.",
+    "whyFamous": "Wikipedia calls it the most important monument of Lakshmeshwar and a fine specimen of Chalukya architecture. Local sources say it was originally a Jain temple.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "The Jain-origin statement is attributed to local sources in Wikipedia. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Someshwara Temple, Lakshmeshwar, Karnataka",
+    "nearby": [
+     "shankha-basadi-lakshmeshwar",
+     "ananthanatha-basadi-lakshmeshwar",
+     "jumma-masjid-lakshmeshwar",
+     "fakireshwar-math-shirahatti"
+    ],
+    "history": "The Wikipedia article on Lakshmeshwar says the complex dates to the 11th century, is surrounded by high granite walls, and has a garbhagriha, ardha-mandapa, navaranga and entrance porch. The Nandi and Shiva-Parvati images are called Saurashtra Someshwara because a devotee is said to have brought them from Saurashtra. Over 50 stone inscriptions are recorded. The town was historically called Puligere and was the capital of Puligere-300 under the Badami Chalukyas and later dynasties.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Lakshmeshwar"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Someshwara_temple,_Lakshmeswar,_Karnataka_India_-_04.jpg",
+     "caption": "Someshwara temple, Lakshmeshwar"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Someshwara_temple,_Lakshmeswar,_Karnataka_India_-_50.jpg",
+     "caption": "Tower of the Someshwara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Someshwara_temple,_Lakshmeswar,_Karnataka_India_-_106.jpg",
+     "caption": "Someshwara temple within its walled complex"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:11th_century_Someshwara_temple,_Lakshmeswar,_Karnataka_India_-_92.jpg",
+     "caption": "Carved ceiling panel, Someshwara temple"
+    }
+   ]
+  },
+  {
+   "id": "shankha-basadi-lakshmeshwar",
+   "destinationId": "lakshmeshwar-shirahatti",
+   "fields": {
+    "name": "Shankha Basadi, Lakshmeshwar",
+    "area": "Lakshmeshwar town",
+    "circuit": "Lakshmeshwar",
+    "tags": [
+     "Jain",
+     "basadi",
+     "Chalukya",
+     "Neminatha"
+    ],
+    "crowd": "Low",
+    "duration": "30-45 minutes",
+    "overview": "An ancient Jain temple dedicated to Neminatha, the 22nd Tirthankara, whose symbol is the conch (shankha). It has a miniature thousand-image Sahasrakuta Jinabimba.",
+    "whyFamous": "Wikipedia says it has an inscription of the reign of Pulakeshi II (609-642 CE) and that the poet Adikavi Pampa is said to have written the Adi Purana seated here.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Shankha Basadi, Lakshmeshwar, Karnataka",
+    "nearby": [
+     "someshwara-temple-lakshmeshwar",
+     "ananthanatha-basadi-lakshmeshwar",
+     "jumma-masjid-lakshmeshwar"
+    ],
+    "history": "The Wikipedia article on Lakshmeshwar says the earliest basadi is the Sankha Basadi, with an inscription dated to the reign of Pulakeshi II (609-642 CE) and a priesthood from the Deva-gana of Mula Sangha. It has a garbhagriha, ardhamandapa, mahamandapa and rangamandapa with three entrances, a diminutive chaturmukha structure with three figures on each face and a rekhanagara shikhara. The article says Jain temples at Lakshmeshwar date back to the 7th century CE.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Lakshmeshwar"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "ananthanatha-basadi-lakshmeshwar",
+   "destinationId": "lakshmeshwar-shirahatti",
+   "fields": {
+    "name": "Ananthanatha Basadi, Lakshmeshwar",
+    "area": "Middle of Lakshmeshwar town",
+    "circuit": "Lakshmeshwar",
+    "tags": [
+     "Jain",
+     "basadi",
+     "Chalukya"
+    ],
+    "crowd": "Low",
+    "duration": "20-30 minutes",
+    "overview": "A Jain temple in the middle of the town that Wikipedia gives as an example of the Chalukya style.",
+    "whyFamous": "Along with Shankha Basadi it is one of the two ancient Jain temples of Lakshmeshwar.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Ananthanatha Basadi, Lakshmeshwar, Karnataka",
+    "nearby": [
+     "someshwara-temple-lakshmeshwar",
+     "shankha-basadi-lakshmeshwar",
+     "jumma-masjid-lakshmeshwar"
+    ],
+    "history": "The Wikipedia article on Lakshmeshwar says the Ananthanatha Basadi was built in 1250 CE and stands in the middle of the town, in the Chalukya style of architecture.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Lakshmeshwar"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "jumma-masjid-lakshmeshwar",
+   "destinationId": "lakshmeshwar-shirahatti",
+   "fields": {
+    "name": "Jumma Masjid and Dargahs, Lakshmeshwar",
+    "area": "Lakshmeshwar town",
+    "circuit": "Lakshmeshwar",
+    "tags": [
+     "mosque",
+     "Adil Shahi",
+     "Indo-Saracenic",
+     "dargah"
+    ],
+    "crowd": "Low",
+    "duration": "30-45 minutes",
+    "overview": "A stone mosque of the Adil Shahi period with two tall minarets, a large semicircular dome and hanging stone chains in Dravidian style, beside the town's Sufi dargahs.",
+    "whyFamous": "Wikipedia says the mosque was built in 1617 by Syed Ankush Khan, the Bijapur general who held Lakshmeshwar as a jagir, and that it attracts many tourists.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "Wikipedia says the mosque comes under the Archaeological Survey of India; this is a single-source claim. Dress modestly at religious sites. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Jumma Masjid, Lakshmeshwar, Karnataka",
+    "nearby": [
+     "someshwara-temple-lakshmeshwar",
+     "shankha-basadi-lakshmeshwar",
+     "ananthanatha-basadi-lakshmeshwar"
+    ],
+    "history": "The Wikipedia article on Lakshmeshwar says that in the 16th-17th centuries the town was governed by Syed Ankush Khan under the Adil Shahi kingdom of Bijapur and the Jumma Masjid was built by him in 1617 in the Indo-Saracenic style. The Bade Nana dargah of Ankush Khan lies about 1 km from the KSRTC bus stand, and the dargah of Sulaiman Badshah Qadri (Doodh Nana) is also in the town.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Lakshmeshwar"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "fakireshwar-math-shirahatti",
+   "destinationId": "lakshmeshwar-shirahatti",
+   "fields": {
+    "name": "Fakireshwar Math, Shirahatti",
+    "area": "Shirahatti town",
+    "circuit": "Shirahatti and wildlife",
+    "tags": [
+     "math",
+     "pilgrimage",
+     "syncretic"
+    ],
+    "crowd": "Moderate; large crowds at festivals",
+    "duration": "45 minutes",
+    "overview": "Shri Jagadguru Fakireshwar Math is a well-known religious centre in Shirahatti, followed by both Hindus and Muslims.",
+    "whyFamous": "Wikipedia lists it as the town's place to visit.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "The Wikipedia article on Lakshmeshwar adds that Syed Ankush Khan granted land at Shirahatti and started the Fakir Swamy tradition, but the article on Shirahatti itself gives no further detail. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Fakireshwar Math, Shirahatti, Karnataka",
+    "nearby": [
+     "magadi-bird-sanctuary",
+     "kappatagudda-wildlife-sanctuary"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "magadi-bird-sanctuary",
+   "destinationId": "lakshmeshwar-shirahatti",
+   "fields": {
+    "name": "Magadi Bird Sanctuary (Magadi Tank)",
+    "area": "Magadi village, Shirahatti taluk",
+    "circuit": "Shirahatti and wildlife",
+    "tags": [
+     "birds",
+     "wetland",
+     "sanctuary",
+     "winter"
+    ],
+    "crowd": "Low",
+    "duration": "2-3 hours",
+    "overview": "A bird sanctuary on the Magadi tank, 26 km from Gadag on the Gadag-Bangalore road, 8 km from Shirahatti and 11 km from Lakshmeshwar. It covers 134 acres with a catchment of about 900 hectares.",
+    "whyFamous": "Bar-headed geese migrate to the wetland. Birds recorded include grey and purple heron, comb duck, oriental ibis, greater flamingo, black-winged stilt, painted stork, Eurasian spoonbill and ruddy shelduck.",
+    "bestTime": "Karnataka Tourism advises November to February for birdwatching.",
+    "notes": "Wikipedia notes that migratory birds such as the bar-headed goose can feed on crops. Bring binoculars; early morning is usually best. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Magadi Bird Sanctuary, Shirahatti, Gadag, Karnataka",
+    "nearby": [
+     "kappatagudda-wildlife-sanctuary",
+     "fakireshwar-math-shirahatti"
+    ],
+    "history": "The Wikipedia article on the sanctuary says the tank is controlled by the Department of Fisheries and the Magadi village panchayat. No history is given.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Magadi_Bird_Sanctuary"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kappatagudda-wildlife-sanctuary",
+   "destinationId": "lakshmeshwar-shirahatti",
+   "fields": {
+    "name": "Kappatagudda Wildlife Sanctuary",
+    "area": "Kappatagudda hills across Gadag, Mundargi and Shirahatti taluks",
+    "circuit": "Shirahatti and wildlife",
+    "tags": [
+     "wildlife",
+     "trek",
+     "hills",
+     "sanctuary"
+    ],
+    "crowd": "Low; trekkers at weekends",
+    "duration": "Half to full day",
+    "overview": "A 244.15 sq km sanctuary of dry deciduous hills formed in 2019 across Gadag, Mundargi and Shirahatti taluks. Karnataka Tourism promotes it as a recently declared hill range and an oxygen hub, with wind farms on the ridges.",
+    "whyFamous": "A SACON-WII study confirmed 18 mammal species including wolf, striped hyena, jungle and rusty-spotted cats, blackbuck, chinkara and four-horned antelope; over 180 bird species are recorded. A rare white-naped tit was seen in February 2025.",
+    "bestTime": "October to March for pleasant trekking weather; the monsoon makes tracks muddy.",
+    "notes": "Access: a search result summary of a Deccan Herald report says the forest department has trained 30 local youths as trekking guides, that dozens of trekkers go up at weekends and that some booking is online; the full article could not be fetched and no current fees or permit rules were found. Contact the Gadag forest office before going. Wikipedia mentions planned jungle lodges and safari facilities that may not exist yet. Dambal lies close by.",
+    "mapQuery": "Kappatagudda Wildlife Sanctuary, Gadag, Karnataka",
+    "nearby": [
+     "magadi-bird-sanctuary",
+     "fakireshwar-math-shirahatti"
+    ],
+    "history": "The Wikipedia article on the sanctuary says it was formed in 2019 and spans 244.15 sq km. It describes teak and acacia scrub vegetation and camera-trap surveys in 2025 that confirmed wolves, leopards and porcupines.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kappatagudda_Wildlife_Sanctuary"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "naragund-fort",
+   "destinationId": "naragund-ron",
+   "fields": {
+    "name": "Nargund Fort",
+    "area": "Hill in the centre of Nargund town",
+    "circuit": "Naragund and Ron",
+    "tags": [
+     "fort",
+     "Maratha",
+     "1857",
+     "hill"
+    ],
+    "crowd": "Low",
+    "duration": "1-1.5 hours",
+    "overview": "A ruined hill fort in the middle of Nargund, whose name comes from Nari Gundu, 'hillock of foxes'. It was planned with bare essentials such as a reservoir, ammunition store, a large well and watch towers.",
+    "whyFamous": "Wikipedia says Shivaji built it in 1674 and that Bhaskar Rao Bhave (Baba Saheb of Nargund) rose against the British in 1858.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "A web search summary says Shivaji built two forts around 1675, Nargund and Ramdurg; the Wikipedia date of 1674 is used here. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Nargund Fort, Nargund, Karnataka",
+    "nearby": [
+     "ron-temples",
+     "siddharudha-matha-ron",
+     "narayana-temple-naregal"
+    ],
+    "history": "The Wikipedia article says the fort was created by Chhatrapati Shivaji in 1674 and held by the Marathas for 15 years. Aurangzeb captured it in 1692 and the Marathas retook it under Ramrao Dadaji Bhave in 1705. Hyder Ali took it in 1778 and Tipu Sultan held it in 1784. Bhaskar Rao Bhave captured the Koppaldurg fort in 1858 but was betrayed and defeated and the British captured Nargund. The fort is now largely ruined.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Nargund"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biggest_Indian_National_Flag_hosted_on_Nargundh_Hill.JPG",
+     "caption": "Nargund hill and fort summit with the large flag"
+    }
+   ]
+  },
+  {
+   "id": "ron-temples",
+   "destinationId": "naragund-ron",
+   "fields": {
+    "name": "Ron Temples (Anantashayana, Somalingeshwara, Parshvanatha and others)",
+    "area": "Ron town",
+    "circuit": "Naragund and Ron",
+    "tags": [
+     "temples",
+     "Chalukya",
+     "Jain",
+     "heritage"
+    ],
+    "crowd": "Low",
+    "duration": "1-2 hours",
+    "overview": "Ron's historic monuments include the Anantashayana Gudi, Isvara Gudi, Isvara temple, Kala Gudi, Lokanatha temple, Mallikarjuna Gudi, Parsvanath Jain temple and Somalingeshwara temple.",
+    "whyFamous": "Wikipedia places Ron among the towns, with Lakkundi and Sudi, that flourished culturally under the Kalyana Chalukyas between the 11th and 13th centuries.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "Names are taken from the Gadag district Wikipedia article; no individual dates or descriptions were found, so none are stated. A search summary says local tradition links the temples to Dronacharya; not verified. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Ron, Gadag district, Karnataka",
+    "nearby": [
+     "naragund-fort",
+     "siddharudha-matha-ron",
+     "narayana-temple-naregal"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "siddharudha-matha-ron",
+   "destinationId": "naragund-ron",
+   "fields": {
+    "name": "Siddharudha Matha, Ron",
+    "area": "Ron town",
+    "circuit": "Naragund and Ron",
+    "tags": [
+     "math",
+     "pilgrimage",
+     "festival"
+    ],
+    "crowd": "Moderate; very large crowds at the festival",
+    "duration": "45 minutes",
+    "overview": "A well-known temple and matha at Ron dedicated to Siddharudha Swami.",
+    "whyFamous": "On the eve of Ramanavami, his birth anniversary, the temple's carved car is pulled, and annadana is offered to thousands of devotees; a seven-day saptaha is held.",
+    "bestTime": "Around Ramanavami (March-April) for the festival; otherwise october to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "Source: Wikipedia article on Ron. Festival dates change each year; check locally. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Siddharudha Matha, Ron, Karnataka",
+    "nearby": [
+     "ron-temples",
+     "narayana-temple-naregal",
+     "naragund-fort"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "narayana-temple-naregal",
+   "destinationId": "naragund-ron",
+   "fields": {
+    "name": "Narayana Temple and Padmabbarasi Basadi, Naregal",
+    "area": "Naregal village, about 28 km from Gadag",
+    "circuit": "Naragund and Ron",
+    "tags": [
+     "temple",
+     "Rashtrakuta",
+     "Jain",
+     "village"
+    ],
+    "crowd": "Very low",
+    "duration": "45 minutes",
+    "overview": "Naregal has a Narayana temple that Wikipedia calls the biggest Rashtrakuta temple in Karnataka, and a Jain Padmabbarasi Basadi with a Dravidian-style tower.",
+    "whyFamous": "The Narayana temple is dated to the time of Krishna III, which makes it one of the oldest temples in the district.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "Naregal is a small village; no visiting facilities are described. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Narayana Temple, Naregal, Gadag district, Karnataka",
+    "nearby": [
+     "ron-temples",
+     "siddharudha-matha-ron",
+     "naragund-fort"
+    ],
+    "history": "The Wikipedia article on Naregal says the Narayana temple was built in the time of Krishna III by Padmabbarasi, queen of the Ganga Permadi Bhutayya, in 950 CE. The Padmabbarasi Basadi has a Dravidian shikhara over a square main sanctum for a Jina, and two rectangular sanctums with pedestals with twenty-four holes for Tirthankara images. Naregal is about 27 km from Gajendragad and 28 km from Gadag.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Naregal,_Gadag"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "belavanaki-veerabhadra",
+   "destinationId": "naragund-ron",
+   "fields": {
+    "name": "Belavanaki Veerabhadra Statue",
+    "area": "Belavanaki village, about 33 km from Gadag",
+    "circuit": "Naragund and Ron",
+    "tags": [
+     "sculpture",
+     "village",
+     "Veerabhadra"
+    ],
+    "crowd": "Very low",
+    "duration": "20-30 minutes",
+    "overview": "A village in Ron taluk known for its statue of Veerabhadra, described as the best sculpture of its kind in Karnataka in recent times.",
+    "whyFamous": "Wikipedia cites the Dharwad District Gazetteer for the Veerabhadra sculpture, and says the village name comes from the old region of Belvola-300.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "The Gadag district and Belavanaki Wikipedia articles give no visiting details. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Belavanaki, Ron taluk, Gadag district, Karnataka",
+    "nearby": [
+     "ron-temples",
+     "narayana-temple-naregal"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "gajendragad-fort",
+   "destinationId": "gajendragad-sudi",
+   "fields": {
+    "name": "Gajendragad Fort",
+    "area": "Hill above Gajendragad town",
+    "circuit": "Gajendragad",
+    "tags": [
+     "fort",
+     "hill",
+     "Maratha",
+     "views"
+    ],
+    "crowd": "Low",
+    "duration": "1.5-2 hours",
+    "overview": "A hill fort above Gajendragad, about 55 km from Gadag. Karnataka Tourism lists ramparts with panoramic views, watchtowers, tunnels, hidden passages and the Kalakaleshwara temple inside the fort, with Shastri Lake nearby.",
+    "whyFamous": "Wikipedia says the name comes from the Sanskrit words for elephant (gaja) and fort, and that the fort and town were built and renewed by Shivaji.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "Karnataka Tourism lists timings of 9 AM to 3 PM and no entry fee information; check locally. Wear sturdy shoes and carry water, as it advises. Ugadi night is associated with a local legend at the Kalakaleshwara temple (see that entry).",
+    "mapQuery": "Gajendragad Fort, Gajendragad, Karnataka",
+    "nearby": [
+     "kalakaleshwara-temple-gajendragad",
+     "sudi-twin-towered-temple"
+    ],
+    "history": "The Wikipedia article on Gajendragad says the fort and town were built and renewed by Shivaji and that the Treaty of Gajendragad concluded the 1786-87 conflict of Tipu Sultan with the Marathas and the Nizam. The Ghorpade family of Gajendragad descend from Vallabhasinha. Karnataka Tourism links the fort to the Maratha and Chalukya eras.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gajendragad"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gajendragad_Fort_Entrance.JPG",
+     "caption": "Gate of Gajendragad Fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gajendragad_Fort_side_view.JPG",
+     "caption": "Gajendragad Fort side view"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gajendragad_Fort_photo_1.jpg",
+     "caption": "Hill below Gajendragad Fort"
+    }
+   ]
+  },
+  {
+   "id": "kalakaleshwara-temple-gajendragad",
+   "destinationId": "gajendragad-sudi",
+   "fields": {
+    "name": "Kalakaleshwara Temple, Gajendragad",
+    "area": "Hillside at Gajendragad",
+    "circuit": "Gajendragad",
+    "tags": [
+     "temple",
+     "Shiva",
+     "pilgrimage",
+     "hill"
+    ],
+    "crowd": "Moderate; busy during festivals",
+    "duration": "1 hour",
+    "overview": "A Shiva temple tucked into a hill at Gajendragad, reached by large steps. It is a traditional temple with a self-manifested lingam, a Veerabhadra shrine in the same premises and a small tank called Antharagange just outside.",
+    "whyFamous": "Wikipedia calls Gajendragad a pilgrimage destination because of this temple, known as the Dakshina Kashi. The tank is said to flow all year even in summer.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "Wikipedia records a local legend that on the night of Ugadi the priest leaves a limewash solution, a brush and a hookah in the temple and that by morning it appears painted; treat it as folklore. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Kalakaleshwara Temple, Gajendragad, Karnataka",
+    "nearby": [
+     "gajendragad-fort",
+     "sudi-twin-towered-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gajendragad_Kalkaleshwara_temple_3.jpg",
+     "caption": "Kalakaleshwara temple under the rock face, Gajendragad"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gajendragad_Kalkaleshwara_infront_of_temple_nature_1.jpg",
+     "caption": "Deepastambha towers near the Kalakaleshwara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gajendragad_Car_festival_Kalakaleshwara_01.jpg",
+     "caption": "Car festival at the Kalakaleshwara temple"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "sudi-twin-towered-temple",
+   "destinationId": "gajendragad-sudi",
+   "fields": {
+    "name": "Sudi Twin-Towered Shiva Temple (Jodu Kalasa)",
+    "area": "Sudi village, 12 km from Gajendragad",
+    "circuit": "Sudi",
+    "tags": [
+     "temple",
+     "Chalukya",
+     "twin tower",
+     "ASI"
+    ],
+    "crowd": "Very low",
+    "duration": "45 minutes",
+    "overview": "A later Chalukya temple at Sudi with two vimanas (twin towers), listed by Wikipedia as a rare stone-carved monument of the village.",
+    "whyFamous": "Sudi was an important Kalyani Chalukya town and mint around 1000 CE and Wikipedia says its structures were neglected for long before the Archaeological Survey took notice.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "Wikipedia also lists a Ganapati statue, a Nandi statue in a mantapa, a large lingam and a tower (hude) at Sudi. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Twin Towered Temple, Sudi, Gadag, Karnataka",
+    "nearby": [
+     "sudi-mallikarjuna-temple",
+     "sudi-nagakunda",
+     "sudi-chidambareshwara-shiva-statue",
+     "gajendragad-fort"
+    ],
+    "history": "The Wikipedia article on Sudi says it is about 12 km from Gajendragad, 30 km from Badami and 3 km from the Itagi Bhimambika temple. It dates the twin-towered Shiva temple to before 1059-60, built by general Nagadeva who administered Sudi, and says Sudi was the Kalyani Chalukya capital in about 1100 CE with a mint. A Sudi inscription of 1050 CE records the ministers granting the merchants renewal of their corporate constitution.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Sudi,_India"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sudi_twin_tower_shiva_temple_1.jpg",
+     "caption": "Twin-towered temple, Sudi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sudi_twin_tower_temple_01.jpg",
+     "caption": "Sudi twin-tower temple, close view"
+    }
+   ]
+  },
+  {
+   "id": "sudi-mallikarjuna-temple",
+   "destinationId": "gajendragad-sudi",
+   "fields": {
+    "name": "Mallikarjuna Temple, Sudi",
+    "area": "Sudi village",
+    "circuit": "Sudi",
+    "tags": [
+     "temple",
+     "Chalukya"
+    ],
+    "crowd": "Very low",
+    "duration": "30 minutes",
+    "overview": "A later Chalukya (Kalyani Chalukya) temple at Sudi dated to 1054 and founded under the princess Akkadevi, governor of Sudi.",
+    "whyFamous": "It is one of the stone monuments that make Sudi the district's quiet counterpart to Lakkundi.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "Source: Wikipedia article on Sudi (date and founder as stated there). Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Mallikarjuna Temple, Sudi, Gadag, Karnataka",
+    "nearby": [
+     "sudi-twin-towered-temple",
+     "sudi-nagakunda",
+     "sudi-chidambareshwara-shiva-statue"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sudi_Mallikarjuna_temple_1.jpg",
+     "caption": "Mallikarjuna temple, Sudi"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "sudi-nagakunda",
+   "destinationId": "gajendragad-sudi",
+   "fields": {
+    "name": "Nagakunda Stepped Tank, Sudi",
+    "area": "Sudi village",
+    "circuit": "Sudi",
+    "tags": [
+     "stepwell",
+     "tank",
+     "carved"
+    ],
+    "crowd": "Very low",
+    "duration": "20-30 minutes",
+    "overview": "Nagakunda, 'king cobra tank', is a large stone-built temple tank at Sudi with carved inner walls.",
+    "whyFamous": "Wikipedia describes it as a carved temple tank in need of conservation.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "Wikipedia's Sudi article says it is neglected and needs conservation, so expect poor upkeep. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Nagakunda, Sudi, Gadag, Karnataka",
+    "nearby": [
+     "sudi-twin-towered-temple",
+     "sudi-mallikarjuna-temple",
+     "sudi-chidambareshwara-shiva-statue"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sudi_Nagakunda.jpg",
+     "caption": "Nagakunda stepped tank, Sudi"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "sudi-chidambareshwara-shiva-statue",
+   "destinationId": "gajendragad-sudi",
+   "fields": {
+    "name": "Chidambareshwara Temple and 29-ft Shiva Statue, Sudi",
+    "area": "Sudi village",
+    "circuit": "Sudi",
+    "tags": [
+     "temple",
+     "statue",
+     "Shiva"
+    ],
+    "crowd": "Low to moderate",
+    "duration": "20-30 minutes",
+    "overview": "A Shiva temple at Sudi with a 29-ft standing Shiva statue beside it, described by Wikipedia as rare in India.",
+    "whyFamous": "The statue was inaugurated by Vishwesha Tirtharu of the Pejawara Matha, Udupi, according to Wikipedia.",
+    "bestTime": "October to March is the comfortable season (Karnataka Tourism lists October to March for Gadag); summers are hot.",
+    "notes": "Source: Wikipedia article on Sudi; no date given for the statue. Timings, fees and access are not confirmed by an official 2026 source; check locally before you go.",
+    "mapQuery": "Chidambareshwara Temple, Sudi, Gadag, Karnataka",
+    "nearby": [
+     "sudi-twin-towered-temple",
+     "sudi-mallikarjuna-temple",
+     "sudi-nagakunda"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  }
+ ]
+}
