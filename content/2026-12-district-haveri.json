@@ -1,0 +1,924 @@
+{
+ "destinations": [
+  {
+   "id": "haveri-kaginele",
+   "fields": {
+    "name": "Haveri, Galaganatha and Kaginele",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Haveri",
+    "tagline": "Chalukya temples on the Tungabhadra, Kanaka Dasa country and the Byadgi chilli town",
+    "summary": "The south-centre of Haveri district around the district town: the Siddheshwara temple in Haveri, the Galageshwara temple at Galaganatha by the Tungabhadra, the Havanur fair temple, Kaginele and its Kanaka Dasa shrines, the Kantesha temple at Kadaramandalagi and the Byadgi chilli market.",
+    "bestTime": "October to March is the most comfortable season; the district is hot in summer.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Haveri_district"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galageshvara_temple_(early_11th_century)_at_Galaganatha_temple,_Haveri_district,_Karnataka.JPG",
+    "caption": "Galageshwara temple, Galaganatha"
+   }
+  },
+  {
+   "id": "bankapura-shiggaon",
+   "fields": {
+    "name": "Bankapura, Shiggaon and Savanur",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Haveri",
+    "tagline": "A ruined Kadamba-to-Tipu fort with 1,000 peafowl, a Sufi poet's shrine and Indian baobabs",
+    "summary": "The northern part of the district along the national highway: Bankapura fort with its 66-pillared Nagareshwara temple and peacock sanctuary, Bada (Kanaka Dasa's birthplace), the Utsav Rock Garden, the Shishunala Sharif shrine and, further east, Savanur with its baobabs and the Satyabodha Tirtha brindavana.",
+    "bestTime": "October to March is the most comfortable season; the district is hot in summer.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bankapura"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Top_view_of_the_Nagareshvara_temple_at_Bankapura,_built_by_the_Kalyani_(Western)_Chalukyas_of_Karnataka.JPG",
+    "caption": "Nagareshvara temple, Bankapura"
+   }
+  },
+  {
+   "id": "hangal",
+   "fields": {
+    "name": "Hangal",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Haveri",
+    "tagline": "Kadamba and Kalyani Chalukya capital with the Tarakeshwara temple and a fort of Jain and Veerabhadra shrines",
+    "summary": "Hangal, about 40 km from Haveri, was once the seat of a Kadamba feudatory and later held by the Kalyani Chalukyas and Hoysalas. Its temples include the large Tarakeshwara, the Hoysala-style Billeshwara and the temples inside the fort.",
+    "bestTime": "October to March is the most comfortable season; the district is hot in summer.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hangal"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hangal_Tarakeshwara_temple_half_(back).jpg",
+    "caption": "Tarakeshwara temple, Hangal"
+   }
+  },
+  {
+   "id": "ranebennur-hirekerur",
+   "fields": {
+    "name": "Ranebennur, Hirekerur and Rattihalli",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Haveri",
+    "tagline": "Blackbuck scrubland, a hill-top fair temple and poet Sarvajna's country",
+    "summary": "The south and west of the district: the Ranebennur blackbuck sanctuary, Devaragudda hill and the Mukteshwara temple at Chaudayyadanapura around Ranebennur, and Hirekerur taluk with Abalur (birthplace of Sarvajna), the Kadambeshwara temple at Rattihalli and Hirekerur lake.",
+    "bestTime": "October to March is the most comfortable season; the district is hot in summer.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ranebennur"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Profile_of_the_Mukteshvara_temple_at_Cauḍadānapura,_Haveri_district,_Karnataka.JPG",
+    "caption": "Mukteshvara temple, Chaudayyadanapura"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "siddheshwara-temple-haveri",
+   "destinationId": "haveri-kaginele",
+   "fields": {
+    "name": "Siddheshwara Temple",
+    "area": "Haveri town",
+    "circuit": "Haveri and Tungabhadra",
+    "tags": [
+     "temple",
+     "Western Chalukya",
+     "ASI-listed",
+     "heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A soapstone Shiva temple at the east end of Haveri town, locally called Purada Siddeshwara. It is known for the many loose sculptures of deities kept inside and for facing west rather than east.",
+    "whyFamous": "Wikipedia calls it an ornate example of 12th-century Western Chalukyan art. Inscriptions suggest the first consecration was in the late 11th century. The hall holds sculptures of Uma Maheshvara, Vishnu and Lakshmi, Surya, Naga and Nagini, Ganapati and Kartikeya. The whole basement has sunk by a few feet, so you step down into the open mantapa.",
+    "bestTime": "October to March is the most comfortable season; summers in this part of north Karnataka are hot.",
+    "history": "Haveri was originally called Nalapuri according to inscriptions, and one of the oldest agraharas (places of learning) in Karnataka; a record of 1067 CE grants the village to 400 Brahmins. The temple plan is a standard 11th-century Chalukyan one with Dravida articulation plus 12th-century additions such as aedicules and miniature towers on pilasters. Historians are unsure which faith it was first built for: a Surya image on the east wall hints at a Vaishnava origin, while a Shiva slab above the hall roof points to Shaiva use. It is now a Shaiva temple.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Siddhesvara_Temple",
+    "notes": "It lists on the district tourism page (haveri.nic.in) as Siddhesvara Temple. Opening hours and entry rules are not stated on the sources used: check locally before you go.",
+    "mapQuery": "Siddheshwara Temple, Haveri, Karnataka",
+    "nearby": [
+     "galageshwara-temple-galaganatha",
+     "havanur-adishakti-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Open_mantapa_facing_sanctum_in_the_Siddhesvara_temple_at_Haveri.jpg",
+     "caption": "Open mantapa facing the sanctum"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siddhesvara_Temple_at_Haveri_01.jpg",
+     "caption": "The temple from the side"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siddheswara_Temple_Main_Sanctum_Haveri.jpg",
+     "caption": "The tower above the hall"
+    }
+   ]
+  },
+  {
+   "id": "galageshwara-temple-galaganatha",
+   "destinationId": "haveri-kaginele",
+   "fields": {
+    "name": "Galageshwara Temple, Galaganatha",
+    "area": "Galaganatha, near Haveri",
+    "circuit": "Haveri and Tungabhadra",
+    "tags": [
+     "temple",
+     "Western Chalukya",
+     "river",
+     "heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A large Shiva temple in the village of Galaganatha, on the bank of the Tungabhadra river where the Tunga and Varada rivers are said to join. The village was formerly called Palluni.",
+    "whyFamous": "Wikipedia describes a huge Shiva linga (called Sparsha linga) in a closed hall, an unusual pyramidal basement, a large open hall and a tower decorated with plain elements. The back wall panels of the hall have fine carving and niches hold figures including Ganesha.",
+    "bestTime": "October to March is the most comfortable season; summers in this part of north Karnataka are hot.",
+    "history": "The temple is of the Western Chalukya period, built around the 11th century. A large inscription slab in the open hall dates from 1080 CE and records a grant to the god Galageshwar. Another Chalukya inscription of King Vikramaditya from Galaganath names a musician, Mokhari Barmmayya, titled as skilled in 32 ragas. Wikipedia adds that Sri Venkatesh Galaganath, known as the Kadambari Pitamaha, worshipped at this temple and wrote his novels in its premises.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Galaganatha",
+    "notes": "Listed on the district tourism page as Galageshwar Temple. The river here can be high in the monsoon: check locally. Opening hours and entry rules are not stated on the sources used: check locally before you go.",
+    "mapQuery": "Galageshwara Temple, Galaganatha, Haveri",
+    "nearby": [
+     "siddheshwara-temple-haveri",
+     "havanur-adishakti-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galageshvara_temple_(early_11th_century)_at_Galaganatha_temple,_Haveri_district,_Karnataka.JPG",
+     "caption": "The Galageshwara temple tower"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Open_mantapa_facing_sanctum_at_the_Galageshvara_temple_at_Galaganatha,_Karnataka.JPG",
+     "caption": "Open mantapa facing the sanctum"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galagantha_Temple_Galanatha.jpg",
+     "caption": "The temple and its open hall"
+    }
+   ]
+  },
+  {
+   "id": "havanur-adishakti-temple",
+   "destinationId": "haveri-kaginele",
+   "fields": {
+    "name": "Havanur Adishakti Temple",
+    "area": "Havanur, Haveri taluk",
+    "circuit": "Haveri and Tungabhadra",
+    "tags": [
+     "temple",
+     "fair",
+     "Tungabhadra",
+     "pilgrimage"
+    ],
+    "crowd": "Very busy during the annual fair",
+    "duration": "1 hour",
+    "overview": "Havanur is a village on the Tungabhadra in Haveri taluk, known for its Adishakti (Dymavva Devi) temple. A second shrine in the village is dedicated to Mhalasa Martand Bhairava, called Yelu Koti.",
+    "whyFamous": "Wikipedia says the Adishakti fair, held once a year, is a very well known fair in the district. Martand Bhairava is worshipped across castes including Muslims, and in a January fair a monk climbs a wooden mast and gives a prophecy about the year's crops.",
+    "bestTime": "Visit during the annual fairs for the full experience (the exact dates are not given in the source: check locally); at other times it is a quiet village temple.",
+    "history": "The source says the goddess's idol arrived in a box with a golden-threaded saree more than 150 years ago and is displayed on an open pedestal only one day a year. The village name is explained as either from many snakes found there in the Puranas or from Havana (sacrifice). This is local tradition as recorded on Wikipedia, not verified history.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Havanur",
+    "notes": "Thin entry: the only source is a Wikipedia village article and a Kannada web search snippet; the fair dates were not confirmed. Check locally. Photography claims in the article are tradition, not fact.",
+    "mapQuery": "Havanur Adishakti temple, Haveri",
+    "nearby": [
+     "galageshwara-temple-galaganatha",
+     "siddheshwara-temple-haveri"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kaginele-kanaka-gurupeetha",
+   "destinationId": "haveri-kaginele",
+   "fields": {
+    "name": "Kaginele Kanaka Gurupeetha",
+    "area": "Kaginele, Byadgi taluk",
+    "circuit": "Kaginele and Byadgi",
+    "tags": [
+     "pilgrimage",
+     "Kanakadasa",
+     "Haridasa",
+     "temple"
+    ],
+    "crowd": "Busy on festival days",
+    "duration": "1 hour",
+    "overview": "A modern spiritual centre in Kaginele, the village linked with the saint-poet Kanaka Dasa. The Kanaka Guru Peetha was built after the state government decided in 2004 to protect his works and monuments.",
+    "whyFamous": "Kaginele is famous for Kanaka Dasa and is venerated especially by the Kuruba Gowda community. In 2004 the state set up the Kaginele Development Authority, and in 2005 Beerendra Swamiji organised a function to develop Kaginele as a Maha Samstana, leading to the Kanakadas Kaginele Kshetra, a spiritual centre with an educational institute for poor local children.",
+    "bestTime": "October to March is the most comfortable season; summers in this part of north Karnataka are hot.",
+    "history": "Kanaka Dasa (1509 to 1606) was a Haridasa saint, poet and composer of Dvaita tradition, born in Baada village near Bankapura. Kaginele is the village most associated with him and its Keshava temple is dedicated to his family god.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kaginele",
+    "notes": "Kaginele is 13 km from Haveri and 15 km from Byadgi. The architecture is described as similar to most temples in the state, with sculpted figures. Opening hours and entry rules are not stated on the sources used: check locally before you go.",
+    "mapQuery": "Kaginele Kanaka Gurupeetha, Haveri",
+    "nearby": [
+     "kaginele-adikeshava-temple",
+     "byadgi-chilli-market",
+     "kadaramandalagi-kantesha-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kaginele-adikeshava-temple",
+   "destinationId": "haveri-kaginele",
+   "fields": {
+    "name": "Kaginele Adikeshava Temple",
+    "area": "Kaginele, Byadgi taluk",
+    "circuit": "Kaginele and Byadgi",
+    "tags": [
+     "temple",
+     "Vishnu",
+     "Kanakadasa"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A Krishna (Keshava) temple in Kaginele, dedicated to the family god of Kanaka Dasa. It holds a statue of the saint.",
+    "whyFamous": "Wikipedia says the Keshava temple at Kaginele was the Kanaka Dasa family deity and contains his statue.",
+    "bestTime": "October to March is the most comfortable season; summers in this part of north Karnataka are hot.",
+    "history": "Kanaka Dasa, a Haridasa poet and reformer, is the subject of the village's fame; see the Kanaka Gurupeetha entry. The temple's date is not given in the sources used, so none is stated here.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kaginele",
+    "notes": "Thin entry: Wikipedia names the Keshava temple but gives no date or architectural detail. It is also on the district tourism list as Kaginele temples. Opening hours and entry rules are not stated on the sources used: check locally before you go.",
+    "mapQuery": "Adikeshava Temple, Kaginele, Haveri",
+    "nearby": [
+     "kaginele-kanaka-gurupeetha",
+     "byadgi-chilli-market",
+     "kadaramandalagi-kantesha-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "byadgi-chilli-market",
+   "destinationId": "haveri-kaginele",
+   "fields": {
+    "name": "Byadgi Chilli Market (APMC)",
+    "area": "Byadgi town",
+    "circuit": "Kaginele and Byadgi",
+    "tags": [
+     "market",
+     "spice",
+     "chilli",
+     "GI-tagged"
+    ],
+    "crowd": "Very busy in season",
+    "duration": "1 to 2 hours",
+    "overview": "Byadgi is the town behind the long red Byadgi chilli, and its APMC (agricultural market) yard is where the chilli is traded, mainly between about November and May.",
+    "whyFamous": "The Byadgi chilli received a Geographical Indication in February 2011. Wikipedia describes two types: the small plump dabbi and the thin, long kaddi. It is valued for deep red colour and is milder than many chillies. The Byadgi APMC market draws traders from Karnataka and Andhra Pradesh.",
+    "bestTime": "The market is busiest between November and May, when the dried chilli arrives. The plant harvest runs from January to May.",
+    "history": "The chilli earned its GI (tag number 129) in February 2011 and is grown mainly around Byadgi town. Wikipedia's Byadgi article describes the town as an agricultural business centre known for the long red chilli.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Byadagi_chilli",
+    "notes": "This is a working trade yard, not a tourist site; visiting is possible only as an observer and rules are not stated: check locally.  Karnataka Tourism lists Byadgi as known for its red chillies.",
+    "mapQuery": "Byadgi APMC Market Yard, Byadgi, Haveri",
+    "nearby": [
+     "kaginele-kanaka-gurupeetha",
+     "kaginele-adikeshava-temple",
+     "kadaramandalagi-kantesha-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kadaramandalagi-kantesha-temple",
+   "destinationId": "haveri-kaginele",
+   "fields": {
+    "name": "Kadaramandalagi Kantesha Temple",
+    "area": "Kadaramandalagi, Byadgi taluk",
+    "circuit": "Kaginele and Byadgi",
+    "tags": [
+     "temple",
+     "Hanuman",
+     "pilgrimage"
+    ],
+    "crowd": "Busy on festival days",
+    "duration": "45 minutes",
+    "overview": "A well-known Kantesha (Hanuman) temple in the village of Kadaramandalagi, 6 km from Byadgi town.",
+    "whyFamous": "Wikipedia says the village is famous for its Kantesh temple, which attracts a large number of devotees every year, and the Byadgi article says the temple has an idol of Lord Kantesha, identified with Hanuman. The district tourism list gives it as being about 17 km from Ranebennur.",
+    "bestTime": "October to March is the most comfortable season; summers in this part of north Karnataka are hot.",
+    "notes": "Thin entry with one weak page. The sources do not give a date or festival timing: check locally. Kadaramandalagi lies in Byadgi taluk, about 6 km from Byadgi.",
+    "mapQuery": "Kadaramandalagi Anjaneya Temple, Haveri",
+    "nearby": [
+     "byadgi-chilli-market",
+     "kaginele-kanaka-gurupeetha",
+     "kaginele-adikeshava-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "bankapura-fort",
+   "destinationId": "bankapura-shiggaon",
+   "fields": {
+    "name": "Bankapura Fort",
+    "area": "Bankapura, Shiggaon taluk",
+    "circuit": "Bankapura",
+    "tags": [
+     "fort",
+     "heritage",
+     "Chalukya",
+     "ruins"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 to 2 hours",
+    "overview": "A ruined fort at Bankapura, about 22 km from Haveri and 2.5 km off the national highway. Inside it stand the Nagareshwara temple, a mosque and the peacock sanctuary. The fort area covers 139 acres.",
+    "whyFamous": "Wikipedia says the fort was once ruled by a long list of dynasties from the Kadambas to Tipu Sultan, and the enclosure is surrounded by a deep moat. It is an important historical site for Jains too, as the Jain text Adipurana was composed here.",
+    "bestTime": "October to March is the most comfortable season; summers in this part of north Karnataka are hot.",
+    "history": "Wikipedia gives 454 CE as the date for the fort and says Bankapura was held by the Kadambas of Banavasi, Gangas, Cholas, Rashtrakutas, Hoysalas, Chalukyas, Vijayanagara, the Adil Shahis of Bijapur, Hyder Ali and Tipu Sultan. Bankeyarasa, a feudatory of the Rashtrakuta Amoghavarsha I, is mentioned in 898 CE. Around 1565 Ali Adil Shah I destroyed most temples. The Kannada poet Ranna visited to study under Ajitasenacharya. Some of these dates are from a Wikipedia article that differs in places from the temple article, so treat early dates as traditional.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bankapura",
+    "notes": "The fort, temple and sanctuary are in one compound and can be visited together. Opening hours and entry rules are not stated on the sources used: check locally before you go.",
+    "mapQuery": "Bankapura Fort, Haveri",
+    "nearby": [
+     "nagareshwara-temple-bankapura",
+     "bankapura-peacock-sanctuary",
+     "bada-kanakadasa-birthplace"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "nagareshwara-temple-bankapura",
+   "destinationId": "bankapura-shiggaon",
+   "fields": {
+    "name": "Nagareshwara Temple (Aravattu Kambada Gudi)",
+    "area": "Bankapura Fort",
+    "circuit": "Bankapura",
+    "tags": [
+     "temple",
+     "Western Chalukya",
+     "ASI",
+     "Shiva"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A Western Chalukya Shiva temple inside Bankapura Fort, known locally as the temple of 66 pillars (Aravattu Kambada Gudi). It is protected as a monument of national importance by the Archaeological Survey of India.",
+    "whyFamous": "The great hall has polished, bell-shaped lathe-turned pillars of dark soapstone that sparkle in the light, and a central domed ceiling of concentric circles. The temple has a shrine, a closed hall, a large open hall and an open Nandi mantapa. Large old Kannada inscriptions stand at the entrance.",
+    "bestTime": "October to March is the most comfortable season; summers in this part of north Karnataka are hot.",
+    "history": "Wikipedia calls it a 12th-century Western Chalukya temple. Two inscriptions dated 1138 CE and one of 1091 record grants to the god Nagaresvaradeva. According to the archaeologist Henry Cousens, the temple was damaged when Bankapura fell to Firoz Shah Bahamani in 1406 CE and again under the Bijapur Sultan Adil Shah. Though sometimes called a Jain temple, Cousens found no Jain images and many Hindu relief sculptures.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Nagareshvara_Temple,_Bankapura",
+    "notes": "Listed on the district tourism page. Opening hours and entry rules are not stated on the sources used: check locally before you go.",
+    "mapQuery": "Nagareshwara Temple, Bankapura, Haveri",
+    "nearby": [
+     "bankapura-fort",
+     "bankapura-peacock-sanctuary",
+     "bada-kanakadasa-birthplace"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Top_view_of_the_Nagareshvara_temple_at_Bankapura,_built_by_the_Kalyani_(Western)_Chalukyas_of_Karnataka.JPG",
+     "caption": "Top view of the temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Large_open_mantapa_with_lathe_turned_pillars_in_the_Nagareshvara_temple_at_Bankapura.JPG",
+     "caption": "Large open mantapa with lathe-turned pillars"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Domical_ceiling_with_decoraitive_relief_in_the_mantapa_of_the_Nagareshvara_temple_at_Bankapura.JPG",
+     "caption": "Domical ceiling in the mantapa"
+    }
+   ]
+  },
+  {
+   "id": "bankapura-peacock-sanctuary",
+   "destinationId": "bankapura-shiggaon",
+   "fields": {
+    "name": "Bankapura Peacock Sanctuary",
+    "area": "Bankapura Fort",
+    "circuit": "Bankapura",
+    "tags": [
+     "wildlife",
+     "peacock",
+     "birds",
+     "sanctuary"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 to 2 hours",
+    "overview": "A peacock sanctuary inside the ruins of Bankapura Fort, declared in 2006. Wikipedia says it holds more than 1,000 peafowl, and calls it the second sanctuary in the country devoted exclusively to peacock conservation and breeding.",
+    "whyFamous": "The fort's mounds, moat and the fodder crops grown for the cattle farm make a good habitat. The birds walk along a 4 km mound and perch in trees. Other birds listed include eagle-owl, paradise flycatcher, kingfisher, grey hornbill and parakeets.",
+    "bestTime": "Early morning and late afternoon are best for birds; October to March is the comfortable season. Check locally for current timings.",
+    "history": "The sanctuary was declared on 9 June 2006 on 139 acres that include the remains of Bankapura Fort. It lies on a cattle breeding farm set up in 1919 after the First World War, which covers 90 of the 139 acres.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bankapura_Peacock_Sanctuary",
+    "notes": "The fee, camera rules and timings are not in the sources used: check locally. The peacock count is a rough estimate, not a census.",
+    "mapQuery": "Bankapura Peacock Sanctuary, Haveri",
+    "nearby": [
+     "bankapura-fort",
+     "nagareshwara-temple-bankapura",
+     "bada-kanakadasa-birthplace"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "bada-kanakadasa-birthplace",
+   "destinationId": "bankapura-shiggaon",
+   "fields": {
+    "name": "Bada (Baada), Kanakadasa Birthplace",
+    "area": "Bada, near Bankapura",
+    "circuit": "Shiggaon and Savanur",
+    "tags": [
+     "heritage",
+     "Kanakadasa",
+     "Haridasa",
+     "memorial"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "Baada is the village near Bankapura where the Haridasa saint Kanaka Dasa was born. The Shiggaon taluk list on Wikipedia names a palace of birth of the saint here.",
+    "whyFamous": "Kanaka Dasa (1509 to 1606) was a Haridasa saint, poet and composer, born into a Kannada Kuruba family in Baada village near Bankapura, and he is said to have served as a warrior at Bankapura fort. He composed in simple Kannada and his keertanas are still sung.",
+    "bestTime": "October to March is the most comfortable season; summers in this part of north Karnataka are hot.",
+    "history": "The Kanaka Dasa article says he was born in Baada, a follower of Madhvacharya's Dvaita tradition and a disciple of Vyasatirtha. The Haveri article says Baada is about 25 km from Haveri.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kanaka_Dasa",
+    "notes": "Thin entry: the sources name the village and a 'palace of birth' but do not describe what stands there today. Check locally. Kaginele, associated with his later life, is a separate entry in the Haveri circuit.",
+    "mapQuery": "Bada Kanakadasa palace, Shiggaon taluk, Haveri",
+    "nearby": [
+     "bankapura-fort",
+     "nagareshwara-temple-bankapura",
+     "bankapura-peacock-sanctuary"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanaka_Dasa_Fort_and_Palace,_Baada.jpg",
+     "caption": "Kanaka Dasa fort and palace, Baada"
+    }
+   ]
+  },
+  {
+   "id": "utsav-rock-garden",
+   "destinationId": "bankapura-shiggaon",
+   "fields": {
+    "name": "Utsav Rock Garden",
+    "area": "Gotagodi, Shiggaon taluk",
+    "circuit": "Shiggaon and Savanur",
+    "tags": [
+     "sculpture",
+     "museum",
+     "family",
+     "art"
+    ],
+    "crowd": "Moderate",
+    "duration": "2 to 3 hours",
+    "overview": "A sculpture park and museum at Gotagodi near Shiggaon on the national highway, showing rural Karnataka life in more than 2,000 sculptures according to the district tourism page.",
+    "whyFamous": "The district page calls it an indoor and outdoor sculptural museum that has entered 8 world records and says it is a centre of art, culture and education rather than an amusement park. Sculptures depict rural culture, tradition and lifestyles.",
+    "bestTime": "October to March is the most comfortable season; summers in this part of north Karnataka are hot.",
+    "notes": "Counts differ by source: more than 2,000 (district page), over 1,000 (Wikipedia). Entry fees and hours are not confirmed on official pages: check locally. A 2015 blog warns the highway exit has little signage after Shiggaon.",
+    "mapQuery": "Utsav Rock Garden, Gotagodi, Shiggaon",
+    "nearby": [
+     "shishunala-sharif-shrine",
+     "savanur-baobab-trees",
+     "bada-kanakadasa-birthplace"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Utsav_Rock_Garden.JPG",
+     "caption": "Utsav Rock Garden"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Utsav_Rock_Garden_Entrance_Gate.jpg",
+     "caption": "The entrance"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scuplures_of_Cattle_Market_Scene.jpg",
+     "caption": "Cattle market scene sculptures"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "shishunala-sharif-shrine",
+   "destinationId": "bankapura-shiggaon",
+   "fields": {
+    "name": "Shishunala Sharif Samadhi",
+    "area": "Shishuvinahala, Shiggaon taluk",
+    "circuit": "Shiggaon and Savanur",
+    "tags": [
+     "shrine",
+     "Sufi",
+     "Hindu-Muslim harmony",
+     "poet"
+    ],
+    "crowd": "Busy on festival days",
+    "duration": "1 hour",
+    "overview": "The samadhi of Shishunala Sharif, a saint and poet revered by both Hindus and Muslims, in his birthplace village of Shishuvinahala (also Shishunala).",
+    "whyFamous": "Wikipedia says Shishunala Sharif (1819 to 1889) was born as Mahammad Sharif in this village, taught by a Brahmin, Govinda Bhatta. Both communities revere him at the same shrine. After his death the last rites followed both religions, and a samadhi was built in a vast compound where statues of Sharif and his teacher are visited.",
+    "bestTime": "October to March is the most comfortable season; summers in this part of north Karnataka are hot.",
+    "history": "Born 7 March 1819 and died 3 July 1889 at Shishuvinahala. His songs and poems were passed down orally, and a 1990 Kannada film was made about him. Wikipedia carries a note that the article needs more citations.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Shishunala_Sharif",
+    "notes": "A court web page also names the Holy Shrine at Shishuvinahal Sharieff in Shiggaon taluk. Dress modestly and check festival days locally; the source gives no timings.",
+    "mapQuery": "Shishunala Sharif Dargah, Shishuvinahala, Haveri",
+    "nearby": [
+     "utsav-rock-garden",
+     "savanur-baobab-trees",
+     "bada-kanakadasa-birthplace"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "savanur-baobab-trees",
+   "destinationId": "bankapura-shiggaon",
+   "fields": {
+    "name": "Savanur Baobab Trees",
+    "area": "Savanur town",
+    "circuit": "Shiggaon and Savanur",
+    "tags": [
+     "trees",
+     "nature",
+     "heritage",
+     "Nawab"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "Three very large baobab trees (Adansonia digitata) on the outskirts of Savanur, locally called Dodda Hunise Mara. Wikipedia says Savanur may be the only place in India with three big baobabs.",
+    "whyFamous": "The biggest tree has a girth above 18 m, the second above 16 m and the third above 14 m, and they stand close together in a triangle. A fence and information board were put up by the state government.",
+    "bestTime": "Any time of year; mornings are cooler.",
+    "history": "Savanur was a princely state ruled by Nawabs descended from Abdul Karim Khan, an Afghan in Mughal service, who received a grant near Delhi in 1672. The state acceded to India on 8 March 1948. Wikipedia does not say who planted the baobabs.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Savanur",
+    "notes": "Savanur is in the Savanur taluk. A search snippet calls the trees about 2000 years old but this is not confirmed on the pages read, so no age is given. Opening hours and entry rules are not stated on the sources used: check locally before you go.",
+    "mapQuery": "Baobab trees, Savanur, Haveri",
+    "nearby": [
+     "satyabodha-tirtha-brindavana-savanur",
+     "shishunala-sharif-shrine",
+     "utsav-rock-garden"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:SavanurBaobab06052007318.jpg",
+     "caption": "A baobab at Savanur"
+    }
+   ]
+  },
+  {
+   "id": "satyabodha-tirtha-brindavana-savanur",
+   "destinationId": "bankapura-shiggaon",
+   "fields": {
+    "name": "Satyabodha Tirtha Brindavana, Savanur",
+    "area": "Savanur town",
+    "circuit": "Shiggaon and Savanur",
+    "tags": [
+     "pilgrimage",
+     "Madhva",
+     "Uttaradi Math",
+     "brindavana"
+    ],
+    "crowd": "Busy at the annual festival",
+    "duration": "45 minutes",
+    "overview": "The brindavana (tomb shrine) of Satyabodha Tirtha, a pontiff of the Uttaradi Math, at Savanur.",
+    "whyFamous": "Wikipedia says Satyabodha Tirtha took brindavana at Savanur in 1783 and served as pontiff for 39 years. The grand annual celebrations are held on Phalguna Krishna Pratipada.",
+    "bestTime": "Visit around the annual celebrations in Phalguna (March or April) if you want the festival: check locally.",
+    "history": "A Kavya in twenty-one cantos, Satyabodha Vijaya, written by his disciple, describes his life, according to Wikipedia. It also says Tipu Sultan and the Nawab of Savanur honoured him.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Savanur",
+    "notes": "Thin entry: sourced only from Wikipedia's Savanur article. Check locally for timings and access.",
+    "mapQuery": "Satyabodha Tirtha Brindavana, Savanur",
+    "nearby": [
+     "savanur-baobab-trees",
+     "shishunala-sharif-shrine",
+     "utsav-rock-garden"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shri_Satyabodha_Tirtha_Swamiji_Brindavana_at_Savanur.jpg",
+     "caption": "Satyabodha Tirtha Brindavana at Savanur"
+    }
+   ]
+  },
+  {
+   "id": "tarakeshwara-temple-hangal",
+   "destinationId": "hangal",
+   "fields": {
+    "name": "Tarakeshwara Temple",
+    "area": "Hangal town",
+    "circuit": "Hangal town",
+    "tags": [
+     "temple",
+     "Kalyani Chalukya",
+     "ASI",
+     "heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 to 2 hours",
+    "overview": "A large Shiva temple in Hangal town with a lathe-turned pillared open hall, a domed ceiling, a Nandi pavilion on twelve pillars and carved scenes including the Ramayana.",
+    "whyFamous": "The outer walls carry miniature towers of both Dravida and Nagara style. The main hall's ceiling is built of concentric cusped circles ending in a rosette. Nearby is an octagonal lotus-shaped stone (ramal) and memorial stones carved with religious and military scenes. The temple is protected and is on the district tourism page.",
+    "bestTime": "October to March is the most comfortable season; summers in this part of north Karnataka are hot.",
+    "history": "Wikipedia dates the temple to the Chalukya era, mid-12th century. It says Hangal (Panungal in old records) was a capital of a Kadamba feudatory, held by the Hoysalas around 1031, besieged by Shilahara Mallikarjuna in 1060, and by the 12th century held by the Kalyani Chalukyas, who built in grey-green chloritic schist. Local tradition says the Pandavas spent their 13th year of exile here.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hangal",
+    "notes": "The temple is a standard stop for Chalukya architecture. Opening hours and entry rules are not stated on the sources used: check locally before you go.",
+    "mapQuery": "Tarakeshwara Temple, Hangal, Haveri",
+    "nearby": [
+     "billeshwara-temple-hangal",
+     "hangal-fort-temples"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hangal_Tarakeshwara_temple_half_(back).jpg",
+     "caption": "The Tarakeshwara temple seen from the back"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hangal_Tarakeshwara_pillars.jpg",
+     "caption": "Lathe-turned pillars of the hall"
+    }
+   ]
+  },
+  {
+   "id": "billeshwara-temple-hangal",
+   "destinationId": "hangal",
+   "fields": {
+    "name": "Billeshwara Temple",
+    "area": "Hangal town",
+    "circuit": "Hangal town",
+    "tags": [
+     "temple",
+     "Hoysala",
+     "Shiva",
+     "sculpture"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "A Hoysala-style temple in Hangal with elaborately carved doorframes and an unfinished sanctuary face.",
+    "whyFamous": "The garbhagudi door jambs show five figures at each bottom corner, with Manmatha in the centre, Rati beside him, and the goat-headed Daksha, all with attendants. Outer walls bear towers and diamond-shaped depressions, and the square panels show serpents with intertwined tails, animals, musicians and foliage.",
+    "bestTime": "October to March is the most comfortable season; summers in this part of north Karnataka are hot.",
+    "history": "Wikipedia only says the temple is in the Hoysala style, which fits its account that the Hoysalas took Hangal around 1031. No building date is stated, so none is given here.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hangal",
+    "notes": "Thin entry from one Wikipedia section. Check locally for exact location and access.",
+    "mapQuery": "Billeshwara Temple, Hangal, Haveri",
+    "nearby": [
+     "tarakeshwara-temple-hangal",
+     "hangal-fort-temples"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hangal_Billeshwara_temple_1.JPG",
+     "caption": "Billeshwara temple, Hangal"
+    }
+   ]
+  },
+  {
+   "id": "hangal-fort-temples",
+   "destinationId": "hangal",
+   "fields": {
+    "name": "Hangal Fort Temples",
+    "area": "Hangal Fort",
+    "circuit": "Hangal town",
+    "tags": [
+     "fort",
+     "Jain",
+     "Hoysala",
+     "ruins"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A Jain temple of about 1150 CE and a Veerabhadra temple stand within the Hangal fort, in the premises of the horticulture department.",
+    "whyFamous": "Wikipedia says the Jain temple is in Hoysala style on a stepped plan with an open hall and sanctuary now in ruins. Its decoration included flowers, garlands, torana, animals, birds and deities, especially elaborate in the upper wall, and the hall has lathe-turned pillars. The Veerabhadra temple at the fort is highly decorated but in need of restoration.",
+    "bestTime": "October to March is the most comfortable season; summers in this part of north Karnataka are hot.",
+    "history": "The Jain temple dates to 1150 CE according to Wikipedia. Hangal was once a capital of a Kadamba feudatory; on 14 July 1800 English forces took Hangal from Dhoondia Punt Gocklah, a Maratha rebel.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hangal",
+    "notes": "The district tourism list names Hangal Fort without detail. The site is within the horticulture department premises, so check locally on access.",
+    "mapQuery": "Hangal Fort, Hangal, Haveri",
+    "nearby": [
+     "tarakeshwara-temple-hangal",
+     "billeshwara-temple-hangal"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hangal_temple_at_horticulture_department_2.JPG",
+     "caption": "Temple at the horticulture department, Hangal fort"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hangal_temple_at_horticulture_department_1.JPG",
+     "caption": "Wall of the temple"
+    }
+   ]
+  },
+  {
+   "id": "ranebennur-blackbuck-sanctuary",
+   "destinationId": "ranebennur-hirekerur",
+   "fields": {
+    "name": "Ranebennur Blackbuck Sanctuary",
+    "area": "Ranebennur",
+    "circuit": "Ranebennur",
+    "tags": [
+     "wildlife",
+     "blackbuck",
+     "sanctuary",
+     "birds"
+    ],
+    "crowd": "Quiet",
+    "duration": "2 to 3 hours",
+    "overview": "A 119 sq km sanctuary about 8 km from Ranebennur town, set up in 1974 to protect blackbuck. Most of it is scrub and eucalyptus plantation, and it has a core zone and a tourism zone.",
+    "whyFamous": "More than 6,000 blackbuck were counted in 2005. Other animals include wolf, wild boar, fox, jackal, langur and Bengal monitor, and birds such as peafowl and paradise flycatcher. The great Indian bustard has not been sighted since about 2002 and may be locally extinct.",
+    "bestTime": "Blackbuck are visible from October to March, according to Wikipedia.",
+    "history": "The sanctuary was declared on 17 June 1974. It has Hulathi, Hunasikatti and Alageri blocks, a core zone of 14.87 sq km and a buffer-cum-tourism zone of 104.13 sq km.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ranibennur_Blackbuck_Sanctuary",
+    "notes": "Only the tourism zone is open to visitors; there is a forest rest house at Gangajala on the boundary. Fees, timings and safari arrangements are not in the sources used: check with the forest department.",
+    "mapQuery": "Ranebennur Blackbuck Sanctuary, Haveri",
+    "nearby": [
+     "devaragudda-malatesha-temple",
+     "chaudayyadanapura-mukteshwara-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blackbucks_ranebennur.jpg",
+     "caption": "Blackbuck at Ranebennur"
+    }
+   ]
+  },
+  {
+   "id": "devaragudda-malatesha-temple",
+   "destinationId": "ranebennur-hirekerur",
+   "fields": {
+    "name": "Devaragudda Malatesha Temple",
+    "area": "Devaragudda, near Ranebennur",
+    "circuit": "Ranebennur",
+    "tags": [
+     "temple",
+     "hill",
+     "pilgrimage",
+     "fair"
+    ],
+    "crowd": "Very busy in the Bharath Hunnime fortnight",
+    "duration": "1 to 2 hours",
+    "overview": "A hill-top temple of Malatesha (also known as Jyotiba, Khandoba or Mallanna elsewhere), about 10 km from Ranebennur. Worship is held daily and special pujas on full moon days, Saturdays and Sundays.",
+    "whyFamous": "Wikipedia says on the Bharath Hunnime full moon in February or March, around 80,000 to 100,000 devotees visit over 10 to 15 days, when a forecast for the year is made at the temple in a ritual called Karnika. Gorawappas in black woollen robes and carrying tridents are seen at the temple.",
+    "bestTime": "February or March for the big fair, though it is extremely crowded; other times are quiet.",
+    "history": "According to local legend recorded on Wikipedia, Malatesha Swamy appeared as a god to kill two demons that troubled the area, after living there as a shepherd. The temple is run privately by a family and by the state's endowment department.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Devaragudda",
+    "notes": "Crowds during the Bharath Hunnime fair are heavy: plan transport early. Opening hours and entry rules are not stated on the sources used: check locally before you go.",
+    "mapQuery": "Devaragudda Malatesha Temple, Ranebennur, Haveri",
+    "nearby": [
+     "ranebennur-blackbuck-sanctuary",
+     "chaudayyadanapura-mukteshwara-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "chaudayyadanapura-mukteshwara-temple",
+   "destinationId": "ranebennur-hirekerur",
+   "fields": {
+    "name": "Mukteshwara Temple, Chaudayyadanapura",
+    "area": "Chaudayyadanapura, Ranebennur taluk",
+    "circuit": "Ranebennur",
+    "tags": [
+     "temple",
+     "Kalyani Chalukya",
+     "sculpture",
+     "inscriptions"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A single-cell Kalyani Chalukya Shiva temple in the village of Chaudayyadanapura, dedicated to a self-born linga named Mukteshwara.",
+    "whyFamous": "Wikipedia calls it a jewel of 11th to 12th century architecture in Jakkanachari style. A traveltriangle article says its outer walls carry elaborate sculptures from the Puranas. The village was once called Shivapura and was given by Basaveshwara to the boatman Ambigara Chaudayya.",
+    "bestTime": "October to March is the most comfortable season; summers in this part of north Karnataka are hot.",
+    "history": "The temple's history is known from seven medieval Kannada inscriptions on large stones, naming local rulers, donations and religious leaders; they mention Muktajiyar, a Lakulasaiva saint, and Shivadeva, a Virashaiva saint who arrived on 19 August 1225.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Chaudayyadanapura",
+    "notes": "The Siddheshwara temple article says this temple closely resembles the one at Haveri. Opening hours and entry rules are not stated on the sources used: check locally before you go.",
+    "mapQuery": "Mukteshwara Temple, Chaudayyadanapura, Haveri",
+    "nearby": [
+     "ranebennur-blackbuck-sanctuary",
+     "devaragudda-malatesha-temple"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Profile_of_the_Mukteshvara_temple_at_Cauḍadānapura,_Haveri_district,_Karnataka.JPG",
+     "caption": "Profile of the Mukteshvara temple"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Open_pillared_mantapa_facing_a_shrine_in_the_Mukteshvara_temple_at_Cauḍadānapura,_Haveri_district,_Karnataka.JPG",
+     "caption": "Open pillared mantapa facing the shrine"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Outer_wall_relief_decoration_including_miniature_towers_and_deity_scupture_at_the_Mukteshvara_temple_at_Cauḍadānapura,_Haveri_district,_Karnataka.JPG",
+     "caption": "Outer wall relief with miniature towers"
+    }
+   ]
+  },
+  {
+   "id": "abalur-sarvajna-birthplace",
+   "destinationId": "ranebennur-hirekerur",
+   "fields": {
+    "name": "Abalur, Sarvajna Birthplace and Someshwara Temple",
+    "area": "Abalur, Hirekerur taluk",
+    "circuit": "Hirekerur and Rattihalli",
+    "tags": [
+     "poet",
+     "Sarvajna",
+     "temple",
+     "heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "Abalur is a village 12 km from Hirekerur and the birthplace of Sarvajna, the Kannada poet famous for three-line poems called tripadis. It also has a Basavanna (Nandi) temple and a Someshwara temple.",
+    "whyFamous": "Wikipedia says Abalur has a famous Basavanna temple, is recognised by Karnataka Tourism, and holds a village fair in February or March. It was once a major Jain centre, and a sculpture at the Someshwara temple depicts the breaking of a Jina image.",
+    "bestTime": "February or March for the village fair; otherwise any season.",
+    "history": "Harihara's biography and the Basava Purana, quoted on Wikipedia, mention a dispute at Abalur in the second half of the 12th century between Jains and a Shaiva named Ekantada Ramayya, after which the Jaina images were destroyed.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Abalur",
+    "notes": "Hirekerur is also called the Land of Sarvajna on Wikipedia. Opening hours and entry rules are not stated on the sources used: check locally before you go.",
+    "mapQuery": "Abalur Someshwara Temple, Hirekerur, Haveri",
+    "nearby": [
+     "kadambeshwara-temple-rattihalli",
+     "durga-devi-lake-hirekerur"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lord_Abalur_Basaveshwara.jpg",
+     "caption": "Basaveshwara (Nandi) at Abalur"
+    }
+   ]
+  },
+  {
+   "id": "kadambeshwara-temple-rattihalli",
+   "destinationId": "ranebennur-hirekerur",
+   "fields": {
+    "name": "Kadambeshwara Temple, Rattihalli",
+    "area": "Rattihalli",
+    "circuit": "Hirekerur and Rattihalli",
+    "tags": [
+     "temple",
+     "Western Chalukya",
+     "trikuta",
+     "inscriptions"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A triple-shrine (trikuta) Shiva temple at Rattihalli, with a large open hall, a makara torana showing Shiva as Natesha, and many inscriptions.",
+    "whyFamous": "The three cells share a latamandapa that leads east to a big open maharangamandapa. The towers show different aspects of Shiva, with Bhairava images on the south tower. The north tower has not survived and the large Nandi seems to have been moved.",
+    "bestTime": "October to March is the most comfortable season; summers in this part of north Karnataka are hot.",
+    "history": "The earliest reference is an inscription of the Western Chalukya king Jagadekamalla II (1138 to 1151 CE); no inscription records the foundation. It was first a single shrine. A 1237 CE inscription records that a minister of the Yadava king Singhana II added two cells. A 1144 CE inscription records a genealogy of the Western Chalukyas and the Rattihalli Kadamba chiefs.",
+    "historySourceUrl": "https://puratattva.in/rattihalli-epitome-of-the-kalamukhas/",
+    "notes": "The temple is on the traveltriangle and indianetzone lists. Rattihalli is 16 km from Hirekerur and 26 km from Ranebennur. Dates differ among blogs; this entry follows the Puratattva article. Opening hours and entry rules are not stated on the sources used: check locally before you go.",
+    "mapQuery": "Kadambeshwara Temple, Rattihalli, Haveri",
+    "nearby": [
+     "abalur-sarvajna-birthplace",
+     "durga-devi-lake-hirekerur"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "durga-devi-lake-hirekerur",
+   "destinationId": "ranebennur-hirekerur",
+   "fields": {
+    "name": "Hirekerur Lake and Durga Devi Temple",
+    "area": "Hirekerur",
+    "circuit": "Hirekerur and Rattihalli",
+    "tags": [
+     "lake",
+     "temple",
+     "village"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 minutes",
+    "overview": "Hirekerur takes its name from the big pond (hire kere) beside which stands a well-known Durga Devi temple. Wikipedia gives the lake as 900 acres.",
+    "whyFamous": "Wikipedia also calls the town the Land of Sarvajna, after the poet born at nearby Abalur.",
+    "bestTime": "October to March is the most comfortable season; summers in this part of north Karnataka are hot.",
+    "notes": "Thin entry: the only source is Wikipedia's Hirekerur article, which gives no history or visiting details. Check locally.",
+    "mapQuery": "Hirekerur lake, Haveri district",
+    "nearby": [
+     "abalur-sarvajna-birthplace",
+     "kadambeshwara-temple-rattihalli"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  }
+ ]
+}
