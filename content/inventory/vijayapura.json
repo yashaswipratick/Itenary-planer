@@ -1,0 +1,530 @@
+[
+ {
+  "name": "Gol Gumbaz",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gol_Gumbaz"
+ },
+ {
+  "name": "Ibrahim Rauza",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ibrahim_Rauza"
+ },
+ {
+  "name": "Bara Kaman",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bara_Kaman"
+ },
+ {
+  "name": "Jod Gumbaz",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jod_Gumbaz"
+ },
+ {
+  "name": "Gagan Mahal",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bijapur_Fort"
+ },
+ {
+  "name": "Mehtar Mahal",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bijapur_Fort"
+ },
+ {
+  "name": "Asar Mahal",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bijapur_Fort"
+ },
+ {
+  "name": "Sat Manzil (Seven Storey Palace)",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bijapur_Fort"
+ },
+ {
+  "name": "Jal Mahal",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+ },
+ {
+  "name": "Anand Mahal",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+ },
+ {
+  "name": "Malik-e-Maidan",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bijapur_Fort"
+ },
+ {
+  "name": "Upli Burj",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+ },
+ {
+  "name": "Landa Kasab Cannon",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bijapur_Fort"
+ },
+ {
+  "name": "Jama Masjid",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Bijapur"
+ },
+ {
+  "name": "Andu Masjid",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+ },
+ {
+  "name": "Taj Bawdi",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bijapur_Fort"
+ },
+ {
+  "name": "Ain-ul-Mulk's Tomb (Chota Gol Gumbaz)",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+ },
+ {
+  "name": "Jahan Begum's Tomb",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+ },
+ {
+  "name": "Saat Kabar",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+ },
+ {
+  "name": "Navaraspur and Torvi",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bijapur_district,_Karnataka"
+ },
+ {
+  "name": "Shivagiri Shiva Statue",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bijapur_district,_Karnataka"
+ },
+ {
+  "name": "Siddheshwara Temple",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bijapur_district,_Karnataka"
+ },
+ {
+  "name": "Arakeri Amogasiddeshwara Temple",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Arakeri,_Bijapur"
+ },
+ {
+  "name": "Basaveshwara Temple, Basavana Bagewadi",
+  "altNames": [],
+  "taluk": "Basavana Bagevadi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Basavana_Bagewadi"
+ },
+ {
+  "name": "Almatti Dam (Lal Bahadur Shastri Sagar)",
+  "altNames": [],
+  "taluk": "Basavana Bagevadi",
+  "kind": "dam",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Almatti_Dam"
+ },
+ {
+  "name": "Almatti Rock Garden",
+  "altNames": [],
+  "taluk": "Basavana Bagevadi",
+  "kind": "park",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tourism_in_Karnataka"
+ },
+ {
+  "name": "Talikota",
+  "altNames": [],
+  "taluk": "Talikota",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Talikota"
+ },
+ {
+  "name": "Salotgi",
+  "altNames": [],
+  "taluk": "Indi",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Salotgi"
+ },
+ {
+  "name": "Shanteshwara Temple, Indi",
+  "altNames": [],
+  "taluk": "Indi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Indi,_Karnataka"
+ },
+ {
+  "name": "Korwareshwara Temple, Korwar",
+  "altNames": [],
+  "taluk": "Sindagi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bijapur_district,_Karnataka"
+ },
+ {
+  "name": "Chand Bawdi",
+  "altNames": [
+   "Chand Baoli"
+  ],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "merged-into:taj-bawdi-vijayapura",
+  "reason": "Fort article treats it as the same large well as Taj Bawdi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bijapur_Fort"
+ },
+ {
+  "name": "Gol Gumbaz Museum",
+  "altNames": [
+   "Vijayapura Archaeological Museum"
+  ],
+  "taluk": "Vijayapura",
+  "kind": "museum",
+  "status": "merged-into:gol-gumbaz-vijayapura",
+  "reason": "Site museum inside the Gol Gumbaz complex",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gol_Gumbaz"
+ },
+ {
+  "name": "Bijapur Fort (citadel, gates, walls)",
+  "altNames": [
+   "Vijayapura Fort"
+  ],
+  "taluk": "Vijayapura",
+  "kind": "fort",
+  "status": "merged-into:gagan-mahal-vijayapura",
+  "reason": "Covered through the individual citadel monuments",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bijapur_Fort"
+ },
+ {
+  "name": "Haidar Burj",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "merged-into:upli-burj-vijayapura",
+  "reason": "Alternative name for Upli Burj, single weak source",
+  "sourceUrl": "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+ },
+ {
+  "name": "Bukhari Masjid",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "No page found naming it with confirmed details",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Mustafa Khan Mosque",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "Only seen as a 19th-century painting title on Wikipedia; no visitor details",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bijapur,_Karnataka"
+ },
+ {
+  "name": "Sangeet Mahal / Sangeet Nari Mahal",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "merged-into:navaraspur-torvi-vijayapura",
+  "reason": "Navaraspur music hall",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bijapur_district,_Karnataka"
+ },
+ {
+  "name": "Torvi Lakshmi-Narasimha Cave Temple",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "temple",
+  "status": "merged-into:navaraspur-torvi-vijayapura",
+  "reason": "Torvi village is covered with Navaraspur",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bijapur_district,_Karnataka"
+ },
+ {
+  "name": "Parshwanath Basadi near the dargah",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Single district-article line with no location detail",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bijapur_district,_Karnataka"
+ },
+ {
+  "name": "Ukkali Dargah",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "No confirming page found",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Golageri Gollaleshwar Temple",
+  "altNames": [],
+  "taluk": "Unconfirmed",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Taluk and details not confirmed; one line in Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bijapur_district,_Karnataka"
+ },
+ {
+  "name": "Yankanchi Dawalmalika Temple",
+  "altNames": [],
+  "taluk": "Unconfirmed",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "One-line mention only",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bijapur_district,_Karnataka"
+ },
+ {
+  "name": "Kumatagi Kari Basaveshwara and fort",
+  "altNames": [],
+  "taluk": "Basavana Bagevadi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "No page found confirming",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Kolhar Dam / Sangameshwar Temple Kolhar",
+  "altNames": [],
+  "taluk": "Kolhar",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "Wikipedia has only a population stub for Kolhar; no sights confirmed",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kolhar,_Bijapur"
+ },
+ {
+  "name": "Bhutnal Dam and Hagaratagi Dam",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "No confirming page found",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Hippargi Barrage / Sangameshwar Temple Hipparagi",
+  "altNames": [],
+  "taluk": "Devar Hippargi",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "Wikipedia places Hipparagi village and its barrage in Jamkhandi taluk, Bagalkot district",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hipparagi"
+ },
+ {
+  "name": "Muddebihal Fort and Mallikarjuna Temple",
+  "altNames": [],
+  "taluk": "Muddebihal",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "No source naming sights found",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Muddebihal"
+ },
+ {
+  "name": "Sindagi Fort and Siddarameshwara Temple",
+  "altNames": [],
+  "taluk": "Sindgi",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "No source naming sights found",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sindagi"
+ },
+ {
+  "name": "Talikota Fort",
+  "altNames": [],
+  "taluk": "Talikota",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "No confirming page found",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Nalatwad Veerabhadreshwara Temple",
+  "altNames": [],
+  "taluk": "Muddebihal",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "No confirming page found; only a map line in the battle map",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Indi Bahmani remains",
+  "altNames": [],
+  "taluk": "Indi",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "No confirming page found",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Kudligi Dargah, Chadchan",
+  "altNames": [],
+  "taluk": "Chadchan",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "No confirming page found",
+  "sourceUrl": ""
+ },
+ {
+  "name": "Chadchan town",
+  "altNames": [],
+  "taluk": "Chadchan",
+  "kind": "town",
+  "status": "left-out",
+  "reason": "Known for a wholesale clothing market, not a visit place",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chadchan"
+ },
+ {
+  "name": "Nidagundi",
+  "altNames": [],
+  "taluk": "Nidagundi",
+  "kind": "town",
+  "status": "left-out",
+  "reason": "Wikipedia stub gives only demographics",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nidagundi"
+ },
+ {
+  "name": "Babaleshwar",
+  "altNames": [],
+  "taluk": "Babaleshwar",
+  "kind": "town",
+  "status": "left-out",
+  "reason": "Wikipedia stub gives only location",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Babaleshwar"
+ },
+ {
+  "name": "Tikota",
+  "altNames": [],
+  "taluk": "Tikota",
+  "kind": "town",
+  "status": "left-out",
+  "reason": "Wikipedia gives only village demographics",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tikota"
+ },
+ {
+  "name": "Devar Hippargi",
+  "altNames": [],
+  "taluk": "Devar Hippargi",
+  "kind": "town",
+  "status": "left-out",
+  "reason": "No sights named; the district article lists a 883-year-old tamarind at Devarahipparagi village (not verified as a visit place)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bijapur_district,_Karnataka"
+ },
+ {
+  "name": "Kanakadasa Park, Akka Mahadevi Math",
+  "altNames": [],
+  "taluk": "Vijayapura",
+  "kind": "park",
+  "status": "left-out",
+  "reason": "No confirming page found",
+  "sourceUrl": ""
+ }
+]

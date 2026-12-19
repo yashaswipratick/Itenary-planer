@@ -1,0 +1,1097 @@
+{
+ "destinations": [
+  {
+   "id": "vijayapura-city",
+   "fields": {
+    "name": "Vijayapura (Bijapur) Adil Shahi City",
+    "state": "Karnataka",
+    "country": "India",
+    "district": "Vijayapura",
+    "tagline": "Deccan sultanate capital of domes, palaces and stepwells",
+    "summary": "Vijayapura, formerly Bijapur, was the capital of the Adil Shahi sultans from 1490 to 1686. The city keeps the Gol Gumbaz, Ibrahim Rauza, a fortified citadel with palaces and mosques, giant cannons and stepwells, all within a few kilometres of each other.",
+    "bestTime": "November to February is cool and dry; April and May are very hot (40 to 42 C) and the monsoon runs June to October.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bijapur,_Karnataka"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gol_Gumbaz_at_Bijapur,_Karnataka.jpg",
+    "caption": "Gol Gumbaz, Vijayapura"
+   }
+  },
+  {
+   "id": "basavana-bagewadi-almatti",
+   "fields": {
+    "name": "Basavana Bagewadi and Almatti",
+    "state": "Karnataka",
+    "country": "India",
+    "district": "Vijayapura",
+    "tagline": "Basava's birthplace town and the Krishna river dam",
+    "summary": "Basavana Bagewadi, about 43 km from Vijayapura city, is the traditional birthplace of the 12th century reformer Basava and has a Chalukya-era Basaveshwara temple. Almatti Dam on the Krishna river lies in the same direction, with its rock garden.",
+    "bestTime": "October to February is comfortable; the dam is fullest after the monsoon (check locally for gate and garden hours).",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Basavana_Bagewadi"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Upstream_view_of_dam_and_reservoir_-_Almatti_dam.JPG",
+    "caption": "Almatti Dam reservoir"
+   }
+  },
+  {
+   "id": "talikota-indi-sindagi",
+   "fields": {
+    "name": "Talikota, Indi and Sindagi",
+    "state": "Karnataka",
+    "country": "India",
+    "district": "Vijayapura",
+    "tagline": "Battlefield town, a Rashtrakuta learning centre and village shrines",
+    "summary": "The eastern and northern taluks of Vijayapura district hold Talikota, tied to the 1565 battle that broke Vijayanagara, Salotgi with its 10th century college history, and village Shiva temples at Indi and Korwar.",
+    "bestTime": "October to February; summers are very hot and dry.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bijapur_district,_Karnataka"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Talikota_(formatted).jpg",
+    "caption": "Painting of the Battle of Talikota"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "gol-gumbaz-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Gol Gumbaz",
+    "area": "Central Vijayapura, Station Road",
+    "circuit": "Tombs and mausolea",
+    "tags": [
+     "mausoleum",
+     "dome",
+     "Adil Shahi",
+     "ASI",
+     "whispering gallery"
+    ],
+    "crowd": "Busiest monument in the city; quietest early morning",
+    "duration": "1.5-2 hours",
+    "overview": "Mausoleum of Sultan Mohammad Adil Shah, a dark grey basalt cube topped by a huge hemispherical dome, with a mosque, a dargah and a naqqar khana in a garden complex. Visitors can climb to the whispering gallery inside the dome.",
+    "whyFamous": "Its dome has an external diameter of 44 m and was the largest unsupported dome in India when completed, according to Wikipedia. The whispering gallery is a famous attraction. The complex also holds a site museum opened in 1892 (galleries inside the old drum house, per Wikivoyage).",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Wikivoyage (updated 2025) lists 06:00-18:00 with Rs 25 for Indians and Rs 300 for other foreigners; fees and hours change, check locally. The ground-level crypt holds the real graves; the cenotaphs are above. The dome gallery gets crowded and loud.",
+    "mapQuery": "Gol Gumbaz, Vijayapura, Karnataka",
+    "nearby": [
+     "bara-kaman-vijayapura",
+     "jod-gumbaz-vijayapura",
+     "jama-masjid-vijayapura",
+     "taj-bawdi-vijayapura",
+     "asar-mahal-vijayapura"
+    ],
+    "history": "Construction began early in the reign of Mohammad Adil Shah, who took the throne in 1627, and stopped when he died in 1656, leaving some decoration unfinished. It holds his tomb and those of two wives, a mistress, a daughter and a grandson. It was opened to the public in 1892 and passed to the Archaeological Survey of India in 1962. UNESCO lists it within the tentative group Monuments and Forts of the Deccan Sultanate (2014).",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gol_Gumbaz"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gol_Gumbaz_at_Bijapur,_Karnataka.jpg",
+     "caption": "Gol Gumbaz, south face"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gol_Gumbaz_at_Bijapur.jpg",
+     "caption": "Gol Gumbaz and its corner minarets"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bijapur_-_Gol_Gumbuz.jpg",
+     "caption": "Gol Gumbaz from the garden"
+    }
+   ]
+  },
+  {
+   "id": "ibrahim-rauza-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Ibrahim Rauza",
+    "area": "West of the old city, near Mecca Gate",
+    "circuit": "Tombs and mausolea",
+    "tags": [
+     "mausoleum",
+     "mosque",
+     "garden",
+     "calligraphy",
+     "Adil Shahi"
+    ],
+    "crowd": "Moderate; calmer than Gol Gumbaz",
+    "duration": "1-1.5 hours",
+    "overview": "A walled garden complex with a tomb and a matching mosque facing each other across a fountain and water cistern, raised on a shared plinth. Perforated stone windows and carved calligraphy cover the tomb.",
+    "whyFamous": "Called the Black Taj Mahal or Taj of the South, it is held up as one of the finest works of the Adil Shahi period, and its calligraphy is unusual among Indo-Islamic monuments, says Wikipedia.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Wikivoyage (updated 2025) gives 06:00-18:00 and a low Indian ticket; check locally. A baobab said to date from the Adil Shahi period stands near the complex (Wikipedia, Bijapur district).",
+    "mapQuery": "Ibrahim Rauza, Vijayapura, Karnataka",
+    "nearby": [
+     "malik-e-maidan-vijayapura",
+     "jama-masjid-vijayapura",
+     "saat-kabar-vijayapura"
+    ],
+    "history": "Persian inscriptions show that Taj Sultana, wife of Ibrahim Adil Shah II, had the complex built in 1626/27 (1036 AH), over more than eight years. Ibrahim II and his daughter Zehra Sultana were buried there, turning it into a family tomb. The overseer was Malik Sandal and the calligrapher Sayyid Naqi al-Din al-Husaini. It stands just outside the western Mecca gate and is a Monument of National Importance under the ASI.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Ibrahim_Rauza"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:9D0A7788.jpg",
+     "caption": "Ibrahim Rauza gateway and garden"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:9D0A7755.jpg",
+     "caption": "Ibrahim Rauza mausoleum"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ibrahim_Roja_by_Ameya_Clicks.jpg",
+     "caption": "Ibrahim Rauza from the approach path"
+    }
+   ]
+  },
+  {
+   "id": "bara-kaman-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Bara Kaman",
+    "area": "Near Station Road, north of the citadel",
+    "circuit": "Tombs and mausolea",
+    "tags": [
+     "unfinished tomb",
+     "arches",
+     "Adil Shahi",
+     "ASI"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 minutes",
+    "overview": "The unfinished tomb of Ali Adil Shah II, left with a ring of tall basalt arches standing in a public garden. Only the outer arches survive in their full height.",
+    "whyFamous": "The planned twelve-arch design was never completed. Wikipedia reports a rumour that work stopped because the finished shadow would have fallen on the Gol Gumbaz.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Open-air site in a garden. Check locally for timings.",
+    "mapQuery": "Bara Kaman, Vijayapura, Karnataka",
+    "nearby": [
+     "gol-gumbaz-vijayapura",
+     "gagan-mahal-vijayapura",
+     "asar-mahal-vijayapura"
+    ],
+    "history": "Wikipedia dates it to 1672 under Ali Adil Shah II and names Malik Sandal as architect; it was meant to hold the king and his wives, and graves of his queens and other women lie in an inner enclosure. The site is managed by the ASI. Sources differ on dates (Wikivoyage gives 1627), so treat the date as approximate.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bara_Kaman"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bara_Kaman_2.jpg",
+     "caption": "Bara Kaman arches"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bara_Kaman_(19574932503).jpg",
+     "caption": "Arches of Bara Kaman"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bara_Kaman_(20201557331).jpg",
+     "caption": "The tomb platform at Bara Kaman"
+    }
+   ]
+  },
+  {
+   "id": "jod-gumbaz-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Jod Gumbaz",
+    "area": "East of Taj Bawdi",
+    "circuit": "Tombs and mausolea",
+    "tags": [
+     "twin tombs",
+     "dargah",
+     "Adil Shahi",
+     "ASI"
+    ],
+    "crowd": "Quiet except on dargah days",
+    "duration": "30 minutes",
+    "overview": "Twin domed tombs on a raised platform: an octagonal tomb for the commander Khan Muhammad and a larger square one for his spiritual adviser Abdul Razzaq Qadiri, with a third smaller tomb to the west.",
+    "whyFamous": "A rare Adil Shahi tomb pair whose vaults sit above ground level. The Qadiri tomb is still revered as a dargah.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Dargah visitors may be present; dress modestly and check locally.",
+    "mapQuery": "Jod Gumbaz, Vijayapura, Karnataka",
+    "nearby": [
+     "taj-bawdi-vijayapura",
+     "gol-gumbaz-vijayapura"
+    ],
+    "history": "Wikipedia says it was completed in 1687. Khan Muhammad was a commander accused of switching to the Mughals and later assassinated; Aurangzeb is said to have ordered his mausoleum built from a year of Bijapur's tribute. The complex was used as an engineer's office and a judge's residence in the British period until the ASI cleared it in 1918. It is protected as a monument of national importance.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Jod_Gumbaz"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jod_Gumbaz,_Bijapur.jpg",
+     "caption": "Jod Gumbaz twin tombs"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panoramic_view_od_One_of_the_Jod_Gumbaz_complex_2.jpg",
+     "caption": "Jod Gumbaz complex"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_tombs_of_Jod_Gumbaz_complex_2.jpg",
+     "caption": "The two tombs of Jod Gumbaz"
+    }
+   ]
+  },
+  {
+   "id": "gagan-mahal-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Gagan Mahal",
+    "area": "Citadel, Vijayapura",
+    "circuit": "Citadel and palaces",
+    "tags": [
+     "palace",
+     "durbar hall",
+     "Adil Shahi"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "Ruined royal palace of the citadel with three large arches, the central one the widest. Its open forecourt is used by locals as a gathering place.",
+    "whyFamous": "The Heavenly Palace was the royal audience hall of the Adil Shahis; the central arch is about 20 m wide and 17 m high per Wikipedia.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Wikivoyage (2025) says it has been restored with a large open space. Check locally.",
+    "mapQuery": "Gagan Mahal, Vijayapura, Karnataka",
+    "nearby": [
+     "bara-kaman-vijayapura",
+     "mehtar-mahal-vijayapura",
+     "sat-manzil-vijayapura",
+     "anand-mahal-vijayapura"
+    ],
+    "history": "Built by Ali Adil Shah I in 1561 with a durbar hall on the ground floor and the royal residence above; both floors are now in ruins (Wikipedia, Bijapur Fort).",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bijapur_Fort"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gagan_Mahal,_Bijapur,_Karnataka.jpg",
+     "caption": "Gagan Mahal arches"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gagan_Mahal_Bijapura.jpg",
+     "caption": "Gagan Mahal facade"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gagan_Mahal_17Dec2019_Bijapur_District_Karnataka.jpg",
+     "caption": "Gagan Mahal and its forecourt"
+    }
+   ]
+  },
+  {
+   "id": "mehtar-mahal-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Mehtar Mahal",
+    "area": "Citadel, Vijayapura",
+    "circuit": "Citadel and palaces",
+    "tags": [
+     "gateway",
+     "mosque",
+     "carving",
+     "Adil Shahi"
+    ],
+    "crowd": "Quiet",
+    "duration": "20-30 minutes",
+    "overview": "A small but elegant gateway building with a three-arched facade leading to a three-storey mosque with slender minarets carved with birds and swans.",
+    "whyFamous": "One of the most graceful structures in the fort, with Hindu-style bracket and stone trellis work, according to Wikipedia.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "The mosque is in use; dress respectfully. Check locally for access.",
+    "mapQuery": "Mehtar Mahal, Vijayapura, Karnataka",
+    "nearby": [
+     "gagan-mahal-vijayapura",
+     "sat-manzil-vijayapura",
+     "jal-mahal-vijayapura"
+    ],
+    "history": "Wikipedia dates the Mehtar Mahal to 1620. Wikivoyage places it in the early 17th century under Ibrahim Adil Shah II and notes an active mosque and a large teakwood door.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bijapur_Fort"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "asar-mahal-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Asar Mahal",
+    "area": "East of the citadel",
+    "circuit": "Citadel and palaces",
+    "tags": [
+     "palace",
+     "relics",
+     "wooden columns",
+     "Adil Shahi"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A palace built as a hall of justice, with tall wooden columns and a panelled ceiling, facing an artificial pool. It later became a reliquary.",
+    "whyFamous": "It is said to hold two hairs from the beard of the Prophet Muhammad, so it is highly revered. Women are not allowed inside, says Wikipedia.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Entry rules (women barred inside per Wikipedia) and timings may change; check locally.",
+    "mapQuery": "Asar Mahal, Vijayapura, Karnataka",
+    "nearby": [
+     "bara-kaman-vijayapura",
+     "gol-gumbaz-vijayapura",
+     "gagan-mahal-vijayapura"
+    ],
+    "history": "Built in 1646 by the Adil Shahis; also called Dad Mahal because it first served as a hall of justice (Wikipedia, Bijapur Fort).",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bijapur_Fort"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bijapur_-_Asar_Mahal_1.jpg",
+     "caption": "Asar Mahal beside its pool"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ASAR_MAHAL,_BIJAPUR.JPG",
+     "caption": "Asar Mahal"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asar_Mahal,_Bijapur_(8555225190).jpg",
+     "caption": "Asar Mahal and the tank"
+    }
+   ]
+  },
+  {
+   "id": "sat-manzil-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Sat Manzil (Seven Storey Palace)",
+    "area": "Citadel, Vijayapura",
+    "circuit": "Citadel and palaces",
+    "tags": [
+     "palace",
+     "pavilion",
+     "ruin",
+     "Adil Shahi"
+    ],
+    "crowd": "Quiet",
+    "duration": "20 minutes",
+    "overview": "A ruined pleasure pavilion in the citadel, once seven storeys tall and now five.",
+    "whyFamous": "A 19th-century engraving after a W. Turner painting of the building is noted on Wikipedia; it still shows the scale of the Adil Shahi court.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Exterior viewing; check locally for access.",
+    "mapQuery": "Sat Manzil, Vijayapura, Karnataka",
+    "nearby": [
+     "jal-mahal-vijayapura",
+     "mehtar-mahal-vijayapura",
+     "gagan-mahal-vijayapura"
+    ],
+    "history": "Wikipedia says it is conjectured to be a pleasure pavilion built in 1583 under Ibrahim II Adil Shah; only five of seven floors survive.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bijapur_Fort"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "jal-mahal-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Jal Mahal",
+    "area": "Citadel, opposite Sat Manzil",
+    "circuit": "Citadel and palaces",
+    "tags": [
+     "water palace",
+     "pavilion",
+     "ruin"
+    ],
+    "crowd": "Quiet",
+    "duration": "15 minutes",
+    "overview": "A slender domed pavilion rising from a small tank in the citadel; the tank is dry.",
+    "whyFamous": "A quick stop beside Sat Manzil to see how the Adil Shahi courtyards used water.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Wikivoyage (updated Sep 2025) describes the tank as dried up. Only one travel-guide source, so details are thin.",
+    "mapQuery": "Jal Mahal, Vijayapura, Karnataka",
+    "nearby": [
+     "sat-manzil-vijayapura",
+     "mehtar-mahal-vijayapura"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "anand-mahal-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Anand Mahal",
+    "area": "Citadel, Vijayapura",
+    "circuit": "Citadel and palaces",
+    "tags": [
+     "palace",
+     "royal residence"
+    ],
+    "crowd": "Quiet",
+    "duration": "15 minutes",
+    "overview": "The Palace of Happiness, a royal residence for pleasure and relaxation. Wikivoyage notes it now houses state government offices, so it is mostly a roadside look.",
+    "whyFamous": "Part of the Adil Shahi palace group inside the citadel.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Only one travel-guide source and the building is in office use; likely not open to visit. Check locally.",
+    "mapQuery": "Anand Mahal, Vijayapura, Karnataka",
+    "nearby": [
+     "gagan-mahal-vijayapura",
+     "mehtar-mahal-vijayapura"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "malik-e-maidan-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Malik-e-Maidan",
+    "area": "Western ramparts, near Mecca Gate",
+    "circuit": "Citadel and palaces",
+    "tags": [
+     "cannon",
+     "bastion",
+     "viewpoint",
+     "Adil Shahi"
+    ],
+    "crowd": "Moderate",
+    "duration": "30 minutes",
+    "overview": "A huge bronze cannon on a bastion of the western fort wall, its muzzle carved as a lion's head with open jaws devouring an elephant.",
+    "whyFamous": "Called Master of the Battlefield, it is one of the largest medieval guns: 4.45 m long, 1.5 m across, about 55 tonnes (Wikipedia).",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "The Upli Burj stands close by. Check locally for timings.",
+    "mapQuery": "Malik-e-Maidan, Vijayapura, Karnataka",
+    "nearby": [
+     "upli-burj-vijayapura",
+     "ibrahim-rauza-vijayapura",
+     "jama-masjid-vijayapura"
+    ],
+    "history": "Wikipedia says an inscription shows it was cast in 1549 at Ahmadnagar from bell metal by Muhammad bin Husain Rumi, and another records Aurangzeb taking Bijapur in 1685-86. It is named in connection with the Battle of Talikota of 1565.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bijapur_Fort"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malik_e_Maidan_(20169604096).jpg",
+     "caption": "The Malik-e-Maidan cannon"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malik_e_Maidan_(20187660722).jpg",
+     "caption": "Muzzle detail of the cannon"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malik_e_Maidan_(20187645682).jpg",
+     "caption": "The cannon on its bastion"
+    }
+   ]
+  },
+  {
+   "id": "upli-burj-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Upli Burj",
+    "area": "Near Malik-e-Maidan",
+    "circuit": "Citadel and palaces",
+    "tags": [
+     "watchtower",
+     "viewpoint",
+     "cannons"
+    ],
+    "crowd": "Moderate",
+    "duration": "30 minutes",
+    "overview": "A tall circular watchtower reached by a long flight of steps, with two cannons on top and a 360-degree view over Vijayapura.",
+    "whyFamous": "The best elevated viewpoint of the old city, per Wikivoyage.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Steep steps with an exposed top; take care with children. Check locally for access.",
+    "mapQuery": "Upli Burj, Vijayapura, Karnataka",
+    "nearby": [
+     "malik-e-maidan-vijayapura",
+     "jama-masjid-vijayapura"
+    ],
+    "history": "Wikivoyage gives its height as about 80 feet and the date as 1584; we could not verify this against a second source.",
+    "historySourceUrl": "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "landa-kasab-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Landa Kasab Cannon",
+    "area": "Southern wall near Fateh Gate",
+    "circuit": "Citadel and palaces",
+    "tags": [
+     "cannon",
+     "bastion",
+     "fort wall"
+    ],
+    "crowd": "Quiet",
+    "duration": "15 minutes",
+    "overview": "A very large iron cannon placed in a bastion on the southern fort wall, west of Fateh Gate and east of the Bagalkot road.",
+    "whyFamous": "Second of the fort's giant guns: about 6.57 m long and roughly 47 long tons (Wikipedia).",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Roadside bastion; check locally for access.",
+    "mapQuery": "Landa Kasab cannon, Vijayapura, Karnataka",
+    "nearby": [
+     "malik-e-maidan-vijayapura",
+     "gagan-mahal-vijayapura"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "jama-masjid-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Jama Masjid",
+    "area": "South-east Vijayapura",
+    "circuit": "Mosques and stepwells",
+    "tags": [
+     "mosque",
+     "Adil Shahi",
+     "mihrab",
+     "Friday prayers"
+    ],
+    "crowd": "Quiet outside prayers",
+    "duration": "30-45 minutes",
+    "overview": "The largest mosque in Vijayapura, with an arcaded prayer hall under a hemispherical dome, a 50 m square courtyard with fountains and a gilded mihrab.",
+    "whyFamous": "Simple walls contrast with a richly painted mihrab in blue, black and gold, and the floor is laid out in 2250 prayer-mat panels.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Active mosque; dress modestly and avoid prayer times. Check locally.",
+    "mapQuery": "Jama Masjid, Vijayapura, Karnataka",
+    "nearby": [
+     "malik-e-maidan-vijayapura",
+     "upli-burj-vijayapura",
+     "andu-masjid-vijayapura"
+    ],
+    "history": "Begun by Ali Adil Shah I (Wikipedia gives 1576, funded partly from loot of the Battle of Talikota; the fort article says 1565), it was never completed. The mihrab decoration is probably from Muhammad Adil Shah, and Aurangzeb added the east doorway and the floor panels. UNESCO tentative list, 2014.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Bijapur"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jama_Masjid,_Bijapur_2.jpg",
+     "caption": "Jama Masjid prayer hall facade"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bijapur_-_Jumma_Masjid_Interior_2.jpg",
+     "caption": "The gilded mihrab"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:JUMA_MASJID_BIJAPUR.jpg",
+     "caption": "Jama Masjid dome and arches"
+    }
+   ]
+  },
+  {
+   "id": "andu-masjid-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Andu Masjid",
+    "area": "Vijayapura",
+    "circuit": "Mosques and stepwells",
+    "tags": [
+     "mosque",
+     "minarets",
+     "Adil Shahi"
+    ],
+    "crowd": "Quiet",
+    "duration": "20 minutes",
+    "overview": "A two-storey mosque with a central ribbed dome and four minarets, with an open upper terrace.",
+    "whyFamous": "A lesser-known Adil Shahi mosque on the walking route of the city.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Single travel-guide source; check locally.",
+    "mapQuery": "Andu Masjid, Vijayapura, Karnataka",
+    "nearby": [
+     "jama-masjid-vijayapura",
+     "taj-bawdi-vijayapura"
+    ],
+    "history": "Wikivoyage (updated 2025) says it was built in 1608/09 by I'tibar Khan, a noble under Ibrahim Adil Shah II.",
+    "historySourceUrl": "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "taj-bawdi-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Taj Bawdi",
+    "area": "South of the old city",
+    "circuit": "Mosques and stepwells",
+    "tags": [
+     "stepwell",
+     "Adil Shahi",
+     "gateway"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A large stepwell reached through an arched gateway flanked by two octagonal towers, whose wings served as rest houses.",
+    "whyFamous": "Built in memory of Queen Taj Sultana; one of the most photogenic corners of the city. Also known as Chand Bawdi in some accounts.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Names and builders are muddled across sources; check locally.",
+    "mapQuery": "Taj Bawdi, Vijayapura, Karnataka",
+    "nearby": [
+     "jod-gumbaz-vijayapura",
+     "gol-gumbaz-vijayapura",
+     "jama-masjid-vijayapura"
+    ],
+    "history": "Wikipedia says it commemorates Taj Sultana, first wife of Ibrahim II; Wikivoyage dates it to 1620 and mentions a hammam in the complex. The fort article also treats Chand Bawdi and Taj Bavdi as one name, though it credits Ali Adil Shah I with building the Chand Bawdi.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bijapur_Fort"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:TAJ_BAWDI,_BIJAPUR_01.jpg",
+     "caption": "Taj Bawdi stepwell"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:TAJ_BAWDI,_BIJAPUR_04.jpg",
+     "caption": "Taj Bawdi water tank"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:TAJ_BAWDI,_BIJAPUR_05.jpg",
+     "caption": "Taj Bawdi steps and walls"
+    }
+   ]
+  },
+  {
+   "id": "ain-ul-mulk-tomb-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Ain-ul-Mulk's Tomb (Chota Gol Gumbaz)",
+    "area": "East of the citadel",
+    "circuit": "Tombs and mausolea",
+    "tags": [
+     "tomb",
+     "dome",
+     "stucco"
+    ],
+    "crowd": "Very quiet",
+    "duration": "30 minutes",
+    "overview": "A domed tomb on a square base with four corner pavilions and stucco work, inside a large complex with a mosque.",
+    "whyFamous": "A little-visited Adil Shahi tomb known locally as the small Gol Gumbaz.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Single travel-guide source; check locally.",
+    "mapQuery": "Ain-ul-Mulk Tomb, Vijayapura, Karnataka",
+    "nearby": [
+     "jahan-begum-tomb-vijayapura",
+     "gol-gumbaz-vijayapura"
+    ],
+    "history": "Wikivoyage says it holds a noble of Ibrahim I's court, who rebelled and was killed in 1556.",
+    "historySourceUrl": "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "jahan-begum-tomb-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Jahan Begum's Tomb",
+    "area": "East of Vijayapura",
+    "circuit": "Tombs and mausolea",
+    "tags": [
+     "tomb",
+     "ruin",
+     "granite"
+    ],
+    "crowd": "Very quiet",
+    "duration": "30 minutes",
+    "overview": "An unfinished black granite tomb in a ruined pavilion, with four corner minarets and a mosque on its south side.",
+    "whyFamous": "Quiet ruin for those who like off-route Adil Shahi sites.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Single travel-guide source; check locally.",
+    "mapQuery": "Jahan Begum Tomb, Vijayapura, Karnataka",
+    "nearby": [
+     "ain-ul-mulk-tomb-vijayapura"
+    ],
+    "history": "Wikivoyage describes Jahan Begum as a wife of Muhammad Adil Shah.",
+    "historySourceUrl": "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "saat-kabar-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Saat Kabar",
+    "area": "West of Vijayapura",
+    "circuit": "Tombs and mausolea",
+    "tags": [
+     "graves",
+     "legend",
+     "Afzal Khan"
+    ],
+    "crowd": "Very quiet",
+    "duration": "20 minutes",
+    "overview": "A rectangular field of about sixty graves with a mosque on the west and a small stepwell beyond.",
+    "whyFamous": "Local legend links the graves to the wives of the general Afzal Khan.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Single travel-guide source; check locally.",
+    "mapQuery": "Saat Kabar, Vijayapura, Karnataka",
+    "nearby": [
+     "ibrahim-rauza-vijayapura"
+    ],
+    "history": "Wikivoyage records the legend and notes the numbers differ (the name means sixty graves; 63 are mentioned). Treat as legend.",
+    "historySourceUrl": "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "navaraspur-torvi-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Navaraspur and Torvi",
+    "area": "West of Vijayapura, about 8-10 km",
+    "circuit": "Outskirts and temples",
+    "tags": [
+     "Adil Shahi",
+     "music",
+     "cave temple",
+     "ruins"
+    ],
+    "crowd": "Quiet except at the festival",
+    "duration": "1-2 hours",
+    "overview": "Navaraspur was the new city of Ibrahim Adil Shah II, with ruins including a music hall. Torvi village, about 8 km west of the city, has a Lakshmi-Narasimha cave temple and a Mahalakshmi temple.",
+    "whyFamous": "Navaraspur is remembered for the Navaraspur festival of music, where leading Hindustani musicians have performed.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Check locally whether the sites are open; ruins may be fenced or overgrown.",
+    "mapQuery": "Torvi, Vijayapura, Karnataka",
+    "nearby": [
+     "ibrahim-rauza-vijayapura",
+     "saat-kabar-vijayapura"
+    ],
+    "history": "Wikipedia calls Navaraspur the auditorium of the Adil Shahs, about 10 km outside the city, with visible ruins and a festival run by the district administration. Ibrahim Rauza article notes the road from Bijapur to Nauraspur.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Bijapur_district,_Karnataka"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "shivagiri-shiva-statue-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Shivagiri Shiva Statue",
+    "area": "Ukkali Road, about 3 km from the city",
+    "circuit": "Outskirts and temples",
+    "tags": [
+     "statue",
+     "Shiva",
+     "temple"
+    ],
+    "crowd": "Moderate on holidays",
+    "duration": "30-45 minutes",
+    "overview": "A very tall modern Shiva statue with a round temple beneath it.",
+    "whyFamous": "The statue is about 80-85 feet tall (sources differ) and is a popular outing.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Wikipedia describes it as 85 ft and 1,500 tonnes, Wikivoyage as 80 ft with a small fee. A modern monument; check locally.",
+    "mapQuery": "Shivagiri Shiva statue, Vijayapura, Karnataka",
+    "nearby": [
+     "siddheshwara-temple-vijayapura"
+    ]
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:BijapurShivaMonument.jpg",
+     "caption": "Shiva statue at Shivagiri"
+    }
+   ],
+   "markNoFreeSource": [
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "siddheshwara-temple-vijayapura",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Siddheshwara Temple",
+    "area": "Central Vijayapura",
+    "circuit": "Outskirts and temples",
+    "tags": [
+     "temple",
+     "Shiva",
+     "fair"
+    ],
+    "crowd": "Crowded during the Makar Sankranti fair",
+    "duration": "30 minutes",
+    "overview": "A Shiva temple in the heart of the city, the centre of the annual Makar Sankranti fair.",
+    "whyFamous": "The fair is known for a large cattle market held outside the city, with farmers from nearby villages and parts of Maharashtra, and a fireworks display (Wikipedia).",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Fair dates follow Makar Sankranti in January; check locally.",
+    "mapQuery": "Siddheshwar Temple, Vijayapura, Karnataka",
+    "nearby": [
+     "shivagiri-shiva-statue-vijayapura"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "arakeri-amogasiddeshwara",
+   "destinationId": "vijayapura-city",
+   "fields": {
+    "name": "Arakeri Amogasiddeshwara Temple",
+    "area": "Arakeri, about 10 km from the city",
+    "circuit": "Outskirts and temples",
+    "tags": [
+     "temple",
+     "Shiva",
+     "village"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A Shiva shrine at Arakeri, described as a revered spiritual landmark of the region.",
+    "whyFamous": "A local pilgrimage stop on the road out of Vijayapura.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Only one Wikipedia mention; details unverified. Check locally.",
+    "mapQuery": "Amogasiddeshwar Temple, Arakeri, Vijayapura, Karnataka",
+    "nearby": []
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "basaveshwara-temple-basavana-bagewadi",
+   "destinationId": "basavana-bagewadi-almatti",
+   "fields": {
+    "name": "Basaveshwara Temple, Basavana Bagewadi",
+    "area": "Basavana Bagewadi town",
+    "circuit": "Birthplace and dam",
+    "tags": [
+     "Basava",
+     "Lingayat",
+     "temple",
+     "pilgrimage"
+    ],
+    "crowd": "Pilgrim crowds on festival days",
+    "duration": "1 hour",
+    "overview": "The temple in Basavana Bagewadi, the traditional birthplace of the reformer Basava (Basavanna), about 43 km from Vijayapura on the Bengaluru highway.",
+    "whyFamous": "A pilgrimage point for Lingayats. Wikipedia says the Basaveshwara temple was built in the 11th century under the Chalukya dynasty.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Local sources call the birthplace memorial 'Basava Smarak'. Check locally for darshan hours.",
+    "mapQuery": "Basaveshwara Temple, Basavana Bagewadi, Karnataka",
+    "nearby": [
+     "almatti-dam",
+     "almatti-rock-garden"
+    ],
+    "history": "Wikipedia states that Basava was born in 1131 CE in Basavana Bagewadi to Maadhavarasa and Madalambike. He later spent years at Kudalasangama (Bagalkot district, covered separately).",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Basava"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "almatti-dam",
+   "destinationId": "basavana-bagewadi-almatti",
+   "fields": {
+    "name": "Almatti Dam (Lal Bahadur Shastri Sagar)",
+    "area": "Almatti, Krishna river",
+    "circuit": "Birthplace and dam",
+    "tags": [
+     "dam",
+     "Krishna river",
+     "reservoir",
+     "birds"
+    ],
+    "crowd": "Busy on weekends and holidays",
+    "duration": "1-2 hours",
+    "overview": "A large dam across the Krishna river with a 290 MW power station and 26 radial spillway gates.",
+    "whyFamous": "Wikipedia says its backwaters host migratory birds in summer, and the reservoir stores 123.08 TMC at full level.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Wikipedia puts the dam in Vijayapura district. Visitor access and garden timings change; check locally. About 56 km from Vijayapura city per the district article.",
+    "mapQuery": "Almatti Dam, Almatti, Karnataka",
+    "nearby": [
+     "almatti-rock-garden",
+     "basaveshwara-temple-basavana-bagewadi"
+    ],
+    "history": "Wikipedia says the Lal Bahadur Shastri Dam was completed in July 2005 and is the main reservoir of the Upper Krishna Project. It sits on the edge of Vijayapura and Bagalkote districts but is geographically in Vijayapura district; large areas of Bagalkote were submerged by the reservoir.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Almatti_Dam"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Upstream_view_of_dam_and_reservoir_-_Almatti_dam.JPG",
+     "caption": "Almatti dam and reservoir"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Almatti_Powerhouse_on_the_right_bank.JPG",
+     "caption": "Almatti powerhouse"
+    }
+   ]
+  },
+  {
+   "id": "almatti-rock-garden",
+   "destinationId": "basavana-bagewadi-almatti",
+   "fields": {
+    "name": "Almatti Rock Garden",
+    "area": "Below Almatti Dam",
+    "circuit": "Birthplace and dam",
+    "tags": [
+     "garden",
+     "rock garden",
+     "family outing"
+    ],
+    "crowd": "Busy on weekends",
+    "duration": "1-2 hours",
+    "overview": "A landscaped rock garden next to Almatti Dam.",
+    "whyFamous": "Wikipedia calls it the biggest rock garden in North Karnataka.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Single short mention in Wikipedia (Tourism in Karnataka). Entry fees, timings and fountain shows are unverified; check locally.",
+    "mapQuery": "Almatti Rock Garden, Almatti, Karnataka",
+    "nearby": [
+     "almatti-dam"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "talikota",
+   "destinationId": "talikota-indi-sindagi",
+   "fields": {
+    "name": "Talikota",
+    "area": "Talikota town, Doni river",
+    "circuit": "Battle and learning sites",
+    "tags": [
+     "battle of Talikota",
+     "Vijayanagara",
+     "Deccan sultanates",
+     "history"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A town about 85 km south-east of Vijayapura on the Doni river, named for the Battle of Talikota.",
+    "whyFamous": "The 23 January 1565 battle between Vijayanagara and the allied Deccan sultanates ended Rama Raya's army and led to the empire's collapse.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "There is no marked battle monument that we could verify; it is a town visit to understand the story. Check locally.",
+    "mapQuery": "Talikota, Karnataka",
+    "nearby": [
+     "korwar-korwareshwara"
+    ],
+    "history": "Wikipedia says the exact battlefield is given variously as Talikota, Rakkasagi-Tangadigi and Banahatti on the Krishna. The sultanates of Ahmadnagar, Bijapur, Bidar and Golconda united against Aliya Rama Raya, who was beheaded; the allied armies then plundered Vijayanagara (Hampi).",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waddara_Oni_Talikoti.jpg",
+     "caption": "A street in Talikota"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Talikota_(formatted).jpg",
+     "caption": "Painting of the Battle of Talikota"
+    }
+   ]
+  },
+  {
+   "id": "salotgi",
+   "destinationId": "talikota-indi-sindagi",
+   "fields": {
+    "name": "Salotgi",
+    "area": "Indi taluk, 7-8 km from Indi",
+    "circuit": "Battle and learning sites",
+    "tags": [
+     "Rashtrakuta",
+     "education",
+     "history"
+    ],
+    "crowd": "Quiet; a fair is held in April-May",
+    "duration": "45 minutes",
+    "overview": "A village that was a famous centre of learning in the 10th and 11th centuries, with a Sanskrit college attached to the Tray-Purusha temple.",
+    "whyFamous": "One of the best-documented early colleges in Karnataka; Indi's Wikipedia page says artifacts and scriptures found here are kept in the Gol Gumbaz museum.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "The Wikipedia pages do not describe what survives today; check locally.",
+    "mapQuery": "Salotgi, Indi, Karnataka",
+    "nearby": [
+     "indi-shanteshwara-temple"
+    ],
+    "history": "Wikipedia, citing A. S. Altekar, says the college was in a hall attached to the Tray-Purusha temple built by Narayana, minister of the Rashtrakuta emperor Krishna III, with free boarding for at least 200 students.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Salotgi"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "indi-shanteshwara-temple",
+   "destinationId": "talikota-indi-sindagi",
+   "fields": {
+    "name": "Shanteshwara Temple, Indi",
+    "area": "Indi town centre",
+    "circuit": "Battle and learning sites",
+    "tags": [
+     "temple",
+     "Shiva",
+     "gramadevata"
+    ],
+    "crowd": "Crowded at the annual celebration",
+    "duration": "30 minutes",
+    "overview": "The town temple of Indi's village deity Shanteshwar, with a Shiva linga, near the Ambabhavani temple.",
+    "whyFamous": "At the yearly festival the linga is decorated with wet rice in a special Akki Pooja (Wikipedia).",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Wikipedia also lists a Husain dargah (Muharram celebrations), an old Venkateshwara temple and Hire-Indi's Hanuman temple. Check locally.",
+    "mapQuery": "Shanteshwar Temple, Indi, Karnataka",
+    "nearby": [
+     "salotgi"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  },
+  {
+   "id": "korwar-korwareshwara",
+   "destinationId": "talikota-indi-sindagi",
+   "fields": {
+    "name": "Korwareshwara Temple, Korwar",
+    "area": "Korwar, Sindagi taluk",
+    "circuit": "Battle and learning sites",
+    "tags": [
+     "temple",
+     "Shiva",
+     "village"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 minutes",
+    "overview": "A Shiva temple at Korwar village, about 60 km from Vijayapura.",
+    "whyFamous": "Listed in Wikipedia's Bijapur district attractions as a temple said to have been founded by Shankaracharya.",
+    "bestTime": "October to February is cooler; April and May can reach 40 C or more.",
+    "notes": "Founder attribution is a Wikipedia claim without further source; check locally.",
+    "mapQuery": "Korwareshwar Temple, Korwar, Karnataka",
+    "nearby": []
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS",
+    "HISTORY"
+   ]
+  }
+ ]
+}
