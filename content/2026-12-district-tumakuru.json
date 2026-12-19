@@ -1,0 +1,1332 @@
+{
+ "destinations": [
+  {
+   "id": "tumakuru-siddaganga-devarayanadurga",
+   "fields": {
+    "name": "Tumakuru, Siddaganga and Devarayanadurga",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Tumakuru",
+    "tagline": "A Lingayat monastery town, a forested hill of Narasimha temples, a Jain hill and the Koratagere hills, all within an hour or two of Bengaluru",
+    "summary": "Tumakuru is the district headquarters, about 70 km north-west of Bengaluru, and is best known for the Siddaganga Matha, a Lingayat monastery that runs free education and lodging for thousands of children. Around the city are the forested Devarayanadurga hills with the Yoga Narasimha and Bhoga Narasimha temples and the Namada Chilume spring, the Jain pilgrimage hill of Mandaragiri, the Hoysala-era Kaidala Chennakeshava temple associated with the sculptor Jakanachari, the painted Narasimha temple at Seebi, the Gosala temple town of Gubbi, and the Siddarabetta cave hill and Goravanahalli Lakshmi temple in Koratagere taluk.",
+    "bestTime": "October to February is cool and dry; summer afternoons are hot and the rock hills have little shade. Avoid hill climbs in heavy rain. The Siddaganga fair (jatra) is held in January according to Karnataka Tourism.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Tumkur"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Devarayanadurga9.jpg",
+    "caption": "Devarayanadurga hill near Tumakuru"
+   }
+  },
+  {
+   "id": "madhugiri-pavagada-sira",
+   "fields": {
+    "name": "Madhugiri, Pavagada and Sira",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Tumakuru",
+    "tagline": "Monolithic hill forts, a blackbuck grassland, Bijapur-era tombs and one of the world's largest solar parks in the dry north of the district",
+    "summary": "The northern taluks of Tumakuru district are dry, rocky country. Madhugiri has a massive granite hill crowned by a seven-walled fort and the nearby Channarayanadurga fort hill. Jayamangali Blackbuck Conservation Reserve protects grassland near the Andhra border. Pavagada, detached from the rest of the district, has a hill fort and one of the largest solar parks in the world. Sira was a provincial capital under Bijapur and the Mughals and keeps a ruined fort and tombs from that time.",
+    "bestTime": "October to February. Summers are hot and dry, and the rock hills have almost no shade.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Tumkur_district"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madhugiri_Hills.jpg",
+    "caption": "Madhugiri hill and fort"
+   }
+  },
+  {
+   "id": "kunigal-hutridurga",
+   "fields": {
+    "name": "Kunigal and Hutridurga",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Tumakuru",
+    "tagline": "A lake town with a Hoysala temple and old stud farm, hill forts of Hutridurga and Huliyurdurga, and the Shimsha reservoir at Marconahalli",
+    "summary": "Kunigal, about 70 km west of Bengaluru, is a taluk town named from a legend of dancing stones, with a very large lake, a Hoysala-era Narasimha temple and a stud farm founded in the days of Hyder Ali and Tipu Sultan. Around it are Hutridurga, a hill fort with eight gateways and a spring on its summit, Huliyurdurga, the former taluk seat, the Shimsha reservoir at Marconahalli completed in 1939, the pilgrim centre of Yedeyur and the temples of Amruturu and Sondalagere.",
+    "bestTime": "October to February is cool and dry; summer afternoons are hot and the rock hills have little shade. Avoid hill climbs in heavy rain.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kunigal"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hutridurga_5.jpg",
+    "caption": "Hutridurga fort hill near Kunigal"
+   }
+  },
+  {
+   "id": "tiptur-turuvekere",
+   "fields": {
+    "name": "Tiptur, Turuvekere and Chikkanayakanahalli",
+    "country": "India",
+    "state": "Karnataka",
+    "district": "Tumakuru",
+    "tagline": "Ganga-Nolamba and Hoysala temples in coconut country in the west of the district",
+    "summary": "The western taluks of Tumakuru district are coconut country. Tiptur is the copra market town. Nearby Aralaguppe has a 9th-century Kalleshwara temple of the Ganga-Nolamba period and a Hoysala Chennakeshava temple. Turuvekere has several Hoysala-period temples including the Chennakeshava temple built by Somanna, and Nonavinakere has temples and a large pond. Chikkanayakanahalli taluk includes the Borana Kanive reservoir.",
+    "bestTime": "October to February is cool and dry; summer afternoons are hot and the rock hills have little shade. Avoid hill climbs in heavy rain.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Tiptur"
+   },
+   "heroPhoto": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chennakeshava_temple_at_Aralaguppe.jpg",
+    "caption": "Chennakeshava Temple at Aralaguppe"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "siddaganga-matha",
+   "destinationId": "tumakuru-siddaganga-devarayanadurga",
+   "fields": {
+    "name": "Siddaganga Matha",
+    "area": "Siddaganga, near Tumakuru",
+    "circuit": "Tumakuru and Gubbi",
+    "tags": [
+     "Monastery",
+     "Pilgrimage",
+     "Lingayat",
+     "Education"
+    ],
+    "crowd": "Busy on weekends and festival days",
+    "duration": "1-2 hours",
+    "overview": "A Lingayat (Veerashaiva) monastery on the outskirts of Tumakuru, with a hill temple of Siddalingeshwara and an attached educational institution that feeds and houses large numbers of students.",
+    "whyFamous": "It is one of the best-known monasteries of Karnataka. The matha is famous for free education, food and accommodation, and for the long tenure of Shivakumara Swami, who is listed among the notable people of Tumakuru. The Siddaganga fair is held every January.",
+    "bestTime": "October to March; the January jatra is the largest gathering.",
+    "notes": "Dress modestly and follow the matha's instructions. Karnataka Tourism lists the Siddaganga Jatra Mahotsava in January; crowds are heavy then. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Siddaganga Matha, Tumakuru",
+    "nearby": [
+     "kaidala-chennakeshava-temple",
+     "gubbi-gosala-channabasaveshwara-temple",
+     "devarayanadurga"
+    ],
+    "history": "Wikipedia says the matha was established in the 15th century by Sri Haradanahalli Gosala Siddeshwara Swamigalu at a village near Tumakuru, and that the 44th Kannada Sahitya Sammelana was held at Siddaganga in 1963 under R. S. Mugali. The Tumakuru district portal describes the Siddalingeshwara temple on a hillrock, with six shrines at its entrance, and a nearby Veerashaiva matha that feeds thousands of students and pilgrims every day. It names Kyatasandra as the nearest railway station, about half a km from the temple.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Siddaganga_Matha"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siddaganga_matha_Nandi.jpg",
+     "caption": "Nandi statue at the Siddaganga Matha, Tumakuru"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basava_and_Shivakumara_Swami_Relief_in_Siddaganga_matha_Tumakur.jpg",
+     "caption": "Relief of Basava and Shivakumara Swami at the Siddaganga Matha"
+    }
+   ]
+  },
+  {
+   "id": "kaidala-chennakeshava-temple",
+   "destinationId": "tumakuru-siddaganga-devarayanadurga",
+   "fields": {
+    "name": "Kaidala Chennakeshava Temple",
+    "area": "Kaidala, off Gulur, Tumakuru taluk",
+    "circuit": "Tumakuru and Gubbi",
+    "tags": [
+     "Temple",
+     "Hoysala",
+     "Legend",
+     "Heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-60 min",
+    "overview": "A small stone temple of Chennakeshava (Keshava) in the village of Kaidala, tied by local legend to the master sculptor Jakanachari and to the village name, which comes from the Kannada word for hand.",
+    "whyFamous": "The story of the sculptor who cut off his own hand over a flawed image and had it restored at Kaidala is one of Karnataka's best-loved temple legends. The temple is also known for its small, finely finished Keshava image.",
+    "bestTime": "Morning, October to March.",
+    "notes": "The legend and dates are traditional and sources disagree; do not treat them as settled. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Kaidala Chennakeshava Temple, Tumakuru",
+    "nearby": [
+     "siddaganga-matha",
+     "gubbi-gosala-channabasaveshwara-temple"
+    ],
+    "history": "The Tumakuru district portal says Kaidala was formerly called Kridapura and got its present name from a legend of the sculptor Jakanchary, who cut off his right hand after Dankana pointed out a flaw in his work. The hand was restored when the Kaidala Keshava temple was built, and Jakanchary later learned that Dankana was his son. The portal describes the Dravidian-style temple as housing a figure of Channigaraya 5 ft 6 in tall. A college tourism page gives the date as 1150 and mentions a 12th-century inscription presenting Shiva, Vishnu and Sugata as names of one absolute; sources differ on the builder and date, so treat both as traditional.",
+    "historySourceUrl": "https://tumkur.nic.in/?p=2811"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interiors_of_Chennakeshava_Temple_-_Kaidala.JPG",
+     "caption": "Interior of the Chennakeshava Temple at Kaidala"
+    }
+   ]
+  },
+  {
+   "id": "gubbi-gosala-channabasaveshwara-temple",
+   "destinationId": "tumakuru-siddaganga-devarayanadurga",
+   "fields": {
+    "name": "Gubbi Gosala Channabasaveshwara Temple and Chidambarashrama",
+    "area": "Gubbi town, 20 km from Tumakuru",
+    "circuit": "Tumakuru and Gubbi",
+    "tags": [
+     "Temple",
+     "Lingayat",
+     "Ashram",
+     "Town"
+    ],
+    "crowd": "Quiet except on festival days",
+    "duration": "45-60 min",
+    "overview": "Gubbi, on the Bengaluru-Hubballi highway, is known for the Gosala Sri Channabasaveshwara Swamy temple of the Veerashaiva sect and for the Chidambarashrama, an ashram with a Dattatreya and Anjaneya shrine.",
+    "whyFamous": "Wikipedia names these two institutions as what Gubbi is famous for. The town itself is a trading centre on the highway and a convenient stop between Tumakuru and Tiptur.",
+    "bestTime": "October to March.",
+    "notes": "Gubbi is 20 km from Tumakuru and about 90 km from Bengaluru on NH 206 according to Wikipedia. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Gosala Channabasaveshwara Temple, Gubbi",
+    "nearby": [
+     "siddaganga-matha",
+     "kaidala-chennakeshava-temple"
+    ],
+    "history": "Wikipedia says Gubbi was founded in the 16th century by the Nonaba Vokkaliga chief of Hosahalli, and explains the name through a tradition of two sparrows (gubbachchi) that listened to the saint Amaragunda Mallikarjuna expound the Puranas. Swami Sri Chidambara, born in 1889, founded the Chidambarashrama at Gubbi in 1940, installing Sri Dattatreya and an ancient Maruti image so that the shrine is known as Dattanjaneya Kshetra. The article also records that Gubbi was formerly known as Amaragonda, and that a Wesleyan mission station was started here in 1837.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Gubbi"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "devarayanadurga",
+   "destinationId": "tumakuru-siddaganga-devarayanadurga",
+   "fields": {
+    "name": "Devarayanadurga",
+    "area": "Devarayanadurga, 15 km from Tumakuru",
+    "circuit": "Devarayanadurga Hills",
+    "tags": [
+     "Hill",
+     "Temple",
+     "Forest",
+     "Trek",
+     "Narasimha"
+    ],
+    "crowd": "Busy on weekends",
+    "duration": "3-4 hours",
+    "overview": "A rocky, forested hill station and temple hill with the Yoga Narasimha temple on top and the Bhoga Narasimha temple below, reached by steps and a road, with sacred ponds and views over the Deccan plateau.",
+    "whyFamous": "It combines a Vishnu pilgrimage with an easy hill walk, and its forest is the source of the Jayamangali and Shimsha rivers according to the district portal. It is one of the most popular day trips from Bengaluru.",
+    "bestTime": "October to February; early morning for the walk. Avoid the middle of summer days.",
+    "notes": "Karnataka Tourism lists nearby forest walks and short treks. Gate and darshan timings are listed differently on different travel pages, so confirm them locally before you go. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Devarayanadurga, Tumakuru",
+    "nearby": [
+     "namada-chilume",
+     "mandaragiri-jain-hill",
+     "siddarabetta-koratagere"
+    ],
+    "history": "Wikipedia says Devarayanadurga stands at 1,204 m, is surrounded by forest, and has temples including Yoganarasimha and Bhoganarasimha on its hilltops. It says the town got its present name after Chikka Devaraja Wodeyar of Mysore captured it. The district portal says the Narasimha temple was built by Mysore rulers in the Dravidian style and mentions a Hanuman (Sanjivaraya) temple, a Kumbhi Narasimha temple, three sacred ponds and a cave with statues of Rama, Sita and Lakshmana.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Devarayanadurga"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Devarayanadurga9.jpg",
+     "caption": "The rocky hill of Devarayanadurga with the temple steps"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Devarayanadurga5.jpg",
+     "caption": "View from Devarayanadurga over the forested hills"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Devarayanadurga4.jpg",
+     "caption": "Plains and a reservoir seen from Devarayanadurga"
+    }
+   ]
+  },
+  {
+   "id": "namada-chilume",
+   "destinationId": "tumakuru-siddaganga-devarayanadurga",
+   "fields": {
+    "name": "Namada Chilume",
+    "area": "Near Devarayanadurga",
+    "circuit": "Devarayanadurga Hills",
+    "tags": [
+     "Spring",
+     "Legend",
+     "Forest",
+     "Pilgrimage"
+    ],
+    "crowd": "Quiet",
+    "duration": "20-30 min",
+    "overview": "A small natural spring that issues from a rock face in the forest near Devarayanadurga and is treated as holy water.",
+    "whyFamous": "Local belief links the spring to the Ramayana: Rama, Sita and Lakshmana are said to have stayed in the forest, and Rama shot an arrow into the rock to find water for his tilaka, hence the name 'spring of the tilak'.",
+    "bestTime": "Best after the monsoon and in the cool season.",
+    "notes": "Distances in sources differ (8 km and 14 km from Tumakuru), so use the map. It is in forest country, so go in daylight. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Namada Chilume, Devarayanadurga",
+    "nearby": [
+     "devarayanadurga",
+     "siddarabetta-koratagere"
+    ],
+    "history": "Wikipedia records the legend that Rama shot an arrow at the rock to produce water for his tilaka and that the water flows from a small hole through the year without drying up, and is considered sacred. The Tumakuru district portal repeats the story and gives the distance as about 8 km from Tumakuru; Wikipedia gives about 14 km, so the figures differ.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Namada_Chilume"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namada_Chilume.jpg",
+     "caption": "The Namada Chilume spring, enclosed by a railing"
+    }
+   ]
+  },
+  {
+   "id": "mandaragiri-jain-hill",
+   "destinationId": "tumakuru-siddaganga-devarayanadurga",
+   "fields": {
+    "name": "Mandaragiri Jain Hill (Basadi Betta)",
+    "area": "Mandaragiri, near Dobbaspet",
+    "circuit": "Devarayanadurga Hills",
+    "tags": [
+     "Jain",
+     "Hill",
+     "Temple",
+     "Pilgrimage"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A Jain pilgrimage hill with a walled complex of four 12th-century temples and a stupa on top, and a tall Guru Mandir at the foot with a 21-foot image of Chandraprabha nearby.",
+    "whyFamous": "It is a rare hill-top Jain temple group in the district, with a short climb of about 460 steps according to a college tourism page, and it is popular with photographers for its boulders.",
+    "bestTime": "October to February, morning.",
+    "notes": "The ssahe.edu.in page describes a climb of about 460 steps. Shoes are not worn inside Jain temples. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Mandaragiri Jain Temple, Tumakuru",
+    "nearby": [
+     "devarayanadurga",
+     "namada-chilume"
+    ],
+    "history": "Wikipedia says the hilltop complex has four 12th-century Jain temples and a stupa enclosed in a massive stone wall painted with Tirthankaras; one temple has no image and the others are for Chandraprabha, Parshvanatha and Suparshvanatha. Two lakes, Maidala Kere and Padmavati Kere, lie near the complex. At the foot, the 81-foot Guru Mandir for Acharya Shantisagar is known as the peacock or pinchi temple, with a 21-foot monolithic Chandraprabha statue near it.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mandaragiri"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guru_Mandir_-_Mandargiri_Hill.jpg",
+     "caption": "Guru Mandir at the foot of Mandaragiri hill"
+    }
+   ]
+  },
+  {
+   "id": "seebi-narasimha-temple",
+   "destinationId": "tumakuru-siddaganga-devarayanadurga",
+   "fields": {
+    "name": "Seebi Narasimha Swamy Temple",
+    "area": "Seebi, on the Tumakuru-Sira road",
+    "circuit": "Koratagere and Sira Road",
+    "tags": [
+     "Temple",
+     "Murals",
+     "Mysore period",
+     "Narasimha"
+    ],
+    "crowd": "Quiet",
+    "duration": "45-60 min",
+    "overview": "A Narasimha temple with a large courtyard and a three-tiered entrance tower, whose entrance hall is painted with Mysore-period murals.",
+    "whyFamous": "The murals on the ceiling and walls show scenes from the Bhagavata, Narasimha Purana, Ramayana and Mahabharata along with court scenes of Krishnaraja Wodeyar III and of Haidar Ali and Tipu Sultan, and are described by art historians as among the best of the Mysore period.",
+    "bestTime": "Morning, October to March.",
+    "notes": "Wikipedia places Seebi in Sira taluk on NH 4 (now NH 48); distance to Tumakuru is given as 20 km (Wikipedia) or 30 km (district portal), so check the map. Photography inside may be restricted. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Seebi Narasimha Swamy Temple",
+    "nearby": [
+     "goravanahalli-mahalakshmi-temple",
+     "siddarabetta-koratagere"
+    ],
+    "history": "Wikipedia retells B. Lewis Rice's legend of a grain merchant whose boiled grain turned blood red on a rock, after which Narasimha appeared in a dream and told him to build a shrine. A larger temple was later consecrated over it by three brothers, Lakshminarasappa, Puttanna and Nallappa, sons of Kacheri Krishnappa, a dewan in Tipu Sultan's court. The murals are in three rows, with the portrait of Krishnaraja Wodeyar III possibly added in the early 19th century.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Narasimha_Swamy_Temple,_Seebi"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dravidian_style_gopura_(tower)_over_entrance_into_the_Narasimha_Swamy_temple_at_Seebi.jpg",
+     "caption": "Gopura over the entrance of the Narasimha Swamy temple at Seebi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Courtyard_of_the_Narasimha_Swamy_temple_at_Seebi.jpg",
+     "caption": "Courtyard of the Narasimha Swamy temple at Seebi"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Another_view_of_courtyard_of_the_Narasimha_Swamy_temple_at_Seebi.jpg",
+     "caption": "Another view of the Seebi temple courtyard"
+    }
+   ]
+  },
+  {
+   "id": "siddarabetta-koratagere",
+   "destinationId": "tumakuru-siddaganga-devarayanadurga",
+   "fields": {
+    "name": "Siddarabetta (Koratagere)",
+    "area": "Koratagere taluk",
+    "circuit": "Koratagere and Sira Road",
+    "tags": [
+     "Hill",
+     "Cave",
+     "Forest",
+     "Pilgrimage",
+     "Trek"
+    ],
+    "crowd": "Quiet except on Mondays",
+    "duration": "2-3 hours",
+    "overview": "A rocky forest hill with cave shrines and a spring, associated with the saint Gosala Siddheshwara, visited especially on Mondays.",
+    "whyFamous": "It is a quiet hill and cave pilgrimage in Koratagere taluk, near Devarayanadurga.",
+    "bestTime": "October to February.",
+    "notes": "Do not confuse this with the Nijagal/Siddara Betta fort hill near Dobbaspet, which belongs to Bengaluru Rural. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Siddara Betta, Koratagere",
+    "nearby": [
+     "goravanahalli-mahalakshmi-temple",
+     "devarayanadurga",
+     "seebi-narasimha-temple"
+    ],
+    "history": "The Tumakuru district portal describes Siddarabetta (Boodagavi) in Koratagere taluk as a hollow hill in a forest with the samadhi of Saint Gosala Siddheshvaraswamy and a cave temple with a linga and a perennial spring said to be the source of the Suvarnamukhi river. A college page says it is about 35 km from Tumakuru and is used for trekking and cave exploration. Not to be confused with Nijagal Siddarabetta near Dobbaspet, which is listed under Bengaluru Rural.",
+    "historySourceUrl": "https://tumkur.nic.in/?p=2820"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "goravanahalli-mahalakshmi-temple",
+   "destinationId": "tumakuru-siddaganga-devarayanadurga",
+   "fields": {
+    "name": "Goravanahalli Mahalakshmi Temple",
+    "area": "Goravanahalli, Koratagere taluk",
+    "circuit": "Koratagere and Sira Road",
+    "tags": [
+     "Temple",
+     "Goddess",
+     "Pilgrimage"
+    ],
+    "crowd": "Crowded on Fridays",
+    "duration": "30-45 min",
+    "overview": "A Lakshmi temple about 30 km from Tumakuru whose image is said to be self-originated, drawing devotees especially on Fridays.",
+    "whyFamous": "It is a well-known Friday pilgrimage for Mahalakshmi devotees in the district.",
+    "bestTime": "Fridays for rituals; other days are quieter.",
+    "notes": "The district portal says special poojas are held on Fridays. Expect long queues on Fridays and festival days. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Goravanahalli Mahalakshmi Temple",
+    "nearby": [
+     "siddarabetta-koratagere",
+     "seebi-narasimha-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "madhugiri-fort",
+   "destinationId": "madhugiri-pavagada-sira",
+   "fields": {
+    "name": "Madhugiri Fort",
+    "area": "Madhugiri town",
+    "circuit": "Madhugiri Hills",
+    "tags": [
+     "Fort",
+     "Monolith",
+     "Trek",
+     "Heritage"
+    ],
+    "crowd": "Quiet; a few trekkers on weekends",
+    "duration": "2-4 hours",
+    "overview": "A granite hill fort rising from a single huge rock above Madhugiri town, with several rings of walls, gateways, water tanks and ruined temples along the climb.",
+    "whyFamous": "Madhugiri is described by tourism pages as one of the largest monolithic hills in Asia, and its fort is among the finest hill forts in the state. The climb is steep and rewarded with wide views.",
+    "bestTime": "October to March, early morning.",
+    "notes": "Heights and distances vary across pages (for example 3,930 ft on the district portal); builder and date are disputed between pages. The climb is steep and rocky: carry water, wear grip shoes, avoid midday heat and monsoon rain. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Madhugiri Fort, Madhugiri",
+    "nearby": [
+     "dandina-maramma-temple-madhugiri",
+     "channarayanadurga",
+     "jayamangali-blackbuck-reserve"
+    ],
+    "history": "Sources disagree on the builder. The district portal and a Karnataka tourism page say the fort was built in the 17th century under Raja Hire Gowda, and one page gives 1678 and attributes Hyder Ali with later arches, watchtowers and granaries. The district portal says Hyder Ali and Tipu Sultan fortified it in the 18th century and the British captured it in 1791. Wikipedia says the Keladi queen Veerammaji and her son were exiled here by Haider Ali in 1763, and describes the hill as the second-largest monolith in Asia. One portal page mentions seven concentric walls and a main gate called Diddibagilu; a Gopalakrishna temple near the top is described as ruined.",
+    "historySourceUrl": "https://tumkur.nic.in/?p=2811"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madhugiri_Hills.jpg",
+     "caption": "Madhugiri hill and its fort walls"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madhugiri_1.JPG",
+     "caption": "The Madhugiri monolith with the fort wall on its summit"
+    }
+   ]
+  },
+  {
+   "id": "channarayanadurga",
+   "destinationId": "madhugiri-pavagada-sira",
+   "fields": {
+    "name": "Channarayanadurga",
+    "area": "Near Madhugiri, Koratagere side",
+    "circuit": "Madhugiri Hills",
+    "tags": [
+     "Fort",
+     "Trek",
+     "Hill",
+     "Siddarabetta"
+    ],
+    "crowd": "Quiet",
+    "duration": "3-4 hours",
+    "overview": "A hill fort near Madhugiri, reached by a half-day trek, with a few temples and old structures inside the walls and the Murarimatha shrine at its foot.",
+    "whyFamous": "It is a quiet, little-visited fort trek, rated moderate, with a popular trek route also called Siddharabetta by the district portal.",
+    "bestTime": "October to February; difficult during the monsoon.",
+    "notes": "Wikipedia says the trek is moderate and difficult during the monsoon, takes about half a day, and that the elevation is 3,730 feet; the district portal gives 3,734 feet. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Channarayanadurga Fort, Madhugiri",
+    "nearby": [
+     "madhugiri-fort",
+     "dandina-maramma-temple-madhugiri"
+    ],
+    "history": "Wikipedia says Channarayana Durga was built by Channapa Gouda, a feudal lord of Madhugiri, in the 17th century, and that the fort passed back and forth between the Marathas and the Mysore Wodeyars before the British took it during the third Mysore war and then abandoned it. The district portal gives its height as 3,734 feet.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Channarayana_Durga"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chenarayanadurga_03.jpg",
+     "caption": "Ruined shrine and rock slopes at Channarayanadurga"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Channarayana_durga1.jpg",
+     "caption": "Fort wall and views from Channarayanadurga"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Channarayana_durga10.jpg",
+     "caption": "Rock and ruins on the Channarayanadurga hill"
+    }
+   ]
+  },
+  {
+   "id": "dandina-maramma-temple-madhugiri",
+   "destinationId": "madhugiri-pavagada-sira",
+   "fields": {
+    "name": "Dandina Maramma Temple",
+    "area": "Southern entrance of Madhugiri town",
+    "circuit": "Madhugiri Hills",
+    "tags": [
+     "Temple",
+     "Goddess",
+     "Festival"
+    ],
+    "crowd": "Busy at festivals",
+    "duration": "30 min",
+    "overview": "A Shakti shrine at the southern entrance of Madhugiri town, dedicated to the local protective goddess Dandina Maramma and noted for its carved entrance with Chandikeshwari and Mahishasura figures.",
+    "whyFamous": "It is the main goddess temple of Madhugiri, and its teppotsava (boat festival) was revived in January 2025 after nearly five decades.",
+    "bestTime": "January for the revived boat festival.",
+    "notes": "Details come from Wikipedia's Madhugiri article. Festival dates vary each year. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Dandina Maramma Temple, Madhugiri",
+    "nearby": [
+     "madhugiri-fort",
+     "channarayanadurga"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "jayamangali-blackbuck-reserve",
+   "destinationId": "madhugiri-pavagada-sira",
+   "fields": {
+    "name": "Jayamangali Blackbuck Conservation Reserve",
+    "area": "Near Talekere, Madhugiri taluk",
+    "circuit": "Madhugiri Hills",
+    "tags": [
+     "Wildlife",
+     "Blackbuck",
+     "Birding",
+     "Grassland"
+    ],
+    "crowd": "Very quiet",
+    "duration": "2-3 hours",
+    "overview": "A 798-acre grassland patch at the north-eastern tip of the district, protecting one of the largest contiguous blackbuck populations in Karnataka.",
+    "whyFamous": "It is the only notified protected area in Tumakuru district and a rare habitat for grassland birds such as the Indian courser and painted sandgrouse, with Montagu's harrier wintering here from November to January.",
+    "bestTime": "November to February for birds and blackbuck.",
+    "notes": "Wikipedia places it about 23 km north-east of Madhugiri and about 20 km west of Hindupur. Basic facilities only; check locally for forest entry rules and carry water. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Jayamangali Blackbuck Conservation Reserve",
+    "nearby": [
+     "madhugiri-fort",
+     "channarayanadurga"
+    ],
+    "history": "Wikipedia says protection began in 1987 when the Forest Department learned of the blackbuck, jurisdiction passed from Revenue to Forest in 1992, and 798.33 acres were notified as a Conservation Reserve in February 2007. A 1997 census counted 408 blackbuck and a 2002 census over 600. It lists 19 mammal species and about 125 bird species, 22 of them migratory.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Jayamangali_Blackbuck_Conservation_Reserve"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "pavagada-fort",
+   "destinationId": "madhugiri-pavagada-sira",
+   "fields": {
+    "name": "Pavagada Fort",
+    "area": "Pavagada town",
+    "circuit": "Pavagada",
+    "tags": [
+     "Fort",
+     "Hill",
+     "Heritage",
+     "Anjaneya"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A multi-level hill fort above Pavagada town with large walls and enclosures, with the Kote Anjaneya temple at its foothills.",
+    "whyFamous": "It is the main historic site of Pavagada taluk, which is cut off from the rest of the district by neighbouring Andhra Pradesh territory.",
+    "bestTime": "October to February.",
+    "notes": "The 1405 date comes from the district portal; other pages differ. Wikipedia names the Kote Anjaneya temple at the foot and the Shani Mahatma temple in town. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Pavagada Fort",
+    "nearby": [
+     "pavagada-solar-park",
+     "nidugal-fort"
+    ],
+    "history": "The district portal says the town is called Snake Hill after a stone with a snake engraved on it was found, and that a Vijayanagara emperor built the hill fort in 1405, at about 3,000 feet. It adds that the fort changed hands among the Marathas, Haider Ali and the English, and that Tipu Sultan recaptured it after a peace agreement. Other tourism pages credit a Vijayanagara chieftain.",
+    "historySourceUrl": "https://tumkur.nic.in/?p=2820"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "pavagada-solar-park",
+   "destinationId": "madhugiri-pavagada-sira",
+   "fields": {
+    "name": "Pavagada Solar Park (Shakti Sthala)",
+    "area": "Near Thirumani, Pavagada taluk",
+    "circuit": "Pavagada",
+    "tags": [
+     "Solar",
+     "Industrial",
+     "Landscape",
+     "Photography"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A vast solar power park of about 53 square km across five villages, completed in 2019 with a capacity of about 2,050 MW.",
+    "whyFamous": "Wikipedia says that as of April 2021 it was the world's third-largest photovoltaic solar park and the second largest in India, built on land leased from local farmers in a drought-prone area.",
+    "bestTime": "October to February; clear days.",
+    "notes": "This is a working industrial site. Access inside the park may be restricted, so view from public roads and check locally. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Pavagada Solar Park, Thirumani",
+    "nearby": [
+     "pavagada-fort",
+     "nidugal-fort"
+    ],
+    "history": "Wikipedia says the Karnataka Solar Power Development Corporation was formed in March 2015 and the project was cleared on 29 October 2015, covering the villages of Balasamudra, Tirumani, Kyataganacharlu, Vallur and Rayacharlu, with farmers leasing land at a stated annual rate per acre.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Pavagada_Solar_Park"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "nidugal-fort",
+   "destinationId": "madhugiri-pavagada-sira",
+   "fields": {
+    "name": "Nidugal Fort",
+    "area": "Nidugal, Pavagada taluk",
+    "circuit": "Pavagada",
+    "tags": [
+     "Fort",
+     "Hill",
+     "Chola",
+     "Jain"
+    ],
+    "crowd": "Almost empty",
+    "duration": "2-3 hours",
+    "overview": "A hill fort at Nidugal in Pavagada taluk, historically the seat of the Nidugal Chola chiefs, with a hilltop Jain temple.",
+    "whyFamous": "It is an offbeat fort site with a long local history, rarely visited.",
+    "bestTime": "October to February.",
+    "notes": "Only thin web sources were found: they place Nidugal in Pavagada taluk, link it with the Nidugal Cholas of the 12th and 13th centuries, and mention a hilltop Jain temple dated 1232. Wikipedia's Tumkur district page also mentions Nidugal Cholas ruling the region between the 8th and 13th centuries. Route and condition were not confirmed, so treat this as an exploratory stop and ask locally.",
+    "mapQuery": "Nidugal Fort, Pavagada",
+    "nearby": [
+     "pavagada-fort",
+     "pavagada-solar-park"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "sira-fort",
+   "destinationId": "madhugiri-pavagada-sira",
+   "fields": {
+    "name": "Sira Fort (Kasturi Rangappa Nayaka Fort)",
+    "area": "Sira town",
+    "circuit": "Sira",
+    "tags": [
+     "Fort",
+     "Heritage",
+     "Bijapur",
+     "Ruins"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A ruined fort of stone and brick covering about 197.5 acres, begun by Kasturi Rangappa Nayaka and completed by the Bijapur governor, with a moat and glacis.",
+    "whyFamous": "Sira was a provincial capital of the Bijapur sultans and then the Mughals, and this fort is the centre of that history.",
+    "bestTime": "October to March.",
+    "notes": "Wikipedia gives Sira as about 123 km from Bengaluru on NH 48 and NH 69. Parts are ruined or under restoration. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Kasturi Rangappa Nayaka Fort, Sira",
+    "nearby": [
+     "malik-rihan-tomb-sira",
+     "ibrahim-rauza-sira",
+     "kallambella-tank"
+    ],
+    "history": "Wikipedia says Kasturi Rangappa Nayaka ruled Sira as a palegar under Vijayanagara in the early 17th century and began the fort and the town, choosing the site after an omen of a hare chasing a hound. A Bijapur army under Randullah Khan captured Sira before it was completed, Afzal Khan defeated and killed the Nayaka, and the governor Malik Husen completed the fort. Restoration by the Karnataka Archaeology Department drew criticism for using heavy machinery before the practice was stopped.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kasturi_Rangappa_Nayaka_Fort"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "malik-rihan-tomb-sira",
+   "destinationId": "madhugiri-pavagada-sira",
+   "fields": {
+    "name": "Malik Rihan Tomb and Juma Masjid, Sira",
+    "area": "Sira town",
+    "circuit": "Sira",
+    "tags": [
+     "Tomb",
+     "Bijapur",
+     "Heritage",
+     "Mosque"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 min",
+    "overview": "The domed mausoleum of Malik Rihan, an Adil Shahi governor of Sira, next to the Juma Masjid.",
+    "whyFamous": "It is the best-preserved Bijapur-period monument in Sira and a protected monument.",
+    "bestTime": "October to March.",
+    "notes": "The district portal describes both as examples of Saracenic architecture built of hewn stone. It is an active religious site, so dress modestly. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Malik Rihan Dargah, Sira",
+    "nearby": [
+     "ibrahim-rauza-sira",
+     "sira-fort"
+    ],
+    "history": "Wikipedia says the Adil Shahis appointed Malik Rihan Subahdar of Sira from 1638 to 1651 and that the mausoleum over his tomb was completed in 1651. It has a square plan, a central hall with an arcade of sculpted brackets and a three-quarter hemispherical dome with Adil Shahi finials. The nearby Juma Masjid was built in 1696 and has five arches and a roof of three domes. The article lists the tomb as an ASI-protected monument.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Mallik_Rehan_Tomb,_Sira"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mallik_Rehan_Dargah_2.JPG",
+     "caption": "Malik Rihan's tomb at Sira"
+    }
+   ]
+  },
+  {
+   "id": "ibrahim-rauza-sira",
+   "destinationId": "madhugiri-pavagada-sira",
+   "fields": {
+    "name": "Ibrahim Rauza, Sira",
+    "area": "Sira town",
+    "circuit": "Sira",
+    "tags": [
+     "Tombs",
+     "Heritage",
+     "Bijapur"
+    ],
+    "crowd": "Almost empty",
+    "duration": "30 min",
+    "overview": "A complex of many tombs in Sira that, apart from its minarets, is built in a Hindu style, with cornices and doorways carrying Hindu motifs.",
+    "whyFamous": "It shows how Islamic funerary architecture in Sira blended with local Hindu building styles.",
+    "bestTime": "October to March.",
+    "notes": "The only source found is the district portal's heritage page, which gives no date or builder. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Ibrahim Rauza, Sira",
+    "nearby": [
+     "malik-rihan-tomb-sira",
+     "sira-fort"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kallambella-tank",
+   "destinationId": "madhugiri-pavagada-sira",
+   "fields": {
+    "name": "Kallambella Tank",
+    "area": "Kallambella, off NH 48 north of Tumakuru",
+    "circuit": "Sira",
+    "tags": [
+     "Lake",
+     "Tank",
+     "Birding"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 min",
+    "overview": "A large irrigation tank, said to have been built by Holampayya, that stores Hemavathi canal water on its way to the Sira tank.",
+    "whyFamous": "It is the main attraction of the village of Kallambella, about 36 km north of Tumakuru.",
+    "bestTime": "After the monsoon, October to January.",
+    "notes": "Facts come from the Wikipedia article on Kallambella. The builder is only 'supposed'. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Kallambella Tank",
+    "nearby": [
+     "sira-fort",
+     "malik-rihan-tomb-sira"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "hutridurga",
+   "destinationId": "kunigal-hutridurga",
+   "fields": {
+    "name": "Hutridurga",
+    "area": "Hutridurga, 15 km from Kunigal",
+    "circuit": "Hill Forts",
+    "tags": [
+     "Fort",
+     "Hill",
+     "Trek",
+     "Temple"
+    ],
+    "crowd": "Busy at weekends",
+    "duration": "3-4 hours",
+    "overview": "A fortified hill rising to about 1,142 m, with eight gateways, a small Shankareshwara temple and a spring on the summit, and wide views over tanks and hills.",
+    "whyFamous": "It is one of the classic fort treks near Bengaluru and is counted among the nine hill forts called the Nava Durgas.",
+    "bestTime": "October to February, early morning.",
+    "notes": "Wikipedia places it about 65 km west of Bengaluru and about 7 km off the Kunigal-Magadi road. The climb is steep in parts. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Hutridurga Fort, Kunigal",
+    "nearby": [
+     "huliyurdurga",
+     "sondalagere-kambada-narasimha-temple",
+     "kunigal-lake"
+    ],
+    "history": "Wikipedia says Hutridurga was built by Kempegowda in the 16th century, was a military bastion of Tipu Sultan against the British and was conquered by them in 1791, and is considered one of the nine durgas around Bengaluru. It has a Shankareshwara temple on top, a Nandi idol and an Anjaneya temple midway, and the village at the foot has Adinarayana and Veerabhadra temples.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Hutridurga"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hutridurga_5.jpg",
+     "caption": "Ruined fort wall and rock on Hutridurga"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hutridurga_8.jpg",
+     "caption": "Hutridurga hill with its fortification"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hutridurga_10.jpg",
+     "caption": "Rock-cut steps on Hutridurga"
+    }
+   ]
+  },
+  {
+   "id": "huliyurdurga",
+   "destinationId": "kunigal-hutridurga",
+   "fields": {
+    "name": "Huliyurdurga",
+    "area": "Huliyurdurga, south of Kunigal",
+    "circuit": "Hill Forts",
+    "tags": [
+     "Fort",
+     "Hill",
+     "Ruins",
+     "Temple"
+    ],
+    "crowd": "Quiet",
+    "duration": "2-3 hours",
+    "overview": "A fortified hill in the shape of an inverted cup, with springs and the ruins of houses, magazines, granaries and a durbar hall, and the Gopalakrishna temple close by.",
+    "whyFamous": "It was once the headquarters of the taluk and its hill fort is among the older military sites in the area.",
+    "bestTime": "October to February.",
+    "notes": "Wikipedia gives its distance as about 64 km south of Tumakuru and 38 km south of Kunigal. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Huliyurdurga Fort, Kunigal",
+    "nearby": [
+     "hutridurga",
+     "sondalagere-kambada-narasimha-temple"
+    ],
+    "history": "Wikipedia, quoting the 1983 Karnataka State Gazetteer, says Huliyurdurga was the taluk headquarters until 1873 and that the fort, at about 845 m above sea level, is said to have been built by Kempe Gowda of Magadi. The Gopalakrishna temple nearby is said to have been built by Kempe Gowda or Chikkadevaraya Wodeyar, with granite pillars in its navaranga. A Mallikarjuna temple stands on Hemagiri hill beside the fort.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kunigal"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:HuliyurDurgaHill_1.jpg",
+     "caption": "Huliyurdurga hill, shaped like an inverted cup"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:HuliyoorDurga-6.jpg",
+     "caption": "Huliyurdurga hill seen from nearby"
+    }
+   ]
+  },
+  {
+   "id": "sondalagere-kambada-narasimha-temple",
+   "destinationId": "kunigal-hutridurga",
+   "fields": {
+    "name": "Sondalagere Kambada Narasimha Temple",
+    "area": "Sondalagere, 12 km from Kunigal",
+    "circuit": "Hill Forts",
+    "tags": [
+     "Temple",
+     "Narasimha",
+     "Village"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 min",
+    "overview": "A village temple of the Pillar Narasimha (Kambada Narasimha Swamy), with views of Hutridurga hill.",
+    "whyFamous": "It is a small but well-known Narasimha shrine on the Kunigal-Magadi road near Hutridurga.",
+    "bestTime": "October to March.",
+    "notes": "Wikipedia's Hutridurga and Kunigal articles describe the village as 12 km from Kunigal via Kempanahalli and well connected by bus. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Kambada Narasimha Swamy Temple, Sondalagere",
+    "nearby": [
+     "hutridurga",
+     "huliyurdurga"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "bettada-ranganathaswamy-temple-kunigal",
+   "destinationId": "kunigal-hutridurga",
+   "fields": {
+    "name": "Bettada Ranganathaswamy Temple, Kunigal",
+    "area": "About 5 km from Kunigal",
+    "circuit": "Kunigal Town",
+    "tags": [
+     "Temple",
+     "Hill",
+     "Forest",
+     "View"
+    ],
+    "crowd": "Quiet",
+    "duration": "1-2 hours",
+    "overview": "A hill temple of Ranganatha surrounded by forest, about 5 km from Kunigal town, with a view of Kunigal lake and the town.",
+    "whyFamous": "It is the scenic temple outing from Kunigal, set in a forested hill of about 1,400 hectares.",
+    "bestTime": "October to February.",
+    "notes": "Wikipedia's Kunigal article describes the forest as approximately 1,400 hectares. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Bettada Ranganathaswamy Temple, Kunigal",
+    "nearby": [
+     "kunigal-lake",
+     "kunigal-narasimha-temple"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kunigal-lake",
+   "destinationId": "kunigal-hutridurga",
+   "fields": {
+    "name": "Kunigal Lake",
+    "area": "Kunigal town",
+    "circuit": "Kunigal Town",
+    "tags": [
+     "Lake",
+     "Birding",
+     "Legend"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 min",
+    "overview": "A very large irrigation lake beside Kunigal whose name is traced to a legend of dancing boulders.",
+    "whyFamous": "Wikipedia calls it the second largest lake in Karnataka and links the town's name to stones that seemed to jump when the tank discharged.",
+    "bestTime": "After the monsoon, October to January.",
+    "notes": "'Second largest lake in Karnataka' is the article's claim and is not verified here. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Kunigal Lake",
+    "nearby": [
+     "bettada-ranganathaswamy-temple-kunigal",
+     "kunigal-narasimha-temple",
+     "kunigal-stud-farm"
+    ],
+    "history": "Wikipedia explains the name from Kuniyuva Kallu ('dancing stone'), saying the boulders at the lake bund used to jump up and down when the tank discharged. It also records a mission-era account from 1850 of a lake about 10 miles round in the monsoon.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kunigal"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kunigal-narasimha-temple",
+   "destinationId": "kunigal-hutridurga",
+   "fields": {
+    "name": "Kunigal Narasimha and Hoysala Temples",
+    "area": "Kunigal town",
+    "circuit": "Kunigal Town",
+    "tags": [
+     "Temple",
+     "Hoysala",
+     "Heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "45-60 min",
+    "overview": "Kunigal's older temples include a large Hoysala-period Narasimha temple altered in Vijayanagara days, the Someshvara temple with an udbhava linga and the Padmeshvara temple in Hoysala style.",
+    "whyFamous": "The Narasimha temple holds a figure of Janardana said to have come from Huliyurdurga.",
+    "bestTime": "October to March.",
+    "notes": "Details are from the gazetteer summary on Wikipedia; condition not checked. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Narasimha Temple, Kunigal",
+    "nearby": [
+     "kunigal-lake",
+     "bettada-ranganathaswamy-temple-kunigal"
+    ],
+    "history": "Wikipedia, citing the 1983 State Gazetteer, describes the Narasimha temple as a large Hoysala structure altered in Vijayanagara times, the large Someshvara temple with a south mahadwara and an udbhava linga, the Padmeshvara temple in Hoysala style with garbhagriha, sukanasi and navaranga, and a three-celled Venkataramana temple with a good figure of Srinivasa.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kunigal"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kunigal-stud-farm",
+   "destinationId": "kunigal-hutridurga",
+   "fields": {
+    "name": "Kunigal Stud Farm",
+    "area": "Kunigal town",
+    "circuit": "Kunigal Town",
+    "tags": [
+     "Heritage",
+     "Horses",
+     "History"
+    ],
+    "crowd": "Closed to casual visits (check)",
+    "duration": "20 min",
+    "overview": "A stud farm that dates to the days of Hyder Ali and Tipu Sultan, who trained war horses here.",
+    "whyFamous": "Wikipedia says Kunigal is famous for the farm, later kept by the Wodeyars and now leased for breeding race horses.",
+    "bestTime": "N/A",
+    "notes": "This is a working private stud; casual entry is unlikely. Wikipedia says it is now leased for breeding race horses; confirm locally before visiting. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Kunigal Stud Farm",
+    "nearby": [
+     "kunigal-lake"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "marconahalli-dam",
+   "destinationId": "kunigal-hutridurga",
+   "fields": {
+    "name": "Shimsha Marconahalli Dam",
+    "area": "Marconahalli, near Amruturu",
+    "circuit": "Shimsha and Yedeyur",
+    "tags": [
+     "Dam",
+     "Reservoir",
+     "Shimsha",
+     "Picnic"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A dam across the Shimsha river, forming the biggest reservoir in the district.",
+    "whyFamous": "The dam, completed in 1939, is the main reservoir of the Shimsha and a scenic picnic stop near Kunigal.",
+    "bestTime": "After the monsoon, September to January.",
+    "notes": "Sri Daithamaramma Devi temple at Kadashettahalli is nearby per Wikipedia. Access to the dam area may be restricted. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Marconahalli Dam, Kunigal",
+    "nearby": [
+     "yedeyur-siddalingeshwara-temple",
+     "amruturu-chennakeshava-temple"
+    ],
+    "history": "Wikipedia says a dam was built across the Shimsha at Marconahalli forming the biggest reservoir in the district, completed in 1939. The Tumakuru district portal gives the same year and adds that an agricultural colony followed in 1942 and that it is about 25 km from Kunigal.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kunigal"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "yedeyur-siddalingeshwara-temple",
+   "destinationId": "kunigal-hutridurga",
+   "fields": {
+    "name": "Yedeyur Siddalingeshwara Temple",
+    "area": "Yedeyur, 19 km from Kunigal",
+    "circuit": "Shimsha and Yedeyur",
+    "tags": [
+     "Temple",
+     "Lingayat",
+     "Pilgrimage",
+     "Festival"
+    ],
+    "crowd": "Busy at festival",
+    "duration": "1 hour",
+    "overview": "A large Dravidian-style temple at Yedeyur (Yadiyur) holding the gaddige (samadhi) of the Veerashaiva teacher Tontada Siddhalinga.",
+    "whyFamous": "It is a celebrated Veerashaiva pilgrim centre with free feeding of pilgrims and an annual car festival in March-April.",
+    "bestTime": "March-April for the car festival; otherwise October to February.",
+    "notes": "Pilgrims are fed free according to Wikipedia. Expect crowds at the car festival. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Yedeyur Siddalingeshwara Temple",
+    "nearby": [
+     "marconahalli-dam",
+     "amruturu-chennakeshava-temple"
+    ],
+    "history": "Wikipedia, quoting the 1983 Gazetteer, says the north-facing temple has the gaddige of Tontada Siddhalinga, who lived in the 16th century and is highly venerated as a Veerashaiva teacher and author. Scenes from his life and the incarnations of Shiva are painted on the ceiling of the mukhamantapa. The district portal adds that the temple has a ratha with six stone wheels and that the festival lasts a fortnight.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kunigal"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "amruturu-chennakeshava-temple",
+   "destinationId": "kunigal-hutridurga",
+   "fields": {
+    "name": "Amruturu Chennakeshava and Someshvara Temples",
+    "area": "Amruturu, 11 km from Kunigal",
+    "circuit": "Shimsha and Yedeyur",
+    "tags": [
+     "Temple",
+     "Dravidian",
+     "Murals",
+     "Village"
+    ],
+    "crowd": "Quiet",
+    "duration": "45 min",
+    "overview": "A village with a 16th-century Dravidian Chennakeshava temple, a Someshvara (Chandramaulishwara) temple by the tank and a Pattalamma temple painted with Shiva and Vishnu scenes.",
+    "whyFamous": "It is an old agrahara village with small temples that show late Vijayanagara-era style.",
+    "bestTime": "October to March.",
+    "notes": "Details come from a gazetteer summary; condition not checked. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Chennakeshava Temple, Amruturu",
+    "nearby": [
+     "marconahalli-dam",
+     "yedeyur-siddalingeshwara-temple"
+    ],
+    "history": "Wikipedia, quoting the Gazetteer, says Amruturu was an ancient agrahara called Atakur and Veera-Narasimhapur, with a 16th-century Dravidian Chennakeshava temple, a 16th-century Someshvara temple near the tank, and a Pattalamma temple with painted stucco figures and painted walls and beams showing Shiva's leelas and the ten incarnations of Vishnu.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kunigal"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "kalleshwara-temple-aralaguppe",
+   "destinationId": "tiptur-turuvekere",
+   "fields": {
+    "name": "Kalleshwara Temple, Aralaguppe",
+    "area": "Aralaguppe, Tiptur taluk",
+    "circuit": "Aralaguppe",
+    "tags": [
+     "Temple",
+     "Ganga",
+     "Nolamba",
+     "9th century",
+     "Heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "45-60 min",
+    "overview": "An early Shiva temple of the late 9th century with a sanctum, vestibule and sculpted closed hall, notable for a Gajalakshmi lintel and a dancing Shiva on the hall ceiling.",
+    "whyFamous": "It is among the oldest stone temples in the district and an inscription in it is dated 895 CE.",
+    "bestTime": "October to March, morning.",
+    "notes": "Directions given by travel blogs: from the Tumakuru-Tiptur road go to Kibbanahalli Cross, then to Banasandra and on about 4 km to Aralaguppe. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Kalleshwara Temple, Aralaguppe",
+    "nearby": [
+     "chennakeshava-temple-aralaguppe"
+    ],
+    "history": "Wikipedia says historians date the temple to the late 9th or early 10th century, an inscription dates it to 895 CE (Saka 817) and calls it the 'Kalla-degula', a Nolamba vassal commissioned it and the Western Ganga king Rachamalla II made a grant. The three side shrines and the Nandi enclosure are attributed to the later Hoysala period; the shikhara and vestibule were renovated, but the base is original. The mahamantapa ceiling includes a four-armed dancing Shiva and a four-tusked elephant carrying Indra and Sachi.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Kalleshvara_Temple,_Aralaguppe"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalleshvara_Temple_at_Aralaguppe_(10th_century_AD).JPG",
+     "caption": "Kalleshvara Temple at Aralaguppe"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalleshvara_Temple_at_Aralaguppe(rear_view).JPG",
+     "caption": "Rear view of the Kalleshvara Temple, Aralaguppe"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Kannada_inscription_Hero_Stone_from_9th_century_AD_in_Kalleshvara_Temple_at_Aralaguppe.jpg",
+     "caption": "Old Kannada hero stone inscription at the Kalleshvara Temple"
+    }
+   ]
+  },
+  {
+   "id": "chennakeshava-temple-aralaguppe",
+   "destinationId": "tiptur-turuvekere",
+   "fields": {
+    "name": "Chennakeshava Temple, Aralaguppe",
+    "area": "Aralaguppe, Tiptur taluk",
+    "circuit": "Aralaguppe",
+    "tags": [
+     "Temple",
+     "Hoysala",
+     "Vishnu",
+     "Heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 min",
+    "overview": "A small Hoysala temple of Keshava (Vishnu) on a stellate (16-pointed) plan, raised on a platform, with a tower over the shrine.",
+    "whyFamous": "It is a compact Hoysala temple with sculpted friezes of Ramayana and Krishna stories.",
+    "bestTime": "October to March, morning.",
+    "notes": "Some tourism pages ascribe the temple to King Vishnuvardhana; the Wikipedia article says about 1250 CE under Vira Someshwara. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Chennakeshava Temple, Aralaguppe",
+    "nearby": [
+     "kalleshwara-temple-aralaguppe"
+    ],
+    "history": "Wikipedia says the temple was built around 1250 CE under the Hoysala king Vira Someshwara and is a protected monument. The plan is 16-pointed with a shikhara over the vimana, the base has six friezes of birds, makaras, epics, scrolls, horses and elephants, and the shrine holds an image of Keshava. The tower has lost its topmost kalasa.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Aralaguppe"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chennakeshava_Temple_at_Aralaguppe_(1250_AD),_Tumkur_district.JPG",
+     "caption": "Chennakeshava Temple at Aralaguppe"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chennakeshava_temple_at_Aralaguppe.jpg",
+     "caption": "Stellate plan and tower of the Chennakeshava Temple, Aralaguppe"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Profile_showing_entrance_and_mantapa_outer_wall_of_Chennakeshava_Temple_at_Aralaguppe.jpg",
+     "caption": "Entrance and mantapa wall of the Chennakeshava Temple, Aralaguppe"
+    }
+   ]
+  },
+  {
+   "id": "chennakeshava-temple-turuvekere",
+   "destinationId": "tiptur-turuvekere",
+   "fields": {
+    "name": "Chennakeshava Temple, Turuvekere",
+    "area": "Turuvekere town",
+    "circuit": "Turuvekere",
+    "tags": [
+     "Temple",
+     "Hoysala",
+     "Heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "30-45 min",
+    "overview": "A Hoysala temple at Turuvekere built by the commander Mahadandanayaka Somanna.",
+    "whyFamous": "The district portal says the same commander also built the famous Somnathpur temple, making this a quieter cousin of that site.",
+    "bestTime": "October to March.",
+    "notes": "Turuvekere is about 12 km south of Banasandra railway station per Wikipedia. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Chennakeshava Temple, Turuvekere",
+    "nearby": [
+     "gangadhareshwara-temple-turuvekere",
+     "moole-shankareshwara-temple-turuvekere"
+    ],
+    "history": "Wikipedia says Turuvekere was an agrahara granted to scholarly Brahmins in the 13th century and that the town has Hoysala temples including the Chennakeshava temple built by Mahadandanayaka Somanna. The district portal says the same Somanna built the Somnathpur temple.",
+    "historySourceUrl": "https://en.wikipedia.org/wiki/Turuvekere"
+   },
+   "addPhotos": [
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chennakeshava_temple_at_Turuvekere,Tumkur_district.JPG",
+     "caption": "Chennakeshava temple at Turuvekere"
+    },
+    {
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mantapa_in_Chennakeshava_temple_at_Turuvekere.JPG",
+     "caption": "Mantapa in the Chennakeshava temple at Turuvekere"
+    }
+   ]
+  },
+  {
+   "id": "gangadhareshwara-temple-turuvekere",
+   "destinationId": "tiptur-turuvekere",
+   "fields": {
+    "name": "Gangadhareshwara Temple, Turuvekere",
+    "area": "Turuvekere town",
+    "circuit": "Turuvekere",
+    "tags": [
+     "Temple",
+     "Shiva",
+     "Heritage"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 min",
+    "overview": "A Shiva temple with a linga topped by serpent hoods carved from a single stone, a finely carved bull and a large soapstone bell that rings when tapped.",
+    "whyFamous": "The soapstone bell east of the temple gives out a metallic sound, which makes it a curiosity among the district's temples.",
+    "bestTime": "October to March.",
+    "notes": "The only source is the district portal's heritage page; no date is given. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Gangadhareshwara Temple, Turuvekere",
+    "nearby": [
+     "chennakeshava-temple-turuvekere",
+     "moole-shankareshwara-temple-turuvekere"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "moole-shankareshwara-temple-turuvekere",
+   "destinationId": "tiptur-turuvekere",
+   "fields": {
+    "name": "Moole Shankareshwara Temple, Turuvekere",
+    "area": "Turuvekere town",
+    "circuit": "Turuvekere",
+    "tags": [
+     "Temple",
+     "Hoysala",
+     "Shiva"
+    ],
+    "crowd": "Quiet",
+    "duration": "30 min",
+    "overview": "A Hoysala-period Shiva temple at Turuvekere, built in 1260 AD according to the district portal.",
+    "whyFamous": "It is one of several Hoysala-era temples in the town.",
+    "bestTime": "October to March.",
+    "notes": "A single portal source gives the date. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Moole Shankareshwara Temple, Turuvekere",
+    "nearby": [
+     "chennakeshava-temple-turuvekere",
+     "gangadhareshwara-temple-turuvekere"
+    ],
+    "history": "The Tumakuru district portal says the temple was built in the Hoysala period, in 1260 AD. Wikipedia lists it among the town's Hoysala temples.",
+    "historySourceUrl": "https://tumkur.nic.in/?p=2811"
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "nonavinakere",
+   "destinationId": "tiptur-turuvekere",
+   "fields": {
+    "name": "Nonavinakere",
+    "area": "Nonavinakere, Tiptur taluk",
+    "circuit": "Tiptur and Chikkanayakanahalli",
+    "tags": [
+     "Village",
+     "Temple",
+     "Lake",
+     "Festival"
+    ],
+    "crowd": "Quiet",
+    "duration": "1 hour",
+    "overview": "A temple village with Beteraya and Venugopala temples and a large pond that overflows after heavy rain.",
+    "whyFamous": "It is a quiet coconut-belt village with temples and a car festival in March-April.",
+    "bestTime": "March-April for the car festival; after rains for the pond.",
+    "notes": "Wikipedia says the village is about 64 km south-west of Tumakuru and 12 km west of Turuvekere and that the pond is very large; its 9 km diameter claim is doubtful, so ignore it. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Nonavinakere, Tumakuru",
+    "nearby": [
+     "kalleshwara-temple-aralaguppe"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  },
+  {
+   "id": "borana-kanive-dam",
+   "destinationId": "tiptur-turuvekere",
+   "fields": {
+    "name": "Borana Kanive Dam",
+    "area": "Borana Kanive, Chikkanayakanahalli taluk",
+    "circuit": "Tiptur and Chikkanayakanahalli",
+    "tags": [
+     "Dam",
+     "Reservoir",
+     "Scenic"
+    ],
+    "crowd": "Almost empty",
+    "duration": "1-2 hours",
+    "overview": "A scenic dam near Bukkapatna in Chikkanayakanahalli taluk, reached from Tumakuru through Sira and Bukkapatna.",
+    "whyFamous": "It is a quiet reservoir spot far from the main tourist routes.",
+    "bestTime": "After the monsoon, September to January.",
+    "notes": "Only a travel blog and a village-info page were found; the blog advises the Sira-Bukkapatna route over the Chikkanayakanahalli-Huliyar route and gives 35 km from Chikkanayakanahalli. Those sources are old, so confirm the access and whether visitors are allowed. Timings, fees and entry rules change, so check locally before going.",
+    "mapQuery": "Borana Kanive Dam, Chikkanayakanahalli",
+    "nearby": [
+     "nonavinakere"
+    ]
+   },
+   "addPhotos": [],
+   "markNoFreeSource": [
+    "HISTORY",
+    "PHOTOS"
+   ]
+  }
+ ]
+}
