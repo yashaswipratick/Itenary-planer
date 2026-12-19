@@ -1,0 +1,280 @@
+[
+ {
+  "name": "Nandi Hills",
+  "altNames": [
+   "Nandidurga",
+   "Nandi Betta",
+   "Amrita Sarovar"
+  ],
+  "taluk": "Chikkaballapur",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://www.karnatakatourism.org/tour-item/nandi-hills/"
+ },
+ {
+  "name": "Tipu's Drop",
+  "altNames": [
+   "Tippu Drop"
+  ],
+  "taluk": "Chikkaballapur",
+  "kind": "viewpoint",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chikkaballapur.nic.in/?p=2809"
+ },
+ {
+  "name": "Nehru Nilaya (Nehru Guest House)",
+  "altNames": [
+   "Nehru Guest House Nandi Hills"
+  ],
+  "taluk": "Chikkaballapur",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "single source (district site), kept short",
+  "sourceUrl": "https://chikkaballapur.nic.in/?p=2809"
+ },
+ {
+  "name": "Yoga Nandeeshwara Temple",
+  "altNames": [],
+  "taluk": "Chikkaballapur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chikkaballapur.nic.in/?p=2813"
+ },
+ {
+  "name": "Bhoga Nandeeshwara Temple",
+  "altNames": [
+   "Bhoganandishwara",
+   "Arunachaleswara temple"
+  ],
+  "taluk": "Chikkaballapur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bhoga_Nandeeshwara_Temple"
+ },
+ {
+  "name": "Tipu Summer Palace Nandi Hills",
+  "altNames": [
+   "Tipu Lodge"
+  ],
+  "taluk": "Chikkaballapur",
+  "kind": "heritage",
+  "status": "merged-into:nandi-hills",
+  "reason": "no separate page confirming a distinct visitable building; mentioned in the Nandi Hills article",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nandi_Hills,_Karnataka"
+ },
+ {
+  "name": "Muddenahalli (Visvesvaraya birthplace, museum)",
+  "altNames": [
+   "Visvesvaraya Tomb Muddenahalli"
+  ],
+  "taluk": "Chikkaballapur",
+  "kind": "museum",
+  "status": "written",
+  "reason": "tomb merged in",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Muddenahalli"
+ },
+ {
+  "name": "Skandagiri",
+  "altNames": [
+   "Kalavara Durga",
+   "Papagni Mutt"
+  ],
+  "taluk": "Chikkaballapur",
+  "kind": "trek",
+  "status": "written",
+  "reason": "Papagni Mutt merged in",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Skandagiri"
+ },
+ {
+  "name": "Avalabetta",
+  "altNames": [
+   "Avalabetta Hill"
+  ],
+  "taluk": "Chikkaballapur",
+  "kind": "hill",
+  "status": "written",
+  "reason": "travel pages only; kept short, confirmed by Commons category/photos",
+  "sourceUrl": "https://tripoto.com/bangalore/places-to-visit/avalabetta"
+ },
+ {
+  "name": "Srinivasa Sagara Kere",
+  "altNames": [
+   "Srinivasa Sagara Reservoir"
+  ],
+  "taluk": "Chikkaballapur",
+  "kind": "lake",
+  "status": "written",
+  "reason": "thin, district site",
+  "sourceUrl": "https://chikkaballapur.nic.in/?p=2809"
+ },
+ {
+  "name": "Rangasthala Ranganatha Temple",
+  "altNames": [
+   "Rangasthala"
+  ],
+  "taluk": "Chikkaballapur",
+  "kind": "temple",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chikkaballapur.nic.in/?p=2813"
+ },
+ {
+  "name": "Jakkalamadugu Dam",
+  "altNames": [],
+  "taluk": "Chikkaballapur",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "only described as a drinking-water source; no visit value",
+  "sourceUrl": "https://chikkaballapur.nic.in/?p=2809"
+ },
+ {
+  "name": "Kaiwara Amara Narayana Temple",
+  "altNames": [
+   "Kaivara",
+   "Yogi Nareyana Math"
+  ],
+  "taluk": "Chintamani",
+  "kind": "temple",
+  "status": "written",
+  "reason": "Yogi Nareyana Math merged in",
+  "sourceUrl": "https://chikkaballapur.nic.in/en/tourist-place/kaivara/"
+ },
+ {
+  "name": "Kaiwara Bhimalingeshwara and Bhima hill",
+  "altNames": [
+   "Kaiwara Betta"
+  ],
+  "taluk": "Chintamani",
+  "kind": "hill",
+  "status": "written",
+  "reason": "travel/tourism pages; kept short",
+  "sourceUrl": "https://chikkaballapur.nic.in/en/tourist-place/kaivara/"
+ },
+ {
+  "name": "Murugamalla Dargah",
+  "altNames": [
+   "Murugmulla"
+  ],
+  "taluk": "Chintamani",
+  "kind": "dargah",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chikkaballapur.nic.in/?p=2809"
+ },
+ {
+  "name": "Brahmashram Cave",
+  "altNames": [],
+  "taluk": "Chintamani",
+  "kind": "cave",
+  "status": "left-out",
+  "reason": "only a travel-listing hit, no page with details",
+  "sourceUrl": "https://www.expedia.com.ph/Brahmashram-Cave-Chintamani.d553248621562260727.Place-To-Visit"
+ },
+ {
+  "name": "Gudibande Fort",
+  "altNames": [
+   "Byrasagara"
+  ],
+  "taluk": "Gudibande",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gudibande"
+ },
+ {
+  "name": "Surasadmagiri",
+  "altNames": [],
+  "taluk": "Gudibande",
+  "kind": "hill",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chikkaballapur.nic.in/?p=2809"
+ },
+ {
+  "name": "Gudibande Narasimhaswamy Temple",
+  "altNames": [],
+  "taluk": "Gudibande",
+  "kind": "temple",
+  "status": "written",
+  "reason": "single Wikipedia line",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gudibande"
+ },
+ {
+  "name": "Lakshmivenkataramanaswamy Temple Gudibande",
+  "altNames": [],
+  "taluk": "Gudibande",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "one-line mention only",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gudibande"
+ },
+ {
+  "name": "Ellode Adinarayana temple",
+  "altNames": [],
+  "taluk": "Gudibande",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "only a search-snippet source",
+  "sourceUrl": "-"
+ },
+ {
+  "name": "Vidurashwatha",
+  "altNames": [],
+  "taluk": "Gauribidanur",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Vidurashwatha"
+ },
+ {
+  "name": "Gauribidanur Radio Observatory",
+  "altNames": [],
+  "taluk": "Gauribidanur",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "research facility, not a visitor site",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gauribidanur_Radio_Observatory"
+ },
+ {
+  "name": "Gummanayakana Fort",
+  "altNames": [
+   "Gummanayaka Kote"
+  ],
+  "taluk": "Bagepalli",
+  "kind": "fort",
+  "status": "written",
+  "reason": "",
+  "sourceUrl": "https://chikkaballapur.nic.in/?p=2809"
+ },
+ {
+  "name": "Sidlaghatta Silk Cocoon Market",
+  "altNames": [],
+  "taluk": "Sidlaghatta",
+  "kind": "market",
+  "status": "left-out",
+  "reason": "only 'known for raw silk'; no source describing a visitable market",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sidlaghatta"
+ },
+ {
+  "name": "Pancha Giris / Brahmagiri",
+  "altNames": [],
+  "taluk": "Chikkaballapur",
+  "kind": "hill",
+  "status": "left-out",
+  "reason": "one itinerary page only",
+  "sourceUrl": "https://www.indianetzone.com/49/tourism_chikballapur.htm"
+ },
+ {
+  "name": "Grover Zampa Vineyards",
+  "altNames": [],
+  "taluk": "Chikkaballapur",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "commercial winery, not a heritage/nature place; one listing",
+  "sourceUrl": "https://tripxl.com/blog/places-to-visit-near-chikkaballapur"
+ }
+]
