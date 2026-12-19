@@ -1,0 +1,348 @@
+[
+ {
+  "name": "Harihareshwara Temple",
+  "altNames": [],
+  "taluk": "Harihar",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id harihareshwara-temple-harihar",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Harihareshwara_Temple"
+ },
+ {
+  "name": "Kondajji Lake",
+  "altNames": [],
+  "taluk": "Harihar",
+  "kind": "lake",
+  "status": "written",
+  "reason": "id kondajji-lake",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kondajji"
+ },
+ {
+  "name": "Durgambika Temple",
+  "altNames": [],
+  "taluk": "Davanagere",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id durgambika-temple-davanagere",
+  "sourceUrl": "https://temple.yatradham.org/temple/shri-durgambika-temple"
+ },
+ {
+  "name": "Kundavada Lake",
+  "altNames": [],
+  "taluk": "Davanagere",
+  "kind": "lake",
+  "status": "written",
+  "reason": "id kundavada-lake-davanagere",
+  "sourceUrl": "https://www.karnatakatourism.org/tour-item/davanagere/"
+ },
+ {
+  "name": "Davanagere Glass House",
+  "altNames": [],
+  "taluk": "Davanagere",
+  "kind": "garden",
+  "status": "written",
+  "reason": "id davanagere-glass-house",
+  "sourceUrl": "https://www.karnatakatourism.org/tour-item/davanagere/"
+ },
+ {
+  "name": "Sri Anjaneya Swamy Temple",
+  "altNames": [],
+  "taluk": "Davanagere",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id anjaneya-swamy-temple-davanagere",
+  "sourceUrl": "https://www.karnatakatourism.org/tour-item/davanagere/"
+ },
+ {
+  "name": "Betur Kalleshwara Temple",
+  "altNames": [],
+  "taluk": "Davanagere",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id betur-kalleshwara-temple",
+  "sourceUrl": "https://puratattva.in/betur-a-chola-temple-in-kannada-territory/"
+ },
+ {
+  "name": "Shanti Sagara (Sulekere)",
+  "altNames": [],
+  "taluk": "Channagiri",
+  "kind": "lake",
+  "status": "written",
+  "reason": "id shanti-sagara-sulekere",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shanti_Sagara"
+ },
+ {
+  "name": "Santebennur Pushkarani",
+  "altNames": [],
+  "taluk": "Channagiri",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "id santebennur-pushkarani",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Santhebennur_Pushkarini"
+ },
+ {
+  "name": "Channagiri Fort",
+  "altNames": [],
+  "taluk": "Channagiri",
+  "kind": "fort",
+  "status": "written",
+  "reason": "id channagiri-fort",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Channagiri"
+ },
+ {
+  "name": "Raghavendra Swamy Mutt, Honnali",
+  "altNames": [],
+  "taluk": "Honnali",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id raghavendra-swamy-mutt-honnali",
+  "sourceUrl": "https://www.deccanherald.com/content/429806/town-holy-rustic-charm.html"
+ },
+ {
+  "name": "Hirekalmatha (Chennappaswamy Mutt)",
+  "altNames": [],
+  "taluk": "Honnali",
+  "kind": "mutt",
+  "status": "written",
+  "reason": "id hirekalmatha-honnali",
+  "sourceUrl": "https://www.deccanherald.com/content/429806/town-holy-rustic-charm.html"
+ },
+ {
+  "name": "Kuruve Gadde (Gadde Rameshwara)",
+  "altNames": [],
+  "taluk": "Honnali",
+  "kind": "island",
+  "status": "written",
+  "reason": "id kuruve-gadde-honnali",
+  "sourceUrl": "https://www.deccanherald.com/content/429806/town-holy-rustic-charm.html"
+ },
+ {
+  "name": "Thirtha Rameshwara Temple",
+  "altNames": [],
+  "taluk": "Honnali",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id thirtha-rameshwara-honnali",
+  "sourceUrl": "https://www.enidhi.net/2013/11/thirtharameshwara-temple-honnali.html"
+ },
+ {
+  "name": "Durgambika Temple, Belagutti",
+  "altNames": [],
+  "taluk": "Honnali",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id belagutti-durgambika-temple",
+  "sourceUrl": "https://www.deccanherald.com/content/429806/town-holy-rustic-charm.html"
+ },
+ {
+  "name": "Nyamathi and its windmills",
+  "altNames": [],
+  "taluk": "Nyamathi",
+  "kind": "town",
+  "status": "written",
+  "reason": "id nyamathi-town-windmills",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nyamati"
+ },
+ {
+  "name": "Rangayyanadurga Four-horned Antelope Sanctuary",
+  "altNames": [],
+  "taluk": "Jagalur",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "id rangayyanadurga-sanctuary",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Rangayyanadurga_Four–horned_antelope_Wildlife_Sanctuary"
+ },
+ {
+  "name": "Honnali Fort ruins",
+  "altNames": [
+   "Honnali Kote"
+  ],
+  "taluk": "Honnali",
+  "kind": "fort",
+  "status": "merged-into:raghavendra-swamy-mutt-honnali",
+  "reason": "ruins on left bank mentioned in one article only",
+  "sourceUrl": "https://www.deccanherald.com/content/429806/town-holy-rustic-charm.html"
+ },
+ {
+  "name": "Bhimeshwara Temple Nilagunda",
+  "altNames": [],
+  "taluk": "Harapanahalli",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Wikipedia gives taluk Harapanahalli, which moved to Vijayanagara district",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bhimeshvara_Temple,_Nilagunda"
+ },
+ {
+  "name": "Uchchangi Durga",
+  "altNames": [
+   "Ucchangidurga"
+  ],
+  "taluk": "Harapanahalli",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "Harapanahalli taluk is in Vijayanagara district",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Uchangidurga"
+ },
+ {
+  "name": "Harapanahalli Fort",
+  "altNames": [],
+  "taluk": "Harapanahalli",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "Harapanahalli taluk moved out of Davanagere district (Wikipedia district page); no confirming page found",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Davanagere_district"
+ },
+ {
+  "name": "Kadlebalu Dam",
+  "altNames": [],
+  "taluk": "Harapanahalli",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "Harapanahalli taluk moved out of Davanagere district (Wikipedia district page); no confirming page found",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Davanagere_district"
+ },
+ {
+  "name": "Ucchangidurga Lake",
+  "altNames": [],
+  "taluk": "Harapanahalli",
+  "kind": "lake",
+  "status": "left-out",
+  "reason": "Harapanahalli taluk moved out of Davanagere district (Wikipedia district page); no confirming page found",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Davanagere_district"
+ },
+ {
+  "name": "Hadadi Fields",
+  "altNames": [],
+  "taluk": "Harapanahalli",
+  "kind": "viewpoint",
+  "status": "left-out",
+  "reason": "Harapanahalli taluk moved out of Davanagere district (Wikipedia district page); no confirming page found",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Davanagere_district"
+ },
+ {
+  "name": "Jagalur Fort",
+  "altNames": [],
+  "taluk": "Jagalur",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "no fetched page confirms it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Davanagere_district"
+ },
+ {
+  "name": "Kolugatta Hanumantha Temple",
+  "altNames": [],
+  "taluk": "Jagalur",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "no fetched page confirms it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Davanagere_district"
+ },
+ {
+  "name": "Bagur Shiva Temple",
+  "altNames": [],
+  "taluk": "Jagalur",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "no fetched page confirms it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Davanagere_district"
+ },
+ {
+  "name": "Bhadra River Dam Channagiri",
+  "altNames": [],
+  "taluk": "Channagiri",
+  "kind": "dam",
+  "status": "left-out",
+  "reason": "no fetched page confirms it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Davanagere_district"
+ },
+ {
+  "name": "Aluru Fort",
+  "altNames": [],
+  "taluk": "Davanagere",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "no fetched page confirms it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Davanagere_district"
+ },
+ {
+  "name": "Nalluru Kenchamma",
+  "altNames": [],
+  "taluk": "Davanagere",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "no fetched page confirms it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Davanagere_district"
+ },
+ {
+  "name": "Mayakonda Durgamba Temple",
+  "altNames": [],
+  "taluk": "Davanagere",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "no fetched page confirms it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Davanagere_district"
+ },
+ {
+  "name": "Kodalli Sangameshwara",
+  "altNames": [],
+  "taluk": "Harihar",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "no fetched page confirms it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Davanagere_district"
+ },
+ {
+  "name": "Bathi Gudda",
+  "altNames": [],
+  "taluk": "Davanagere",
+  "kind": "hill",
+  "status": "left-out",
+  "reason": "no fetched page confirms it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Davanagere_district"
+ },
+ {
+  "name": "Doddabathi Lake",
+  "altNames": [],
+  "taluk": "Davanagere",
+  "kind": "lake",
+  "status": "left-out",
+  "reason": "no fetched page confirms it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Davanagere_district"
+ },
+ {
+  "name": "Harihar Tungabhadra bridge",
+  "altNames": [],
+  "taluk": "Harihar",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "no fetched page confirms it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Davanagere_district"
+ },
+ {
+  "name": "Sirigere Taralabalu Math",
+  "altNames": [],
+  "taluk": "Davanagere",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "Wikipedia lists Sirigere under Chitradurga taluk; no visit details found",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sirigere"
+ },
+ {
+  "name": "Hadadi Lake and Falls / Punyasthala / Devarabele Kere",
+  "altNames": [],
+  "taluk": "Davanagere",
+  "kind": "lake",
+  "status": "left-out",
+  "reason": "only a single blog, taluk and details unconfirmed",
+  "sourceUrl": "https://www.enidhi.net/2022/05/davanagere-interesting-places-visit-see.html"
+ },
+ {
+  "name": "Harihar town temples (Banashankari, Kanyaka Parameshwari etc.)",
+  "altNames": [],
+  "taluk": "Harihar",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "listing only, no history or visit value found",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Harihar"
+ }
+]
