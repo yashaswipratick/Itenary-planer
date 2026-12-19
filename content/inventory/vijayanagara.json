@@ -1,0 +1,674 @@
+[
+ {
+  "name": "Purandara Mandapa",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "id purandara-mandapa-hampi",
+  "sourceUrl": "https://vijayanagara.nic.in/tourist-places"
+ },
+ {
+  "name": "Ganigitti Jain Temple",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id ganigitti-jain-temple-hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Malyavanta Hill & Raghunatha Temple",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id malyavanta-raghunatha-temple-hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Ahmad Khan Mosque & Tomb",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "id ahmad-khan-mosque-tomb-hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Hampi Archaeological Museum",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "museum",
+  "status": "written",
+  "reason": "id hampi-archaeological-museum-kamalapura",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kamalapura,_Vijayanagara"
+ },
+ {
+  "name": "Kannada University & Shilpavana",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "garden",
+  "status": "written",
+  "reason": "id kannada-university-shilpavana-hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kannada_University"
+ },
+ {
+  "name": "Anantasayana Gudi",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id anantasayana-gudi-hosapete",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-vijayanagara-district.html"
+ },
+ {
+  "name": "Gudekote Fort & Rock Shelter",
+  "altNames": [],
+  "taluk": "Kudligi",
+  "kind": "fort",
+  "status": "written",
+  "reason": "id gudekote-fort-rock-art",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gudekote"
+ },
+ {
+  "name": "Gudekote Sloth Bear Sanctuary",
+  "altNames": [],
+  "taluk": "Kudligi",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "id gudekote-sloth-bear-sanctuary",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gudekote_Wildlife_Sanctuary"
+ },
+ {
+  "name": "Kanchobaleshwara Temple, Makanadaku",
+  "altNames": [],
+  "taluk": "Kudligi",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id kanchobaleshwara-temple-makanadaku",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kudligi"
+ },
+ {
+  "name": "Guru Kottureshwara Temple",
+  "altNames": [],
+  "taluk": "Kotturu",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id kottureshwara-temple-kotturu",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kotturu,_Karnataka"
+ },
+ {
+  "name": "Marulasiddheshwara Peetha, Ujjini",
+  "altNames": [],
+  "taluk": "Kotturu",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id marulasiddheshwara-peetha-ujjini",
+  "sourceUrl": "https://vijayanagara.nic.in/en/tourist-place/marulasiddheshwar-temple-ujjini-kottoor-taluk/"
+ },
+ {
+  "name": "Kalleshwara Temple, Ambali",
+  "altNames": [],
+  "taluk": "Kotturu",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id kalleshwara-temple-ambali",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kalleshvara_Temple,_Ambali"
+ },
+ {
+  "name": "Mylara Lingeshwara Temple",
+  "altNames": [],
+  "taluk": "Hoovina Hadagali",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id mylara-lingeshwara-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mylara_Lingeshwara_Temple"
+ },
+ {
+  "name": "Kalleshwara Temple, Hire Hadagali",
+  "altNames": [],
+  "taluk": "Hoovina Hadagali",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id kalleshwara-temple-hire-hadagali",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kalleshwara_Temple,_Hire_Hadagali"
+ },
+ {
+  "name": "Mallikarjuna Temple, Kuruvatti",
+  "altNames": [],
+  "taluk": "Hoovina Hadagali",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id kuruvatti-mallikarjuna-temple",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mallikarjuna_Temple,_Kuruvatti"
+ },
+ {
+  "name": "Suryanarayana Temple, Magala",
+  "altNames": [],
+  "taluk": "Hoovina Hadagali",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id suryanarayana-temple-magala",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hoovina_Hadagali"
+ },
+ {
+  "name": "Anantashayana Temple, Holalu",
+  "altNames": [],
+  "taluk": "Hoovina Hadagali",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id anantashayana-temple-holalu",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Holalu"
+ },
+ {
+  "name": "Kalleshwara Temple, Bagali",
+  "altNames": [],
+  "taluk": "Harapanahalli",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id kalleshwara-temple-bagali",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kalleshvara_Temple,_Bagali"
+ },
+ {
+  "name": "Bhimeshwara Temple, Nilagunda",
+  "altNames": [],
+  "taluk": "Harapanahalli",
+  "kind": "temple",
+  "status": "written",
+  "reason": "id bhimeshwara-temple-nilagunda",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bhimeshvara_Temple,_Nilagunda"
+ },
+ {
+  "name": "Uchangidurga Fort",
+  "altNames": [],
+  "taluk": "Harapanahalli",
+  "kind": "fort",
+  "status": "written",
+  "reason": "id uchangidurga-fort",
+  "sourceUrl": "https://karnatakaitihasaacademy.org/?p=2210"
+ },
+ {
+  "name": "Ankasamudra Bird Conservation Reserve",
+  "altNames": [],
+  "taluk": "Hagaribommanahalli",
+  "kind": "wildlife",
+  "status": "written",
+  "reason": "id ankasamudra-bird-reserve",
+  "sourceUrl": "https://vijayanagara.nic.in/?p=30484"
+ },
+ {
+  "name": "Kogali",
+  "altNames": [],
+  "taluk": "Hagaribommanahalli",
+  "kind": "heritage",
+  "status": "written",
+  "reason": "id kogali-jaina-centre",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kogali"
+ },
+ {
+  "name": "Hampi",
+  "altNames": [
+   "Vijayanagara",
+   "Pampapura"
+  ],
+  "taluk": "Hosapete",
+  "kind": "heritage",
+  "status": "merged-into:hampi",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Virupaksha Temple",
+  "altNames": [
+   "Pampapati Temple"
+  ],
+  "taluk": "Hosapete",
+  "kind": "temple",
+  "status": "merged-into:virupaksha-temple-hampi",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Hampi Bazaar",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "heritage",
+  "status": "merged-into:hampi-bazaar",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Vittala Temple",
+  "altNames": [
+   "Stone Chariot"
+  ],
+  "taluk": "Hosapete",
+  "kind": "temple",
+  "status": "merged-into:vittala-temple-hampi",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Hazara Rama Temple",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "temple",
+  "status": "merged-into:hazara-rama-temple",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Lotus Mahal",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "heritage",
+  "status": "merged-into:lotus-mahal-hampi",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Elephant Stables",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "heritage",
+  "status": "merged-into:hampi-elephant-stables",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Queens Bath",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "heritage",
+  "status": "merged-into:queens-bath-hampi",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Mahanavami Dibba",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "heritage",
+  "status": "merged-into:mahanavami-dibba",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Krishna Temple Hampi",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "temple",
+  "status": "merged-into:krishna-temple-hampi",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Achyutaraya Temple",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "temple",
+  "status": "merged-into:achyutaraya-temple",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Matanga Hill",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "hill",
+  "status": "merged-into:matanga-hill",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Hemakuta Hill",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "hill",
+  "status": "merged-into:hemakuta-hill",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Anjaneya Hill Hampi",
+  "altNames": [
+   "Anjanadri"
+  ],
+  "taluk": "Hosapete",
+  "kind": "hill",
+  "status": "merged-into:anjanadri-hill",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Sasivekalu Ganesha",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "temple",
+  "status": "merged-into:hampi-ganesha-monoliths",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Kadalekalu Ganesha",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "temple",
+  "status": "merged-into:hampi-ganesha-monoliths",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Badavilinga",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "temple",
+  "status": "merged-into:badavilinga",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Lakshmi Narasimha Statue Hampi",
+  "altNames": [
+   "Ugranarasimha"
+  ],
+  "taluk": "Hosapete",
+  "kind": "heritage",
+  "status": "merged-into:hampi-narasimha-monolith",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Pushkarani Hampi",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "heritage",
+  "status": "merged-into:hampi-stepped-tank",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Tungabhadra Dam",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "dam",
+  "status": "merged-into:tungabhadra-dam",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Sanapur Lake",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "lake",
+  "status": "merged-into:sanapur-lake",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Daroji Sloth Bear Sanctuary",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "wildlife",
+  "status": "merged-into:daroji-bear-sanctuary",
+  "reason": "already live in hampi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Tungabhadra Dam Garden",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "park",
+  "status": "merged-into:tungabhadra-dam",
+  "reason": "part of the live dam entry; blog mentions garden with musical fountain",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-vijayanagara-district.html"
+ },
+ {
+  "name": "Kamalapura Lake",
+  "altNames": [
+   "Kamalapura Kere"
+  ],
+  "taluk": "Hosapete",
+  "kind": "lake",
+  "status": "left-out",
+  "reason": "Wikipedia only names it as a tank south of Kamalapura; no visit detail",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kamalapura,_Vijayanagara"
+ },
+ {
+  "name": "Vyasa Tirtha Brindavana",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "no fetched page confirms it in this district (the Navabrindavana is on an island near Anegundi)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Vijayanagara_district"
+ },
+ {
+  "name": "Talarigatta Gate",
+  "altNames": [
+   "Talarighat"
+  ],
+  "taluk": "Hosapete",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "only a one-line mention inside the Hampi article",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+ },
+ {
+  "name": "Rayara Gopura",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "no fetched page names it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Vijayanagara_district"
+ },
+ {
+  "name": "Papinayakanahalli Rock Art",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "other",
+  "status": "left-out",
+  "reason": "no fetched page names it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Vijayanagara_district"
+ },
+ {
+  "name": "Kampli Fort",
+  "altNames": [],
+  "taluk": "Kampli",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "Kampli is in Ballari district (not a Vijayanagara taluk per Wikipedia and the district sites)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Vijayanagara_district"
+ },
+ {
+  "name": "Tungabhadra Viewpoint Hampi",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "viewpoint",
+  "status": "left-out",
+  "reason": "listing only",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Vijayanagara_district"
+ },
+ {
+  "name": "Muhammadan Tombs of Kadirampuram",
+  "altNames": [],
+  "taluk": "Hosapete",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "single blog source only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-vijayanagara-district.html"
+ },
+ {
+  "name": "Hoovina Hadagali Fort",
+  "altNames": [],
+  "taluk": "Hoovina Hadagali",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "blog says it was demolished in 1866",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-vijayanagara-district.html"
+ },
+ {
+  "name": "Kotturu Gundi",
+  "altNames": [],
+  "taluk": "Kotturu",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "no fetched page names it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Vijayanagara_district"
+ },
+ {
+  "name": "Kudligi Fort",
+  "altNames": [],
+  "taluk": "Kudligi",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "no fetched page names it as such",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kudligi"
+ },
+ {
+  "name": "Viranadurga fort",
+  "altNames": [],
+  "taluk": "Kudligi",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "single weak source (blog or Wikipedia stub) only; no confirming map or encyclopaedic page",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-vijayanagara-district.html"
+ },
+ {
+  "name": "Jaramali fort",
+  "altNames": [],
+  "taluk": "Kudligi",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "single weak source (blog or Wikipedia stub) only; no confirming map or encyclopaedic page",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-vijayanagara-district.html"
+ },
+ {
+  "name": "Jogikallu fort",
+  "altNames": [],
+  "taluk": "Kudligi",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "single weak source (blog or Wikipedia stub) only; no confirming map or encyclopaedic page",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-vijayanagara-district.html"
+ },
+ {
+  "name": "Amaradevaragudda",
+  "altNames": [],
+  "taluk": "Kudligi",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "single weak source (blog or Wikipedia stub) only; no confirming map or encyclopaedic page",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-vijayanagara-district.html"
+ },
+ {
+  "name": "Kumati anthropomorphic statues",
+  "altNames": [],
+  "taluk": "Kudligi",
+  "kind": "heritage",
+  "status": "left-out",
+  "reason": "single weak source (blog or Wikipedia stub) only; no confirming map or encyclopaedic page",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-vijayanagara-district.html"
+ },
+ {
+  "name": "Bairidevara Kote (Ujjini)",
+  "altNames": [],
+  "taluk": "Kotturu",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "single weak source (blog or Wikipedia stub) only; no confirming map or encyclopaedic page",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-vijayanagara-district.html"
+ },
+ {
+  "name": "Palayyana Kote (Ujjini)",
+  "altNames": [],
+  "taluk": "Kotturu",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "single weak source (blog or Wikipedia stub) only; no confirming map or encyclopaedic page",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-vijayanagara-district.html"
+ },
+ {
+  "name": "Bettada Mallikarjuna cave temple",
+  "altNames": [],
+  "taluk": "Hoovina Hadagali",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "single weak source (blog or Wikipedia stub) only; no confirming map or encyclopaedic page",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-vijayanagara-district.html"
+ },
+ {
+  "name": "Kudligi big banyan tree",
+  "altNames": [],
+  "taluk": "Kudligi",
+  "kind": "nature",
+  "status": "left-out",
+  "reason": "single weak source (blog or Wikipedia stub) only; no confirming map or encyclopaedic page",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-vijayanagara-district.html"
+ },
+ {
+  "name": "Hulikunteraya Temple, Bommaghatta",
+  "altNames": [],
+  "taluk": "Kudligi",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "single weak source (blog or Wikipedia stub) only; no confirming map or encyclopaedic page",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-vijayanagara-district.html"
+ },
+ {
+  "name": "Bagali Basaveshwara Temple",
+  "altNames": [],
+  "taluk": "Harapanahalli",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "only a one-line listing on Wikipedia; no details",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Vijayanagara_district"
+ },
+ {
+  "name": "Koolahalli Basaveshwara Temple",
+  "altNames": [],
+  "taluk": "Harapanahalli",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "only a one-line listing on Wikipedia; no details",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Vijayanagara_district"
+ },
+ {
+  "name": "Harapanahalli Kote",
+  "altNames": [],
+  "taluk": "Harapanahalli",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "no fetched page confirms it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Vijayanagara_district"
+ },
+ {
+  "name": "Ittagi Bhimeshwara Temple",
+  "altNames": [],
+  "taluk": "Hagaribommanahalli",
+  "kind": "temple",
+  "status": "left-out",
+  "reason": "no fetched page confirms it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Vijayanagara_district"
+ },
+ {
+  "name": "Hagaribommanahalli Fort",
+  "altNames": [],
+  "taluk": "Hagaribommanahalli",
+  "kind": "fort",
+  "status": "left-out",
+  "reason": "no fetched page confirms it",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Vijayanagara_district"
+ },
+ {
+  "name": "Devara Timmalapura",
+  "altNames": [],
+  "taluk": "Harapanahalli",
+  "kind": "village",
+  "status": "left-out",
+  "reason": "one-line mention only",
+  "sourceUrl": "https://karnatakatravel.blogspot.com/2021/12/what-to-see-in-vijayanagara-district.html"
+ }
+]

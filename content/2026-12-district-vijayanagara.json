@@ -1,0 +1,876 @@
+{
+  "destinations": [
+    {
+      "id": "kudligi-kotturu",
+      "fields": {
+        "name": "Kudligi and Kotturu",
+        "country": "India",
+        "state": "Karnataka",
+        "district": "Vijayanagara",
+        "tagline": "Palegar forts, a sloth bear sanctuary and Veerashaiva pilgrim towns",
+        "summary": "The south-east of the district: Gudekote with its boulder hill, fort and sloth bear sanctuary, the Kanchobaleshwara temple at Makanadaku, the Guru Kottureshwara shrine at Kotturu, the Ujjini Panchapeetha and the Chalukyan temple at Ambali.",
+        "bestTime": "October to March is cooler; the Kotturu car festival (around February) and the Ujjini festival (April-May) draw big crowds.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Vijayanagara_district"
+      },
+      "heroPhoto": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalyani_at_Gudekote_fort.jpg",
+        "caption": "Stepped well inside Gudekote fort"
+      }
+    },
+    {
+      "id": "hoovina-hadagali",
+      "fields": {
+        "name": "Hoovina Hadagali",
+        "country": "India",
+        "state": "Karnataka",
+        "district": "Vijayanagara",
+        "tagline": "Chalukyan temples on the Tungabhadra",
+        "summary": "The west of the district: the Mylara Lingeshwara shrine on the Tungabhadra, ASI-protected Chalukya temples at Hire Hadagali and Kuruvatti, the Magala Suryanarayana temple and the Anantashayana temple at Holalu.",
+        "bestTime": "October to February is cooler; summers are hot.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Hoovina_Hadagali"
+      },
+      "heroPhoto": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mallikarjuna_temple_(11th_century)_at_Kuruvatti.JPG",
+        "caption": "Mallikarjuna temple, Kuruvatti"
+      }
+    },
+    {
+      "id": "harapanahalli-hagaribommanahalli",
+      "fields": {
+        "name": "Harapanahalli and Hagaribommanahalli",
+        "country": "India",
+        "state": "Karnataka",
+        "district": "Vijayanagara",
+        "tagline": "Early Chalukya temples, a hill fort and a Vijayanagara-era bird lake",
+        "summary": "The north-east of the district: the Kalleshwara temple at Bagali, the Bhimeshwara temple at Nilagunda, the hill fort of Uchangidurga, the Ankasamudra bird conservation reserve and the old Jaina centre of Kogali.",
+        "bestTime": "October to February is cooler; winter brings migratory birds to Ankasamudra.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Harapanahalli"
+      },
+      "heroPhoto": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Kalleshvara_Temple_at_Bagali_from_an_elevation.JPG",
+        "caption": "Kalleshwara temple, Bagali"
+      }
+    }
+  ],
+  "places": [
+    {
+      "id": "purandara-mandapa-hampi",
+      "destinationId": "hampi",
+      "fields": {
+        "name": "Purandara Mandapa",
+        "area": "West of the Vittala Temple",
+        "circuit": "Riverside & Vittala",
+        "tags": [
+          "heritage",
+          "pillars",
+          "riverside"
+        ],
+        "crowd": "Low; most visitors walk past on the way to Vittala",
+        "duration": "20-30 minutes",
+        "overview": "An open pavilion of sandstone pillars on the river bank, west of the Vittala Temple. The district tourism listing places it on the right bank of the river and calls it a historic site.",
+        "whyFamous": "It is a quiet stop on the riverside walk near the Vittala complex. The name recalls the saint-composer Purandaradasa; the Karnataka Tourism page says the annual Purandaradasa Aradhana music festival is held at Vithala in January-February.",
+        "bestTime": "October to February is the cooler, more comfortable season for Hampi; summers are very hot.",
+        "notes": "The district listing gives only a short description, so the original function and date are not stated by the pages fetched. The Karnataka Tourism page names the Purandaradasa Aradhana music festival (January-February) at Vithala; dates can change, so check locally. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Purandara Mandapa, Hampi, Karnataka",
+        "nearby": [
+          "vittala-temple-hampi",
+          "kings-balance-hampi"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:HBPA_N_475_Purandara_Mandapa_from_Anjanadri_Hill.jpg",
+          "caption": "Purandara Mandapa on the river, seen from Anjanadri Hill"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:HBPA_N_474_Purandara_Mandapa_from_Anjanadri_Hill.jpg",
+          "caption": "The mandapa beside the Tungabhadra from Anjanadri Hill"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:HBPA_N_229_PurandaradasaMandapa_River_Anjanadri.jpg",
+          "caption": "Purandaradasa Mandapa by the river"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "ganigitti-jain-temple-hampi",
+      "destinationId": "hampi",
+      "fields": {
+        "name": "Ganigitti Jain Temple",
+        "area": "Near Bhima's Gate, south-east of the urban core",
+        "circuit": "Royal Centre & Kamalapura",
+        "tags": [
+          "Jain",
+          "heritage",
+          "Vijayanagara",
+          "temple"
+        ],
+        "crowd": "Low",
+        "duration": "30-45 minutes",
+        "overview": "A small Jain temple of the Vijayanagara period dedicated to the Tirthankara Kunthunatha. It has plain walls, a pillared hall and a square sanctum with a stepped pyramidal tower; the Jina image is missing.",
+        "whyFamous": "It is the best-dated Jain monument at Hampi, with an inscription giving the year 1385. A monolithic lamp pillar stands in front, and the nearby gateway named after Bhima is part of the same stop.",
+        "bestTime": "October to February is the cooler, more comfortable season for Hampi; summers are very hot.",
+        "notes": "The spelling varies (Ganagitti, Ganigitti). Most idols from Hampi's Jain temples are missing. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Ganigitti Jain Temple, Hampi, Karnataka",
+        "nearby": [
+          "hampi-elephant-stables",
+          "lotus-mahal-hampi"
+        ],
+        "history": "The Wikipedia article on Hampi says the temple is near Bhima's gate in the south-east of the urban core, faces north and is dated to 1385 CE, in the reign of Harihara II, by an inscription inside. It is dedicated to Kunthunatha, has a square sanctum under a narrowing pyramidal Dravidian tower, and a monolithic lamp pillar stands in front. The same article lists a separate cluster of Jain temples about 150 m east of the elephant stables, including a Parshvanatha temple built by Devaraya II (1426 CE).",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:GANIGITTI_TEMPLE-Dr._Murali_Mohan_Gurram_(1).jpg",
+          "caption": "Ganigitti Jain temple with its lamp pillar"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:GANIGITTI_TEMPLE-Dr._Murali_Mohan_Gurram_(4).jpg",
+          "caption": "Doorway to the sanctum"
+        }
+      ]
+    },
+    {
+      "id": "malyavanta-raghunatha-temple-hampi",
+      "destinationId": "hampi",
+      "fields": {
+        "name": "Malyavanta Hill & Raghunatha Temple",
+        "area": "Malyavanta hill, Hampi",
+        "circuit": "Sacred Centre & Hampi Bazaar",
+        "tags": [
+          "hill",
+          "temple",
+          "Rama",
+          "Shiva"
+        ],
+        "crowd": "Low to moderate",
+        "duration": "1 hour",
+        "overview": "Malyavanta hill carries several shrines linked to Rama, Sita and Lakshmana and to Shiva. The best known is the Raghunatha temple, and a row of Shiva lingas is carved in stone.",
+        "whyFamous": "A quieter hill temple area in the Hampi ruins, tied to the Ramayana setting that Hampi claims for itself.",
+        "bestTime": "October to February is the cooler, more comfortable season for Hampi; summers are very hot.",
+        "notes": "The fetched pages do not give directions within Hampi; use the map pin and ask locally. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Malyavanta Raghunatha Temple, Hampi, Karnataka",
+        "nearby": [
+          "matanga-hill",
+          "virupaksha-temple-hampi"
+        ],
+        "history": "The Wikipedia article on Hampi names Malyavanta hill as dedicated to Rama-Sita-Lakshmana and Shiva, with several shrines including the Raghunatha temple and a row of Shiva lingas carved in stone. The article gives no date or builder for these shrines.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malyavanta_Raghunatha_Temple_in_Hampi_-_Rupesh_Sarkar_-_2.jpg",
+          "caption": "The temple tower among trees"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malyavanta_Raghunatha_Temple_in_Hampi_-_Rupesh_Sarkar_-_1.jpg",
+          "caption": "Gateway and boulders on the hill"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malyavanta_Raghunatha_Temple_in_Hampi_-_Rupesh_Sarkar_-_3.jpg",
+          "caption": "Gopura of the Raghunatha temple"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malyavanta_Raghunatha_Temple_in_Hampi_-_Rupesh_Sarkar_-_5.jpg",
+          "caption": "Pillared hall of the temple"
+        }
+      ]
+    },
+    {
+      "id": "ahmad-khan-mosque-tomb-hampi",
+      "destinationId": "hampi",
+      "fields": {
+        "name": "Ahmad Khan Mosque & Tomb",
+        "area": "Kamalapura-Anegondi road, Hampi",
+        "circuit": "Royal Centre & Kamalapura",
+        "tags": [
+          "Islamic",
+          "heritage",
+          "tomb",
+          "mosque"
+        ],
+        "crowd": "Very low",
+        "duration": "30 minutes",
+        "overview": "A group of Islamic monuments in the south-east of the Hampi urban core: a domeless pillared mosque, an octagonal well and a domed tomb with arches.",
+        "whyFamous": "It shows the Muslim quarter of Vijayanagara. Hindu king Devaraya II had Muslim officers in his army, and this complex was first built for one of them in 1439.",
+        "bestTime": "October to February is the cooler, more comfortable season for Hampi; summers are very hot.",
+        "notes": "Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Ahmad Khan Mosque and Tomb, Hampi, Karnataka",
+        "nearby": [
+          "pattabhirama-temple-hampi",
+          "anegundi"
+        ],
+        "history": "The Wikipedia article on Hampi says the monument stands on the road from Kamalapura to Anegondi, before the Turuttu canal, and was first built in 1439 by Ahmad Khan, a Muslim officer in the army of Devaraya II. It has a mosque without a dome (a pillared pavilion), an octagonal well and a domed tomb with arches. Other Muslim monuments and a graveyard were added later nearby.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Hampi"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "hampi-archaeological-museum-kamalapura",
+      "destinationId": "hampi",
+      "fields": {
+        "name": "Hampi Archaeological Museum",
+        "area": "Kamalapura",
+        "circuit": "Royal Centre & Kamalapura",
+        "tags": [
+          "museum",
+          "archaeology",
+          "Kamalapura"
+        ],
+        "crowd": "Low to moderate",
+        "duration": "45-60 minutes",
+        "overview": "A small but significant archaeological museum in Kamalapura village, just outside the Royal Centre. Its courtyard holds a scale model of the entire city centre of Vijayanagara.",
+        "whyFamous": "It is the place to see sculpture from the ruins, including many images of Durga and the Lakshmi statue associated with the monolithic Narasimha, plus images and details of early and prehistoric man in the region.",
+        "bestTime": "October to February is the cooler, more comfortable season for Hampi; summers are very hot.",
+        "notes": "Kamalapura is also where the Karnataka Tourism deputy director's office is listed, near the Lotus Mahal. Museum days and entry fee are not on the pages fetched. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Archaeological Museum, Kamalapura, Hampi",
+        "nearby": [
+          "lotus-mahal-hampi",
+          "pattabhirama-temple-hampi",
+          "hampi-elephant-stables"
+        ],
+        "history": "Wikipedia on Kamalapura says the village lies within the ruins of the old city, about 4 km south of the main Hampi temple complex, and has an archaeological and anthropological museum with items from the ruins and surrounding region.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Kamalapura,_Vijayanagara"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "kannada-university-shilpavana-hampi",
+      "destinationId": "hampi",
+      "fields": {
+        "name": "Kannada University & Shilpavana",
+        "area": "Kamalapura side, Hampi",
+        "circuit": "Hosapete & around",
+        "tags": [
+          "university",
+          "sculpture garden",
+          "rock art"
+        ],
+        "crowd": "Low",
+        "duration": "1 hour",
+        "overview": "The Kannada University campus at Hampi, set up to develop the Kannada language, literature, traditions and folklore. Its Shilpavana is a stone sculpture garden, and the blog also pictures rock art on the campus.",
+        "whyFamous": "An offbeat stop for sculpture and campus-side rock art, away from the main monuments.",
+        "bestTime": "October to February is the cooler, more comfortable season for Hampi; summers are very hot.",
+        "notes": "A Karnataka travel blog places the campus about 12 km south of Hampi and names the Shilpavana stone sculpture garden; it is a single blog source for that detail. Campus access rules are not stated; ask at the gate. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Kannada University, Hampi, Karnataka",
+        "nearby": [
+          "pattabhirama-temple-hampi",
+          "hampi-archaeological-museum-kamalapura"
+        ],
+        "history": "Wikipedia says Kannada University, in Hampi, was founded in 1991 by the Government of Karnataka under the Kannada University Act, 1991, to develop the Kannada language and promote the literature, traditions, culture and folklore of Karnataka. It gives the Nadoja awards each year.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Kannada_University"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "anantasayana-gudi-hosapete",
+      "destinationId": "hampi",
+      "fields": {
+        "name": "Anantasayana Gudi",
+        "area": "Anantasayana Gudi village, near Hosapete",
+        "circuit": "Hosapete & around",
+        "tags": [
+          "temple",
+          "Vishnu",
+          "Vijayanagara",
+          "offbeat"
+        ],
+        "crowd": "Very low",
+        "duration": "30 minutes",
+        "overview": "A temple in Anantasayana Gudi village with a single sanctum and three doors, built to hold a reclining image of Ranganatha. A travel blog says it has no deity inside.",
+        "whyFamous": "It is an unusual unfinished-looking shrine near Hosapete. The blog places it about 10 km from Hampi and 3 km from Hosapete.",
+        "bestTime": "October to February is the cooler, more comfortable season for Hampi; summers are very hot.",
+        "notes": "Facts here come from one travel blog; the Hampi Wikipedia article also lists an Ananthasayana Vishnu temple in the suburbs of the city. Treat the exact position as unconfirmed and check on a map. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Anantasayana Gudi, Hosapete, Karnataka",
+        "nearby": [
+          "tungabhadra-dam",
+          "hampi-bazaar"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "gudekote-fort-rock-art",
+      "destinationId": "kudligi-kotturu",
+      "fields": {
+        "name": "Gudekote Fort & Rock Shelter",
+        "area": "Gudekote, Kudligi taluk",
+        "circuit": "Kudligi and Gudekote",
+        "tags": [
+          "fort",
+          "rock art",
+          "boulders",
+          "prehistoric"
+        ],
+        "crowd": "Very low",
+        "duration": "2 hours",
+        "overview": "A hill fort on a boulder-strewn rocky hill at Gudekote village. Steps lead up to the fort, and a rock shelter with painted figures sits on the climb just before the entrance.",
+        "whyFamous": "Gudekote is famous for its huge granite boulders and for its fort, which was a seat of local palegar chiefs under the Vijayanagara empire.",
+        "bestTime": "October to March; avoid the heat of midday.",
+        "notes": "A Deccan Herald piece reports bear attacks around the nearby sanctuary, so follow forest department advice and do not go alone at dusk. The rock-art details come from one blog; white overpainting is described as vandalism. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Gudekote Fort, Kudligi, Karnataka",
+        "nearby": [
+          "gudekote-sloth-bear-sanctuary"
+        ],
+        "history": "Wikipedia says the fort sits on top of a rocky hill and may have given the village its name (gude means a heap or group). Ruins in and around the village go back to prehistoric times; under the Vijayanagara empire it was an important administrative centre of palegars, who ruled for nearly 250 years. Hyder Ali and Tipu Sultan captured it in the late 18th century, it went to the Nizams in 1799 and the British in 1800. A blog adds that the shelter near the fort steps shows a battle scene, horsemen and a red animal; it gives no firm date.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Gudekote"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalyani_at_Gudekote_fort.jpg",
+          "caption": "Stepped well (kalyani) in Gudekote fort"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gudekote-palace_ruins.jpg",
+          "caption": "Ruins inside the fort"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Second_level_entrance_of_Gudekote_fort.jpg",
+          "caption": "Second-level entrance of the fort"
+        }
+      ]
+    },
+    {
+      "id": "gudekote-sloth-bear-sanctuary",
+      "destinationId": "kudligi-kotturu",
+      "fields": {
+        "name": "Gudekote Sloth Bear Sanctuary",
+        "area": "Gudekote, Kudligi and Sandur taluks",
+        "circuit": "Kudligi and Gudekote",
+        "tags": [
+          "wildlife",
+          "sloth bear",
+          "sanctuary"
+        ],
+        "crowd": "Very low",
+        "duration": "Half day",
+        "overview": "Asia's second sloth bear sanctuary, set up only to protect the sloth bear. Dry deciduous and thorn scrub forest with rocky hills and caves.",
+        "whyFamous": "Karnataka Tourism puts the bear population at 50 to 60 and lists leopard, pangolin, jackal, wolf, hyena and over 130 bird species. The sanctuary also holds prehistoric rock paintings, natural caves and old temples, per the same page.",
+        "bestTime": "Karnataka Tourism gives August to April as the best time to visit.",
+        "notes": "Sloth bear attacks have been reported around the sanctuary. Visiting hours and permits are not listed on the pages fetched; ask the forest office. Karnataka Tourism lists Molakalmuru station about 22 km away. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Gudekote Sloth Bear Sanctuary, Karnataka",
+        "nearby": [
+          "gudekote-fort-rock-art"
+        ],
+        "history": "Wikipedia says the Government of Karnataka declared 3848.84 ha of the Gudekote forest blocks as the sanctuary in November 2013, extended it in 2016 and added more forest in 2019, taking the total to 167.59 sq km. It is the second sloth bear sanctuary in Ballari area after Daroji.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Gudekote_Wildlife_Sanctuary"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gudekote_sloth_bear_sanctuary_01.jpg",
+          "caption": "Rocky hill country of the sanctuary"
+        }
+      ]
+    },
+    {
+      "id": "kanchobaleshwara-temple-makanadaku",
+      "destinationId": "kudligi-kotturu",
+      "fields": {
+        "name": "Kanchobaleshwara Temple, Makanadaku",
+        "area": "Makanadaku village, Kudligi taluk",
+        "circuit": "Kudligi and Gudekote",
+        "tags": [
+          "temple",
+          "Vijayanagara",
+          "Narasimha",
+          "offbeat"
+        ],
+        "crowd": "Very low",
+        "duration": "45 minutes",
+        "overview": "A temple in the remote village of Makanadaku. The district page says it holds an Ugra Narasimha that was the presiding deity of various palegars of the Vijayanagara empire, and that its gopurams follow the Vijayanagara temple style.",
+        "whyFamous": "It is the one temple Wikipedia singles out for Makanadaku. Fetched pages give no more than this short description.",
+        "bestTime": "October to March is cooler; summers are hot. The Kotturu car festival and the Ujjini Rathotsava fall on festival dates, so check locally.",
+        "notes": "Sources are the Wikipedia pages for Vijayanagara district and Kudligi only; no opening time, date or builder is given. Check locally. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Kanchobaleshwara Temple, Makanadaku, Kudligi",
+        "nearby": [
+          "gudekote-fort-rock-art"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "kottureshwara-temple-kotturu",
+      "destinationId": "kudligi-kotturu",
+      "fields": {
+        "name": "Guru Kottureshwara Temple",
+        "area": "Kotturu",
+        "circuit": "Kotturu and Ujjini",
+        "tags": [
+          "temple",
+          "Veerashaiva",
+          "pilgrimage",
+          "festival"
+        ],
+        "crowd": "Very busy at the car festival; calm otherwise",
+        "duration": "1 hour",
+        "overview": "The shrine of Guru Kottureshwara, a Veerashaiva saint, in the town of Kotturu. The temple is made of four mutts or shrines, each tied to a part of his life.",
+        "whyFamous": "Wikipedia says more than 200,000 devotees gather for the car festival each year (held in February), and many walk to Kotturu. The town is also known for mandakki-menasinakayi, puffed rice served with stuffed chilli fritters.",
+        "bestTime": "Around February for the car festival, just before Maha Shivaratri; otherwise October to March.",
+        "notes": "The temple's Wikipedia article says it is 19 km from Kudligi and 28 km from Harapanahalli. Festival timing varies by source (February car festival; an annual fair just before Maha Shivaratri; Karthikotsava in December). Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Guru Kottureshwara Temple, Kotturu, Karnataka",
+        "nearby": [
+          "marulasiddheshwara-peetha-ujjini",
+          "kalleshwara-temple-ambali"
+        ],
+        "history": "Wikipedia calls Kottureshwara a 15th-century Shaivite saint, also called Ashtavarana Tatvopadeshi Guru by devotees. His temples at Kotturu are four shrines: Murkal mutt (three stone shrines), Thotal mutt (cradle shrine), Darbar or Dodda mutt, and Gachina mutt (where he is said to have entered samadhi). A legend tells of him blessing the Mughal emperor Akbar's wife. Another says the Gachina mutt was once a Virabhadra temple. Sources differ on dates and details.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Kotturu,_Karnataka"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kottureshwara.JPG",
+          "caption": "The decorated temple car of Kottureshwara"
+        }
+      ]
+    },
+    {
+      "id": "marulasiddheshwara-peetha-ujjini",
+      "destinationId": "kudligi-kotturu",
+      "fields": {
+        "name": "Marulasiddheshwara Peetha, Ujjini",
+        "area": "Ujjini, Kotturu taluk",
+        "circuit": "Kotturu and Ujjini",
+        "tags": [
+          "temple",
+          "pilgrimage",
+          "sculpture",
+          "Panchapeetha"
+        ],
+        "crowd": "Moderate; busy at festival",
+        "duration": "1-1.5 hours",
+        "overview": "The Ujjini Math, also called Saddharma Simhasana Peetha, one of the five Panchapeethas. The north-facing temple has a black stone Shiva linga, a finely carved antarala, a ten-pillared hall and a big Nandi in front.",
+        "whyFamous": "A local saying goes 'See Hampi outside, see Ujjini inside', praising the carving inside the temple. The Shikara Thailabhisheka festival is held every April or May, with the chariot festival a day earlier.",
+        "bestTime": "Visit around the April-May festival or in the cooler months of October to March.",
+        "notes": "The district page says Ujjini is about 11 km from Kotturu; Wikipedia says Kotturu temple is 14 km away. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Ujjini Math, Ujjini, Karnataka",
+        "nearby": [
+          "kottureshwara-temple-kotturu",
+          "kalleshwara-temple-ambali"
+        ],
+        "history": "The district tourism page says the temple dates from the Kalyana Chalukya period and was later expanded with gifts from the Devagiri Yadavas, Vijayanagara kings and palegars. It cites inscriptions including a 12th-century gift to Kalideva, a 1268 CE record naming the god Mallikarjuna, a 1529 CE grant by Achyutaraya and a 1726 bell for Siddheshwara. The deity name changed over time.",
+        "historySourceUrl": "https://vijayanagara.nic.in/en/tourist-place/marulasiddheshwar-temple-ujjini-kottoor-taluk/"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "kalleshwara-temple-ambali",
+      "destinationId": "kudligi-kotturu",
+      "fields": {
+        "name": "Kalleshwara Temple, Ambali",
+        "area": "Ambali, Kotturu area",
+        "circuit": "Kotturu and Ujjini",
+        "tags": [
+          "temple",
+          "Chalukya",
+          "ASI",
+          "soapstone"
+        ],
+        "crowd": "Very low",
+        "duration": "45 minutes",
+        "overview": "A single-shrine Western Chalukya temple of soapstone, with a hall (mantapa) in front. The tower over the shrine is lost. It is protected by the Archaeological Survey of India.",
+        "whyFamous": "Art historian Adam Hardy links its style to the Kuruvatti temple. Carved pillar bases show Surya, Bhairava and Durga, and the sanctum doorway has Gajalakshmi on the lintel.",
+        "bestTime": "October to March.",
+        "notes": "A travel blog places Ambali about 12 km north-west of Kotturu. Wikipedia only gives the town as in Vijayanagara district. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Kalleshwara Temple, Ambali, Karnataka",
+        "nearby": [
+          "marulasiddheshwara-peetha-ujjini",
+          "kottureshwara-temple-kotturu"
+        ],
+        "history": "An Old Kannada inscription dated 1083, in the gathering hall, shows the temple was built in the reign of the Western Chalukya king Vikramaditya VI, says Wikipedia. The ASI protects it as a monument of national importance.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Kalleshvara_Temple,_Ambali"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalleshvara_temple_(1083_AD)_at_Ambali.JPG",
+          "caption": "The temple and its pillared hall"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ornate_mantapa(hall)_pillars_in_Kalleshvara_temple_at_Ambali.JPG",
+          "caption": "Inside the pillared hall"
+        }
+      ]
+    },
+    {
+      "id": "mylara-lingeshwara-temple",
+      "destinationId": "hoovina-hadagali",
+      "fields": {
+        "name": "Mylara Lingeshwara Temple",
+        "area": "Mylara, Hoovina Hadagali taluk",
+        "circuit": "Hadagali Temples",
+        "tags": [
+          "temple",
+          "Shiva",
+          "pilgrimage",
+          "Tungabhadra"
+        ],
+        "crowd": "Busy on festival days",
+        "duration": "1 hour",
+        "overview": "A Shiva temple at Mylara, in the south-west of Hoovina Hadagali taluk, about 2 km from the Tungabhadra and on its right bank. The district site calls it a famous religious place.",
+        "whyFamous": "Local legend, as a Karnataka travel blog tells it, ties the temple to Shiva's victory over the demons Mallasura and Manikasura. A cattle fair is held each year.",
+        "bestTime": "October to February is the cooler season; summers are hot. The Mylara cattle fair and festivals fall on set dates, so check locally.",
+        "notes": "Wikipedia has only a short stub and the district page a short note; no history source was fetched. The blog places Mylara about 23 km south-west of Hire Hadagali. Check festival dates locally. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Mylara Lingeshwara Temple, Mylara, Karnataka",
+        "nearby": [
+          "kuruvatti-mallikarjuna-temple"
+        ]
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mylara_3.jpg",
+          "caption": "The temple complex at Mylara"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mylara_5.jpg",
+          "caption": "Gopura of the Mylara temple"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mylara_2.jpg",
+          "caption": "A tower of the temple"
+        }
+      ],
+      "markNoFreeSource": [
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "kalleshwara-temple-hire-hadagali",
+      "destinationId": "hoovina-hadagali",
+      "fields": {
+        "name": "Kalleshwara Temple, Hire Hadagali",
+        "area": "Hire Hadagali",
+        "circuit": "Hadagali Temples",
+        "tags": [
+          "temple",
+          "Chalukya",
+          "ASI",
+          "soapstone"
+        ],
+        "crowd": "Very low",
+        "duration": "45 minutes",
+        "overview": "A two-shrine Western Chalukya temple in Hire Hadagali. Its walls carry niches with Indra, Shiva, Parvati and Lakshmi, and the vestibule door shows door guardians, Rati and Manmatha, with Gajalakshmi on the lintel.",
+        "whyFamous": "Wikipedia notes the lively sculpture shows a southern Hoysala influence on Chalukyan work. Three old Kannada inscriptions on the premises (c. 1057, c. 1108, c. 1212) tell its story.",
+        "bestTime": "October to February is the cooler season; summers are hot. The Mylara cattle fair and festivals fall on set dates, so check locally.",
+        "notes": "The blog gives about 17 km south-west of Huvina Hadagali. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Kalleshwara Temple, Hire Hadagali, Karnataka",
+        "nearby": [
+          "kuruvatti-mallikarjuna-temple",
+          "mylara-lingeshwara-temple"
+        ],
+        "history": "Wikipedia says the temple was built by Demarasa, minister to the Western Chalukya king Someshvara I (1042-1068 CE). An inscription of about 1057 calls it Bhimesvara-Demesvara, one of about 1108 describes its consecration by Udayaditya under Vikramaditya VI, and one of about 1212 belongs to the Hoysala king Veera Ballala II. It is an ASI-protected monument of national importance; the original tower is later rebuilt.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Kalleshwara_Temple,_Hire_Hadagali"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalleshvara_temple_(1057_AD)_at_Hire_Hadagali.JPG",
+          "caption": "The shrine tower and hall"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ornate_porch_entrance_into_Kalleshvara_temple_at_Hire_Hadagali.JPG",
+          "caption": "Carved doorway of a shrine"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nandimantapa_(bull's_hall)_in_Kalleshvara_temple_at_Hire_Hadagali.JPG",
+          "caption": "Nandi in front of the shrine"
+        }
+      ]
+    },
+    {
+      "id": "kuruvatti-mallikarjuna-temple",
+      "destinationId": "hoovina-hadagali",
+      "fields": {
+        "name": "Mallikarjuna Temple, Kuruvatti",
+        "area": "Kuruvatti, on the Tungabhadra bank",
+        "circuit": "Hadagali Temples",
+        "tags": [
+          "temple",
+          "Chalukya",
+          "ASI",
+          "soapstone"
+        ],
+        "crowd": "Low",
+        "duration": "1 hour",
+        "overview": "A single-shrine Western Chalukya temple of soapstone with porched entrances on three sides and a separate Nandi hall to the east. Wall niches hold turrets, gods and graceful women figures.",
+        "whyFamous": "The art historian Ajay Sinha calls it a third school beside Lakkundi and Ittagi and describes its effect as majestic. Henry Cousens praised the delicate makara carving, and the sanctum entrance has a makara torana lintel.",
+        "bestTime": "October to February is the cooler season; summers are hot. The Mylara cattle fair and festivals fall on set dates, so check locally.",
+        "notes": "Wikipedia's article places Kuruvatti in the old Bellary district; the district page lists it under Huvina Hadagali taluk. The blog says a Thontadaryya Matha is nearby. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Mallikarjuna Temple, Kuruvatti, Karnataka",
+        "nearby": [
+          "mylara-lingeshwara-temple",
+          "kalleshwara-temple-hire-hadagali"
+        ],
+        "history": "Wikipedia says the temple was built in the early 12th century under the Western Chalukyas and is an ASI-protected monument. A 1099 inscription says it was built for Abhinava Someshvara (also Ahavamallesvara), names tied to the king Someshvara I who died at Kuruvatti in 1062; Sinha thinks it was built in his memory between 1070 and 1100, probably by Vikramaditya VI. Hardy thinks the present tower is a later rebuild; Cousens thought it original.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Mallikarjuna_Temple,_Kuruvatti"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mallikarjuna_temple_(11th_century)_at_Kuruvatti.JPG",
+          "caption": "The temple front with its porch"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sculpture_on_porch_in_Mallikarjuna_temple_at_Kuruvatti.JPG",
+          "caption": "Relief carving at the temple"
+        }
+      ]
+    },
+    {
+      "id": "suryanarayana-temple-magala",
+      "destinationId": "hoovina-hadagali",
+      "fields": {
+        "name": "Suryanarayana Temple, Magala",
+        "area": "Magala, near the Tungabhadra",
+        "circuit": "Hadagali Temples",
+        "tags": [
+          "temple",
+          "Chalukya",
+          "Hoysala",
+          "Tungabhadra"
+        ],
+        "crowd": "Very low",
+        "duration": "30-45 minutes",
+        "overview": "A Chalukyan temple of three shrines at Magala, on the Tungabhadra bank in Hadagali taluk, dedicated to Venugopalaswami according to a travel blog.",
+        "whyFamous": "Wikipedia's Hoovina Hadagali page lists it as a Hoysala-period Suryanarayana temple, so sources differ on its period.",
+        "bestTime": "October to February is the cooler season; summers are hot. The Mylara cattle fair and festivals fall on set dates, so check locally.",
+        "notes": "Two sources, not matching on the dynasty: the blog says Chalukyan, trikuta; Wikipedia says Hoysala period. The blog puts Magala about 18 km west of Hadagali. No date or builder is stated. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Suryanarayana Temple, Magala, Hadagali, Karnataka",
+        "nearby": [
+          "mylara-lingeshwara-temple"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "anantashayana-temple-holalu",
+      "destinationId": "hoovina-hadagali",
+      "fields": {
+        "name": "Anantashayana Temple, Holalu",
+        "area": "Holalu, Hoovina Hadagali taluk",
+        "circuit": "Hadagali Temples",
+        "tags": [
+          "temple",
+          "Vishnu",
+          "reclining",
+          "sculpture"
+        ],
+        "crowd": "Very low",
+        "duration": "30 minutes",
+        "overview": "A temple at Holalu that holds a reclining Anantashayana image of Vishnu (Ranganatha), cut from dark chlorite schist. A travel blog gives about 12 ft long and 2 ft high.",
+        "whyFamous": "Wikipedia calls the Anantashayana temple the famous one at Holalu. The blog says a legend links the image to the Anantasayana Gudi near Hosapete.",
+        "bestTime": "October to February is the cooler season; summers are hot. The Mylara cattle fair and festivals fall on set dates, so check locally.",
+        "notes": "Facts about the idol come from one blog; Wikipedia only confirms the temple exists in the village. The blog places Holalu about 32 km south-west of Huvinahadagali. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Anantashayana Temple, Holalu, Karnataka",
+        "nearby": [
+          "mylara-lingeshwara-temple"
+        ]
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "kalleshwara-temple-bagali",
+      "destinationId": "harapanahalli-hagaribommanahalli",
+      "fields": {
+        "name": "Kalleshwara Temple, Bagali",
+        "area": "Bagali, near Harapanahalli",
+        "circuit": "Harapanahalli Temples and Fort",
+        "tags": [
+          "temple",
+          "Rashtrakuta",
+          "Chalukya",
+          "ASI",
+          "pillars"
+        ],
+        "crowd": "Very low",
+        "duration": "1 hour",
+        "overview": "A Shiva temple at Bagali, about 9 km from Harapanahalli. A large open hall holds fifty ornate lathe-turned pillars, with a Surya shrine and a small Narasimha shrine.",
+        "whyFamous": "It is one of the older temples of the district: a late Rashtrakuta shrine joined by Western Chalukya additions, with thirty-six old Kannada inscriptions on the premises.",
+        "bestTime": "October to February is the cooler season; summers are hot. For Ankasamudra birds, winter has migrants.",
+        "notes": "The district page also lists a Bagali Basaveshwara temple near SH-25 about 8 km from Harapanahalli; its relation to this temple is not stated. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Kalleshwara Temple, Bagali, Karnataka",
+        "nearby": [
+          "bhimeshwara-temple-nilagunda",
+          "uchangidurga-fort"
+        ],
+        "history": "Wikipedia says the temple spans the Rashtrakuta period (mid-10th century) and the Western Chalukya reign of Tailapa II around 987 CE, and that a man named Duggimayya consecrated it. Adam Hardy classes it as a late Rashtrakuta shrine with erotic carvings, a closed hall and a Chalukya open hall in soapstone. Eight small shrines surround the main one, and the ASI protects it as a monument of national importance. The existing tower may be a rebuild.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Kalleshvara_Temple,_Bagali"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Kalleshvara_Temple_at_Bagali_from_an_elevation.JPG",
+          "caption": "The temple seen from above"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Open_mantapa_(hall)_in_Kalleshvara_temple_at_Bagali.JPG",
+          "caption": "Lathe-turned pillars of the open hall"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ornate_entrance_to_closed_mantapa_in_Kalleshvara_temple_at_Bagali.JPG",
+          "caption": "Carved doorway of the shrine"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mantapa_facing_a_minor_shrine_in_the_Kalleshvara_Temple_at_Bagali.JPG",
+          "caption": "Pillared hall"
+        }
+      ]
+    },
+    {
+      "id": "bhimeshwara-temple-nilagunda",
+      "destinationId": "harapanahalli-hagaribommanahalli",
+      "fields": {
+        "name": "Bhimeshwara Temple, Nilagunda",
+        "area": "Nilagunda (Neelagunda), Harapanahalli taluk",
+        "circuit": "Harapanahalli Temples and Fort",
+        "tags": [
+          "temple",
+          "Chalukya",
+          "ASI",
+          "soapstone"
+        ],
+        "crowd": "Very low",
+        "duration": "45 minutes",
+        "overview": "A Western Chalukya soapstone temple with four sanctums (chatuskuta), of which only the main west-facing one keeps its tower. The tower has three tiers with a kirtimukha on each.",
+        "whyFamous": "It is protected as a monument of national importance. Polished lathe-turned pillars hold up the hall ceiling, and the shrine doors carry Shaiva door guardians with chauri bearers.",
+        "bestTime": "October to February is the cooler season; summers are hot. For Ankasamudra birds, winter has migrants.",
+        "notes": "Wikipedia's article on the temple places Nilagunda in Davangere district, while Wikipedia's Harapanahalli article and the district's tourism list place Neelagunda in Harapanahalli taluk of Vijayanagara district. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Bhimeshwara Temple, Nilagunda, Harapanahalli, Karnataka",
+        "nearby": [
+          "kalleshwara-temple-bagali",
+          "uchangidurga-fort"
+        ],
+        "history": "Wikipedia cites the Archaeological Survey of India as dating construction to the last quarter of the 11th century under the Western Chalukyas; Adam Hardy dates it to the 12th century and calls it 'Later Chalukya, non-mainstream' with Hoysala influences. The plan has shrines on the north, west and south sharing a hall, with a minor fourth shrine on the porch.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Bhimeshvara_Temple,_Nilagunda"
+      },
+      "addPhotos": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rear_view_of_the_Bhimeshvara_temple_at_Nilagunda.JPG",
+          "caption": "The Bhimeshwara temple"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mantapa_in_the_Bhimeshvara_temple_at_Nilagunda.JPG",
+          "caption": "Lathe-turned pillars in the hall"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lintel_and_door_jamb_relief_in_the_Bhimeshvara_temple_at_Nilagunda.JPG",
+          "caption": "Sanctum doorway and Nandi"
+        }
+      ]
+    },
+    {
+      "id": "uchangidurga-fort",
+      "destinationId": "harapanahalli-hagaribommanahalli",
+      "fields": {
+        "name": "Uchangidurga Fort",
+        "area": "Uchangidurga, Harapanahalli taluk",
+        "circuit": "Harapanahalli Temples and Fort",
+        "tags": [
+          "fort",
+          "hill",
+          "history",
+          "Kadamba"
+        ],
+        "crowd": "Low",
+        "duration": "1.5-2 hours",
+        "overview": "A hill fort on a rocky hill beside State Highway 47, about 29 km from both Harapanahalli and Davanagere. Wikipedia says it is visible from the junction after a left turn on the Anaji route.",
+        "whyFamous": "A history article describes a nearly unassailable fort with several rings of ramparts and bastions, fought over by Kadambas, Gangas, Chalukyas, Hoysalas and later palegars.",
+        "bestTime": "October to February; start early to avoid heat on the climb.",
+        "notes": "That history article calls the fort Davanagere district, but Wikipedia and the Davanagere agent's check put Uchangidurga in Harapanahalli taluk of Vijayanagara district. The page says the fort has several rings of ramparts and bastions; no entry or climb details were found. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Uchangidurga Fort, Harapanahalli, Karnataka",
+        "nearby": [
+          "kalleshwara-temple-bagali",
+          "bhimeshwara-temple-nilagunda"
+        ],
+        "history": "A Karnataka Itihasa Academy article says an 1064 record gives the site different names across the ages, that it was a second capital of the Banavasi Kadambas under Ravi Varma (485-514), and that the Ganga king Marasimha II took it in 971. By 1064 it was under the Kalyana Chalukyas, the Hoysala king Vishnuvardhana took it in 1131, and Ballala II captured it in 1177. After the fall of Vijayanagara the palegars of Harapanahalli held it, then passed it to the palegars of Chitradurga.",
+        "historySourceUrl": "https://karnatakaitihasaacademy.org/?p=2210"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    },
+    {
+      "id": "ankasamudra-bird-reserve",
+      "destinationId": "harapanahalli-hagaribommanahalli",
+      "fields": {
+        "name": "Ankasamudra Bird Conservation Reserve",
+        "area": "Ankasamudra, Hagaribommanahalli taluk",
+        "circuit": "Hagaribommanahalli",
+        "tags": [
+          "birds",
+          "lake",
+          "wetland",
+          "conservation"
+        ],
+        "crowd": "Low",
+        "duration": "2-3 hours",
+        "overview": "A large lake of the Vijayanagara period covering 244 acres, east of the village of Ankasamudra, about 30 km from Hosapete. It is a nesting ground for water birds.",
+        "whyFamous": "The district page says over 35,000 birds of about 240 species have been recorded, with spot-billed pelicans, egrets, ibises and herons breeding; the lake holds nine fish species. It was declared a bird conservation reserve in 2017, per that page.",
+        "bestTime": "Winter months, when migratory birds arrive to nest and breed.",
+        "notes": "The district page says the lake used to depend on rain, and work to fill it from the Tungabhadra had begun. Opening hours and fees are not listed. Ask the forest office. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Ankasamudra Bird Conservation Reserve, Karnataka",
+        "nearby": []
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS",
+        "HISTORY"
+      ]
+    },
+    {
+      "id": "kogali-jaina-centre",
+      "destinationId": "harapanahalli-hagaribommanahalli",
+      "fields": {
+        "name": "Kogali",
+        "area": "Kogali, Hagaribommanahalli taluk",
+        "circuit": "Hagaribommanahalli",
+        "tags": [
+          "village",
+          "Jain",
+          "inscriptions",
+          "heritage"
+        ],
+        "crowd": "Very low",
+        "duration": "30 minutes",
+        "overview": "A village in Hagaribommanahalli taluk, once the chief town of Kogali-500. A travel blog calls it a Jaina centre with a lifesize Tirthankara image and inscriptions from Chalukya, Hoysala and Vijayanagara times.",
+        "whyFamous": "Wikipedia says two stone inscriptions from this village show the Jaina leanings of the Chalukya king Someshvara I.",
+        "bestTime": "October to February is the cooler season; summers are hot. For Ankasamudra birds, winter has migrants.",
+        "notes": "A thin entry: the image and inscription details come from one blog (about 21 km south-west of Hagaribommanahalli). Wikipedia gives 22 km. Check timings, fees and access locally before you go; they are not confirmed by an official 2026 source.",
+        "mapQuery": "Kogali, Hagaribommanahalli, Karnataka",
+        "nearby": [],
+        "history": "Wikipedia says that in 944-945 CE Kogali was governed by a Chalukya feudatory of the Rashtrakuta king Krishna II, and in 956-957 CE by one of that dynasty's chiefs.",
+        "historySourceUrl": "https://en.wikipedia.org/wiki/Kogali"
+      },
+      "addPhotos": [],
+      "markNoFreeSource": [
+        "PHOTOS"
+      ]
+    }
+  ]
+}
